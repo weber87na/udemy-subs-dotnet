@@ -1,0 +1,119 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "2873706",
+      "title": "ASP.NET CORE: BACKGROUND PROCESSING WITH HANGFIRE",
+      "videos": 7,
+      "translated": 7,
+      "articles": 1,
+      "cues": 281,
+      "durationSeconds": 1901.52,
+      "pending": []
+    },
+    {
+      "courseId": "2141590",
+      "title": "C# Refactoring | Powerful code optimization",
+      "videos": 14,
+      "translated": 14,
+      "articles": 0,
+      "cues": 683,
+      "durationSeconds": 5515.43,
+      "pending": []
+    },
+    {
+      "courseId": "1608768",
+      "title": "Beginners Guide to Unit Testing with NUnit and C#",
+      "videos": 30,
+      "translated": 30,
+      "articles": 4,
+      "cues": 985,
+      "durationSeconds": 6606.94,
+      "pending": []
+    },
+    {
+      "courseId": "800382",
+      "title": "API and Database Testing with Specflow and C#",
+      "videos": 10,
+      "translated": 10,
+      "articles": 0,
+      "cues": 1192,
+      "durationSeconds": 6199.76,
+      "pending": []
+    },
+    {
+      "courseId": "2389098",
+      "title": "Async API with Asp.Net Core & EF Core (step by step project)",
+      "videos": 46,
+      "translated": 46,
+      "articles": 1,
+      "cues": 2241,
+      "durationSeconds": 13377.289999999995,
+      "pending": []
+    },
+    {
+      "courseId": "1455016",
+      "title": "Build an app with ASPNET Core and Angular from scratch",
+      "videos": 254,
+      "translated": 254,
+      "articles": 1,
+      "cues": 23632,
+      "durationSeconds": 115565.44900000001,
+      "pending": []
+    },
+    {
+      "courseId": "4062064",
+      "title": ".NET Core Microservices - The Complete Guide [2026]",
+      "videos": 379,
+      "translated": 379,
+      "articles": 4,
+      "cues": 16665,
+      "durationSeconds": 92256.79700000006,
+      "pending": []
+    },
+    {
+      "courseId": "1148688",
+      "title": "Design Patterns in C# and .NET",
+      "videos": 174,
+      "translated": 174,
+      "articles": 0,
+      "cues": 14776,
+      "durationSeconds": 74155.09,
+      "pending": []
+    },
+    {
+      "courseId": "2158174",
+      "title": "Master ASP.NET Core 3.1 Razor Pages",
+      "videos": 151,
+      "translated": 151,
+      "articles": 2,
+      "cues": 5895,
+      "durationSeconds": 35315.62999999998,
+      "pending": []
+    },
+    {
+      "courseId": "3998348",
+      "title": "Master ASP.NET Core Identity in .NET10: Auth & Authorization",
+      "videos": 51,
+      "translated": 51,
+      "articles": 3,
+      "cues": 5370,
+      "durationSeconds": 25407.52,
+      "pending": []
+    },
+    {
+      "courseId": "7213755",
+      "title": "AI Code Review & Legacy Modernization with GitHub Copilot",
+      "videos": 63,
+      "translated": 63,
+      "articles": 8,
+      "cues": 2201,
+      "durationSeconds": 15667.007000000003,
+      "pending": []
+    }
+  ],
+  "videos": 1179,
+  "cues": 73921,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

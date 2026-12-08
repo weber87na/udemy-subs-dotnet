@@ -1,0 +1,1390 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2158174:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2158174",
+    "slug": "aspnet-core-razor-pages",
+    "title": "Master ASP.NET Core 3.1 Razor Pages",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 151,
+    "articles": 2,
+    "cues": 5895
+  },
+  "lectures": [
+    {
+      "lectureId": "13455116",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13455116.json",
+      "sha256": "99ad3362104063c9a1970d66c7cd2c818a3610b034349c5856265f42552561e4",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "30853634",
+      "title": "How to get Help?",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "13482342",
+      "title": "Live Preview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13482342.json",
+      "sha256": "2ff58c2ef09df48fb9ec97f2a9963f59f8eec19cd6afc2f105de9e496b9dad09",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "13455120",
+      "title": "Evolution of asp.net core and advantages",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13455120.json",
+      "sha256": "97d7dbc3b6783c72a51eb9b2845c27a1f8fb9972cc5c08f3b44f284bbf76153d",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "13455124",
+      "title": "Project 1 - Book List Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13455124.json",
+      "sha256": "cf80329cd97e58e15bb96f6519c1cabc14bf9775687260942db3f4048bccd20e",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "13455128",
+      "title": "Project 2 - Spark Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13455128.json",
+      "sha256": "8aacbbb1e50390e120d4d8d0ec17c8576dc44104676c7970cef4d405b13e7ffb",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13482348",
+      "title": "Project Resources",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13482348.json",
+      "sha256": "520dd425eab1b7ce35c73d707db57fb5cafc396e65fcf384ef0552e9f508b287",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "13703684",
+      "title": "Tools Needed",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13703684.json",
+      "sha256": "5ddb171d699c4d039bbb250090a97108dc037cd761315462431cbc85aedd3e44",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "15722290",
+      "title": "Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/15722290.json",
+      "sha256": "7455d8942af1c27b703f829a2840f6264db11ed416824673af976bf17e513c4a",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "13455134",
+      "title": "Create New Project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455134.json",
+      "sha256": "36217856a281749d8b80d11544c67dd0753f44d8d4f3be254d3a76347b937731",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "13455136",
+      "title": "Csproj file",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455136.json",
+      "sha256": "f8c5f809f9bbf95bc6ad46521660ec921656d8de75127b97c52c0df0e72956c6",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "13455140",
+      "title": "Launchsettings. json",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455140.json",
+      "sha256": "ea6a29c14b702d6ea8379ab0f44c5a52c8dcf1ba7ad9f2f235246cd9af68fcc7",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "17934708",
+      "title": "AppSettings",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/17934708.json",
+      "sha256": "bed568c57fa8bd047622054bfc617a0a5006c1ca8aa835acd9597d067bbe7ba9",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "13455142",
+      "title": "wwwroot",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455142.json",
+      "sha256": "3a86e16f26187757acab8b0f0ebb31d72d30a08a59bcbff780f947c574aab803",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "13455144",
+      "title": "Razor Pages",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455144.json",
+      "sha256": "1345eb28cb2e65426d49d27663248fd881bb454697766955fcc9cd7088ee564d",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "13455146",
+      "title": "Pages Folder",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455146.json",
+      "sha256": "0908eb1e73aad30b3609e114f5214d25513c37b6ebf517b63098429615b4f928",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "13455148",
+      "title": "Routing in Razor Pages",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455148.json",
+      "sha256": "b2348bce2cce3241d24dcf7dd3a388253da37abdf5264f6bbd24ab89da215f56",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "13455150",
+      "title": "Tag Helpers",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455150.json",
+      "sha256": "7d5270c3b25d93763988c4fed9358b66fa4ea3dadb11847d4d4117ed448e32da",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "13455152",
+      "title": "Action Result in Razor",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455152.json",
+      "sha256": "45236598ce4db673f71faef002dbda240fd411b3c45034ec5ef07cdb39647b05",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "13455156",
+      "title": "Main Method",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455156.json",
+      "sha256": "ab242a32385d0f1488a461253c828f9454d673d2a5a485d2da5c2df09144d8ad",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "13455158",
+      "title": "Startup 1",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455158.json",
+      "sha256": "93bddbd9bfd3df640c47b9f8da9790f04956e9438b0b301a107fac6e2ad23973",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "13455162",
+      "title": "Startup 2",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455162.json",
+      "sha256": "81e526a449ac6be19f50233c3fbcf5b049abb4d8831e0cb219cdf951f2a4a5c8",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13455164",
+      "title": "Middlewares",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455164.json",
+      "sha256": "30d7ca3cc3f88ac297c67c61ccd6e0687269feae7f51525b4347ca8f1ef50a4c",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "13455168",
+      "title": "SQL Injection",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455168.json",
+      "sha256": "7374be01177e303d5cf068631bad97280c61ccc32a9ace6e1ac6dd4dae6a102b",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13455172",
+      "title": "Cross-site Scripting",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455172.json",
+      "sha256": "96c043c174c361ce094356dd8b264d1f0c627b432e0bee8be597b7294b867078",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "13455174",
+      "title": "Open Redirect Attacks",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455174.json",
+      "sha256": "fa15037958a644db6accf38646fd60eeb750b06fbcc2bd10ab5d838aa88b54e8",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "13455180",
+      "title": "Cross-Site Request Forgery",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455180.json",
+      "sha256": "505a1e7eb107ef70346962e1bf93854efe3a0430d85c05c0050e019c7c454261",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "13455176",
+      "title": "Dependency Injection",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13455176.json",
+      "sha256": "e95c0fd7c839622775c7093a13813b64c0bd84585bf9e8d71994ccd030526244",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "15722308",
+      "title": "Introduction",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/15722308.json",
+      "sha256": "9ad4837978a5eb2ce135783e8f526dcca2266ebc32c5296c8fba09792f0f3acd",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "13455184",
+      "title": "Runtime Razor Package",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13455184.json",
+      "sha256": "6621ef692d5e6505d17a812a14712e7aec6984f9e519141a57d37058080062c5",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "17934730",
+      "title": "Create Book Model",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934730.json",
+      "sha256": "6d681e3b3fe15c07c32f396b3f660625a050c2a80aa1e77ba333bac89bb7949a",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "17934734",
+      "title": "Add Connection String and Packages",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934734.json",
+      "sha256": "7344cea560431b460d57d59b10bfaa4a40439e9f3dbd80fd04c5169dd0a1eb78",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "17934736",
+      "title": "Add Book Table to Database",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934736.json",
+      "sha256": "14ea842d5c4ad759f695ac951b85a7d61869668d2a5cd8687fcd32253632cb1b",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "17934738",
+      "title": "Book Index Get Handler",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934738.json",
+      "sha256": "fad1e7289f21846cf3332577b9d097dad18e351757d3ade3e3e56d28d8c89703",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "17934744",
+      "title": "Designing Book Index Page",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934744.json",
+      "sha256": "374ae415bac85759dea3a1d02631258d4d235ffbaece012892f86b1cd486b11f",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "17934746",
+      "title": "Designing Book Index Page Part 2",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934746.json",
+      "sha256": "116c0f76be2b6cbbbbe0c68ac252fd8d66871574badb66f0421aa3f1b97a9860",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "17934748",
+      "title": "Create Book Page Model",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934748.json",
+      "sha256": "5a49bc692147fe95966aa560ef0f277f6928f8e161248c1c3d9755cf34a06b01",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "17934754",
+      "title": "Create Book Page UI",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934754.json",
+      "sha256": "75311f5a58bd188cf5454a49d413f34b2cb3d7605e0b8d4e4b3dc06b364ac059",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "17934758",
+      "title": "Create Book and Validations",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934758.json",
+      "sha256": "ba03fe87bc6be5c5430a74f903f4e0d56fafa12b478172a5a000a05fe3a3db25",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "17934760",
+      "title": "Client Side Validations",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934760.json",
+      "sha256": "960f8d39a93d23b8c1990e0a0c8dda36d018ebf1af5242f644a1f7ac161a1cc1",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "17934762",
+      "title": "Edit Book Get Handler",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934762.json",
+      "sha256": "3da4a777141c93249a5fb9aac100cb26fec2fd8ff3de9d6d01f6621e4526211e",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "17934764",
+      "title": "Edit Book UI",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934764.json",
+      "sha256": "83d50f8c4620758d01267303e097405167f10a6ba129ffdb45335272332c1711",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "17934766",
+      "title": "Edit Post Handler",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934766.json",
+      "sha256": "d8b7c45ee570433e8fa6c273447ebaa42a63674f441afd1161ebeccd4275b10a",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "17934770",
+      "title": "Delete Book",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934770.json",
+      "sha256": "4c09c99b26b871c5c2d4547c411e7aed7f2b145c37d5d53d3723b21bffeda6e2",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "17934774",
+      "title": "Book Get API",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934774.json",
+      "sha256": "a5e1d09e22c95876a46894f8cf89655bdc92aca2772043c043706261ba63eef2",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "17934778",
+      "title": "DataTables",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934778.json",
+      "sha256": "04c53b85cd714a39d48947d0ccacea43d5fad9fb0088fc666bf279b92306d041",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "17934780",
+      "title": "Delete API Call",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934780.json",
+      "sha256": "c8fbb4c6c6518c3f470ca320da1e48672f2ae477db58d93dff79d10903848d83",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "17934782",
+      "title": "Delete Book",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934782.json",
+      "sha256": "e9fbc6edf3822c9c156fdc530ca369c88dac99340e54304848591538f0760392",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "17934784",
+      "title": "Upsert Page Handlers",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934784.json",
+      "sha256": "13c15240a38f5e7cf1f7889a1b9137c7d750700a9adf946ec4feb8020f37f78d",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "17934786",
+      "title": "Upsert Page UI",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17934786.json",
+      "sha256": "176f7645d897ad4aedd13b1be8c1d51740852453e049782984d923ddd874c894",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "20546622",
+      "title": "Reviews",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/20546622.json",
+      "sha256": "ddc84d2ed319b83939537eabe48707df5d329acb59d92581a4e79f3149f01eef",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "15722306",
+      "title": "Introduction",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/15722306.json",
+      "sha256": "23e51235eb8ffcaa7276d9951188b8a9fb497caed008fa79f3cd4c0bcbd03031",
+      "cueCount": 3
+    },
+    {
+      "lectureId": "13455240",
+      "title": "Create New Project - Spark",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13455240.json",
+      "sha256": "6ef35c669fa5ab6420d7efcbe322781e000c88e55f022e1d4928cfc0156e2ae2",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "17934798",
+      "title": "Startup File and Previous Versions of ASP.NET Core",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17934798.json",
+      "sha256": "7712b27273bdfe9d24a35ba2d74290371f4d58594afe35677dbc3792f0462a8f",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "17934800",
+      "title": "_Layout Changes",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17934800.json",
+      "sha256": "97eebf85274d77d88c4fb30cc9e2e520ba715691f63887565fe5b8e0cabcfa9a",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "13455250",
+      "title": "Exploring New Files Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13455250.json",
+      "sha256": "ccb9abe23b619fcefeef3f5a5463df4112d3c18544b63d3d4e647aacd7362a98",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "13455252",
+      "title": "Exploring New Files Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13455252.json",
+      "sha256": "1de3b88c89509dc9c4d70152844dd89034cb29cd6e39410b21edd98d46ae789a",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "13455256",
+      "title": "Design Header and Footer",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13455256.json",
+      "sha256": "1d0526b6d68ed362a1dde1f10fff3fcdfb9094f87265620badfb12ef9db97ea3",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "15722304",
+      "title": "Introduction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/15722304.json",
+      "sha256": "9f0de98194d47b936d94f895f410f1af98eb08a28ce2f88065fde59805f2e1ca",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "13455268",
+      "title": "Add Service Model to Database",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455268.json",
+      "sha256": "1ea63b55d9dbc4e5bb941558d8d9c4bc55fe8059cdef15088d6c48caa02c1e40",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13455270",
+      "title": "Add Index Razor Page",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455270.json",
+      "sha256": "462db3296963fd2470148edb40ce9b87d6fdd13ab4616481480eaafee8927cba",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "13455272",
+      "title": "Index Get Handler",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455272.json",
+      "sha256": "e7fd27ffec995694277a5e2568f016daf42967ca1ce52acd54b0da1a91048242",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "13455276",
+      "title": "Background Image and css",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455276.json",
+      "sha256": "cbc88c4323ba7ff75a7cdaa087bbf1d811218229a228e5406638800fbe3f1f96",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13455282",
+      "title": "Index Razor Page UI Part 1",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455282.json",
+      "sha256": "0c2c8672c3053d7e774445d823bcedac3815f18b33971281656496298d1c92b9",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "13455284",
+      "title": "Index Razor Page UI Part 2",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455284.json",
+      "sha256": "8f08aa45d0a236c103ed1304af91939d87a86789bcceb20a18148e645963015c",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "13455286",
+      "title": "Create Get Handler and Razor Page",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455286.json",
+      "sha256": "20f01dadf5d89ed884c6995e470618cb07259b1382fb3fc5d615eebc2d850a25",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "13455290",
+      "title": "Create Post Handler and Validations",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455290.json",
+      "sha256": "b823e84d1b9cb0dee2d61b2c58cfe07c930bb13713f8c73e0c85fb81f9dab948",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "13455292",
+      "title": "Index Page Buttons and Partial View",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455292.json",
+      "sha256": "a14e3c88cc8f56fcde3e456005c2836d492a0fc021e9f91de51df11a83a7e3f7",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "13455294",
+      "title": "Edit Get and Post Handler",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455294.json",
+      "sha256": "d1e950bf3f478c562d4315b4ea250e98805c14bb986d7405c205a59ca7912644",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "13455298",
+      "title": "Edit Razor Page UI",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13455298.json",
+      "sha256": "f42c7da6b3553e9cc06bb68039e2462c072dcf5e5f446bce79b083b4eaf9838e",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "14230158",
+      "title": "A Quick Note",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "13482048",
+      "title": "Assignment 1",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13482048.json",
+      "sha256": "1919a1651919ccd096fd8621fe7803092c740e21626c191934b3f2f1a9f3fa6a",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "13482050",
+      "title": "Assignment 2",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13482050.json",
+      "sha256": "feab31f14a1b875ef272f4b7353e230ed47a0b8d1bdcbe278db8b9ec08e35522",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "15722302",
+      "title": "Introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/15722302.json",
+      "sha256": "214ee57d6443e629481b6e93f930d84951847304d7df9bf00756ce73c7e6021c",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "17948040",
+      "title": "Register.cs changes with .NET Core 3.1",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17948040.json",
+      "sha256": "2ebaa2a182702f19d971c5dd713ec7081ee0a72fb5f5cd17f8adada512738896",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "13455304",
+      "title": "Add more properties to Users Table",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13455304.json",
+      "sha256": "61a6f91d3342897dfd83f015ec6a80c879f361ca997d812ca67f3596525f4ed6",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455306",
+      "title": "Register Razor Page UI",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13455306.json",
+      "sha256": "dcecae371263136b1de687992a0fc76df6b4fd8d6865d7567ad825733e188a02",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "13455308",
+      "title": "Adding Roles to Website Part 1",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13455308.json",
+      "sha256": "588b665a8bd2ba59d165df6c17f1485612e89ca23a44e68d7d3884f974471c49",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "18419470",
+      "title": "Email Sender Error Resolution",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18419470.json",
+      "sha256": "6dcc52a67ddf2368ae796e4f584657606e132add21dd1717826d93fedf62e22a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "13455310",
+      "title": "Adding Roles to Website Part 2",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13455310.json",
+      "sha256": "9c4a3e5b2741f50a550a8ad19e35c5bf539d193fa776a484fb47be651a9ebe3b",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "13455312",
+      "title": "New User Registration as Customer",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13455312.json",
+      "sha256": "bab029c27e8ae05da6cff9578ab0e6d525e96434e30c58a82790232d99e5ca5c",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "15722300",
+      "title": "Introduction",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/15722300.json",
+      "sha256": "6713c8b6b38b5901da356f2fd14eefe3d3507ab4b634535f65ef2d7d427ca639",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "13455316",
+      "title": "User Index Get Handler",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455316.json",
+      "sha256": "c1546830cd24723f11727395a87ec67b69e0ceacfe841cb3fd9a7ce0fc819ce3",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "13455320",
+      "title": "Users Index Razor Page UI",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455320.json",
+      "sha256": "c6bb8ae93b0ae560847e42cf528080996c9066427c0ccbea48b409effd55c10b",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "13455322",
+      "title": "Paging Info Class",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455322.json",
+      "sha256": "5d6562b82d3c7d19f18d9e4517ac3f376f927a27d1db1fbc137f2502be1bb20d",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455326",
+      "title": "Page Link Custom Tag Helper Part 1",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455326.json",
+      "sha256": "9447eb29eb84783b86229641097bfe17f540afb66dd78c3a0e68a40cd4e7e5cd",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "13455328",
+      "title": "Page Link Custom Tag Helper Part 2",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455328.json",
+      "sha256": "9ee896ef3f5308b249f09a966f8d6a735e15c4d4d487c8ea2eb2e94e14baf0ab",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "13455332",
+      "title": "Page Link Custom Tag Helper Part 3",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455332.json",
+      "sha256": "66af689a28917a3c287cebd80d3a1c599fe4e9ba6bdd23db1c9e4b8c08e7006b",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "13455334",
+      "title": "Page Link Custom Tag Helper Part 4",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455334.json",
+      "sha256": "bf00d0aedf3d9448821d8d7f3cf31495295e0bb37623a744b736708f78345b1a",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "13455336",
+      "title": "Search Criteria for Users Razor Page (UI)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455336.json",
+      "sha256": "4f2bf2848f57b420b4e90f25e0471c19fe59d22e65ed83142fdc507f30de89c9",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "13455338",
+      "title": "Search Criteria for Users Page Model",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13455338.json",
+      "sha256": "64ed22f071d8f019a9b2923a59503dcd27e84456e832ec1cec43c097b5310341",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "13482034",
+      "title": "Assignment 3",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13482034.json",
+      "sha256": "ebde22b211d6a0e8bf891ded77c375f07f01df793ac47ce302b3d77e5e86d503",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "13482038",
+      "title": "Assignment 4",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13482038.json",
+      "sha256": "4b8ccd40f0a43a64b810776a1ecaf013055ed048ec809cebb7c97400c9e8581a",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "15722298",
+      "title": "Introduction",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/15722298.json",
+      "sha256": "b67734c2406b105278010067826367221ffb9d2e4e42ddc6f7bd63e0cc180cf8",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "13455342",
+      "title": "Authorization",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455342.json",
+      "sha256": "cbb242106c0000fc4c4186e6e6b330b5a1dff4b896b4e5204f8daa60ec4ea018",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "18430072",
+      "title": "Authorization Part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/18430072.json",
+      "sha256": "8239065ebe783b05b7ade937a7aa29af70361f0c1f949c5078bc641f207fbbc5",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "13455348",
+      "title": "Register Admin User Part 1",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455348.json",
+      "sha256": "685ce50ae9eff13cdd789551a1fd819ad9f7600825bdd5ce81ef933345f67675",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13455350",
+      "title": "Register Admin User Part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455350.json",
+      "sha256": "70060826fa5f4a381c7cca0572c966a276634922d1da03b8ce22b2c50a5f7a08",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "13455352",
+      "title": "Send Emails Part 1",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455352.json",
+      "sha256": "9460a602c03f67d8cd98c4f05e5034ee1b7b7d89c18187c9f59fe49f7c1f7313",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "20769088",
+      "title": "SendGrid Issue Fix",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/20769088.json",
+      "sha256": "a839bedbaf07ac803eeb18eeef9517617940534ce54ede7700f220e35d46a910",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13455354",
+      "title": "Send Emails Part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455354.json",
+      "sha256": "b61154bb00a11429eb03a4d416835f538b24bacb8b609b008283101385972dfe",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "18419482",
+      "title": "Un-Comment Email Sender",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/18419482.json",
+      "sha256": "2b9b6c7d4bc62891fefd5345df72ec80a63f2cc7a8ad6ca6cd90ef361a1628e4",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "13455356",
+      "title": "Send Emails Part 3",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455356.json",
+      "sha256": "3bc780f075b062e37888e26c4c894355c5fbce346a8445866ba82a94cdb79ace",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "13455358",
+      "title": "Verify Email",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455358.json",
+      "sha256": "1403c64056bb06cdf7fcd26bb2cb233423ad0e414c51b2f4f2996800c76268e7",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "13455372",
+      "title": "Social Login Nuget",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455372.json",
+      "sha256": "20ebb954fa483f1556701ed6414304d7e1faf5b02cfb9d6f42a7a5d99091e34f",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "13455362",
+      "title": "Facebook Login",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455362.json",
+      "sha256": "0c530caddb51a41ec5d9d4548e550d7b1a3d17d0b943b4a7b7f4fa47e381ee02",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "13455366",
+      "title": "External Login Razor Page Part 1",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455366.json",
+      "sha256": "8f54b134f972dee2e97889b3f931b77a9df15fa171012d1aec2d678ec6c54f8b",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455370",
+      "title": "External Login Razor Page Part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13455370.json",
+      "sha256": "d2eb93233d5adc96c3885a935ef5e0e8e3d1afb874ad11459cffcfe9d87331d1",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "15722296",
+      "title": "Introduction",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/15722296.json",
+      "sha256": "ec554de2ca49a43f0ddce474a5a78d0b8c655daa51469693ac675f266db530b0",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "13455512",
+      "title": "Add Car Model",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455512.json",
+      "sha256": "5ade5491200bb28174ebc5c4f48a0226eaad8239e313a757207fb2986a50caf0",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455514",
+      "title": "Car and Customer VM",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455514.json",
+      "sha256": "80b10a3f6641fb7061e82a61c5f2ed243ad2f704ada0725558f750148288fb43",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "13455516",
+      "title": "Car Index Get Handler",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455516.json",
+      "sha256": "a538f3ee46cd10b8c440721921e87564fc593b03f22d0cdf745c39fdd4730a94",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "13455520",
+      "title": "Car Index Razor Page UI Part 1",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455520.json",
+      "sha256": "ab163cd5ca54612331f49706de2ffa32a58f351e4e34142d127a332b8587b367",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "13455522",
+      "title": "Car Index Razor Page UI Part 2",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455522.json",
+      "sha256": "70f7d6a116c2dcca27871617e936e382b9043713672cafd5601c4ec62712ac42",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "13455524",
+      "title": "Car Create Razor Page",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455524.json",
+      "sha256": "785de8905d1138201218145274c0f26fb7a80145807717366aba228187605b4f",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "13455526",
+      "title": "Create Car Post Handler",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13455526.json",
+      "sha256": "5d3b7b443ee54f4d990585587498d99e7023e731a05f1f1667d94d6a5306dc24",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "13481920",
+      "title": "Assignment - 5",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13481920.json",
+      "sha256": "9e6d75adcd1f136967a0f8357bc936f63776c92932bce7c3c4d7eeca9c5c60b9",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "13481922",
+      "title": "Assignment - 6",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13481922.json",
+      "sha256": "854f53f2cf1f02b99a2c1dbf76d4a1fd06b92c59879cdda9f376b8998af869aa",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "15722294",
+      "title": "Introduction",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/15722294.json",
+      "sha256": "ea79280eea08ee37d5a4afd4cfe1de2f1a4381c3a803bad13d2bc8d79734607a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "13455528",
+      "title": "Shopping Cart View Model",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455528.json",
+      "sha256": "69129faeb971f5f360f6de9a9d19d47dc6bdf497a1245760f414c03dbba6eba7",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13455530",
+      "title": "Service Header and Details Model",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455530.json",
+      "sha256": "fad51b72cbd715920743cf55ba3acce351a6433d45ce3dea566295f441bf43c5",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "13455532",
+      "title": "Car Service View Model",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455532.json",
+      "sha256": "342d20253f3acb7384efad58f7e48660eec3a1049767f5f2742dc8e984ac0ae5",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13455540",
+      "title": "Add Buttons to Cars Index Page",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455540.json",
+      "sha256": "a48f4108331d59bfcdffd2583ee9e02aba73f5093676450b270f58f2d67d7490",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455544",
+      "title": "Create Service Get Handler",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455544.json",
+      "sha256": "da51b8a0f4862440ba17ee0afe8b8b3cdda6b59c1e6e16511dda0ab1e3ca072f",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "13455558",
+      "title": "Create Service Razor Page Part 1",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455558.json",
+      "sha256": "b077c4cc190bf40045ece607e3cdbd3d55c3cb0c77982a9583dcd67f5b785f3e",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "13455560",
+      "title": "Create Service Razor Page Part 2",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455560.json",
+      "sha256": "55a8bb7d94139772c66d8d6ea670a160f840d88584eddaead9923265c7683a74",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "13455564",
+      "title": "Create Service Razor Page Part 3",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455564.json",
+      "sha256": "445e9c92f448bf009a57c280acec4adea2838af028126c193794541ab8bd1155",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "13455574",
+      "title": "Create Service Post Handlers Part 1",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455574.json",
+      "sha256": "0baf16ebd8daea216bdc349e97aeec4b9b02e24c1abbd606fa4928f70de086d7",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "13455568",
+      "title": "Create Service Razor Page Part 4",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455568.json",
+      "sha256": "1ae2a0a87c850e03515d5105c5cf940382653bbfbd85055ac7a590541c77b700",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "13455570",
+      "title": "Sweet Alert",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455570.json",
+      "sha256": "5e6b804890821b418aea83368c80c0011753a3a0ce8a5009eaec40b659c28a87",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "13455566",
+      "title": "Create Service Post Handler Part 2",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455566.json",
+      "sha256": "d4d6c7da905010ce4c90a32ef974488942a41e560bc91157a89f110adc9227dc",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "13455578",
+      "title": "Service History Get Handler",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455578.json",
+      "sha256": "a65b1ba099189a4aca0b3e6180b01af568c9a03e4f09583f6c43b3934a888739",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "13455580",
+      "title": "Service History Razor Page",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455580.json",
+      "sha256": "8a6645139ed4ad8a35ba741c9ef27c3eeababdb704dddbcb79f6beccaddb3d2a",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "13455582",
+      "title": "Service Details Get Handler",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455582.json",
+      "sha256": "17448470520826057641e0faa39304eb07a0e629b11d0d9be5efa4638bebb093",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "13455584",
+      "title": "Service Details Razor Page",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13455584.json",
+      "sha256": "ed2a3e97c1664eb8bad216d65f72317fa0066fac7793ae1cd4667fd6f4388fa8",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "17934962",
+      "title": "Assignment",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/17934962.json",
+      "sha256": "fb34d3dc684ea5db80d3b564344ea0d09ed784492ec24296cd89934e2cbad869",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "17934970",
+      "title": "Solution",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/17934970.json",
+      "sha256": "49aba09ad1338fb1a5cd58f18b7fe908ee821622eea8df759a552ffa6aca48f4",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "15722292",
+      "title": "Introduction",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/15722292.json",
+      "sha256": "ab2ef00b51634c37cf6affbfd8fcf610fd70b7e71e8863acd74d137e0b57881f",
+      "cueCount": 3
+    },
+    {
+      "lectureId": "13481840",
+      "title": "Css Designing",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481840.json",
+      "sha256": "b9847f8330197d5cc6b56be4b31f722d63bb530bc2dc23ac924a59753572214e",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "13481844",
+      "title": "Authorization and Logo",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481844.json",
+      "sha256": "33874dbddf937cea8bc0b8f581124fd416a7cbaeeeb2eee9c9626cc84bfa3ad6",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "13481846",
+      "title": "Redirect on Login",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481846.json",
+      "sha256": "125cba98f9fae0b0ae038af006681808430f4c3105b233b81faa0d7f1ccac00d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "13481850",
+      "title": "User Profile GET and POST Handler",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481850.json",
+      "sha256": "ca05bd8c711ea44cc1d7226fdffbcae0d52e0d677e7553a66cc92204b2dfde4d",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "13481856",
+      "title": "User Profile Razor Page",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481856.json",
+      "sha256": "94ed901fa6f9d42a5171e2f009892860536cfc6fbb2ff3a9a284695b58cf7e5c",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13481858",
+      "title": "Two factor Authentication",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481858.json",
+      "sha256": "ba34a45c1219339f9b7164878955fc3e62fefc7411ed9eb7737f9ada06398d8d",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "13481862",
+      "title": "View Component Class",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481862.json",
+      "sha256": "ba8514cdb58b836a0622d83cfe418a702218b22993bb68d0de5439941d8da5f3",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "13481864",
+      "title": "View Component UI",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13481864.json",
+      "sha256": "7d15a59862dd2c05baf25938b39833a19b571e3c546dad98c3a1d562d68ff9d4",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "17934996",
+      "title": "Azure Deployment",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/17934996.json",
+      "sha256": "f5c18f511072619174427694660b889bf32439f41e5c4219fe9eca76caf190b5",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "13493784",
+      "title": "Seed Database Part 1",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13493784.json",
+      "sha256": "a997876c50f986a8001d0b4bba5e77661c85f3d5a70056a3faa8dc75a4bbda7e",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "13493786",
+      "title": "Seed Database Part 2",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13493786.json",
+      "sha256": "fb1c0307bf8f0b28e4edba6e132cf4a785f52ae495faf530d5241bdc0a7049f4",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "13493788",
+      "title": "Seed Database Part 3",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13493788.json",
+      "sha256": "2019f9f8ebb25e065ec97492a99df22a7f614d84ded9597f7f66a3c1cd3880e0",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "13493790",
+      "title": "Seed Database Part 4",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13493790.json",
+      "sha256": "7941f0fed102ad43b20729c3e58309667008082abe897b0e05306a9b3bf73c6f",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "13493792",
+      "title": "Azure Deployment",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13493792.json",
+      "sha256": "bdfd8dad12f16144919f51a5849b2d84f7c55ce5599e87681bcb6cdd0f448717",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "13564368",
+      "title": "Third Party Hostings",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13564368.json",
+      "sha256": "fcced6db8bd0a5983cee1989cbd9d4109ac1307594252049f0cafd40bad3b76a",
+      "cueCount": 73
+    }
+  ]
+}

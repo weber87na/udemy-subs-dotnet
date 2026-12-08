@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2873706:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2873706",
+    "slug": "aspnet-core-background-processing-with-hangfire",
+    "title": "ASP.NET CORE: BACKGROUND PROCESSING WITH HANGFIRE",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 7,
+    "articles": 1,
+    "cues": 281
+  },
+  "lectures": [
+    {
+      "lectureId": "18458290",
+      "title": "Welcome to Hangfire",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18458290.json",
+      "sha256": "2220a5a54d72bcdc4a38377dff09c050a6d3c63186f7d51cd32e2f5646ad9280",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "18458308",
+      "title": "Background Job Types & Why Use Hangfire?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18458308.json",
+      "sha256": "dfccee59ed4767add61dec38b824f99ade02a60defb510279420b09c0712385c",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "18458316",
+      "title": "Setting up Development Environment",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18458316.json",
+      "sha256": "3e2cf2fc854fa43ab03ff439f67c11ccbd3cd8759ee66949451d6fa725da7385",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "18458358",
+      "title": "Fire-and-forget jobs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/18458358.json",
+      "sha256": "2946304116b12088bded0a3b41eeca17d6bc0bc6a5e4ef6e32f970de993667fe",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "18458360",
+      "title": "Delayed jobs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/18458360.json",
+      "sha256": "1df95d17cefe46c5aec62ea1eadf2643118990e403aadabe2792b0c78e075b30",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "18458362",
+      "title": "Recurring jobs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/18458362.json",
+      "sha256": "adc9d823eb1e68ff145b923f9ebc9a350aa2bfd35bbbedbc3c3fe734ad1b74f6",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "18458372",
+      "title": "Continuous jobs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/18458372.json",
+      "sha256": "d4bb08d27ff7513f261fdc34e25380d5fc0f022942f7a2b8cc9a8b0a0d1374d5",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "53891303",
+      "title": "Free Resources to Continue Learning",
+      "section": 3,
+      "status": "article"
+    }
+  ]
+}

@@ -1,0 +1,3454 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:4062064:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "4062064",
+    "slug": "net-core-microservices-the-complete-guide-net-6-mvc",
+    "title": ".NET Core Microservices - The Complete Guide [2026]",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 379,
+    "articles": 4,
+    "cues": 16665
+  },
+  "lectures": [
+    {
+      "lectureId": "58905317",
+      "title": "Welcome",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905317.json",
+      "sha256": "5f6c818870357d7aee6c8b20f2b0e07721716f1051b3cb95c4a94eecc8543e11",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "58905325",
+      "title": "Demo - What we will build",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905325.json",
+      "sha256": "d0113589b3d72978bf12c83e781db444f9572fcbf5b7304c6664da065681e436",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "58905329",
+      "title": "Course overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905329.json",
+      "sha256": "aa2be3b1cc08e6c76b4e2e92a5bca6895ff527b5c3a4b2e4bf646a21fc7b16db",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58905337",
+      "title": "Why Microservices?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905337.json",
+      "sha256": "ac1c831b7c3a3cb4d88f78d7debb16074dd8bea827444229ed789f8742a09af1",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58905345",
+      "title": "Microservices Architecture",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905345.json",
+      "sha256": "d9cdc58dfdedd0c62b140ad7ab2855107b106cb38aa0252f10f604924944d24a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58905349",
+      "title": "Project Architecture",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905349.json",
+      "sha256": "03de54d00848c30d21aab1029da03916b5398eac13500780f545c5eeaf94de19",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58905353",
+      "title": "What this course is not about?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905353.json",
+      "sha256": "ac6b81da7a95d03a4de9e187299d69b10fafd60a05882d3484cd38c7f93fbc59",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58905359",
+      "title": "Prerequisite",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58905359.json",
+      "sha256": "8e20f3d8513185510b4b7ce1f62a2d07c6651d0133f63806194965fcaa8c3c9e",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "59186281",
+      "title": "Course Snippets",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "58722545",
+      "title": "1 Create Project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722545.json",
+      "sha256": "9167ea320a94c5ca4e79f5c8f1ef9edcefd07e75546f85dfcdfcff4bd84c049f",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "58722549",
+      "title": "2 Add to source control",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722549.json",
+      "sha256": "951a5aa88d135ec7a98bd5d58a23d4eef14df2b6c11ec4c2bd0b452781b724dd",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58722553",
+      "title": "3 Create Web and API Project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722553.json",
+      "sha256": "30ee8153b29def533c8aef45fb0bb659619009cce117b543a22be8b55ad4101f",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58722561",
+      "title": "4 Add Scalar UI",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722561.json",
+      "sha256": "a064aeae7ba05e08876180911f41e9b2b74ea74030a93574c7b022a2358724cb",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "58722567",
+      "title": "5 Setup Entity Framework",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722567.json",
+      "sha256": "c6853327d6cd2ba149f9081e6479de7126dcccd3753f3e1b32a00e7b29fe0639",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722571",
+      "title": "6 Create Coupon Table",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722571.json",
+      "sha256": "ce911b6558b305345380d74c3b31c74d82384a95c959e959e4b7c81a0ea634de",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "58722575",
+      "title": "7 Create Coupon DTO and add AutoMapper",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722575.json",
+      "sha256": "347961354193c6ab25723ca387378cfa1b9ad6a9cc88d8a25aff062914416ceb",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58722581",
+      "title": "8 Update Nuget Packages",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722581.json",
+      "sha256": "f8bde31964d1044643d9e221e7f98e53f1d7d099880fb123ae48d081c966df94",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "58722583",
+      "title": "9 What if migrations gets messed up when you are learning",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722583.json",
+      "sha256": "75d04e0b149ddce31729e74cc731a67c6b14326d2060e4c71c52aa0b209aca28",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "58722589",
+      "title": "10 Coupon Endpoints with Entity Framework",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58722589.json",
+      "sha256": "b8ea575e878e4322b545061b01f14e7393dbebe186a068e6c1e5c9099e0fcd10",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58721833",
+      "title": "1 Generic Response DTO",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58721833.json",
+      "sha256": "ba72ca1624e2b8d2348570c8bafcbaf7e9609bec605380316c9c5bdae46ac98a",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "58721839",
+      "title": "2 Return Response DTO and Update GetAllCoupon",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58721839.json",
+      "sha256": "d5cc700f7b31d6c4c1284fd3056ed4dfaaa1cd83713caf778904cabab91f0fe8",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "58721847",
+      "title": "3 Fix all Endpoints",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58721847.json",
+      "sha256": "6616a6c6a2630249849dd3a2b5a079261698abb2e9fd06f44a6cc0f72c616d7c",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "58721853",
+      "title": "4 Demo Endpoints Part 1",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58721853.json",
+      "sha256": "2578723cec10469622f2cd4e4ad17f4709a97ffa42fb55f53c8ae091da62112f",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "58721859",
+      "title": "5 Demo Endpoints Part 2",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58721859.json",
+      "sha256": "f9e8c837d811388bed4b8e4624cfa5be6dfd45653f1a900a0b877e8e5bb59a63",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "58721891",
+      "title": "1 Custom CSS",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721891.json",
+      "sha256": "bfe6bccbcd58a6d0524e9702ab6025594564d19a928d7088563b7fcad25edbe6",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58721909",
+      "title": "2 Request and Response Model",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721909.json",
+      "sha256": "08f555d5af8ebc8ebcdeb82e246611f792a439d26e9c15303107d31d8b3f2fce",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "58721925",
+      "title": "3 Base Service Implementation",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721925.json",
+      "sha256": "cc5a305acec6a4e7037c63d2a7c39ae56e4cfe130a767cc5d5968e2286a15528",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "58721935",
+      "title": "4 Add Coupon URL in Web Project",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721935.json",
+      "sha256": "20bbafd37a004f0d6df398a1fc05e0a8efe231595a0af02a855e8c24466c7c95",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58721955",
+      "title": "5 Coupon Service Interface",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721955.json",
+      "sha256": "bcfe1f6aaaade4c965443451ec04039d033bcd9cc19455e6044fa4d14263e1a1",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58721961",
+      "title": "6 Implement Coupon Service",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721961.json",
+      "sha256": "b08aafb0f47bbba0775660050bb832c6559185e9c486e976b8d31e23d267d51e",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "58721967",
+      "title": "7 Calling Coupon API",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721967.json",
+      "sha256": "fd9ef325aceaf3bf22905cf71c0cd3bf5d5f373aa146af54f50d172f890f5a46",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "58721975",
+      "title": "8 Setup Templates for UI",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721975.json",
+      "sha256": "116f1e640ed074d907080d83aa2c9ca3505c6388faa8a218ed89fa64743c8c74",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "58721981",
+      "title": "9 Coupon List View",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721981.json",
+      "sha256": "a75508a88f58c00e93784751e9072b5b9b0d98081f98d250e3799e8756ea1fc0",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "58721985",
+      "title": "10 Toastr",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721985.json",
+      "sha256": "3d95d0455ec3c27bfd8e5e9079d9013d7c4191ff5fbb812a2886c58e850409ea",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "58721989",
+      "title": "11 Create Coupon in Action",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721989.json",
+      "sha256": "25d00d8aebb973ee4ebf1b21496b167318dee870ee7c960dca8ec908c584103e",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "58721991",
+      "title": "12 Delete Coupon in Action",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58721991.json",
+      "sha256": "7bfd28ba83bd32dac7f0668819cbfdc53c1e0f8755a6704161b7b395e6dfff2a",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "58721993",
+      "title": "1 Create Auth API and Nuget Packages",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58721993.json",
+      "sha256": "e6166e6f1077d710fe184d2be91b169a1a94ea4c5a3de82f74f9ce2e10f7fd87",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58721999",
+      "title": "2 Configure ApplicationDbContext",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58721999.json",
+      "sha256": "e15d88ac18ff524bec0ce0830dffcc43091adf579bff8e64b55da88e6a1f292c",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58722001",
+      "title": "3 Add Identity Tables",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722001.json",
+      "sha256": "b9ad19b8592d48ec40cdfe01d96fe38ddf6c0419156703c3c512305505fa23ea",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "58722009",
+      "title": "4 Add Custom Properties to User Table",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722009.json",
+      "sha256": "adb4e6011a8a967e93ea15ce6e1b1edefe293e9ec3ac632db7940e86e5e385d0",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58722015",
+      "title": "5 DTOs for Authentication",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722015.json",
+      "sha256": "dc4f723eb45176da174a990125fc80e51bc082381438a91cee38f97b450a8ad5",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722017",
+      "title": "6 Create Basic Endpoints",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722017.json",
+      "sha256": "33268b5135f674710e7237815be879dde1f2aa15574c0de6efc5c6ad9dd8abb3",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58722021",
+      "title": "7 Registeration Endpoint",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722021.json",
+      "sha256": "d7d99f7e039aec22c5929e385dca17a6dee575d54b8b34f2d9423247996f2212",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "58722025",
+      "title": "8 Registeration in Action",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722025.json",
+      "sha256": "42d63ccbcd5e5ab88597acb82e1447092c65058e166bfeadea41afbf78941b1a",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "58722027",
+      "title": "9 Login with Dummy Token",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722027.json",
+      "sha256": "e4503067d29c6862e678ffe0cf3f993b6e5b3d3c831a58d9adaadc7a10a06774",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722031",
+      "title": "10 Jwt Token Options",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722031.json",
+      "sha256": "404d25cc51c95b00ad791a5fc01f8c95fb704e6bb1f7775a920ea79a40567af7",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58722035",
+      "title": "11 Generate Jwt Token",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722035.json",
+      "sha256": "4b0c85e08dbe518211f2bef1312ecb8f0bc6060c52c935c817e3b482e057d9be",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "58722037",
+      "title": "12 Login in Action",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58722037.json",
+      "sha256": "eb9f29d5f05c2c8b45da803de20dc3106e48a29350a3dd82018bcff2550dabc8",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "58722039",
+      "title": "1 Create Auth DTOs",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722039.json",
+      "sha256": "677abb276f2f084e736d7569e225c538b571b0a38dc6f68383c43e8fe04383bb",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58722041",
+      "title": "2 Auth Service",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722041.json",
+      "sha256": "61ef341a594385abbe518a18a46acb1d3c5d59def88dc84cade1ff1038fb186d",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58722043",
+      "title": "3 Login and Register Templates",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722043.json",
+      "sha256": "9e5813fcfb8313191feb6366a835f5321025bf90cfcf27934bca8eef062065fd",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "58722047",
+      "title": "4 Login Action Method",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722047.json",
+      "sha256": "670e068ec9d459d22d4e0e428b6c38f42a7da007aaa3e73bd5174219e057f252",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "58722049",
+      "title": "5 Sign in using HttpContext",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722049.json",
+      "sha256": "8e7e939672e11501a60cfc0935bb57f959f929eb7552b2fd15d470958d2f4b85",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "58722051",
+      "title": "6 Login and Logout in Action",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722051.json",
+      "sha256": "8d9064ba5dc9ef5e6f424b87f0a2ac506c0fd0c9725145a54d13043e4259a45f",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "58722055",
+      "title": "7 Token Service",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722055.json",
+      "sha256": "88f109bfb467083133509b060410572a8611bea3d787013fba3abd6cfedf9496",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "58722069",
+      "title": "8 Registeration in Action",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722069.json",
+      "sha256": "a009250e76da3e88bd70e2b707c7707213070aec2f02332746769c0c6aeb7356",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "58722071",
+      "title": "9 Calling Coupon API will not work",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722071.json",
+      "sha256": "04d231b1c26ccb87c64b1a075aa343e7da3a66559a8153f3b783c8aa0a5c0a89",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58722075",
+      "title": "10 Meaningful Error Message",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722075.json",
+      "sha256": "d2024c2c2615d1017de8fbe468347b7116a837ab0d1b3a17f54c69bf7bf9934d",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58722079",
+      "title": "11 Pass Token to Coupon API",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722079.json",
+      "sha256": "7ff8a590adddfa7901852142e6b9706ecd94832c796abf17cd04419503bf325f",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58722085",
+      "title": "12 Roles Demo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722085.json",
+      "sha256": "b953ffb599ffc334ec7115a942090be9322b911021e8797c924764338a582db2",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "58722091",
+      "title": "13 Extension Method",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58722091.json",
+      "sha256": "2f7a408163f505e446de1ba41fb3bf1fcbc136cb56ce1584f6b57f785d88dfef",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "58722129",
+      "title": "1 Create Product API Project",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722129.json",
+      "sha256": "9d47ac61b33ce5ce79ad627bf6b2d6d2b0a60ffd15ebfaaa1a74907ad2981781",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58722133",
+      "title": "2 Fixing the Project Name",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722133.json",
+      "sha256": "1082c0ec295d1401f26732a1a26352450aa0e1d73b7385e5a74bd37ed958f897",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "58722141",
+      "title": "3 Assignment Setup",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722141.json",
+      "sha256": "8222c732ae5a90ded5e63222462afdcd797fd6b3ef09a5728f70bf78dbe458c9",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "58722147",
+      "title": "4 Assignment 1 - Product API",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722147.json",
+      "sha256": "7eb76e6d1fb55878113ea8ae0a7c5a4065773b68aa3e09073dad7e262dec0de0",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "58722157",
+      "title": "5 Assignment 1 - Product API Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722157.json",
+      "sha256": "4a1fe3d9faa40a43f64acca30edffd432bf28293ba0b3424f10cb100c1b2a522",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "58722159",
+      "title": "6 Assignment 2 - Product Services",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722159.json",
+      "sha256": "944928266b580928879fde51e2dc69b134f859d92f323fe4371de98c7418b318",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58722161",
+      "title": "7 Assignment 2 - Product Index Page",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722161.json",
+      "sha256": "8591b5913df1aafd46da760875ef7213b6d409b7bae1f5492c861610b611f5cc",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722167",
+      "title": "8 Assignment 2 - Product CRUD Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58722167.json",
+      "sha256": "3487c6bcdda47a6fdafe38961fb8b9eed01b4dfe65cfa49ebf3204331c9b913d",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "58722175",
+      "title": "1 Add Support for Image in Product API",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722175.json",
+      "sha256": "8905a496ab6729bb312e4d4a9f3515bed26b738ca647007d90d9bc93acab1b23",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58722183",
+      "title": "2 Save and Delete Image",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722183.json",
+      "sha256": "fb9a2b26e0eb585d3ad20d1bee5841c7e0099b315308fea4c9373ac376bc66f3",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "58722187",
+      "title": "3 Manage Create and Delete Product in API",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722187.json",
+      "sha256": "fb2d48ead384b7788a4b2e2452a4f5b03d0f2c61313a3568c48db2ef1600e899",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "58722191",
+      "title": "4 Image in Action",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722191.json",
+      "sha256": "eceb67aa139c3fbc321d9df3cafd5a8303449b0402d5355a1e5982e0682bf682",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "58722197",
+      "title": "5 Product API Call is Broken",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722197.json",
+      "sha256": "ccc2bc8d40d10e4b66b9980a5c861b076b209f975696ee32cd18da30f3fbe14d",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58722201",
+      "title": "6 Fix BaseService for Image",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722201.json",
+      "sha256": "cc041d1f6f88ea19550add77dcb05fe0b58f612e97f80fc135098747acdcb790",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "58722205",
+      "title": "7 Image in Action",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722205.json",
+      "sha256": "b350e4426c3eea1afe0af38335248452049e7eab0c6e74777ad88617367335f2",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "58722207",
+      "title": "8 Saving Image in wwwroot is not Production Ready",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722207.json",
+      "sha256": "85e8dece57f439270f388e82e19de4a6adf863cf441cdf5ce3bc17fc490ce822",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "58722209",
+      "title": "9 Product Image Uploaded",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58722209.json",
+      "sha256": "acbe2e5446e8b5fd81321ca45722235843af09a4f9a4c844b66b1afe50614a4b",
+      "cueCount": 2
+    },
+    {
+      "lectureId": "58722211",
+      "title": "1 Home Page",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722211.json",
+      "sha256": "141ba9c787bfda6b8b1d735a1a0d2d10ac2b6f5823fc8aafbe3aa8ce233fd71c",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "58722215",
+      "title": "2 Setup Shopping Cart API",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722215.json",
+      "sha256": "617f37881262a9021c7fc22f653ffe78ef6d8c759bba9df875267ad7fce41b7a",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722217",
+      "title": "3 Cart Entity and Database",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722217.json",
+      "sha256": "bc4efb155b6f4c9ca7d46e0ab1a843437e074b99e7bd7d15d6805b1ce32f5a4a",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "58722221",
+      "title": "4 Shopping Cart API DTOs",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722221.json",
+      "sha256": "0e1a1504aa98026c2a913f7bf00dd07657584dbf59846767e648f8ed840c0fd8",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58722225",
+      "title": "5 Cart Upsert API Part 1",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722225.json",
+      "sha256": "beea03de29a0dbea739603f39ec21567f33f9c6a04fedde2bada0eca351e5f85",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "58722227",
+      "title": "6 Cart Upsert API Part 2",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722227.json",
+      "sha256": "6a3045ccd2d435ce4bdc3bc069b8ad85fa9fa56323aafd876c194fad7b53da2f",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "58722229",
+      "title": "7 Cart Upsert Endpoint Demo",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722229.json",
+      "sha256": "1691ddcebf61d7f9b8fc9875fb6bf4a5fe4e6414d6ce8726e91a823df0afd57d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722233",
+      "title": "8 More Endpoints in Shopping Cart",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722233.json",
+      "sha256": "c9ad068fd8eda17e47c154ae72c7b1721d4ed854f5d19e36ce13f865e2e9ef51",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58722235",
+      "title": "9 Get Shopping Cart Endpoint",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722235.json",
+      "sha256": "0f6430994c0fd05e91dc48af6f454a5bfd5175d026a717299491cf0addbcc233",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58722237",
+      "title": "10 Calling Product API from Shopping Cart",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722237.json",
+      "sha256": "39bcfb47a11e2f02e3638d56106e843baf245249722404bfbb9548cb7e119cad",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "58722241",
+      "title": "11 Shopping Cart in Action",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58722241.json",
+      "sha256": "768160704a679fe1ccadd29d9f7b260bd148a7cf4afba15d44d7dbc6869c2788",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58722245",
+      "title": "1 Shopping Cart Service",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722245.json",
+      "sha256": "75365256ccb3ac12dfb70a11c74b39ba4e49a0da28991e2788f05fbb865279e5",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58722247",
+      "title": "2 Details in Action",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722247.json",
+      "sha256": "09da9e963335ff87812185e29dd69feb426ad54fc50ee4e5270882e8f1f7fd07",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58722251",
+      "title": "3 Details Post Endpoint",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722251.json",
+      "sha256": "fb0bfb0972ecbfcbcec300778008cf63ea44e1b6725bcb522fc374486bcab2fc",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "58722253",
+      "title": "4 Add to Cart From Details Page",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722253.json",
+      "sha256": "34d817f0a66efdc3e9887277c8a1a4f137c77ddf2ed65817e8a4665a62f4e6f5",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722255",
+      "title": "5 Add to Cart from Home Page",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722255.json",
+      "sha256": "14e5fab3482aac927259024d3a6b8bb9e973e11465c24a9d4ab30a5d6b15199d",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "58722257",
+      "title": "6 Cart Template",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722257.json",
+      "sha256": "7e5ea60a0a49ea1e4334196a7c78984ecce1cdac97f7943104ef7bb8e9cbb95c",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58722259",
+      "title": "7 Cart UI in Action",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722259.json",
+      "sha256": "f9eee3095841973ee2524220d0e0803bf8744c2a3b124a340de2061083093877",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "58722261",
+      "title": "8 Cart Counter in Action",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722261.json",
+      "sha256": "9f294573c64ca5e99aa55583f929c349d3a6cce2e4eed1ea9d3146a396d6f054",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "58722265",
+      "title": "9 Apply Coupon in Action",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722265.json",
+      "sha256": "28168fdbfead68b34c0b0a23b0168148c8d4992f84816b1599c41fb3510c4cf7",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "58722267",
+      "title": "10 Remove Coupon",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722267.json",
+      "sha256": "efc827e84fee226fecababcb922d8f09d039d9e650746f07a9d1ab581cce4dc1",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58722269",
+      "title": "11 Bind Details in Cart",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722269.json",
+      "sha256": "2f5a35b3b144aa4ce238af69a69b85ca34a17ff640edcf748adae24cc9f8afd3",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58722271",
+      "title": "12 Final Updates to Cart and Login",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58722271.json",
+      "sha256": "6f69b40ba6bbcb2169acc7c1719775cab01cc5ced6fe2bc51e1b8e27b710327d",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "58722275",
+      "title": "1 Create Service Bus",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722275.json",
+      "sha256": "56991a7a165bcda0b4348ef4930c21143f854b136767a09a0768f61bc6115187",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722279",
+      "title": "2 Create Queue in Service Bus",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722279.json",
+      "sha256": "0e0f383bb741155ec625876c00973f8c13042da2c462b762149c066c9859ab1e",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "58722281",
+      "title": "3 Message Bus Interface",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722281.json",
+      "sha256": "e0427fe97113c2e445a14260fa71bfc61e3d07c2c8aedbbc49b36de80ede96ea",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58722285",
+      "title": "4 Message Bus Implementation",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722285.json",
+      "sha256": "68a7d44fc984713d7e39db6b68dc092422ed92026947d2b8b2afac70974c7db0",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "58722287",
+      "title": "5 Update Shopping Cart API To Send Email",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722287.json",
+      "sha256": "a9360aa826ea9dd94e7a190a08a14f9fa1b143a89c0b8259b657d2dd83e8a94f",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "58722291",
+      "title": "6 Post Message to Shopping Cart",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722291.json",
+      "sha256": "884daf7bfbb1742dac927731a807e6460cea630f472a0cea33528ecb26599caa",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "58722299",
+      "title": "7 More Properties in Cart",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58722299.json",
+      "sha256": "1c19134693247032d9e95080c566d45c5378d472d65e20dd471d0a0720be81cf",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "58722343",
+      "title": "1 Create Email API Project",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722343.json",
+      "sha256": "38b6f358a31a0811e5d74f00e3e5536f2ddbe89200b969641eb64066fcefe279",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722345",
+      "title": "2 Add DTOs",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722345.json",
+      "sha256": "2ee8806b63b684c41eda644780f6988cbb3836bca21677bcd94826fd8224f02c",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "58722347",
+      "title": "3 Configure Constructor of Service Bus Consumer",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722347.json",
+      "sha256": "800a332505f4f333d1fb7a41b526ce3c7014892605e929b70ce2d52a2c553814",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58722349",
+      "title": "4 Read Message from Service Bus",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722349.json",
+      "sha256": "6a95cd0063aeb30fd9f6a847f1f26ba8a606f4fe5bd27e649f7653675b33c007",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "58722351",
+      "title": "5 Stop Message Bus Auto Processing",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722351.json",
+      "sha256": "8bec4f948fea926f5cb8db23f8de661b3f699ae1546732c87df7a3c4e41d533e",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58722357",
+      "title": "6 Dead Letter Queue",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722357.json",
+      "sha256": "7db7c31431d782e071352cb2d75b70d18c82d6e6b8eae9cd2f82d543ee1dc5c5",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58722359",
+      "title": "7 Send Email in Action",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722359.json",
+      "sha256": "f2d75dde92e37f1cf8d6ed62dec47532c8fea10cf6a5995ece7aa5183b83f3f3",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "58722365",
+      "title": "8 Big Picture",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722365.json",
+      "sha256": "692facc0ae645af81c16b8d2e10683b358b6ee246831efd11ddf101e55fd27bb",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "58722367",
+      "title": "9 Complete Processing a Message",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722367.json",
+      "sha256": "bfda5e6145905e95061572deb535508e099bb625e4cb7b421871e6704ecb225a",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "58722369",
+      "title": "10 Assignment 3 - New Queue",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722369.json",
+      "sha256": "33b1784948e3b4e2071f534f5b794781eba4c51cddf44fe56b133c221bf08f7b",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "58722371",
+      "title": "11 Assignment 3 - Part 1 Send Message",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722371.json",
+      "sha256": "e5942dfcab50e3dd9f71d08c77bff3ed3fcaa37acd8711f33b88a8147f634d83",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58722375",
+      "title": "12 Assignment 3 - Part 2 Consume Message",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/58722375.json",
+      "sha256": "62499975b4d79fac62f774456642b1868baf3684ebf5ad82cc77cf18764d33c6",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "58722379",
+      "title": "1 Setup Order API",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722379.json",
+      "sha256": "a5b4740d7be90d2b2d3796cd36a834e42183c910104021c3502b22abb9e76819",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "58722381",
+      "title": "2 Order Controller Get Orders",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722381.json",
+      "sha256": "9ecc956e057b02b811c472bc19f2547776d819f8a45353022f1c993f2ac44e0c",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "58722383",
+      "title": "3 Create Order API Part 1",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722383.json",
+      "sha256": "63927be33447cb6e43b3fe2ca97628938e6980f26e7a95516b37716b5a1b3f4b",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "58722385",
+      "title": "4 Create Order API Part 2",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722385.json",
+      "sha256": "2c6ed8c2044a3c79c950b709e39ad1ca641622d1ca12610599fdcac6407e591f",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "58722387",
+      "title": "5 Final API Endpoints in Order API",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722387.json",
+      "sha256": "de15d43ea39ea9ab4ed3461744f935e33db12396cc82b23fa55d5fef54bfbfb2",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "58722389",
+      "title": "6 Order Service",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722389.json",
+      "sha256": "36d940823bd9a2ac607fe73da5f2132a92fb4dccd56cae3cb930cb9493616626",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58722391",
+      "title": "7 Calling Order API from Web App",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722391.json",
+      "sha256": "f0c5b8bd105824487787af8188155141da373a062b7fbf7e5471d4329a1456c8",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "58722393",
+      "title": "8 Demo - Place Order",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58722393.json",
+      "sha256": "6d3457714dec9c6e7484e635853ded90ba148aba537f1b127651a0c911a1d277",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "58722395",
+      "title": "1 Setup Rewards API",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722395.json",
+      "sha256": "47837dca720aaae65d3e0f94e43b5faa0f87a7a2cb5025f74f803853119e5ea6",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "58722397",
+      "title": "2 Create Topic and Subscriptions",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722397.json",
+      "sha256": "147dc48c37eb42401dcaa6cc0454e82621f04d07a95e511c479a1bdd3b5669e4",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "58722401",
+      "title": "3 Publish to Topic",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722401.json",
+      "sha256": "04abc424204360b5fbe84484a15290051d689f56b6225cb3d3ec080ae14d2b91",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "58722403",
+      "title": "4 Subscription in Rewards API",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722403.json",
+      "sha256": "91186dd7b51011c0be2de2ac1b02f0b3b1a9c9aafe9cf7af5a19c6811deeaa31",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58722405",
+      "title": "5 Subscription in Email API",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722405.json",
+      "sha256": "88a436f2ca4900939d532b392e858ef54a70bec82833ab812ff487d036ec69de",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "58722409",
+      "title": "6 Apply Migrations for Rewards API",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722409.json",
+      "sha256": "d20f98d5aa164aaa47a5a61b298d23df3efede6e94faf2e6c6122aefaac80218",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58722411",
+      "title": "7 Topic and Subscription in Action",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/58722411.json",
+      "sha256": "b41e301c4d569412757fd1667dc7129949c8aed143941201b66bac486c5bb3ed",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58722419",
+      "title": "1 Order List UI",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722419.json",
+      "sha256": "ffd2c517d6d62c796eb0ea7ee89d47db72f17edb71f5f3dc064f19ac491c3cbd",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "58722425",
+      "title": "2 DataTables in Order Index",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722425.json",
+      "sha256": "08d8215695835e451d5607874fc5c32d79dc13c4b786b2bb504fc91f46124ba8",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "58722429",
+      "title": "3 Load Order Details",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722429.json",
+      "sha256": "5620f57cf20893bee673014be8c28fa6d36aa556d7018e3d79cd678f06359225",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722431",
+      "title": "4 Make Order Details Dynamic",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722431.json",
+      "sha256": "d5b592ed0984143f8112677848d9b64ab3e59a4913d219ea3cc77cf2e98e628d",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "58722433",
+      "title": "5 Update Order Status",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722433.json",
+      "sha256": "20a803fc03b1165f9ebb4ab9f40466831ccabb133cbdb3eb9474c7bd625b210c",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "58722435",
+      "title": "6 Filters on Order Index Page",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722435.json",
+      "sha256": "2d73f5828d01a4be5f2cad9292ec2903a0d4313027f0a829c7659b7106e0951a",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "58722437",
+      "title": "7 Demo - Order List Filters",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722437.json",
+      "sha256": "cffc1c46d6c120c3d7e01f9debc83c157f266c557273a443b3601f7f6349d0a4",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "58722439",
+      "title": "8 My Order Page",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722439.json",
+      "sha256": "9d4856d9225da09ed4d9a1de7b74822025d369a0093ddeacd4805c98d7e527ca",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "58722441",
+      "title": "9 Bug with Link",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/58722441.json",
+      "sha256": "9838d13cea9401f3689e87c3f219018fe9827b087324fd8de807114909ffb057",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58722447",
+      "title": "1 Ocelot Project",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722447.json",
+      "sha256": "ce418adf7ee4c8fd9cceb39ad2702042b9c7100864377c0adcd88d9d21be2017",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "58722449",
+      "title": "2 Add Ocelot and Authentication to Project",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722449.json",
+      "sha256": "3aedca6e3b21cc7ab7c549eac71fe4cfb22e6b29325be7db0d053d3b701b7fe6",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58722451",
+      "title": "3 First Ocelot Route",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722451.json",
+      "sha256": "0c5d324080de3e1de6c65bbaaf1c72c109bf0964290acf94d2d065975c84f212",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "58722453",
+      "title": "4 Authentication in Ocelot",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722453.json",
+      "sha256": "d355f644175e6109f0411a09a92570741ebe908e36f2184a3cca0982d442f905",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "58722455",
+      "title": "5 Delete in Ocelot",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722455.json",
+      "sha256": "995f81210ad2d6a85441bc60e82e6df53932a34a4c58c5e673b9a5768b9c4272",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58722457",
+      "title": "6 Clean Code",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722457.json",
+      "sha256": "d6b72b5912335986611f653181cc80e0c3699b90d9be4e8c96d3de767f9c5a87",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "58722463",
+      "title": "7 Ocelot and Coupons",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722463.json",
+      "sha256": "19cd2a239a940204025e4e35872f320aa63bc1b75fcedf58cc9abbf36b02e814",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58722467",
+      "title": "8 Assignment 4 - Ocelot and Shopping Cart",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722467.json",
+      "sha256": "1a87b77f86abdc2e3956e2adbb976ac31897a75e28d5520ac5fd1ab1fe2370b9",
+      "cueCount": 3
+    },
+    {
+      "lectureId": "58722469",
+      "title": "9 Assignment 4 Solution - Ocelot and Shopping Cart",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722469.json",
+      "sha256": "a693c6878bc6415804550ea6e5a7ac95a5a5f01519302d9df190f94ee9807b95",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58722473",
+      "title": "10 Ocelot and Orders",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722473.json",
+      "sha256": "b8b23a03a5ed753caa00322bc12159731b547b69ca8a19521394c05f0fbce8bd",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "58722475",
+      "title": "11 Order and Updates",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722475.json",
+      "sha256": "bf075dbd89f11f77cab6f1a12f2bcde07a39e7683607fdc3fa7c49f2f91d2821",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "58722477",
+      "title": "12 Default Page",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/58722477.json",
+      "sha256": "2ee52554495d8857a3fdbb5690b00066ecc86e810b9072a3c42500f89829a17b",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "58722497",
+      "title": "1 Create Azure SQL Database",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722497.json",
+      "sha256": "c50ba26170eeb16d7e56e2261dae6ebd9f097edf7d00b9984e3255a5691bb1d8",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "58722503",
+      "title": "3 Setup Production App Settings for API",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722503.json",
+      "sha256": "3770b51a2b905aa669297881e162072e0ed461250e62d8617d3f53d768c8f521",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "58722511",
+      "title": "3 Deploy Auth API and Coupon API",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722511.json",
+      "sha256": "b525d73db37fba7fccb51ae47c4627ced2586f8b8afaeffe31f9fd1a67e0f54e",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "58722519",
+      "title": "4 Deploy Email API",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722519.json",
+      "sha256": "5b50097110cc81846cc0de670ec54c4b7c63628c345bfd15957b0dbd272b1064",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "58722529",
+      "title": "5 Deploy Other Services",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722529.json",
+      "sha256": "1f15b8161371dc098e9508aa0f4695ff6f77db5cf90ff797a08bd1846b42edab",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58722531",
+      "title": "6 Deploy Gateway",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722531.json",
+      "sha256": "d9b343af3078ce1dc5295ee3ff1d6800731d83d5fef3270172636694cbe75148",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "58722535",
+      "title": "7 Fixing Urls",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722535.json",
+      "sha256": "e5b12d41019ad5530a43f5434d54db2eccfeb10cf4d07520e53541ab7b7a2066",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58722539",
+      "title": "8 Make Ocelot Dynamic",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722539.json",
+      "sha256": "8ce7fe297a5d41ce4d473994d917bc2c0c9fa151507c47b57ffb21abaefaa408",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "58722543",
+      "title": "9 Automate Migrations",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/58722543.json",
+      "sha256": "4a069da950c833adb027c93ca4858ebd44703de13ea228cf06b2f9275236eed9",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "58802099",
+      "title": "YARP Intro",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802099.json",
+      "sha256": "a32700d594ff6b43d4786fa25e610965c95fd67bd6be46b24b5441ca0e239e06",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "58802119",
+      "title": "YARP basics and first route",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802119.json",
+      "sha256": "f6519e3639288054d8a2bd8978a989c5a770fa269e6d926725307a48c4b41535",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "58802143",
+      "title": "YARP Config",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802143.json",
+      "sha256": "d394ccb145451f8a0d36d43a227b77243c09737b282bbb3c9d0f0d7e4a502ad4",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58802157",
+      "title": "Production Settings",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802157.json",
+      "sha256": "fe5e49ce4117c85d7c7e3a1e626b7676e10f0163214dac934a7665120f5cd0bd",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58802159",
+      "title": "Load balancing example",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802159.json",
+      "sha256": "342cea77b02977d9236c30379c71d6893a3c1c72f29eb0bcc923be4769949645",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58802163",
+      "title": "YARP Redirect Traffic",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/58802163.json",
+      "sha256": "cb66843ef28ac139961e1999f15a8cc9c87a5c17699787d9c1a2d1a4628021d3",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38026796",
+      "title": "Introduction",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38026796.json",
+      "sha256": "c7df98007184e067fa6d4ae83dfd4e6bfc92d013908f35b682cd684f99ddf4ec",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38026788",
+      "title": "What we will Build",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38026788.json",
+      "sha256": "932266f0e0db8e88cdc36eedebe0d298154958bad53d9251ffa82cf9c5f85de5",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "54857597",
+      "title": "Course Update",
+      "section": 19,
+      "status": "article"
+    },
+    {
+      "lectureId": "54059673",
+      "title": "Get most out of the course",
+      "section": 19,
+      "status": "article"
+    },
+    {
+      "lectureId": "38045056",
+      "title": "Course Overview",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045056.json",
+      "sha256": "9019f1755d7aab51f1e9a60d6c62c3c4481e7fe8a75f7ac02cab7b11ea57a3a5",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "38026804",
+      "title": "Why Microservices?",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38026804.json",
+      "sha256": "b52119912311af9f1e5224030907f843b058498c10e24db0e9cb053ccfe1ce88",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "38045058",
+      "title": "Microservice Architecture",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045058.json",
+      "sha256": "f8ac7695ccf3f6e0ac209f2a805dfbcca51e020ed92694a66996f44efe3c4a8f",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38045062",
+      "title": "Project Architecture",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045062.json",
+      "sha256": "9a757e2b07ce19c09294ca45341f62a26a53c19add02e110454870ec6b934612",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "38045064",
+      "title": "Tools Needed",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045064.json",
+      "sha256": "70234be3b7c2f728aa1a81e266293ab92aa34bf66922501c8adfc5d3b2b31693",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "38045066",
+      "title": "What this course is NOT about?",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045066.json",
+      "sha256": "d4ba4a50ace6e40c90d2978c873c28119bc2818355eb2b2fc541aa7c8f837663",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "38045070",
+      "title": "Prerequisites",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045070.json",
+      "sha256": "bbf165ce56e3803b9916a7332d5b82b5b2b8499427dbcdbdffd55f4f7f48c9c1",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "38045072",
+      "title": "Project Resources",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38045072.json",
+      "sha256": "9fb9722dbf92cbf7b0d0aae8d9b1c23d4f4fc71298dd9e64a771f71b17ce90f3",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "38026830",
+      "title": "Create Empty Solution",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026830.json",
+      "sha256": "e86adef5914610a86bffb526f4cdcd7230a1d49ae364a3c767f8fdd0827af2e6",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "38026836",
+      "title": "Create Folder Structure",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026836.json",
+      "sha256": "47abc9dd5b88401069bdcee181647a15a55b95b275c489b2bb78710613cfff0f",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "46716783",
+      "title": ".NET 9 Update (Do Not Skip)",
+      "section": 20,
+      "status": "article"
+    },
+    {
+      "lectureId": "46716785",
+      "title": "Add Swashbuckle to Project ( .NET 9)",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/46716785.json",
+      "sha256": "425bfe9c0f9b390509d1f035d0f53f80aa70294a209eec6e8e66b0d2f7323a78",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "38026842",
+      "title": "Create Coupon API",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026842.json",
+      "sha256": "beb729c25a5d8d48efa63eef70da1b45c6b4039a58c6bf04f5f9a5435482f95b",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38026848",
+      "title": "Create Coupon and CouponDTO",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026848.json",
+      "sha256": "f0d6408edc65d5ed55462b5d8bfb6f6d33d4eabf0aaf50e1102b42ef9928b4db",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38026854",
+      "title": "Install Nuget Packages",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026854.json",
+      "sha256": "f1548ee0b8f070c7e696cb12c941aecf099d109adde5dc9519eea4a9d8d48e5e",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "38026862",
+      "title": "Create AppDbContext",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026862.json",
+      "sha256": "6d5ace7eab257d813bf74fea37f57cfe37159afcb9e5f6037084cff9b9286b04",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "38026870",
+      "title": "Create Coupon API Database",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026870.json",
+      "sha256": "290c35e0f1509662de6bcd9738d3ee843da3199d81bad09345caa5aeb79fef33",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "38026872",
+      "title": "Seed Database",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026872.json",
+      "sha256": "db17f6b5ad1172b244a8c3c4d6631cf99fcba04054db70f37e9d7c1efc3b7a95",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "38026880",
+      "title": "Get all and Get Coupon by ID",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026880.json",
+      "sha256": "fb83563e903be809f134b096504b5a4809a5d7d6a8dc2e8fadacf7dc37def1d9",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "38026882",
+      "title": "Common Response",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026882.json",
+      "sha256": "797b0afa9c8f9ed956a8339114baf525eb3c5637adff2e04cf125382b089040c",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "38026890",
+      "title": "AutoMapper",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026890.json",
+      "sha256": "27a14c931eca705c5ef1a6b25af8c9ca559f726deb365ec34c65843b7d5292c4",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "38026892",
+      "title": "Coupon API CRUD Endpoints",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/38026892.json",
+      "sha256": "93d6698860f6033ebb4a38fbc42855f2de28eb2f9a1824f1e846dd6168a03c6e",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "38026912",
+      "title": "Create Web Project",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026912.json",
+      "sha256": "5ad942e053c85fe8adc849ced7f140ffa7b043d20ecf619564f88194d46a12cc",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "38026914",
+      "title": "Create Request and Response DTO",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026914.json",
+      "sha256": "6e43e0afc2c9455168a85daf7ef553905f94e79a1e433b0f9229938b5860fa99",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "38026920",
+      "title": "Base Service Interface",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026920.json",
+      "sha256": "6c744b6aba3a76ef8975d250cf32fc8bfc8fd989391ab5e6742dbd61124c6cd1",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "38026926",
+      "title": "Base Service Implementation",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026926.json",
+      "sha256": "7ead65908cc696e2f29c9220d4b82b78cc4c525086f0dd723c0a4e5c3197c5bc",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "38026930",
+      "title": "Coupon Service Interface",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026930.json",
+      "sha256": "e76ebed8c617efe9f43fbafe3559c6d6216fba54cea93d66fb67bc5d6d508c27",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "38026944",
+      "title": "Register Services in Program Class File",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026944.json",
+      "sha256": "38faa7dd26129ce4f0efa1517c33dbd48ccc74b40f0c6a3237b87c01a3b4f0cd",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38026946",
+      "title": "Endpoints in Coupon Service",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026946.json",
+      "sha256": "8e28a3244786a731238df9a9f8b872b07165d6ef5d5b357b0ec2da8f56455b70",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "38026950",
+      "title": "Bootswatch Theme and Bootstrap Icons",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026950.json",
+      "sha256": "787ed104f8a17c815535f5385a62aec2402d85823754ed76176cc86b3d6cc684",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "38026956",
+      "title": "Coupon Controller",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026956.json",
+      "sha256": "f32c5dad26d57fecb6282a6887321cb4cf341ea85063386210e663ce0f59c8fa",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "38026960",
+      "title": "API Call in Action",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026960.json",
+      "sha256": "e96fc25aed11e24f1782555d197d6e7ceb3f58c6e2e5bd54c5cd1d0d8c0c9dcf",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "38026964",
+      "title": "Coupon Index View",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026964.json",
+      "sha256": "d3dbd0a68e7c54c6aed0577abbdea34c355ff4ceb517dc1d15cafe0524fc755f",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "38026966",
+      "title": "Create Coupon View",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026966.json",
+      "sha256": "47a85ce122f135b6d74cca0309c089062de5f465e82a3822728bd2786983a754",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "38026970",
+      "title": "Create Coupon in Action",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026970.json",
+      "sha256": "841762ca07cfd32f35dc99ddfe99a7268084f91a3f019534ac8094e9026ce84f",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "38026982",
+      "title": "Delete Coupon and Error",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026982.json",
+      "sha256": "78d628619b2218a60c4d7f8d3647464e02a63843dc0a78650504a10c14d72313",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "38026986",
+      "title": "Delete Coupon in Action",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026986.json",
+      "sha256": "8cfb17eef01e8d75728a9fef30dd383bad7cebaee372b44d66fcde092c3d88b3",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "38026988",
+      "title": "Toastr Notifications",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/38026988.json",
+      "sha256": "6c88a22becaf34765df4f9480b230656c27f50df21daa30998faf4ddd016b3f4",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "38026998",
+      "title": "Create Auth API and NuGet Packages",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38026998.json",
+      "sha256": "1732048c702dd4c6cc03520024b0afa6c99e54d3595d7bc52c5e487682e3e4e4",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "38027000",
+      "title": "Add DbContext and Create Identity Tables",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027000.json",
+      "sha256": "81b3be3d93add38efcc0f7a4c554fe8803329270598aff0695f6d9f2598cb38d",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "38027002",
+      "title": "Add Custom Properties to User Table",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027002.json",
+      "sha256": "5db43024206836a0b1834c127cb1574bdf22f335ef61f2a5f15e352401272ca6",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "38027004",
+      "title": "Endpoints for Login and Register",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027004.json",
+      "sha256": "86d6df6b0707dbd1f2ddec21313a9e51b1eed721c68a0054b829822f8ad6b205",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38027008",
+      "title": "Add DTO's",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027008.json",
+      "sha256": "c35ab86d8dd841c531bb1ad52a369c1d4fba061e2297bca2728e20ceac0ab712",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "38027012",
+      "title": "Configure JwtOptions",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027012.json",
+      "sha256": "0b7f8c1efd485c71d9592128adef335bdf96c1d3a6e8ea8beb8bc8b576480fb1",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027016",
+      "title": "IAuth Service",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027016.json",
+      "sha256": "b30884195249d675453d231244893df0298ca717e5f078776f96822add4f1659",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "38027018",
+      "title": "Register Endpoint in Auth Service",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027018.json",
+      "sha256": "be096d756b1ff93533b3a94037b6e092a21d58dc61f16f4ab4b6cad9d00ded9b",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "38027026",
+      "title": "Register in Action",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027026.json",
+      "sha256": "faaaba430f5c18a98c751766e59fa2ebd89d109417c9d7eed3e26aa1aec97e0e",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "38027028",
+      "title": "Login in Action",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027028.json",
+      "sha256": "40ccbbf2c408bdb05f84eaa99a4ad995d41e2968f26b18775d1a6501c3d9a077",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38027034",
+      "title": "Generate Jwt Token",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027034.json",
+      "sha256": "4d7f88378f3ea1701a85edcf329c6b706d6b60c75e78395e73629a410c3853df",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "38027038",
+      "title": "Token in Action",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027038.json",
+      "sha256": "1f7f36613fe937f6eba0a474b85c2064c85db56d0ed351226797f8b895560124",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "38027040",
+      "title": "Assign Role",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/38027040.json",
+      "sha256": "4e2db9dea41dae1775772e9e8ac38026dbfd77953cb708677aed5a87df4db0df",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "38027046",
+      "title": "Add DTO's in Web Project",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027046.json",
+      "sha256": "a7a5bf4936ae6c7d97bcb3d0dae9e0c0bdc0788fb917a0356e055844ba360937",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38027048",
+      "title": "Auth Service in Web Project",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027048.json",
+      "sha256": "f67e0a567e7c57173b1fa6f3102c17ed190a0c48786c23c1665fce64d6184acd",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38027052",
+      "title": "Auth Controller in Web Project",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027052.json",
+      "sha256": "9781fa10db2ca930bdb589032a9ffb26e9f856de2301dd22a3e266f26402f219",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "38027058",
+      "title": "Login and Register UI",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027058.json",
+      "sha256": "51c3a906efd881cba3384dce07510de37bcb6a5270864d2dd038242ee07b1b88",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "38027066",
+      "title": "Dropdown for Role",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027066.json",
+      "sha256": "411917fdd4b38f4716999605bceb39a811f1d0ff1aea13acafab437cf6eeb24d",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "38027070",
+      "title": "Register in Action with Role",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027070.json",
+      "sha256": "2791a02832fee0b876d79329d6b01ec1336a95d9941d5ca57aaa253e35aa1afc",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "38027076",
+      "title": "Login in Action",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027076.json",
+      "sha256": "abc7839a4334d4279502e333a3abca8c070fe5dbcb711c7900af495ab99f6ea6",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "38027082",
+      "title": "Token Provider Services",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027082.json",
+      "sha256": "e29a603ba0a1b13e664d7a007464d68290cfd2648c23469496870d21ab9c8ee9",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "38027086",
+      "title": "Sign in a user in .NET Identity",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027086.json",
+      "sha256": "5ec08acc6ff57bc037940aca3f5767ab530db3f028ad0d8a7f907d252c3d6ed7",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "38027094",
+      "title": "Logout in Action",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027094.json",
+      "sha256": "cfd295c2f0824475f5012958bfb7a4428ca2b8dceed1b465393c7c476dbbc51a",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "38027098",
+      "title": "Adding Roles in Token",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027098.json",
+      "sha256": "234c63f2ba19d48baf5a80c69d3a4af6c873eb55b7704dbca5839786d8c75e49",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "38027104",
+      "title": "Validation with Login and Register",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027104.json",
+      "sha256": "41cb9da8406b5bfb64e8560e8d6911f47332a7b5d6247db1e41545896af7e5da",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "38027110",
+      "title": "Internal Server Error",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027110.json",
+      "sha256": "3b870fa89d4ebb554b3d6400bdc7af0a5765e4c9206cecd73748e3221ab033c3",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "38027118",
+      "title": "Addd Authentication to Swagger Gen",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027118.json",
+      "sha256": "bbc0600be812fe1fd1564aa65ad2015cbc2922e40e7cea75adac71e9e2f68978",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "38027120",
+      "title": "Passing Token to API",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027120.json",
+      "sha256": "5791767dfad9dc2fb731fcc34e66c8578b20beead62306d60133e57b4ed86a14",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "38027122",
+      "title": "Clean Code",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027122.json",
+      "sha256": "254b96dab02864be32e9c248ae80c43a08a1297d7882a9d23de1bc540567a01c",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "38027124",
+      "title": "Roles Demo",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/38027124.json",
+      "sha256": "9aac3e384c130800bbbabecc577e33b2ae76d1f8abcac0c8bdd2cce20930cb6f",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "38027126",
+      "title": "Product API Base Setup",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/38027126.json",
+      "sha256": "6e8358b4f3ef47a3b7e06c2e0c054db78e159ba087b5280b72f2e33e3f50b090",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "38027128",
+      "title": "Assignment Product API",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/38027128.json",
+      "sha256": "66e2b63ac58a8c11354073cd47cb6411fa92d13e2fcad3eb946c064dfacd6a2d",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38027130",
+      "title": "Assignment Product API in Action",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/38027130.json",
+      "sha256": "30255e3d1b78ba038b2df6507e9b4347d70181ce45bf016ef7c8e6bbf6c70f50",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "38027134",
+      "title": "Assignment - Consuming Product API Part 1",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/38027134.json",
+      "sha256": "f38c67f57e961737de65053fa72060c2d1c94ff417a3d0ce8612d0d198742e4f",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "38027136",
+      "title": "Assignment - Consuming Product API Part 2",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/38027136.json",
+      "sha256": "f48f3c8fe8866c98cd975830f7a34005572720aa5f13c1a80bd254f0ac712df9",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "38027144",
+      "title": "Home Controller Index Action",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/38027144.json",
+      "sha256": "52b701aeb7eebdfb093dcc84ef814c2fc6843a07b84fd5077df47dd695eeba6b",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "38027146",
+      "title": "Home Page UI",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/38027146.json",
+      "sha256": "895b4851f5915479c68d67972e6e92a50bcab651ae1c0812ae51f1f327a97d5c",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "38027152",
+      "title": "Details Get Action Method",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/38027152.json",
+      "sha256": "31b6055ce28ea4328df56d3c68680d2db5410f0e342150ac5bfe7a1e53b01829",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "38027154",
+      "title": "Details UI",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/38027154.json",
+      "sha256": "809d3234e362826579842e589408b40d6583343a6a56ddff8dd9e2c6222cea62",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027158",
+      "title": "Add Count in Product",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/38027158.json",
+      "sha256": "6a6450756df40a426fbf61efab6ecbab15b53b582a7cefad84420a34f153a198",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "38027176",
+      "title": "Create Project and NuGet Packages",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027176.json",
+      "sha256": "332d98121807b67868133b3c849c4c5429387b304e5d7911c66f22e30b32656c",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "38027182",
+      "title": "Create Model and DTO's",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027182.json",
+      "sha256": "90e46eb4e83cfd9983bcf55eb5bca727b1bf2bd54aa8ca701fba72d31fd480dd",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "38027186",
+      "title": "Basic API Setup",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027186.json",
+      "sha256": "ce31475611040c481c97a2f101aa845699fabd710c923437eee22aa557bbc14a",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "38027192",
+      "title": "Create Cart API Controller",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027192.json",
+      "sha256": "1fbe00b876b8326d0692bf6c4bf6959965d5bbbb8c33080b11f7d2a770b1c68a",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "38027194",
+      "title": "Cart Upsert Logic Part 1",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027194.json",
+      "sha256": "d64d4561ec49cfa839eb6a62cff8ed90b3d8346e595c32934de6b7abbbe38b13",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "38027198",
+      "title": "Cart Upsert Logic Part 2",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027198.json",
+      "sha256": "7348405b6508c6baa52bf0811f432c415230d1bf26f27573743a914aca17335a",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "38027204",
+      "title": "Remove Cart Details",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027204.json",
+      "sha256": "19515ee0b3372130f5eba482b9ba427d796278d7668d787cde5e0faddcbd3490",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "38027208",
+      "title": "Load Shopping Cart",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027208.json",
+      "sha256": "e56224374dac370c3069334b4cb027b634cbaca7a9c407fe5269956dd3cea64d",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "38027212",
+      "title": "Calling Product API from Shopping Cart",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027212.json",
+      "sha256": "eca8fcfd10416bdc59034fc77386e0a144bd7783ded2946e70ea291a6900ce61",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "38027218",
+      "title": "Interservice API Call in Action",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027218.json",
+      "sha256": "46aea3ab244f75bf6f9b238fb4b688443df5a1565295e3747aaf54404d94c707",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "38027220",
+      "title": "Apply and Remove Coupon Endpoints",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027220.json",
+      "sha256": "7d57df134805f27c85aa79f8521414c6bf17fcc2ce36abd89730a4a0815c6452",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38027226",
+      "title": "Consuming Coupon API",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/38027226.json",
+      "sha256": "d3905bce1b9aa3578c8e8f37a2c3e66d5d7adf78068455f99df0f6d10471c949",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "38027242",
+      "title": "Add Cart Service",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027242.json",
+      "sha256": "f97774a51fbf24fd6a64e38e99184b3a2251e30bf2b1bbb137218b80592d26fd",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "38027256",
+      "title": "Load Shopping Cart in Web Project",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027256.json",
+      "sha256": "85b0f26a61af61e74af2d59df42363bf2cc94d9f3d25adc41a439b433c32d7d4",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "38027264",
+      "title": "Fixing a Bug",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027264.json",
+      "sha256": "40c52afd88ccb9aa9f3212f2f5442c069107dbd8ffaa5540ded0bd6e5751d916",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38027276",
+      "title": "Add Items to Shopping Cart",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027276.json",
+      "sha256": "8f60a1aec8b98b2596a44d44dfb02c28749b4c1837a6e54fda59cc176a86041b",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "38027284",
+      "title": "Shopping Cart UI",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027284.json",
+      "sha256": "dfc867dcdc7799bf49991647070cb0d86bb4b25a2c1374c46209576f0a327c43",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "38027294",
+      "title": "Shopping Cart Functional",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027294.json",
+      "sha256": "093a90aa56faec0557c6c9692ccda4c228ab6d45ca6662910266a81e4514a3a7",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "38027300",
+      "title": "Delegating Handlers",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027300.json",
+      "sha256": "44640940e17debd448c0a7de092550d78b0dd54aab0128919dbbc10435bee6f0",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "38027304",
+      "title": "Shopping Cart Bug",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38027304.json",
+      "sha256": "73d318ddbf0b2b08d7516bf90b8aa1de36ebf788836bdcc4e573b8e897b4c4bb",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "38045040",
+      "title": "Async in Project",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38045040.json",
+      "sha256": "68631d6b63fe2b496b9fcdd86b5aadb10b0a1f1958ec5b538606b2104d2091e8",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "38045046",
+      "title": "Async vs Sync Communication in Microservice",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/38045046.json",
+      "sha256": "c6d169b6c7a606a76e0f2882f2eee606b14a0a059b1dee0945948e2c53a85bfe",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "38027318",
+      "title": "Service Bus in our Architecture",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027318.json",
+      "sha256": "4dc1ae5196d1595e69a1a9dd267e6ddef2e261fbe594ff10fb5a0a73c5ece55f",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "38027324",
+      "title": "Create Service Bus in Azure",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027324.json",
+      "sha256": "02c981db4c3c9633e19313e96595f2691932a344b104c4a8fe9c17fb18b9809d",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "38027334",
+      "title": "Create Queue in Service Bus",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027334.json",
+      "sha256": "b23b0166f22988b1c38207e3458c28990757533ef006bd4d8a22045993c68e4c",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38027346",
+      "title": "MessageBus Interface",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027346.json",
+      "sha256": "62cb28ffa581a24c56f4464b90d54d9da8f0a37f3e8c11285199de9aa02a1c06",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "38027350",
+      "title": "MessageBus Implementation",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027350.json",
+      "sha256": "10cf9c8dadb832887af17a7a58f9014abbc5f376a59ac0b77ed03e9b090f8209",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "38027352",
+      "title": "Post Message to Service Bus",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027352.json",
+      "sha256": "b451ab2c40d7bb88d1a6ab8efe54fa170b4e964e1d763f0b3f6279f4e51c81fb",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "38027358",
+      "title": "More Properties in Cart",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/38027358.json",
+      "sha256": "b635039feacd89d7ab5a5dbc9f98f55272b356dd0cc8a7919824fba728fccb13",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027366",
+      "title": "Setup Email and DTO's",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027366.json",
+      "sha256": "7d3231eed08c30b4d2f97ebcd3011a1a364e311422e2df980f5a7c2423682b06",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "38027374",
+      "title": "Implement Processor for Service Bus",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027374.json",
+      "sha256": "5f6dca3bb42a106f140aa58dafee5e923bdcc6044cc7087aab61037232965bf1",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "38027382",
+      "title": "Register Methods to Processor",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027382.json",
+      "sha256": "12538a8ca6e4d36f8912861c25babf2f7cf69ceb6abeb7c075aee3609405c67c",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38027400",
+      "title": "Register Service Bus Consumer on Application Start",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027400.json",
+      "sha256": "a966b2af51bd92d5e7ee6fb5e4caf05f5f8ea91d78f63bade2e3df7a1e2724dc",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38027414",
+      "title": "Consuming Messages in Action",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027414.json",
+      "sha256": "b94edb560081d84ca32126795bb09346d8a4fabd256b71ca96782276f89d9e09",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38027432",
+      "title": "Asynchronous Communication in Action",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027432.json",
+      "sha256": "aaa8381e5418cf659ef45503c25d4291ae48d47f04437aac5791fef73245e460",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "38027442",
+      "title": "Assignment - Register User Queue",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027442.json",
+      "sha256": "ae8be4d135b7851e0917b5395088ee716a09f97ad19f7993d0d2f427c384f8d1",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "38027462",
+      "title": "Assignment Solution Part 1 - Send Message to Queue",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027462.json",
+      "sha256": "5b835144ce1a529683071e553193ebd792af91d9778a697b3d888737b4cf9241",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "38027482",
+      "title": "Assignment Solution Part 2 - Processor on Register User Queue",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/38027482.json",
+      "sha256": "49f41f6aeddcb65b3f8c7c910b7aae60fe910bddf751121d63839a659fdcc4cd",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "38027488",
+      "title": "Checkout UI",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027488.json",
+      "sha256": "ed86a2b6af1da8d47cc7b6ba3a468740d880434c975ac7d48487f47db3bae565",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38027492",
+      "title": "Dynamic Checkout UI",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027492.json",
+      "sha256": "238900c69b420908029e907798e0fd7aa4840284cc99a4338ecb9527fe9b7e24",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "38027498",
+      "title": "Create Order API",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027498.json",
+      "sha256": "9def48c4c8211caa017c43b2c5e22b10f50efe4959faa5dc22fc267526be9dba",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "38027502",
+      "title": "Add DTO's in Order API",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027502.json",
+      "sha256": "ebae12e3a22baf895398c70117ab506516a316efbe9385dda6a6aaa8d1beb692",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "38027510",
+      "title": "Order Header and Details Model and DTO's",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027510.json",
+      "sha256": "9901868fe70f88d0034566b19a9b9f815ed5bc74d992c0e63d58b75234a9a994",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "38027514",
+      "title": "Order API Base Setup",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027514.json",
+      "sha256": "5db605f5c12d5114cf8e019f702fdc39f76e41640b5147b1ecb669877136adb6",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "38027522",
+      "title": "Mapping Config for Order API",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027522.json",
+      "sha256": "d893ea3955250b9c94568a1cdb4b7292e0456e6ad60db551f5ca879cbc42a7d9",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38027524",
+      "title": "Constants in Order API",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027524.json",
+      "sha256": "43263c6544c0ffa052abdfeb0d6bb0cb771e7e63337359935c2830d287f05f16",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "38027528",
+      "title": "Order Create Endpoint",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027528.json",
+      "sha256": "31c80e7703805d00e8247f4e5a592aa87eaac613e68964fa1fa3ce942fb07479",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "38027536",
+      "title": "Create Order Service",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027536.json",
+      "sha256": "faad8b23df4d8b14230a9e134f12183fd418156729157988ed85116da620e41e",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "38027540",
+      "title": "Create Order Header",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/38027540.json",
+      "sha256": "6d8410a1ff9c8ee771842c4dfcf5e5eb36fd82f83e1799ee712137a5a7502173",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "38027542",
+      "title": "Stripe Flow and Stripe DTO",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027542.json",
+      "sha256": "0d83e16d55941452be32bf53961aabe2f139359a009c5688ffd4eb2679a0c288",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "38027548",
+      "title": "Order Confirmation Page",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027548.json",
+      "sha256": "c88791beec4af55b5f6b359cb20877ad517b60f6bdfbce60db1118d7adaa22df",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027554",
+      "title": "Configure Stripe in Project",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027554.json",
+      "sha256": "5334109a7e663a5ad3b3f9532b3948fccbded16856244da394119d55e30a10e5",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "38027562",
+      "title": "Create Stripe Session in Order API",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027562.json",
+      "sha256": "282f66e28b6e31c34c8f689ff48804767ae09cc431599ead768df13a3de4c1f0",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "38027566",
+      "title": "Call Stripe Session Endpoint from Web Project",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027566.json",
+      "sha256": "1423889dd4ea0a9d79d0ffa70f1b5e2ce30ad5ea4b896badb6da0a78d860005a",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "38027570",
+      "title": "Stripe Bug",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027570.json",
+      "sha256": "36e7f44816a3c2aee042bfea1b50a685608e7549440946a14e61d37a6ad97698",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "38027572",
+      "title": "Manage Stripe Coupons",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027572.json",
+      "sha256": "efea7cba2936d3e55f1cc827d779653e7f536b14792fa38e875c0b49be7af93c",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "38027574",
+      "title": "Stripe Coupons and Order in Action",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027574.json",
+      "sha256": "5982e6ef020f7fee055e0d907176886450e9578f0d9cd6d1b7ce646b17b82180",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "38027580",
+      "title": "Validate Stripe Session",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027580.json",
+      "sha256": "c5933d599112cb4077fb035728b224bf60210b004a9d4be97fe5bc3886320bff",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "38027584",
+      "title": "Payment Intent and Status",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/38027584.json",
+      "sha256": "87592afa833145f2a04f8010d7b58c9e45090b72de32ba686015e6554ee1d0d0",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "38045016",
+      "title": "Topic and Subscription in Service Bus",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38045016.json",
+      "sha256": "98645d575e8ae351c789f98483bc6263cd41c0a2afc92bf086f223cf6d642ef3",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "38027590",
+      "title": "Create Rewards API",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027590.json",
+      "sha256": "0f721dba65e8d1dcc1171048f723602e28e1d81543f87248fb6289b7baba777e",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "38027594",
+      "title": "Setup DBContext and Rewards Table",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027594.json",
+      "sha256": "7a1a5968c6d2892d53f70de1b52f3ff647024f6360e9988490f92bba57eefb71",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "38027602",
+      "title": "Publish Message to Topic",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027602.json",
+      "sha256": "3b4e7f63349ac9571a1e1d042ab5040c01eae276d4108fca2c6e2794d6e6cb04",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "38027606",
+      "title": "Send Message to Topic in Action",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027606.json",
+      "sha256": "acbc65fc4f4f3ccb6f0629a59fe4f07570875fc03f6b13c98a5a6e580d6c32f3",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "38027608",
+      "title": "Reward Service",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027608.json",
+      "sha256": "f572fab4779ab878e5414fe83ca4ee4615931d7cb186821cafb42dd401a7198c",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "38027618",
+      "title": "Add Service Bus Consumer to Rewards API",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027618.json",
+      "sha256": "14b567f20f03fb9b9c4a88ff66ca505f8e5d73800261c0d98c9464b1cc8abccf",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "38027622",
+      "title": "New Method in Email Service",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027622.json",
+      "sha256": "4b60ce2fc95ab4702aa01b2c57d95e003b76e4e2454f97e8c7318ca8250ed1ad",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "38027632",
+      "title": "Consumer Order Created Subscription Message",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027632.json",
+      "sha256": "a2f17884728d13ad415948c3ccc2aa13441153d2af04cc40e03bffbf97aa7e4b",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "38027638",
+      "title": "Solving Bug with Consumers",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/38027638.json",
+      "sha256": "a84df1bef8aff4566b63d3d98de5a8b3e9516ef1b2d1a4c74d2ea850d434b78f",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "38027646",
+      "title": "Get All and Individual Order Endpoints",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027646.json",
+      "sha256": "c2407920a5c5d2009fa6d3bd003dafd82d37ac97f2a8f28ea8fa46f35ebd57ff",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "38027650",
+      "title": "Update Order Status Endpoint",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027650.json",
+      "sha256": "c7b981f37a388850ca93e130685ef0410296e4fe96afea2785a1202ee1e5485d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "38027654",
+      "title": "Add Endpoints to Order Service",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027654.json",
+      "sha256": "1c57237212461cae7f0b525c411614e0908574f9681d4999478f98dc7d862341",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "38027658",
+      "title": "Order List UI",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027658.json",
+      "sha256": "9b97ba0ac0543292439cf51fd1d37c59c23fbb68d705c8b3281b6e60e2490387",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38027664",
+      "title": "Configure Database Endpoint",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027664.json",
+      "sha256": "9a2158260b4b25846d7ffab416d65d9b11176bcc010c611190b9d02936fdb47a",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "38027666",
+      "title": "Load Datatables",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027666.json",
+      "sha256": "7b040f97fd013f5395b76d9a773557e267d6dfbcc892843dd44ac5bb3171f720",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "38027672",
+      "title": "Order Details Get Action",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027672.json",
+      "sha256": "ba6c4fba2235f66462e3e4af55dc5b1dfc824194409f44a4bd503d5209d2df1b",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "38027674",
+      "title": "Dynamic Order Details UI",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027674.json",
+      "sha256": "bf542305a3b64d4231376b05fec9997e2ca017ea277d28a0b008f32586f18cb1",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "38027680",
+      "title": "Dynamic Status Buttons",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027680.json",
+      "sha256": "9a01f01b7e52db588906771488ee022cf633866b8cc57dc56a8e163be6eba2df",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "38027682",
+      "title": "Dynamic Status Updates",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027682.json",
+      "sha256": "ca75c0a3707e48cc517d2256badb5f426cc94c0a288b921a4a0c1b6a2f40b42e",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "38027684",
+      "title": "Add Status Filter in URL",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027684.json",
+      "sha256": "26f2d3f1119b8b3d1ddd400a5e790bf108eb73bfb09b5ab79f218cc773900989",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027688",
+      "title": "Modify Controller to Accept Status",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027688.json",
+      "sha256": "8551fe72ada872943a3260c5a83c5c639c688b0d2e51f3fd74aa0b2b959cc612",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "38027696",
+      "title": "Toggle UI Filters",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027696.json",
+      "sha256": "638f985eece1f854408224c04619e58b0ac3f32095aaee508061fd44c72114a4",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "38027698",
+      "title": "Filter in Action",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/38027698.json",
+      "sha256": "3fac574deb3d88bb2c456b0123ceb6c99df3f8169e6f72a434faee7196f7e40d",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "38027704",
+      "title": "Modify Product Model and DTO",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027704.json",
+      "sha256": "5a56c6fce8a5234e2b5ad6f7ebcaa16ee92f7f5479deaa4bc4e58108fa7ed5be",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "38027706",
+      "title": "Modify Base Service for Form File",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027706.json",
+      "sha256": "91568b3e74209e89d2d328569044ab085e3e2d971b80593990fa0dfa05c24e2c",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "38027708",
+      "title": "Post Endpoint in ProductAPI",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027708.json",
+      "sha256": "07e69a0c20b262ca5324af50be6ebdbd4c8a845ed1cdfff0497f5da722048435",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "38027710",
+      "title": "Upload Image on Create Product",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027710.json",
+      "sha256": "cf2e719f71e458920f824d0c93127dbcf03c2f28b0b2b6d04ba317b4e1bcdc83",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "38027712",
+      "title": "Solve Bug with Create Product",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027712.json",
+      "sha256": "6e0fe3033ce3b55315a0e62862d68d2a2b866d50d03cecb10414246598999d06",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "38027718",
+      "title": "Delete Product with Image",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027718.json",
+      "sha256": "012c4fa890137641c25ac053188dc821fb26086fdd980835c1ae364442098cc5",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "38027720",
+      "title": "Update Product Image in Action",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027720.json",
+      "sha256": "7a60c9b10460ec28b5d4dbdde5d0a543470f568546169f932efcfd806a7d8536",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "38027724",
+      "title": "Custom Validation with Data Annotations",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/38027724.json",
+      "sha256": "9c9849088ef051708e08a5b2c6fcb4f1ac99ac468b5b78e1665610d9a1f96c74",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "38027732",
+      "title": "Gateway Introduction",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027732.json",
+      "sha256": "223c28381b3044f6d4d20df06093249520b4b127e65f638c4a027403ed8bac97",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "38027738",
+      "title": "Create Gateway Project",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027738.json",
+      "sha256": "fd3b959fbbeaa94faa11cce0855d059cd613ad9bcb8b53207898050c79c15f42",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "38027742",
+      "title": "Configure Application to use Ocelot",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027742.json",
+      "sha256": "697a0aa87e6105ec4d905d65e9d88585b4d8a35b246028ac381ccdb1ca719277",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "38027744",
+      "title": "Add Authentication to Ocelot",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027744.json",
+      "sha256": "999d3ead5b6f7b1f59822410025820e0b70570271789c34e17ce78652c966880",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38027748",
+      "title": "Add First Ocelot Route",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027748.json",
+      "sha256": "3d06f0a1c858c535fb1ff07a387ea714d75cacc336f9dd1e897717bc7e9003a3",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "38027754",
+      "title": "Product Functional with Ocelot",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027754.json",
+      "sha256": "156fd938ac381970d47b4c869c1a8eac07ab88d0786f02033361c291095f8397",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "38027756",
+      "title": "Ocelot Coupon Endpoints",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027756.json",
+      "sha256": "ad7cd3a925c6585ba2af2b4df61819b9a7a1d922dc966e4501035038df6fd7e9",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "38027760",
+      "title": "Ocelot Assignment",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027760.json",
+      "sha256": "c38056e558355a7bfa0da363ee3efe5c0f7729e49e3127f4a41d2784d71b2585",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "38027764",
+      "title": "Shopping Cart Endpoints with Ocelot",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027764.json",
+      "sha256": "8786614d51db5cc4546558e11e143a8decd49a7324b0f475548c9785da6d07dd",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "38027772",
+      "title": "Order Endpoints in Ocelot",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027772.json",
+      "sha256": "7db58322cab606188d6704cc108fbfaef092aba8e886c4eff797ef936f58ddcf",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "38027774",
+      "title": "Clean Code",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027774.json",
+      "sha256": "3737ef1b623b09bdcac33459563109a04816aef8b23d8b58f3287b5f4c9e69ef",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "38027778",
+      "title": "Ocelot Bug",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027778.json",
+      "sha256": "1437e2c5fa5e06116b896a5410cd2454464170e730889e898dca01c76798b2db",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "38027780",
+      "title": "Small UI Update",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/38027780.json",
+      "sha256": "65c18616c96111e684aea8ae57686860f736b1eeffcf0f22e1fe8f9cc63dc1b3",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "38026560",
+      "title": "Remove Ocelot",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026560.json",
+      "sha256": "5c2b65c2a9f75c3fbea110b7cfcf9cd7ab1630ee7243ad7db3b0d58278054e54",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "38026566",
+      "title": "Create Database for API's",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026566.json",
+      "sha256": "acc4cc9b20fc750247482df6c0a6b884e63fb4236ccf01876c8332757492d216",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "38026580",
+      "title": "Production Appsettings with Azure SQL Database",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026580.json",
+      "sha256": "7e3926fbe080ac36838fad0c1d541499d12ece26e536a361e10e4abc716086ff",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "38026568",
+      "title": "Deploy Auth API to Azure",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026568.json",
+      "sha256": "399af49c2dbfd6c837ee2feb13a60f7f1c4a419904628a32750599e908819bbb",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "38026586",
+      "title": "Host API and Modify Environment Variable",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026586.json",
+      "sha256": "6cb1f0f899b3703d69a720f16a1b0aac0d99486e0f30bf062633c81ad5d3f143",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "38026588",
+      "title": "Deploy Web Project",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026588.json",
+      "sha256": "94cab2cc11d7e18f5630f746504612e3bf9bb4fdf6d7f4c2d3b3ab91fa421956",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "38026594",
+      "title": "Microservices Functional on Azure",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026594.json",
+      "sha256": "c3c1b1a8da46994713399580c94b3afc00b83ace992d02e89d5fd9774d5aa3b5",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "38026600",
+      "title": "Deploy Gateway Project",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026600.json",
+      "sha256": "bb3924875353bd71ea62b2c0c80f781cf377402ef48cd45cb8c123a5c1fe20a7",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "38026606",
+      "title": "Gateway in Action on Azure",
+      "section": 36,
+      "status": "complete",
+      "path": "lectures/38026606.json",
+      "sha256": "d8108deb48f39255bca6850af20617d486de9b6ff78f1f25b7affd11f442573a",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "39086202",
+      "title": "Installing RabbitMQ",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086202.json",
+      "sha256": "836258c20a49a6bd408804adff68cae45661cac17d2a8cffd5c657486c2a06d5",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "39086210",
+      "title": "New Branch for RabbitMQ",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086210.json",
+      "sha256": "e2f9fcfce44234a50a2e3cf7a372b9fe2732e168a1efc22b753cfc76decc771a",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "39086214",
+      "title": "RabbitMQ Message Sender",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086214.json",
+      "sha256": "2e20e55d33ef83c9c7784360516412e5d908d124ff2de8b75cee753c978f8c57",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "39086218",
+      "title": "Send Message to RabbitMQ Queue",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086218.json",
+      "sha256": "44291a8b8286990b4a6855b8a5bab38122dcff573640f404772cbd440ce3b1e1",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "39086228",
+      "title": "Retrieve Message in RabbitMQ Management",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086228.json",
+      "sha256": "d402ed1bd69fd4d470cfd365bc4ebf896cdcac0fff46a11a54f04bf1c4098b31",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "39086232",
+      "title": "Create Rabbit MQ Consumer Part 1",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086232.json",
+      "sha256": "4bd3159d225292bfe6390f7385b009c0b4482963766c97cb96092bdc6706cf14",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "39086236",
+      "title": "Create Rabbit MQ Consumer Part 2",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086236.json",
+      "sha256": "aa90393191a2377268878fabf2489b02cdfbe827388e92decd176327cd149afd",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "39086240",
+      "title": "Consuming Message in Action",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086240.json",
+      "sha256": "38ce750ef9b7a78e92ab149d550f0506085bd9b471a67b695e016849bbcbe491",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "39086242",
+      "title": "More optimized RabbitMQ Sender",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086242.json",
+      "sha256": "01d4897561d17f5334f7dfc729d256f74588dda7a12c3dac97629d62741fad02",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "39086250",
+      "title": "Assignment - Email Functionality with RabbitMQ",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086250.json",
+      "sha256": "336f70585ba9e05e54836c0c1761e77e9271886db92075e72499e5a844ce0396",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "39086252",
+      "title": "Assignment - Send Message to Queue",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086252.json",
+      "sha256": "98d9de6666c04c5bb11381dbeef073afca8f979caae01fc0c6b1289ebdf9bdc2",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "39086254",
+      "title": "Assignment - Consumer Message in Action",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086254.json",
+      "sha256": "e99f9516e922e26006e6d567f249f585e2084bf3267b8ce014235f5c57e879cf",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "39086256",
+      "title": "Publish to Fanout",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086256.json",
+      "sha256": "9869849164d282b1b0653ecaf57a420e64981b3a1d7bef69af62be2b21da82a5",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "39086264",
+      "title": "Publish to Fanout in Action",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086264.json",
+      "sha256": "78202d69c277617514017c64e043c21e0bb249edc223439ec4b97e3a78110aa9",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "39086266",
+      "title": "Fanout in Action",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086266.json",
+      "sha256": "8bbd36b041a109f258d1ba6a3346f624822c13661f9195a83c6c6eac73cdb196",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "39086268",
+      "title": "Direct Exchange Rabbit MQ Sender",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086268.json",
+      "sha256": "f121a81c9047f28ec6ac23db4eb24af0a2d681029a7f365e6a4168fe4da47dda",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "39086270",
+      "title": "Demo - Direct Message",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/39086270.json",
+      "sha256": "b7878096fb025d436aa03d9a13833bb22c971db5408ef435b5cecdf598e761af",
+      "cueCount": 95
+    }
+  ]
+}

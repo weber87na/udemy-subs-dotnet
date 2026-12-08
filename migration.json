@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "weber87na/udemy-translater2",
+  "sourceCommit": "dbf8b1727907a5746f751c067a5204f77a741ccc",
+  "courseIds": [
+    "2873706",
+    "2141590",
+    "1608768",
+    "800382",
+    "2389098",
+    "1455016",
+    "4062064",
+    "1148688",
+    "2158174",
+    "3998348",
+    "7213755"
+  ],
+  "counts": {
+    "courses": 11,
+    "videos": 1179,
+    "cues": 73921,
+    "articles": 24
+  }
+}

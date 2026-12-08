@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:800382:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "800382",
+    "slug": "api_db_testing",
+    "title": "API and Database Testing with Specflow and C#",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 10,
+    "articles": 0,
+    "cues": 1192
+  },
+  "lectures": [
+    {
+      "lectureId": "4791456",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/4791456.json",
+      "sha256": "0e1714736fbbae466b0e8ef91ba378ed662ad66347e0c5fdabcbbfda32b93e73",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "4791472",
+      "title": "Part 1 - Setting stage ready for API and Database Testing with Specflow and C#",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/4791472.json",
+      "sha256": "ebd255598a6b4766427a6383bc14ddcea6f3204161af8d7782996157480eed66",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "4791494",
+      "title": "Part 2 - Writing simple code to consume API service in console application",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4791494.json",
+      "sha256": "743c5fe7249abdfa476d41aa69b6f71f3a8907a26827cde90c184b6abf2c7726",
+      "cueCount": 197
+    },
+    {
+      "lectureId": "4791498",
+      "title": "Part 3 - Understanding and writing simple test for API with C#",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4791498.json",
+      "sha256": "893f019609b8ef99b1123dd3606ca085c37cf4eba1f319918e5bd18d01a69eb0",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "4791506",
+      "title": "Part 4 - Writing API test with Specflow C#",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4791506.json",
+      "sha256": "43393fd9202239390eb1c3939db9ff85439331378dca7749a2b6cb6a9a96bb50",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "4791510",
+      "title": "Part 5 - Writing API test with Specflow C# (Cont)",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4791510.json",
+      "sha256": "500ad35613919211b6eae76d119de0d6010743655428a005ae6eaa23fa25b64e",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "4808962",
+      "title": "Part 6 - Database testing of WCF API using Specflow and C#",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/4808962.json",
+      "sha256": "2b5c695d69ab8d465bc2467aa963ea30fda6e6df588efc02bdfc8d47000fdb8b",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "4809024",
+      "title": "Part 7 - Database testing of WCF API using Specflow and C# (Cont)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/4809024.json",
+      "sha256": "fb81d212bb44ccd549c9268d0929ff44fdcc16acd57c1274bcef7f201613db92",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "4809066",
+      "title": "Part 8 - Database Testing for WCF API using SQL Stored Procedures",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/4809066.json",
+      "sha256": "b7c477d11e0e291cd73d82038646eb2e0bc346da719eb35d353cc0206f9cbb7c",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "4809120",
+      "title": "Part 9 - Database testing of API with Mock Stored Procedure",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/4809120.json",
+      "sha256": "20fc315a0f4ccab496ef489a1b6432b240f3839939140176cca8c3b668b382c2",
+      "cueCount": 216
+    }
+  ]
+}

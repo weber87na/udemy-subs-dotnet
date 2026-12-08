@@ -1,0 +1,2311 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1455016:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1455016",
+    "slug": "build-an-app-with-aspnet-core-and-angular-from-scratch",
+    "title": "Build an app with ASPNET Core and Angular from scratch",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 254,
+    "articles": 1,
+    "cues": 23632
+  },
+  "lectures": [
+    {
+      "lectureId": "51111039",
+      "title": "Introduction to the course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51111039.json",
+      "sha256": "93c904d0942626d2456e565d8ac62b25714318329005514a32f66c2acf165544",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "51111041",
+      "title": "Setting up the developer environment",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51111041.json",
+      "sha256": "e679b542212690a17aba7d140cac9aaf2abb044e3d7698af0689d6a3cae82531",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "51111043",
+      "title": "What to do if you are stuck",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51111043.json",
+      "sha256": "2f7ea5f3d761cc32062abb71aeca2498674d2b51651c92e24caaa92af6105312",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "51111047",
+      "title": "Course assets and source code",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51111047.json",
+      "sha256": "1745f3396ab1c713125fe957f0a0c55342dc8ffeb99a93bacc232b44efdbc983",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "51111061",
+      "title": "Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111061.json",
+      "sha256": "658d18819ed41ccb8bb014ca3bfb1cb139dafdacb6f68720ff4d98572addb928",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "51111063",
+      "title": "Creating the .Net API Project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111063.json",
+      "sha256": "9abf943dfb79e41c4982269130dae9e8d20ebfd5d21e279992f316f4f15f4aff",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "51111065",
+      "title": "Setting up VS Code for C# development",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111065.json",
+      "sha256": "2566737f2605747ae29367ec115f280b19be0d606745e61118a5d0bbfc4d955e",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "57962219",
+      "title": "No solution explorer in latest C# Dev kit",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/57962219.json",
+      "sha256": "999ea8aa1e1a8717837bdab4155d0b629a7ea5ca5f7874676cc1339eaea487f5",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "51111071",
+      "title": "What's in the API template",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111071.json",
+      "sha256": "0ca5c34e2e2c7ca22205aaefd68fe9307d7086cc45f9990fa1bf1cdf70abc698",
+      "cueCount": 174
+    },
+    {
+      "lectureId": "51111075",
+      "title": "Creating the first entity class",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111075.json",
+      "sha256": "08363a1c19237e47cbe985e8d3d1bec6b7c7e408f36d014700600a415adf60ba",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "51111077",
+      "title": "Introduction to Entity Framework",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111077.json",
+      "sha256": "9d6b9abbb10e3d44664e0bbdb59db0c0673f900195caf339452877b45dcd0eef",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "51111081",
+      "title": "Adding Entity Framework to the project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111081.json",
+      "sha256": "86fba9b3ff823a6a1b679f7dcd3c1614e5e83c5db361babcc679bb37c3011e76",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "51111085",
+      "title": "Creating the Entity Framework DbContext class",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111085.json",
+      "sha256": "f145960a4f63d1260964ac6ddc13ad96907d0f004bd61626c4ae0d16af90b2b1",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "51111091",
+      "title": "Creating a new migration with Entity Framework",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111091.json",
+      "sha256": "5d3909187c5774bddf6877c2d5cc8e792a069ec6dd214ee69e8ad0d26b2f0a5b",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "51111093",
+      "title": "Creating the database",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111093.json",
+      "sha256": "ac1a1225e43f2614a89b62013c9cde5985ec920ce5d861bba64d41751b537c02",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "51111095",
+      "title": "Creating an API controller",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111095.json",
+      "sha256": "3850df28193bd3242dca52de35e252fef716aacdb4017a4e50018d37cb7565a7",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "51111097",
+      "title": "Making the code asynchronous",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111097.json",
+      "sha256": "56efb896b9688247d7c1451eb0304a7e8e92b204d4d5799cdf88f2ee728f6f6d",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "51111099",
+      "title": "Saving the code into source control",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111099.json",
+      "sha256": "cd67916c91babb5dc021021283c21f371816d004f2f65adc497569fa001d0bdf",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51111101",
+      "title": "Summary of section 2",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/51111101.json",
+      "sha256": "751be7211526d68e0eda52b27aba3ac7d1b757d03a7faf7e4484711e900e8937",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "51114531",
+      "title": "Introduction",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114531.json",
+      "sha256": "344464081c1263190b73744b811c2b51c765d87ebecd0df05585ffe30db803c5",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "51114537",
+      "title": "Creating the angular application",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114537.json",
+      "sha256": "afbc15e3dea0bbc97a0d3f000d410ff1c9ff5fbbc126c372c8f15714d16ed01b",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "51114547",
+      "title": "Whats in the Angular project",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114547.json",
+      "sha256": "792c4dd29c1d362c0f2f1aa737b00d14b7d4025458d7fbd9ef52bcd8f2cb518b",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "51114555",
+      "title": "Adding extensions to VS Code for Angular",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114555.json",
+      "sha256": "8cada5da88594e48a86bf918a19c921498a282c1ccf1ba2e1a53212be0be874a",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "51114567",
+      "title": "Making HTTP requests in Angular",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114567.json",
+      "sha256": "080ddc8eaabd477c9990d690d96ccd84793d71beffd28df53cbdb1d60129b4a3",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "51114583",
+      "title": "Adding CORS configuration to the API",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114583.json",
+      "sha256": "f0801f8620ac539498d9bbf56403590a90f07c348431afdddb72a84b738590ab",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "51114597",
+      "title": "Displaying the fetched users in the browser",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114597.json",
+      "sha256": "97193caf7d610eb1ab484e99643f7f5561609f38c892c84a96fa7c49b4a3ffd3",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "51114621",
+      "title": "Adding Tailwind and DaisyUI for styling",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114621.json",
+      "sha256": "c304e1de8e49c64797edd9bde956839a39b66f878399027d4ebb1147583ec543",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "51114629",
+      "title": "Using the new styling tools in our app",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114629.json",
+      "sha256": "413b72c012118501f567fdef7a93a434f34e035f95ba47d323471422df411ba7",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "51114637",
+      "title": "Running the Angular app over https",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114637.json",
+      "sha256": "cc98ab9fa0a9df6d325c07f14a51c22ea7e1f6a6c498631acdf062d003be3890",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "51114645",
+      "title": "Summary of section 3",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51114645.json",
+      "sha256": "a03d4e541d06c3ee4099a92210f856ef21c8591625638c87fc49fe885d79680b",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "51120853",
+      "title": "Introduction",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120853.json",
+      "sha256": "7c55753cef6bb6b876f28c77867a59c8b0772721f56beccd374642577153fa79",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "51120861",
+      "title": "Safe storage of passwords",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120861.json",
+      "sha256": "27b42659b5435830c6e58f772b2c52067e379162ede576be8ded6edd6bf2ffcf",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "51120875",
+      "title": "Updating the user entity",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120875.json",
+      "sha256": "803493bb7e8244443f3bffe3b1a32ad793ab20ef9e73de3aa5bf73212873eb26",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "51120887",
+      "title": "Creating a base API controller",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120887.json",
+      "sha256": "6a16af21ba30e63e026a324b5c50bd68e312d44cbce4e6e8f9863c475c8999bc",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "51120897",
+      "title": "Creating an Account Controller",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120897.json",
+      "sha256": "05ee7eefce3545047e73640bc87e0db068d736589c05748132e59069b8d6e1df",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "51120911",
+      "title": "Creating a RegisterDTO",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120911.json",
+      "sha256": "136ea7e911c6b632bf43d3a3d42fe1bdc8fc0b5d9c4017dd41466d20cec1fa4b",
+      "cueCount": 178
+    },
+    {
+      "lectureId": "51120923",
+      "title": "Using the debugger",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120923.json",
+      "sha256": "da747a538c85a820655cd67c465febcd838ba98da7abc4ff3ef03ed3e689a483",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "51120927",
+      "title": "Adding a Login endpoint",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120927.json",
+      "sha256": "99ed9e3318cee70335659011be64811cc69a90b6f8cfb3c1445edcda216c7c11",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "51120947",
+      "title": "JWT Tokens",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120947.json",
+      "sha256": "bb726361fac970dcaa00777afcfc830bbed0188df65ac18065bd87edd76a7759",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "51120961",
+      "title": "Creating the token service",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120961.json",
+      "sha256": "15ea111bbc99378555fbecac9a76ad8526d2cf69950898577c4163cefca20fdc",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "51120973",
+      "title": "Implementing the token logic",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120973.json",
+      "sha256": "34f6f24b44316a112ca24d78f29aa21c64a1b388bcc714b18af1125fbd6ff1d0",
+      "cueCount": 147
+    },
+    {
+      "lectureId": "51120983",
+      "title": "Creating a UserDTO and returning the token",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120983.json",
+      "sha256": "39e589b23e8ce778de6256b3647aa344a521cda75b7aa6eefc8e15a09d75088e",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51120991",
+      "title": "Adding authentication middleware",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120991.json",
+      "sha256": "0edfd7ba1ba67d04afae8d31b2a5747d1ea446972e1a32d97788871c1cdd1caf",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51120999",
+      "title": "Using extension methods",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51120999.json",
+      "sha256": "86c7eecbe9d3546b03ffd816a26a970c05cb3889708c63b018f57ef46705fea9",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "51313735",
+      "title": "Summary",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51313735.json",
+      "sha256": "bcb6be667f245db171e1ad31b3af90ca26772c69f646b5ba7969e67c0e26c1f2",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "51121013",
+      "title": "Introduction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121013.json",
+      "sha256": "70b2ec2649470d0bd881655b3c3071f76e3efa1bfc378fc394faed4db6b9a417",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "51121035",
+      "title": "Folder structure",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121035.json",
+      "sha256": "c8d99e0fadeed729aa9e0c74f6468e4573a5c918f8befcd240bb4be9a542babb",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "51121039",
+      "title": "Styling the nav bar",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121039.json",
+      "sha256": "f5ec24ed3dfd1bdf48f71f8d9420a4ad245fa663c01773e8192746e8ee0292b5",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "51121047",
+      "title": "Using template forms in Angular",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121047.json",
+      "sha256": "0bc510a05e3dddecbae0b0aaf79f8c70a5faceff2d330d5d0ab00e7cd2d27297",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "51121063",
+      "title": "Introduction to Angular services",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121063.json",
+      "sha256": "562fa0a1fe9db856a0cd65aa66b45c07d8e30074072148680e5a47e37750e394",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "51121081",
+      "title": "Using conditionals in Angular templates",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121081.json",
+      "sha256": "ee1f5878c9c6eed5eae9f41c29751e8c39832f9357c514c299b8896cf6a766b2",
+      "cueCount": 141
+    },
+    {
+      "lectureId": "51121087",
+      "title": "Observables and signals",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121087.json",
+      "sha256": "1cdda72a2b0f6b9479967a73ccceaf286ad3f876398f0fa2eeefe908431a6a33",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "51121097",
+      "title": "Persisting the login with signals",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121097.json",
+      "sha256": "39d72b8de704dd85099663088f59f5be4c9ff848e94ddc610a4dca5225e634b6",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "51121107",
+      "title": "Persisting the login with signals part 2",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121107.json",
+      "sha256": "60fca681efdb44571f184bf1c0c5640832457f785599dc14367c4d1a8e66bccc",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "51121119",
+      "title": "Adding a home page",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121119.json",
+      "sha256": "10a4447bcbf61c3bf4a247ec892520a877cd6825c1595234381ae2ebbb6430b7",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "51121127",
+      "title": "Adding a register form",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121127.json",
+      "sha256": "bc8ad4de00b67ec7e74b3cadb0a85754aa929b2194c98510aff4b96e07ce61f5",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "51121137",
+      "title": "Parent to child communication",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121137.json",
+      "sha256": "08b28a3b35f58394e109dbcb1bdd9d2852fdcf7d1d03508a445479748189f0fd",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "51121161",
+      "title": "Child to parent communication",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121161.json",
+      "sha256": "6b7eca6a8855bb6b4af9f2c6f0bc6cb8838e8a06fe98bc10c0b61c2d267c6ddc",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "51121183",
+      "title": "Hooking up the register component to call the API",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121183.json",
+      "sha256": "d6be156e0848b78a7beaca511f08873f8dc248ac9d150b8a2855f07b51bfb0a1",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "51121193",
+      "title": "Summary of section 5",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/51121193.json",
+      "sha256": "4568331263344768f970e7cb363dc7ad10f4d4ba9a35effe0a75cd910edfbc24",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "51121203",
+      "title": "Introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121203.json",
+      "sha256": "cfd5ddacc610730bad0b2aa00ae5eaf4f2e5fab51b29b6201f70bf8d0eabdb52",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "51121309",
+      "title": "Adding more components",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121309.json",
+      "sha256": "a2307fadabda0aa032c7bb1e1d125e31ba730eb551b0d3f95d0ac950bfa22620",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "51121327",
+      "title": "Adding nav links",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121327.json",
+      "sha256": "3c7238390c0165563c362bf622e8e6763f7dfc27c3083231ce4866dcc97a40e9",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51121347",
+      "title": "Routing in code",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121347.json",
+      "sha256": "66f26503dd93534fc2c4f08192e44544c7b16c81767d7ed7c2be607924b72aa3",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "51121363",
+      "title": "Adding toasts",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121363.json",
+      "sha256": "bbb88d4efcc2268ebcdba83847c1174540fd40af0a12d83c8dc1b5d1d1f577c1",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "51121383",
+      "title": "Adding toasts part 2",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121383.json",
+      "sha256": "5ccda46c815401d8162da42b890745eee5489aa1636ce65a9b6b3f4e4a5d0e4a",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "51121393",
+      "title": "Adding a route guard",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121393.json",
+      "sha256": "f26496696ddec631fd582738e39b6bb75b0aec242841ae172d106f94a991acfb",
+      "cueCount": 141
+    },
+    {
+      "lectureId": "51121411",
+      "title": "Adding dummy routes",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121411.json",
+      "sha256": "03c0575144a179979e11387c79543f4e42bbd11be468140257fb6023df267032",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "51121435",
+      "title": "Adding app initialization",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121435.json",
+      "sha256": "ac1dd04325fd7c66047b5b0276e6671b9a4dceaa30efea69f1b48829e919a884",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51121461",
+      "title": "Adding route animations",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121461.json",
+      "sha256": "df6de340ac50a32860c7e94644118cffff70b61eaa547f758d2af6e5623429e3",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "51121477",
+      "title": "Summary of section 6",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51121477.json",
+      "sha256": "713ecaaece58fe6ebeae11fc046bc4c7bf6a2a0c1e74a416b214edfa4e71ce3b",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "51128741",
+      "title": "Introduction",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128741.json",
+      "sha256": "dd1bdd2ce30ac450d2182168830f41d8ba259d0443e640175418fbfb4c2cfe49",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "51128733",
+      "title": "Creating an error controller for testing",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128733.json",
+      "sha256": "851e015c9db55dec1276ebf13e8dc78c35771eccc3c09d83696899755e425bbd",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "51128735",
+      "title": "Error handling middleware",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128735.json",
+      "sha256": "395e6a0f059a9aea9d70dd8042a418150c603c474c93de1f18c48933742f6392",
+      "cueCount": 174
+    },
+    {
+      "lectureId": "51128749",
+      "title": "Testing errors in the client",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128749.json",
+      "sha256": "139dbf3c7cda0c9a57641f7e4c1fce01787afdaa881fc83e29c6ee2c34a34481",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "51128759",
+      "title": "Adding an error interceptor",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128759.json",
+      "sha256": "8cb8eec885721fde7396d08a689f5c3126a6d6cd5c4dde39ba443d05ed59f507",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "51128765",
+      "title": "Handling validation errors",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128765.json",
+      "sha256": "170c42e60410032ad31e2ca845ca4f269aae3b064245937b9284e3213284aa35",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "51128769",
+      "title": "Adding a not found page",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128769.json",
+      "sha256": "6a440cfa7aa700431ce7dd6889db262915107d6b8d18bb19457a3b77f02fbd45",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "51128777",
+      "title": "Adding a server error page",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128777.json",
+      "sha256": "41d90b42ed891f4d267c29cf7c0676c2d643c83f6578191aaf28c38cec1b66ca",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "51128783",
+      "title": "Angular dev tools",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128783.json",
+      "sha256": "a7591f2a6d72fd2a9c9bfb4e7b08295dd6845f031c054cae4abb3a2c4c2083c1",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "51128803",
+      "title": "Summary of section 7",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51128803.json",
+      "sha256": "2eab0cbde13bbfd9e8edeed3d008677f434520c8b7128081c015996ea5745cf4",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "51128827",
+      "title": "Introduction",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128827.json",
+      "sha256": "9a37208619509f21917042de8e88034dc182e6c626344195dd7bf298aec93a7d",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "51128839",
+      "title": "Extending the User entity",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128839.json",
+      "sha256": "7147e12d3a40296a94167ceddb53c62b88850bcdeac6028364c3ad798643ed31",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "51128843",
+      "title": "Entity Framework relationships",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128843.json",
+      "sha256": "a093eccf69a8d037186f7c156662460072d34650e4bda47490f4d19ecb03af4f",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "51128851",
+      "title": "Seeding data part one",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128851.json",
+      "sha256": "bc46aa484145fc24eef14d57177e5ee01b6ef5fefdb4aeaa45d411b9b5d761fb",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "51128855",
+      "title": "Seeding data part two",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128855.json",
+      "sha256": "2756f66b23e90c8cc47aa3e65d1eabfe95d1e6865f0b8aaa02cc7525235e8024",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "51128861",
+      "title": "The repository pattern",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128861.json",
+      "sha256": "b7f05a81c3a6871d23dc90056b90a8321daeff5ee3b0224262e0cfa0c3ab81c3",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "51128867",
+      "title": "Creating the member repository",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128867.json",
+      "sha256": "c3c3a01a35910714826db6635736448dbc9ee595a36c47baf9a5edb9d32c6502",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "51128871",
+      "title": "Updating the members controller",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128871.json",
+      "sha256": "15cfaebcb9f2d8dfc7732ec39d7e6953a8d337eb5c2f6f3ad0cadf81cf95b4e3",
+      "cueCount": 148
+    },
+    {
+      "lectureId": "51128879",
+      "title": "Shaping the data to return",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128879.json",
+      "sha256": "11746c6ece7b1d235919e598af5811dea0734a84fbcc09e1655624550cfb5811",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "51128885",
+      "title": "Summary of section 8",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51128885.json",
+      "sha256": "a3b1c62f042350edf2529c4c0507c9d47e9798608703acc713091f6fc87ebbd5",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "51128905",
+      "title": "Introduction",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128905.json",
+      "sha256": "1338a227af4175b0a1e9a68b080994a1a02fd724bdad5941f130c6abc2605250",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "51128909",
+      "title": "Creating the Member types",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128909.json",
+      "sha256": "ff5d8a74823f26bb89d45f16bd1a4e3af443eeb8a956756b62041203b6b84c2e",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "51128919",
+      "title": "Creating the Member service",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128919.json",
+      "sha256": "49bbea8aa945d01a80fddcd6e672c22434543d9c1f9178f93a38e1a6b0a338fc",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "51128921",
+      "title": "Fetching the list of members",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128921.json",
+      "sha256": "2c7faaaccd9cadf4ebc7526bf0f8d1385383ff68afadc483d4e5e31ba4074f31",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "51128923",
+      "title": "Creating the member cards",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128923.json",
+      "sha256": "c4a22cb386086ca4289699e0e1a2e4015abfe7bcf065fb06851014e78a8a60df",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "51128925",
+      "title": "Styling the member cards",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128925.json",
+      "sha256": "3c3fb5401ee64db55fd2b2c82b1136a0acb4fdab670e2426f5f845d22f06a456",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "51128933",
+      "title": "Creating an interceptor for the token",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128933.json",
+      "sha256": "f42f2dd244af54df552b2101e218eb8910d6df5ff6ff5f279e1d57fa1ccc3ad2",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "51128937",
+      "title": "Getting the member detailed page",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128937.json",
+      "sha256": "4fcaa940969f4d1888faccda996a6f235b00313a1321d9881a9d4a4dee5e681b",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "51128941",
+      "title": "Creating the member detailed page content",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128941.json",
+      "sha256": "da2d5cf3c64e751a9606b1d746bc423db567a77b3d03cfc24be058a2ec2cf3a5",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "51128945",
+      "title": "Creating the member detailed child components",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128945.json",
+      "sha256": "64e113f89ea853424e7369b659abccf91b2cb501f1f5acefa603b9b442982498",
+      "cueCount": 120
+    },
+    {
+      "lectureId": "51128951",
+      "title": "Creating a route resolver",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128951.json",
+      "sha256": "285d54a1c41db7e59896e174a482f2e1d63efd4b931e9a8db8937140e8c58021",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "51128953",
+      "title": "Adding the profile content",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128953.json",
+      "sha256": "5a2d176909090f4193cf09b34c03df46e2f294fb7f631b8946883b48bfdbf991",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "51128957",
+      "title": "Adding the photos component content",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128957.json",
+      "sha256": "64b7d8a879172813446ce73b4cf98b0821b52ee24eaea9582ae65c8ea94b3fd9",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "51128959",
+      "title": "Using the Angular date pipe",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128959.json",
+      "sha256": "d69d90558c4eaa34ade7af7ea6959e0761c9678076355e800debc99e275262cd",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "51128961",
+      "title": "Creating a custom pipe",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128961.json",
+      "sha256": "90aead4e2cf2fb4fd06c0a7d6b256e03e174d6577609e9af37a65850fbacff42",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "51128965",
+      "title": "Using themes with DaisyUI",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128965.json",
+      "sha256": "6bede25615e5bb61b4281943e280ec2ff5b81dc532ef87d450cb1fa965a83043",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "51128969",
+      "title": "Summary of section 9",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51128969.json",
+      "sha256": "fb1ed853f70c04b77c047412f8a83b92174aad7d319498b37cc1f8949e351ee2",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "51128975",
+      "title": "Introduction",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128975.json",
+      "sha256": "82f4d7655abdeada66bb3d4b029be71fc697927b829faddc94f8991ffa2418d2",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "51128977",
+      "title": "Updating the nav bar",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128977.json",
+      "sha256": "bd3bda48009d508ba031d6f2918a5ffcf017ac9c40fe19d3085cfebc28f24833",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "51128979",
+      "title": "Creating the edit form",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128979.json",
+      "sha256": "367e3acdc68062148ad34ec6bf75864b212f850aa7d82670ef1142acf266f29a",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51128981",
+      "title": "Creating the edit form part two",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128981.json",
+      "sha256": "f54c5fde2672d3b1e297761f566352003915ec716af774ee9486291b35fed3a3",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51128983",
+      "title": "Adding a can deactivate guard",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128983.json",
+      "sha256": "56e746da209078f78ec2919e4efe6bc91d9ea2d7545d07deed8484585598845b",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "51128987",
+      "title": "Persisting the changes in the API",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128987.json",
+      "sha256": "b72a7fa2c131e2a798dcd2eb417e3bf4b9b48f7a95d6efe1e5e9cd318d23e35c",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "51128991",
+      "title": "Adding an extension method for the ClaimsPrincipal",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128991.json",
+      "sha256": "4528a3726cf23624310b0863809a9e2eec4c81daea2cc57999209601201cc989",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "51128997",
+      "title": "Updating the member in the client app",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128997.json",
+      "sha256": "8e730f5e90fb8dd3c77ce5d5c4d2cbe46f91b51f2e2e6f73c556171d90d84180",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "51128999",
+      "title": "Using the service to store the signal",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51128999.json",
+      "sha256": "7be05cf9952d12c62d7b694ea806d7804bb5615b24530c028397ac8b93f8a335",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "51129001",
+      "title": "Finishing up the form",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51129001.json",
+      "sha256": "af73fdd299673897697a728b2d4276cf7d1b3936ae24dfebb50639bdadd55006",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "51129013",
+      "title": "Adding loading indicators",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51129013.json",
+      "sha256": "703fa8999c6646fbe0edd83c8a321b0195521a56224bc2e3818bc01d8c731fb9",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "51129005",
+      "title": "Introduction to caching",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51129005.json",
+      "sha256": "85e5a7a8b96f5f3a33a9e176dcb7808731e708ebe24b60fa4504ca4c288f8231",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "51129009",
+      "title": "Summary of section 10",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/51129009.json",
+      "sha256": "5215262516481993807fa411456adf250e9ced9024be99b320cc31b9ec426153",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "51129033",
+      "title": "Introduction",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129033.json",
+      "sha256": "c870df49b98ceb1e99d35dffa3fc110aca71aa666e1ecb9007225127aa12d651",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "51129035",
+      "title": "Setting up Cloudinary",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129035.json",
+      "sha256": "99fba0942f9f2dc96195b5adb408112e9138b53e9301b5926a9739bf40c42e6a",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "51129037",
+      "title": "Configuring Cloudinary in the API",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129037.json",
+      "sha256": "06310395b209d1503206633193055e2da1cc9d6a98658b98e5627dfcfec427f8",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "51129039",
+      "title": "Adding a Photo Service",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129039.json",
+      "sha256": "1ef958584e0718c8a11fc120b54553394c477b07e98c2bcdcaaa9fdfc02d5d17",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51129043",
+      "title": "Updating the members controller",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129043.json",
+      "sha256": "70b3a9202733bdc41816bd956c272e6565ee19b07b86bd21e74d54dc718c08b9",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "51129045",
+      "title": "Client image upload part one",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129045.json",
+      "sha256": "c5e8b9d9188442e8f1f3ebd7dde2a3f31c46c48ad887c7862fa1e640369ccafc",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "51129047",
+      "title": "Client image upload part two",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129047.json",
+      "sha256": "765f40be52a9de4dd11f4fea49694a45c7a0ddda5bf994a6b6505c6fef6fa197",
+      "cueCount": 146
+    },
+    {
+      "lectureId": "51129049",
+      "title": "Client image upload part three",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129049.json",
+      "sha256": "4f29e9e444a36ddf86dc5166089956a357509cbd38716afb75fff88d3536bdb5",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "51129051",
+      "title": "Setting the main image on the API",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129051.json",
+      "sha256": "c10fa0b3bf18ba4a19b0507c4a2920cb9c252aee942a5ee5865666ac714bfddb",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "51129053",
+      "title": "Setting the main image on the client",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129053.json",
+      "sha256": "f9c3955548def2c6b9a7d2780d2bc7bafe0ec103c55a75873eb70fb758fa2d6b",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51129055",
+      "title": "Challenge solution",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129055.json",
+      "sha256": "9460ea324c9a7fea2d46658bc6b2fa935811580a23f135ba9b041668bb3c4718",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "51129059",
+      "title": "Deleting a photo - API",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129059.json",
+      "sha256": "25b92717c0653afe5043e450075b1784585d1337c8547cecbb9448b614f5281c",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "51129063",
+      "title": "Deleting a photo - client",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129063.json",
+      "sha256": "a2c1b9626d7566899be141630cc8e59a7f126cb2458dbfcab942d029900c5c5b",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "51129069",
+      "title": "Summary of section 11",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51129069.json",
+      "sha256": "a8f007c9930721904c3467ea9f813361a6dc1ae1ffe3c876d557315857360044",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "51129075",
+      "title": "Introduction",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129075.json",
+      "sha256": "00c06838974dfc707bf3ef13b0d7ad7fc265ca021be753e1bf343e7645f6608e",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "51129077",
+      "title": "Introduction to reactive forms",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129077.json",
+      "sha256": "d9e36f61b20ea6423f085711a53361eed62b7a17f31ba2c3eab111e5f8672850",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "51129079",
+      "title": "Client side validation",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129079.json",
+      "sha256": "5040cd3695d335e11956574f0d73b032073e23ff839aae49841b910716976c96",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "51129081",
+      "title": "Adding custom validation",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129081.json",
+      "sha256": "92fc279ed21e4b4123c1a6ca7a1b2d0ca4e4ab52a925f4d19fae4834306547c1",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "51129083",
+      "title": "Displaying validation errors",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129083.json",
+      "sha256": "2fd943d7a154f9b132bc1c2f2b51367a319ef385d1fda65fdf778be91f3d5b87",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "51129089",
+      "title": "Creating a reusable text input part one",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129089.json",
+      "sha256": "06c15d9169e0fa53f2b8ddbafd152f4b1955501f39e79f920cfa27968d694386",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "51129091",
+      "title": "Creating a reusable text input part two",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129091.json",
+      "sha256": "37db4567cce88a9ba4fdbfdbfd3f1ce1838d79c3fcf181c1d4a8e0268fb48723",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "51129093",
+      "title": "Using the form builder service",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129093.json",
+      "sha256": "fff408e3c6850ef1a6790272b6c5d580ffd61832461b2e98895fb49b1871cc57",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "51129095",
+      "title": "Creating form steps",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129095.json",
+      "sha256": "6b536f9e96adca4547451d4547aa40196b5ad5bb61a0005c3742f94fc03aa68d",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "51129097",
+      "title": "Creating a profile form",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129097.json",
+      "sha256": "5c0cc4656fc409ef88e0f883a99452d4670680764e8291e44872b29433937ab3",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "51129099",
+      "title": "Hooking up the form to the API",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129099.json",
+      "sha256": "24d6d0553e524c62a25fcf42b40f7f2666036bc2d60596ea6fb387fe57f55438",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "51129101",
+      "title": "Client side register",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129101.json",
+      "sha256": "f207c89c5afb5acef27a1eb6b2d4915cf51d1df4a82bf944e85087a8b14521c8",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "51129105",
+      "title": "Challenge solution",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129105.json",
+      "sha256": "41ec2fb9e295331fcea7067d95ae920636c202beb74389c7b0d5b3798039940b",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "51129107",
+      "title": "Summary of section 12",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51129107.json",
+      "sha256": "c78fcbb1bcd47a010f47ee7dce5a7b6ad07467c70490cdb2e2afe15efe370895",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "51129111",
+      "title": "Introduction",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129111.json",
+      "sha256": "21c96425de4bada03ee5cc6337cd3e6253550d410ad06b03e72f3d74263ca157",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "51129277",
+      "title": "Adding a PagedList class",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129277.json",
+      "sha256": "34003f3bb7ab03eca51c6b5ec9b7496ff94f392235f2b6dce4fe4fb144de200f",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "51129279",
+      "title": "Adding pagination helper classes",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129279.json",
+      "sha256": "96cd0355201c468e0d0718e2bc82c8255338c15fc9b6da046be737894e0152a9",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "51129283",
+      "title": "Adding client side pagination",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129283.json",
+      "sha256": "3c6390ff2ec6cef2a273de56836b5176efae06911fe26c3cb4e6071f0d93da34",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "51129287",
+      "title": "Creating a pagination component",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129287.json",
+      "sha256": "7913036b6f459575bfb139a3bb1c67f76ee1cdd33ce9f4a002199aa1dcaada12",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51129291",
+      "title": "Using the pagination component",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129291.json",
+      "sha256": "16c01f5351622266d7e4c04c2128fc418d9fff61c22a9ae3133b9373ff0efb32",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "51129295",
+      "title": "Refactoring the member list",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129295.json",
+      "sha256": "7b6f0a527543e298c85a7b9af63c1346169e0679d897e6681642c8ec0b82d604",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "51129301",
+      "title": "Adding filtering to the API",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129301.json",
+      "sha256": "9e2d7cd49e6a2ffe5a7442c6e4d0ada703543ab5215886c22d9c673ecb409fd2",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "51129307",
+      "title": "Adding additional filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129307.json",
+      "sha256": "9a3737381bfb6361b880b1cd46eed0ba1b5f2360cd8a64096f53a00c80f68c1a",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "51129311",
+      "title": "Setting up the client requests",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129311.json",
+      "sha256": "ed941156121fb253abdcc3ae76489e90cc113bd6fed3fe1542f8da7608f3d466",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "51129317",
+      "title": "Adding a modal for filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129317.json",
+      "sha256": "bc8b8fcd9564741a06326c8425827143bd25d3ba190d4d49e2933185e623ac0c",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "51129321",
+      "title": "Adding filters to the modal",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129321.json",
+      "sha256": "27e7eb24634d6b6d61ca34b34e377167b0fd02eb7a4699c7613e85cb7b3d31f5",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "51129323",
+      "title": "Adding sorting to the API",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129323.json",
+      "sha256": "f2b78343f08c5e11670dd777e5081a086f6c66f73007baa6540139b62a58c5f8",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "51129325",
+      "title": "Using action filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129325.json",
+      "sha256": "16cefc889006b9d683aa65b928ce95ce1966175ab0238c38cdacc655462af3ef",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "51129337",
+      "title": "Adding sorting on the client",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129337.json",
+      "sha256": "4bb0c2c0b7ff2626784e052dda6dec6619baa6a333ce22fd6136b9665d4945b6",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "51129341",
+      "title": "Adding a results string to the UI",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129341.json",
+      "sha256": "5e3938184109ef2cc0fd77af45928bf56dce5c6d990e1979e8cb31b6ec7ecd54",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "51129347",
+      "title": "Adding a timeago pipe",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129347.json",
+      "sha256": "456b1f110d1a68e2fc25ec54a3dd884c1461e9a1ef17928fa0ae545023f2830f",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "51129357",
+      "title": "Dealing with UTC dates",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129357.json",
+      "sha256": "199ef7a76d8df8eaede92d1a384ad3e6c066b8781cc2728eeb8f3e01c7cfe479",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51129367",
+      "title": "Persisting the filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129367.json",
+      "sha256": "ac54906de1cb89cf2cdfb12b04ad617d0d09ab4879aba07b627bb6800f81f569",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "51129371",
+      "title": "Restoring the caching",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129371.json",
+      "sha256": "5b159c4c62a20e74554ec32935e953ce91dd78d796107fce8d348b5e5af5e318",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "51129375",
+      "title": "Summary of section 13",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/51129375.json",
+      "sha256": "c0fd22f8ac8b6540ecce025f4e52c8280882b26a73ccd6fda82bce3b2055ae80",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "51129385",
+      "title": "Introduction",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129385.json",
+      "sha256": "3fdfc83d76228fa20c59183fa8a2ee0727470d0f589d2b0187250e5822d3ec01",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "51129389",
+      "title": "Creating a likes entity",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129389.json",
+      "sha256": "617b3b92e2afd0506b5bb6765bc35598eaf1d18bb47cbe1622a3bd6e774b29cc",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "51129431",
+      "title": "Creating a likes repository",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129431.json",
+      "sha256": "af42a6f99741cdd554f9f0449674819940ab8baaa9e368220dffa8203651d44c",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "51129433",
+      "title": "Implementing the repository methods",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129433.json",
+      "sha256": "2a10a53184b165c5178ed6f7ff5016902c5d5835e8d4196073f49cf54058942d",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "51129437",
+      "title": "Adding the likes controller",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129437.json",
+      "sha256": "a27ca4e167994cc9cee1c24277adc0ff9f1267fda49a51bf1cf3b705c9607059",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "51129439",
+      "title": "Adding a service for likes",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129439.json",
+      "sha256": "07a4ffe538985e36d0f19c29c56427ecff06f0c36348a6ea7418f7989acf2632",
+      "cueCount": 147
+    },
+    {
+      "lectureId": "51129443",
+      "title": "Adding the like toggle",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129443.json",
+      "sha256": "43c1ff9c06dd88ee98b76e57f075408c1bff297655cd0d150fb808efc3fcf946",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "51129445",
+      "title": "Adding the lists component functionality",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129445.json",
+      "sha256": "d5ffe9b4b2ff4d5447531274d7f5b4378e3998e0d4e1e2759468727a85f97aa6",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "51129447",
+      "title": "Invalidating the cache",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129447.json",
+      "sha256": "31e49dcc775a4c50666b1aab3b18eb64f0998589cd46c4b6386b96982a9b621d",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "51129451",
+      "title": "Challenge - pagination",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129451.json",
+      "sha256": "50426e7b37fc359399b5a6202e5b56bd590d8951bcc6e51adc8876aae783b63c",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "51129455",
+      "title": "Challenge - solution",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129455.json",
+      "sha256": "823bb2236704187d1d78451179c862f6d6a22a2259c4dcb68188559118a62ade",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "51129461",
+      "title": "Summary of section 14",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51129461.json",
+      "sha256": "5ed49c8b29f3759a98311bfcb99000f37c2768dd895da74c12ed0ca2754587b8",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "51129471",
+      "title": "Introduction",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129471.json",
+      "sha256": "f17ca0e2fa37d7bfd23daab140eb400db0f062268388d9c459d4d6d4d0800d7a",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "51129485",
+      "title": "Creating the message entity",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129485.json",
+      "sha256": "a7643d0952b379ff350f285dfd7144259bc61816f1b7f0d05c34ddd15ef6f59e",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "51129501",
+      "title": "Creating the message repository",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129501.json",
+      "sha256": "836dd5e8db9b6db576dc142a225101dcb807d959a65ac93f581a4dba2320ce4e",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "51129515",
+      "title": "Creating message extension methods",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129515.json",
+      "sha256": "fe0bad9ac0a3b294a5badaaf198d1166131cba9edc062baef0c151294e0cfcd8",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "51129527",
+      "title": "Creating the message controller",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129527.json",
+      "sha256": "792636894076fef699b8e9ca51866d5498ecb78f6eab9fda6ccf093610057359",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "51129535",
+      "title": "Getting the messages from the API",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129535.json",
+      "sha256": "9acda7c416da83c35c49fb13d83507322ac128d895bc8b7872e9db805976b042",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "51129541",
+      "title": "Getting the message thread",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129541.json",
+      "sha256": "48a610abc9c233378a6544bc3064e02c685b6d16ffa6f5b36880007fb5d4e28e",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51129557",
+      "title": "Setting up the angular app for messaging",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129557.json",
+      "sha256": "5e9ddfd6b87b50198235654999880a2ac809875d562060b140a119abbc3d27d3",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "51129567",
+      "title": "Adding a table for messages",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129567.json",
+      "sha256": "ebaa606eeff1447aea3a81f12c0f48291cc4056a54483b2136d3af7285650327",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "51129575",
+      "title": "Improving the messages table",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129575.json",
+      "sha256": "efe74b36fa2151c0ab72a5d299615fb855bb2219fb1793bd34857588df0facd0",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "51129591",
+      "title": "Getting the message thread in the angular app",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129591.json",
+      "sha256": "2a0f398972ba3ac2f618cda9c16922e40bfbde43748449968810b3b88c77ca2f",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "51129603",
+      "title": "Styling the message thread",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129603.json",
+      "sha256": "a681931792a62f65d7b34b02b3cca4023d2a4bd887e13365fd51b929afbcbf2d",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "51129611",
+      "title": "Adding the send message form",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129611.json",
+      "sha256": "e5e1b5c81e5ac0fdf7fc5e756eb3c98ee00e60efca01c0cc858ec74247562d91",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "51129625",
+      "title": "Adding scroll to bottom functionality",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129625.json",
+      "sha256": "c8baac9d0fc4606f43ba6915637fc52d09ccf0930bd1406631ee780e8d8db7bb",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "51129641",
+      "title": "Deleting messages on the API",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129641.json",
+      "sha256": "6127d2f7e7f6b636bf1aa416cb6dedd90c2571109c7b17e41636fa9d22b94ddd",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "51129647",
+      "title": "Deleting messages - client",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129647.json",
+      "sha256": "cc85dfe5cdcd22f7524f073992f30678256e9d3da1619686b327e885b6297e15",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "51129653",
+      "title": "Summary of section 15",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51129653.json",
+      "sha256": "081cfbc4716c0289626bb2421028a4b59928cb1cd441b0e0cdfbbfb38f25a8e2",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "51129683",
+      "title": "Introduction",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129683.json",
+      "sha256": "a736121a926f0a7c5830ced176588df86deffa35b0d9ecfd0f8f6f06fbea683c",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "51129685",
+      "title": "Updating the entities",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129685.json",
+      "sha256": "a82565d9125eefa0eeacec55cfd8d8be5b52657a287e7a1fa9b6ad75b00a2e3a",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51129693",
+      "title": "Configuring identity",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129693.json",
+      "sha256": "ac787d7050a5997dc20bb798dcee985da0127805ef217085d06e99d9195313f6",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "51129687",
+      "title": "Updating the seed data",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129687.json",
+      "sha256": "e68c817344e67390a77d9f8d3020c2e771b6e682e2bd45dc157d9b73e39985ce",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "51129697",
+      "title": "Updating the account controller",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129697.json",
+      "sha256": "696468277746af87f9335750e18708e769c13e9e0ce85e310039a86b9e87b8db",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "51129701",
+      "title": "Using roles",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129701.json",
+      "sha256": "8171c59bab136d0c461fd216c6e8e37878d8f281c8e432b5f7a16b164b93ce27",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "51129707",
+      "title": "Policy based authorization",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129707.json",
+      "sha256": "dfd9c529fd74bf65fe074526014a221f5b43a3c62084c9a4b248217b6635d743",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "51129709",
+      "title": "Getting the user roles",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129709.json",
+      "sha256": "272887752be1557e412d34cfdbf5a88745cc30db204154f5ecda4549408acc76",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "51129717",
+      "title": "Editing the roles",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129717.json",
+      "sha256": "eb2a8b99418e4c6b79718b5e412c17d99e8267b2d08b2b971e2ddbd0aea8500f",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "51129721",
+      "title": "Adding an admin feature in the client",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129721.json",
+      "sha256": "b17318ec700a9a36c6b11bae6df82428b1e20ea345c489abeb5a372a2587ffbe",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51129727",
+      "title": "Adding an admin guard",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129727.json",
+      "sha256": "606dacf519d61bc02183d803b27a022bf086d1093ed62a5be67e83d991941fc3",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "51129729",
+      "title": "Adding a custom directive",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129729.json",
+      "sha256": "bed1689b4e21dcb246fb3d51e5fa8f22ed380bebfde304309698d4860b432de4",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "51129733",
+      "title": "Adding the edit roles component",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129733.json",
+      "sha256": "c977c561f4477519f933fdeabf717588be7805285d6954e5950c0cce64faaf4a",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "51129735",
+      "title": "Adding the edit roles modal",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129735.json",
+      "sha256": "fd1b1f969279cbbdd6983fa954ccd31946c88f94dd2693e9afb96b051782ad4a",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51129737",
+      "title": "Adding the edit roles modal part two",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129737.json",
+      "sha256": "0ff72aee69a03790611f54668d4714fa4de8cda7fb2206955ed249bafb9ec74d",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "51129739",
+      "title": "Adding refresh tokens - API",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129739.json",
+      "sha256": "44b40b944608fa92b6e7f0a833822905f4250a7acc24a699c758e9dc26e061a3",
+      "cueCount": 126
+    },
+    {
+      "lectureId": "51129741",
+      "title": "Adding refresh tokens - client",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129741.json",
+      "sha256": "f79035db6e61753269c258f0035f451db85ea433c3143df7e68ed440fe6aa130",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "51129743",
+      "title": "Summary of section 16",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/51129743.json",
+      "sha256": "920d82d476f0a12971139d7287aa80d7106169e4093d8e06fb755fa867461383",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "51129841",
+      "title": "Introduction",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129841.json",
+      "sha256": "da228da02420f6f745c456a01a47eb9e60a520340974f1fa602cdf6a4c1bf7cd",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "51129843",
+      "title": "Adding a presence hub",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129843.json",
+      "sha256": "fd7f9a1ed92b0b66be8ae408aa2582e4750b78efe804443c648823942e38a598",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "51129847",
+      "title": "Configuring authentication to SignalR",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129847.json",
+      "sha256": "f6020331098369f0f64e840e5cb2c4f61983e237fac92a95c53df9c7c1312892",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "51129851",
+      "title": "Setting up client side SignalR",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129851.json",
+      "sha256": "728fcc8a7c3722b5c98732a7dfb702684661f6e6da1f5276df5bab5c91cdd96b",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "51129855",
+      "title": "Creating a presence tracker",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129855.json",
+      "sha256": "fca7ff9583151621764692bd7854780b9dae8b937056edcc1b0293f945a5c70c",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "51129857",
+      "title": "Displaying online presence",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129857.json",
+      "sha256": "279538bf28c2fa38b7e112324f7e48d9b37c52e8bb86d538316f21d90acd0e3f",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51129863",
+      "title": "Creating a message hub",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129863.json",
+      "sha256": "65df83fc7dd32cb6e48a798c2f758097b6af133af7f0e5de360966ca0efa9c71",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "51129865",
+      "title": "Sending messages via the hub",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129865.json",
+      "sha256": "3b1663a00baa11688eff529b4924f5756f11ee6db40b8851e4b62c6ad7a0cafa",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "51129869",
+      "title": "Adding a hub connection to the message service",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129869.json",
+      "sha256": "2ff97dc81d9700ad25157b46a7e2ab624ae600b842b76d7ed51025ea8a3b3f7c",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "51129873",
+      "title": "Refactoring the messages component",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129873.json",
+      "sha256": "736ad05c0b014cb3c20a85f52b1bc11189535415aadeb006973a162b381f4542",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "51129875",
+      "title": "Sending messages via the hub",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129875.json",
+      "sha256": "d94a751fc74caadf57c2ac302885523d04b8e869078fb28dee1f7ea5991e37b8",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "51129877",
+      "title": "Tracking the message groups",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129877.json",
+      "sha256": "dc86eb02749720dccc0aa6b2ee91e32389b12cd0ddafad722fbca543dd44bee0",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "51129881",
+      "title": "Implementing the repository logic for groups",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129881.json",
+      "sha256": "edc795522839911549a15c32692a5f55268ad018b9e2ee5414809c8fd0254c44",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "51129883",
+      "title": "Using the new message groups",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129883.json",
+      "sha256": "2c020e6be03dc48b72f9cf741ce7c309f88b6626e40d303f936cfda8b8d652cb",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "51129885",
+      "title": "Notifying users when they receive a message",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129885.json",
+      "sha256": "8b32a8466cbace78433049cf8be8e576343864f302b9745791ab3153f7563e46",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "51129889",
+      "title": "Improving the toast",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129889.json",
+      "sha256": "069eb9b3512ea673904d8c849de157731bc28f8936f621b048405f8ccf20f328",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "51129893",
+      "title": "Summary of section 17",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51129893.json",
+      "sha256": "733b4bc603704d8986d28ac1eda463ade22aa2186f187bf8466c40ee1aa1957a",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "51129907",
+      "title": "Introduction",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129907.json",
+      "sha256": "94e747f6ffecdc5c43539ef7871a12fded3cc96b8643407046228b8e4521a3ad",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "51129909",
+      "title": "Loose ends part one",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129909.json",
+      "sha256": "596b2821126bce253c60018e47395f60ccafcb5583c00b3a2f0813c27f6c2fc6",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "51129913",
+      "title": "Loose ends part two",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129913.json",
+      "sha256": "f696cdd0f9de8bad3ed6fd5461e2c76e2f650c23950bac23307270a5dae115a0",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "51129921",
+      "title": "Unit of work pattern",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129921.json",
+      "sha256": "b46bb81c557dc577f6d5e19e356a09564ac5351c7860b63a8c5156614e1d473d",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "51129925",
+      "title": "Using the unit of work",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129925.json",
+      "sha256": "3e444ae83e649adca5fe8910950f5bfc9da90bf12b844d2268186024e075ee93",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "51129931",
+      "title": "Adding a confirmation prompt",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129931.json",
+      "sha256": "5d449bea1a8e64f0d95750990a06ca906ca100d7feaaef92fc65f7f51194aa53",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "51129937",
+      "title": "Photo management challenge",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129937.json",
+      "sha256": "221316cd80b70c0f9dd2db441726a985ea87b72de5f246b38172bb50aa3112dc",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "51129939",
+      "title": "Summary of section 18",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51129939.json",
+      "sha256": "adfc4e2f1b2127ce31ad79e1ca45dc0b83e74ea51eac42113c73ac849107b6b7",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "51129951",
+      "title": "Introduction",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129951.json",
+      "sha256": "4ef3840c7b87d44ec2387efb8988102b00e3bbfffb30601c55578068f1aaf5f5",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "51129953",
+      "title": "Preparing the client app",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129953.json",
+      "sha256": "86ea69546261864c197352efb5d55e4a04d009827213612ba1c56a2a17c9b2bd",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "51129955",
+      "title": "Creating a fallback controller",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129955.json",
+      "sha256": "72834f271a5c71f28b1f09848e23781e927e1749a1e4335508b27d6f1936a680",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "51129969",
+      "title": "Adding Sql Server",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129969.json",
+      "sha256": "b7d149f08b41d4c3d64a9464620f8020a2c11f9ea56b3a46cbfb839e2d34ca52",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "51129977",
+      "title": "Switching the app to use Sql Server",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129977.json",
+      "sha256": "a7453d23dc454fb61315b2555cd9827a473a81f1013db9cb1b23852bd26663f4",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "51129981",
+      "title": "Setting up Azure",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129981.json",
+      "sha256": "d26581594f487908420fa670f6bf267f6131431b39c868030db332759e574f6b",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "51129991",
+      "title": "Azure diagnostics for troubleshooting",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129991.json",
+      "sha256": "f203ef5bda0ff33e7299063cff5900147bcd56243a7885b261a3ffb1d5596d5d",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "51129995",
+      "title": "Creating an Azure DB",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129995.json",
+      "sha256": "2728c4a3b8dba7ceb15c89481870b93251c81558ecfa56dcade2162e9a274dbc",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "51129999",
+      "title": "Continuous Integration part one",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51129999.json",
+      "sha256": "bc8690f7e873c87ea642001d9e030820a127fefb704f925d1f2a102cb14667f1",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51130003",
+      "title": "Continuous Integration part two",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51130003.json",
+      "sha256": "8760fad1c734366e7b76825daf8bcad5786c550c39caa7bec53271007e588ce6",
+      "cueCount": 159
+    },
+    {
+      "lectureId": "51130005",
+      "title": "Continuous Integration part three",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51130005.json",
+      "sha256": "1b2c8c8a0889c1390663fd696a5ad585aaafe86042ac706ca79eadcc1edb8aab",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "51130007",
+      "title": "End of course summary",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51130007.json",
+      "sha256": "f86b3d45f03cd9518744dc022e832f504f5d4439fe3692a570ae57babd76c973",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "44346814",
+      "title": "About the legacy course",
+      "section": 20,
+      "status": "article"
+    }
+  ]
+}

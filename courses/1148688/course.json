@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1148688:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1148688",
+    "slug": "design-patterns-csharp-dotnet",
+    "title": "Design Patterns in C# and .NET",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 174,
+    "articles": 0,
+    "cues": 14776
+  },
+  "lectures": [
+    {
+      "lectureId": "6712758",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/6712758.json",
+      "sha256": "48fcd56d6de2808f8482ce570454b04e9a555a84101758403edad09a3de079e6",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "6712766",
+      "title": "Overview",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712766.json",
+      "sha256": "ecc39a5539a2fcd675545a0b10ef7dac05363938877b5f7df7d6bf3fb19b6ab8",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "6712768",
+      "title": "Single Responsibility Principle",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712768.json",
+      "sha256": "0e9ee02b20ecb0ede2ad2e4a85f9060a5b1e5e42e2161fc6c0ec789bf31d5e5a",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "6712770",
+      "title": "Open-Closed Principle",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712770.json",
+      "sha256": "da736558964463fc483fae2708a007a1ee1704153d082d21f2ef6e62617edc13",
+      "cueCount": 208
+    },
+    {
+      "lectureId": "6712772",
+      "title": "Liskov Substitution Principle",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712772.json",
+      "sha256": "38b86c9b82641ba285639dfcbf326e78589bbb149172c664cd063d153afbf66d",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "6712774",
+      "title": "Interface Segregation Principle",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712774.json",
+      "sha256": "742618383a921dc3e5e44a3cd97a2c7703a7299524c8a9c800c3a53a33e49835",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "6712776",
+      "title": "Dependency Inversion Principle",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712776.json",
+      "sha256": "8c3dcc8b3e635610f4888b868b3ff2dcdd3dde94edc970ecbae94ce1e8c8ca88",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "6712778",
+      "title": "Summary",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/6712778.json",
+      "sha256": "d96484ad7499de692ae2d086c5d896b7a978805059230b91dd7f22eac4e4582d",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "14699356",
+      "title": "Gamma Categorization",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14699356.json",
+      "sha256": "d5c67530441bd51a08636f49a6980e6f529bdcc20fe64866d3106364517975c3",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "6712788",
+      "title": "Overview",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712788.json",
+      "sha256": "2e1a409c7c9b2e42a99500d4441287b2ea410d3803f07c03587af5e0f5c47d19",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "6712792",
+      "title": "Life Without Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712792.json",
+      "sha256": "a4d0d7515d3b3ac561303ede0f0047305a68359fad9fc8d6e2e89dbf44f3f2ad",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "6712794",
+      "title": "Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712794.json",
+      "sha256": "1470969d6116e7a3e341d38959f81db8a622d9448478834dd690e92ac2f67a61",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "6712796",
+      "title": "Fluent Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712796.json",
+      "sha256": "25aac6b500639be4676cb7897fdcf3430a47ac1bba022653dca18488c197f342",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "8708948",
+      "title": "Fluent Builder Inheritance with Recursive Generics",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8708948.json",
+      "sha256": "d754eed06a5494eea8c5f9c1893d4912adcf77cb74dbac4b520802a20353100d",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "28015570",
+      "title": "Stepwise Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/28015570.json",
+      "sha256": "3feb874910a8e3d4e47e2d2d4aa3fbb4b9c0d181396cd9a6cae8ff8888a2e8d0",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "16980822",
+      "title": "Functional Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/16980822.json",
+      "sha256": "677b6408edf03eb2c498428bbd86bd6894a37e85229323d78fc71dc7d5914b87",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "6712800",
+      "title": "Faceted Builder",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712800.json",
+      "sha256": "819b804a4ef39b4f7daed58e818098fc4f1776a9d464dd41205f42702278db6d",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "6712802",
+      "title": "Summary",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/6712802.json",
+      "sha256": "1ad95e429ae8f072122601ccd212ac3aedc2df8d8f01e1260518481b129a899d",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "6712806",
+      "title": "Overview",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712806.json",
+      "sha256": "f022615499edd89935827a4a0e1b5bf3b1fbad8b6fcf26bb278fe3143487cf7f",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "6712812",
+      "title": "Point Example",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712812.json",
+      "sha256": "3ddde11bcae9023a8bd015682e5ebb3260aa4a59b93e4f390ade93c6f5bb86dd",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "6712816",
+      "title": "Factory Method",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712816.json",
+      "sha256": "906c55abc5a0b1d925ce1035b6a3e603c1574c391c9f706d07a561a09b30924d",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "17118648",
+      "title": "Asynchronous Factory Method",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17118648.json",
+      "sha256": "cca91ee5c10d57c0ccd762301404b8a14d379c252df0a0cbf2931be7fa059626",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "6712818",
+      "title": "Factory",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712818.json",
+      "sha256": "5f932ecb76bfb31e153a45861f0e2e9970de01cb6a6ac01e255ca29e6046a4f1",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "28379706",
+      "title": "Object Tracking and Bulk Replacement",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/28379706.json",
+      "sha256": "5b4d8e80f8dee42d3e997400544bbf678603507259896b3d1c69800604e3eb87",
+      "cueCount": 135
+    },
+    {
+      "lectureId": "6712820",
+      "title": "Inner Factory",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712820.json",
+      "sha256": "8678164aa4c1939c4a14e31ac54217cd344d1f25cf3ad5e3e7c100c250272e16",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "6712822",
+      "title": "Abstract Factory",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712822.json",
+      "sha256": "06e2f61a5606f48646f9f2317ba9e14e5e4b49d37030e89572f60672967d0606",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "6712824",
+      "title": "Abstract Factory and OCP",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712824.json",
+      "sha256": "bc799211afcda93ca50e72d4f6b110b2fdad1895aa9cf36ad02889feaa97ef98",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "6712826",
+      "title": "Summary",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/6712826.json",
+      "sha256": "4380af4e1aecaa51cae240a89c75e0f66babe3f9cb9095ec1256f76efae29456",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "6712828",
+      "title": "Overview",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/6712828.json",
+      "sha256": "8f6a4fb7a4b50d95ac2e8e6eefed2ad2bb1e2e31c5fbf3c6eaa5f3265743d9b2",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "6712832",
+      "title": "ICloneable is Bad",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/6712832.json",
+      "sha256": "6eb23cbf5899d9e70bce3d9ab35a41aad9886557105613ac8eae54feec146bf3",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "6712834",
+      "title": "Copy Constructors",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/6712834.json",
+      "sha256": "393e6c63f159be2cf988c80a15266ff608cb04d4cf7e620d69b84bf570f2a042",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "19337422",
+      "title": "Explicit Deep Copy Interface",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19337422.json",
+      "sha256": "d8514ea5fdf38d79fec14c42fe7143d429ab526b4eda8c4b54dc80debc0dafe9",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "25082192",
+      "title": "Prototype Inheritance",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25082192.json",
+      "sha256": "c9be2e3a7b88beaf48289e303f02b08bc78d70f9a43f2ad4163966c1a3ef807f",
+      "cueCount": 241
+    },
+    {
+      "lectureId": "6712838",
+      "title": "Copy Through Serialization",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/6712838.json",
+      "sha256": "7560849448da63d0c09b68e077850ee53498360e1eac0d0ce4ee5d79855c5f87",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "6712840",
+      "title": "Summary",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/6712840.json",
+      "sha256": "753ea48751b025171e334a99e03d455b435972bef6ead1ce73c60ee90e1bd1c0",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "6712842",
+      "title": "Overview",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6712842.json",
+      "sha256": "22fd88e39a4060a07661ddecdea3af9f7551a4ecb2e3ef4dd901b085cb18ace1",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "6712848",
+      "title": "Singleton Implementation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6712848.json",
+      "sha256": "f9096244771332fc10d09817e2c47a643e85f92ec5311b8d8dee45646d4e91f6",
+      "cueCount": 120
+    },
+    {
+      "lectureId": "6712850",
+      "title": "Testability Issues",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6712850.json",
+      "sha256": "852602f96873d7d68e90966bda1e4e8e1ea5e0a5a324b0583b5ae74561274686",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "6712852",
+      "title": "Singleton in Dependency Injection",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6712852.json",
+      "sha256": "f2611fa2759bd40727360276dd4239a3ed7e19e02eb591aa72e3227b5dd18bf7",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "6834332",
+      "title": "Monostate",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6834332.json",
+      "sha256": "63523f9d32de546d6c12b77a9f3ab39e0a58234d9cfc92a54157c25d56b4a432",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "19862772",
+      "title": "Per-Thread Singleton",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/19862772.json",
+      "sha256": "6290f9eb69040a1abc507410bbac5e907497fb96c0d3697c9a97721b9df0edc5",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "19885950",
+      "title": "Ambient Context",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/19885950.json",
+      "sha256": "328c4ec18f033ee85bce2fa92b16f1bf9ab3c81f914ecb554a0ed01f8b9d7bbc",
+      "cueCount": 147
+    },
+    {
+      "lectureId": "6712854",
+      "title": "Summary",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/6712854.json",
+      "sha256": "4889140ab7d0c9781281135d9c5da59597ece8084d138d4811b2f6286bbf1c93",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "6712866",
+      "title": "Overview",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/6712866.json",
+      "sha256": "699b1d48576e6fc8ce36c801faab823c25ab3ebcb4b35075b9c76dede0faa95b",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "6712872",
+      "title": "Vector/Raster Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/6712872.json",
+      "sha256": "c1370beb891b4f3d751da51e4c856814074851d466d46abe96bc26b561a4e285",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "6712874",
+      "title": "Adapter Caching",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/6712874.json",
+      "sha256": "9681ea9dfc0f897b898d8e08a74c5e6282275433924a73b901e76817c731b352",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "16485060",
+      "title": "Generic Value Adapter",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/16485060.json",
+      "sha256": "1f450e7a6b8ba7316bb44a3f8ccea9b5014d65fcb2232eace52caac1451b45f5",
+      "cueCount": 288
+    },
+    {
+      "lectureId": "17273684",
+      "title": "Adapter in Dependency Injection",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/17273684.json",
+      "sha256": "15c810a5d9f9928cb861870eac84ad0230e1a22aaa7b2d64101f8c3d21f0dd40",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "6712878",
+      "title": "Summary",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/6712878.json",
+      "sha256": "baa30fe97c2e9171b5e0f2668b45eb1e07ba129100ed54b164059e94a1b61cb9",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "6712880",
+      "title": "Overview",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/6712880.json",
+      "sha256": "b4a6c0a71ef60e43aa04d58bf1fe13f91d692503254bf0e8c071819f8bd347bb",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "6712882",
+      "title": "Bridge",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/6712882.json",
+      "sha256": "e5b87a62952670425bfb0ddf17859e9dd520328b0d92b1d069ac3f36a1bbcf04",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "6712886",
+      "title": "Summary",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/6712886.json",
+      "sha256": "8d1a9fd082f43a9430c49e02a392a7375c5405138eed5e6102b7022468dec285",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "6712888",
+      "title": "Overview",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/6712888.json",
+      "sha256": "958de87945986a5f8ee889c9847f3e60a62c3f22e876d3f8a0d160d2cdc3469e",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "6712898",
+      "title": "Geometric Shapes",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/6712898.json",
+      "sha256": "2b58fae1ab1fb682fe45ecd3557ad959812ac62a9980ce27b04c681c377c07c2",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "6712896",
+      "title": "Neural Networks",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/6712896.json",
+      "sha256": "3b87623dbc16b3bd535e9b308372893c39250e0ca324353c740ac93083b00e77",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "18605198",
+      "title": "Composite Specification",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/18605198.json",
+      "sha256": "06d88b55766ef9974f9b844979a0284bd6e5d72fdb45be9cb83f36a5184d1593",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "6712900",
+      "title": "Summary",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/6712900.json",
+      "sha256": "a9716a8b09d5e98a25f60beec3a064b44299d7677777133d4615ae90b6026060",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "6712904",
+      "title": "Overview",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6712904.json",
+      "sha256": "1cc48fd075562c29e937cfbb24cbb2e7c58a30230d865a14781e923ac507e05a",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "6712914",
+      "title": "Custom String Builder",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6712914.json",
+      "sha256": "a6cd0f8b310b34aff9be8f74e29c72c621e4700d9de10150999458b4f26230d6",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "6901090",
+      "title": "Adapter-Decorator",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6901090.json",
+      "sha256": "9fc09ebb117710ae6b865bb471117064fd1a8516e14c45c480f8b5e636201a75",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "6712912",
+      "title": "Multiple Inheritance with Interfaces",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6712912.json",
+      "sha256": "78662aa077a4f3c97e530df5b6780e77719cfd3108e8aeaecb22ef1dfa58be19",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "17102158",
+      "title": "Multiple Inheritance with Default Interface Members",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/17102158.json",
+      "sha256": "04bf6dd6c78fd2e1d185db2244562207a89d169154fd7efa68452f1e80486e6f",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "6712918",
+      "title": "Dynamic Decorator Composition",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6712918.json",
+      "sha256": "cb5201366373ec792133e2d60f272a6377e02a65fbc0ba00dbf8d84d26653e50",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "24590374",
+      "title": "Detecting Decorator Cycles",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/24590374.json",
+      "sha256": "2148510d14f3727a2265c140e244d5c32776ee729b97100dba10c44b3c76b6ab",
+      "cueCount": 293
+    },
+    {
+      "lectureId": "6823246",
+      "title": "Static Decorator Composition",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6823246.json",
+      "sha256": "cb5d6306317ca49116cf1e244a7aaf6ac18bf4d65b5cecd44cac10625323dd2f",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "17273682",
+      "title": "Decorator in Dependency Injection",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/17273682.json",
+      "sha256": "073da9ecdf10325131910586d949d81e2f00ddebebc022b73b0e2f6397a737ff",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "6712920",
+      "title": "Summary",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/6712920.json",
+      "sha256": "74c6b19e3dd4cbf96b50e8385fe06771411f60df4fe1c5779814281478337e64",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "6712928",
+      "title": "Overview",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/6712928.json",
+      "sha256": "c36f57f30bea208ec7484b2bd15aca716db8ae0d3ec1fff9865dc363b6aef0f3",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "6712934",
+      "title": "Façade",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/6712934.json",
+      "sha256": "762a6c22e87ed180df9698593215224ada7a656d3762f2965339494a24aef462",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "6712936",
+      "title": "Summary",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/6712936.json",
+      "sha256": "376819a3b4ec269900b7108e39e10cbdf7aaa371b107562872a0057f620265f7",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "6712944",
+      "title": "Overview",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/6712944.json",
+      "sha256": "c89897513c3178c7ca3ca28351b147c4bb225291f678f5d34ca2eb0b005d3f7f",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "6712948",
+      "title": "Repeating User Names",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/6712948.json",
+      "sha256": "cc751fc4198cf0af149637789b87043137d03fd058cd191c8ce1811545e68a04",
+      "cueCount": 160
+    },
+    {
+      "lectureId": "6712950",
+      "title": "Text Formatting",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/6712950.json",
+      "sha256": "613637b4e16a24612aac5294e382543857f6034be6fd45446df6ff3a7fb82b7b",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "6712952",
+      "title": "Summary",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/6712952.json",
+      "sha256": "a66879b2ecdb907df63dd28f86e3861b29ad88902981d4776deb1bd1be0dfad5",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "6712964",
+      "title": "Overview",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/6712964.json",
+      "sha256": "9add8958ed9c7a57cf47e1c9fe0910a7b84c49e5462c0238bf3a30d1d14feea6",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "6712968",
+      "title": "Protection Proxy",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/6712968.json",
+      "sha256": "11852a1c565e41ceae6184b1c42e5264defbc82caa18bfc6bed4f1c808cc1e29",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "7001684",
+      "title": "Property Proxy",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/7001684.json",
+      "sha256": "665cc6945eaa26cc0f042c35608895b5168b503c5941db514264404d93d4db20",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "14013932",
+      "title": "Value Proxy",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/14013932.json",
+      "sha256": "0490cc81a429c48d1f6ff7e6c4868003bc3b677adc987164a8e501a0e74af151",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "14013962",
+      "title": "Composite Proxy: SoA/AoS",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/14013962.json",
+      "sha256": "a4355cc1274347a47650d052bf21d6d649e742e4741b1e49e939b0f32f468f78",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "16415974",
+      "title": "Composite Proxy with Array-Backed Properties",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/16415974.json",
+      "sha256": "258f6668e2173937cd6aecb4bbbd099746fd8076a385d50d3eab90f7450aabaa",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "6712972",
+      "title": "Dynamic Proxy for Logging",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/6712972.json",
+      "sha256": "b53115e4e34d7dde11381e474af963e6217b43b8c2cbd454b04a15abe09cb8d9",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "6712974",
+      "title": "Proxy vs. Decorator",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/6712974.json",
+      "sha256": "a487c772e2a87c2e61f0970587d4c3c8b52b001f804d548c1131104d1942f815",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "19862762",
+      "title": "ViewModel",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/19862762.json",
+      "sha256": "450886708dcc2073cdcf799224d004fd0a49b6cfb001bd64e4f6767e5378cf8a",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "18610184",
+      "title": "Bit Fragging",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/18610184.json",
+      "sha256": "701addecedb2d356ffda6b7e3e0aac1d2838fdf6f5c159da458b9e04435d077d",
+      "cueCount": 316
+    },
+    {
+      "lectureId": "6712976",
+      "title": "Summary",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/6712976.json",
+      "sha256": "ecc8cd2a59fcdc0057d3ad863e83caed3d418bf565143e91fc35acb9af731829",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "6712984",
+      "title": "Overview",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/6712984.json",
+      "sha256": "7244773e680b241bedce5540b734cf3ddab0971f4ea15c7fb45a00a66ddf975b",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "6712988",
+      "title": "Command Query Separation",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/6712988.json",
+      "sha256": "32f0a9c7421253d7745092a7c20d6509d2194d93974ae20c5200139b96feae14",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "6712990",
+      "title": "Method Chain",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/6712990.json",
+      "sha256": "ccdff09c92f21051c0c5f8ec342f13a5aa364ef3dce4ed1bee65efae292a43d6",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "6712994",
+      "title": "Broker Chain",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/6712994.json",
+      "sha256": "e1b745b53f0629fe323301ada2492883bef68f03b952a83728691333dd61b073",
+      "cueCount": 197
+    },
+    {
+      "lectureId": "6712992",
+      "title": "Summary",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/6712992.json",
+      "sha256": "3f494e862c66e9a164d1a8fc098624993abfb45fe908198c5d63c4c45f30a62b",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "6712998",
+      "title": "Overview",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/6712998.json",
+      "sha256": "4a66d9af0b05c7f26585e565e5bc271df05bddbc8f68b51564d03633f36e8a7f",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "6713002",
+      "title": "Command",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/6713002.json",
+      "sha256": "f106c34b90b7f85582d8ddc9fc33103f02c0ca938011fb236f64c22870171d81",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "6713004",
+      "title": "Undo Operations",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/6713004.json",
+      "sha256": "3a24a95f3329eb4b5c4cb977fad5a95e438423955074fb5b11856741c1ab4aca",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "17427188",
+      "title": "Composite Command",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/17427188.json",
+      "sha256": "9171f46e7abf1f621a6e252efcaaa033e4a69d72152937a0f0143bdcb81147fe",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "6713010",
+      "title": "Summary",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/6713010.json",
+      "sha256": "047f23d812e4e82379c0f002ba979339c2bc6d5ea836ef58c05b0fbbbc92f57d",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "6713012",
+      "title": "Overview",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/6713012.json",
+      "sha256": "475ddf613760e3f1dfc5b2852b6168849c08f016150ef6dc199b2a3a47a9c3af",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "6713014",
+      "title": "Handmade Interpreter: Lexing",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/6713014.json",
+      "sha256": "874d58937865ef819d549c3fb0e75154236524b48948c580bbdc80c9f06a3cc1",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "6713016",
+      "title": "Handmade Interpreter: Parsing",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/6713016.json",
+      "sha256": "f7c58376fcc7967703bc1c31562a69d89361d02e8bd57b8a8a7fc35f2e13f1bf",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "6713018",
+      "title": "ANTLR",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/6713018.json",
+      "sha256": "61065fc7f65d3d31ee6af24556a66568775d306148564783312100889148ed42",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "6713020",
+      "title": "Summary",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/6713020.json",
+      "sha256": "cd9a30ca6c94cf449d37927929846731bc7ac3a91990f04c5393086a8b55659d",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "6713026",
+      "title": "Overview",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6713026.json",
+      "sha256": "e25756549bc8eb1186eea966ce50f253381c45a2bde387fc2990cef0d250e571",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "6713036",
+      "title": "Iterator Object",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6713036.json",
+      "sha256": "e77b4b438ce641abe1cba1cd983d99276840a14a4be5bec83245fb4cfbb4fd2d",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "6713038",
+      "title": "Iterator Method",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6713038.json",
+      "sha256": "d0dca96de6a7107f64bc2da9be5fce0b2726e582faad626363a15d44a52c5cca",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "6713028",
+      "title": "Iterators and Duck Typing",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6713028.json",
+      "sha256": "e503a80703474d3520057ebadf03d1ff492afb1e7aab4fbfd6069cbd47275ae3",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "6946666",
+      "title": "Array-Backed Properties",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6946666.json",
+      "sha256": "27c771d158788a3a0c679e2c33aa9a92385b06bb79f5d2fddb25ade147c1a43f",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "6713042",
+      "title": "Summary",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/6713042.json",
+      "sha256": "ca19790822007e7d92f2c8cf5fd6e00780836cca79fd39b598c1da867768117b",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "6713052",
+      "title": "Overview",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/6713052.json",
+      "sha256": "1908b8dace88f4528fbda28f038bd77297165dcbe4bf8be83aa4548409bbdce8",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "6713056",
+      "title": "Chat Room",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/6713056.json",
+      "sha256": "58beff2d91c5432b967ba8bc1c2f0495e4d0247c6168e283c628ef936e8f8933",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "6713058",
+      "title": "Event Broker",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/6713058.json",
+      "sha256": "142e811ce8435d481d5389d095eb70dcee233ebcfc57161e8e072f13120451c5",
+      "cueCount": 213
+    },
+    {
+      "lectureId": "15404338",
+      "title": "Introduction to MediatR",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/15404338.json",
+      "sha256": "70b28be6cdd58dbd1622f47129e41df0f4c8e8f0e790dca1bffa578ae4c122dc",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "6713060",
+      "title": "Summary",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/6713060.json",
+      "sha256": "bdbb8586b60849ba1fc84c9646068512544a2ea30bdc65831fbb59bdedf4d745",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "6713066",
+      "title": "Overview",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/6713066.json",
+      "sha256": "a6d605d8b5092a9a9dfa2202738261031df1c10dde551ebfc970d9604645d1f6",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "6713070",
+      "title": "Memento",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/6713070.json",
+      "sha256": "01861fa546cd2226f59179d5bf5fdd73b402ecdb754d6682b9688f6a65805434",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "6713072",
+      "title": "Undo and Redo",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/6713072.json",
+      "sha256": "26dd59b2bc363406d511fa25c27a4b65bda9eebbb9de5469be990a4df1ae46ed",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "7104882",
+      "title": "Memento for Interop",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/7104882.json",
+      "sha256": "9920b6ba076122da1116e81517cb0f497cb045fb585a181d5aed0e0b4722b6bb",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "6713074",
+      "title": "Summary",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/6713074.json",
+      "sha256": "7a42f3b7f30070d4d6d1d22e27d9d3407ca259ac625e1249ccde9c0ecef56a89",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "6878614",
+      "title": "Overview",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/6878614.json",
+      "sha256": "0b3a358485cc0cba90339fe8c2a26838a1134423d1db2c2d23da5831c8c9ee7d",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "6878616",
+      "title": "Null Object",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/6878616.json",
+      "sha256": "ada875a0fa5c36d046e3df7f25b10800ab7f9a6d39328f9c4f011f84764d6bd7",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "26187840",
+      "title": "Null Object Singleton",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/26187840.json",
+      "sha256": "6f9eecf7a4a6aa63c1578774fe5654f56c4dbeba05fd76b430ccf3de41febc5b",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "6878618",
+      "title": "Dynamic Null Object",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/6878618.json",
+      "sha256": "f7e40292ebfa3482723db2740ef0af07403b1a52c81b02e003639fb72b22d406",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "6878620",
+      "title": "Summary",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/6878620.json",
+      "sha256": "e61f413a822ecb8d92570f933472bc331b72e413f63a03f22cbdfc0b206bc803",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "6713080",
+      "title": "Overview",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/6713080.json",
+      "sha256": "12a29c2418533a40c04e1414c5dc712ed2681b7c80a42da702cbe9c92dd7ba02",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "6713084",
+      "title": "Observer via the 'event' Keyword",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/6713084.json",
+      "sha256": "25e0f54f766ad4b39591e96303f467fe6a2d687c97822df569f2c634a1e62dfe",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "6908970",
+      "title": "Weak Event Pattern",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/6908970.json",
+      "sha256": "d2b711c55cb8e23390c091daf1de68ee6ad50632616d5e4e6a583db206cb530d",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "18818148",
+      "title": "Observer via Special Interfaces",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/18818148.json",
+      "sha256": "94b28729b89b3f373b982bf4a69b65044dc6d4b8b7c96eedc967a1915c8e2195",
+      "cueCount": 219
+    },
+    {
+      "lectureId": "6713088",
+      "title": "Observable Collections",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/6713088.json",
+      "sha256": "8d644fd7bb37562302d94c018fc0ae784b3d0db5617c370d403f7b4e7191d5c4",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "18818088",
+      "title": "Bidirectional Observer",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/18818088.json",
+      "sha256": "0c2ccc805ebfbe5ab5eeac593cb393ccf77ea1587909d89db29c69581968bcb5",
+      "cueCount": 190
+    },
+    {
+      "lectureId": "18818238",
+      "title": "Property Dependencies",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/18818238.json",
+      "sha256": "26be5703c2f6599c07b83666f12420118adf87372696276c81657ef66d2664ec",
+      "cueCount": 187
+    },
+    {
+      "lectureId": "16067710",
+      "title": "Declarative Event Subscriptions with Interfaces",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/16067710.json",
+      "sha256": "ab5ae726f882e528324e0b43a24b64f4bfb17adaa7669c751d6c65e37a57f37a",
+      "cueCount": 305
+    },
+    {
+      "lectureId": "6713090",
+      "title": "Summary",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/6713090.json",
+      "sha256": "3847a2b929ba1020af83b80a9455f1617d4ff49ffc6e1a3bff9f79d6f8e040e8",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "6713092",
+      "title": "Overview",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/6713092.json",
+      "sha256": "cbe5fbb5a8e8e0eda5d2cd1516b535f74365060ff27e87bee6d88fe78373ee8d",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "18951576",
+      "title": "Classic Implementation",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/18951576.json",
+      "sha256": "a8dda582584092a72feb860e98013080a9ca473b5d410ce3cc0223e212181367",
+      "cueCount": 153
+    },
+    {
+      "lectureId": "6713094",
+      "title": "Handmade State Machine",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/6713094.json",
+      "sha256": "67907e75ea6c60d931fccc87891fd851f954762e3e2e5b94c4dbdd468fe6f5fb",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "9007848",
+      "title": "Switch-Based State Machine",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/9007848.json",
+      "sha256": "ebf9921ffe2ae7163dba851035a54670328dc99c7e5c9dd165cfe85d8a2ab697",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "19745592",
+      "title": "Switch Expressions",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/19745592.json",
+      "sha256": "20c502b42956ecbb395e7a9264061a6fe6184bf1b82a2fa05da4ba69774a93bd",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "6713096",
+      "title": "State Machine with Stateless",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/6713096.json",
+      "sha256": "f3e44706a75246092dac37815ab58f678212529d579776a4774606d729e9ebe4",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "6713102",
+      "title": "Summary",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/6713102.json",
+      "sha256": "18f2fb21c67566f93c7f3db93ff6e3ab91b76f2ff3c3289d20757d2ec2d4624f",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "6713108",
+      "title": "Overview",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/6713108.json",
+      "sha256": "f67cd9cf5342b3e7c63724647fadfb330e986bd04182d956066aa19fdbeb3d13",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "6713114",
+      "title": "Dynamic Strategy",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/6713114.json",
+      "sha256": "6f6622d28eafe7dfad5179b4d5bf89997169ca571b5bb822f5b8ec89baba6cdf",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "6713116",
+      "title": "Static Strategy",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/6713116.json",
+      "sha256": "58c0d8f7d00cac8aa85b314212854e3f171c8c942e4f1b12243fcaa638b8da33",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "15115686",
+      "title": "Equality and Comparison Strategies",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/15115686.json",
+      "sha256": "774f3999b7b72e67ec3a7ccbea486c472f4a1ac9ab92172f2e7dc2a62a6fe806",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "6713118",
+      "title": "Summary",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/6713118.json",
+      "sha256": "5a11c9d6b51b400ecf0039d47a411063fa07a7787acae7b874f227f5bc0fd300",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "6713122",
+      "title": "Overview",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/6713122.json",
+      "sha256": "c15fd6e484f331390cb023e38ae9600d1695e690a3d7b6ee7451cfa96fc43da0",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "6713126",
+      "title": "Template Method",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/6713126.json",
+      "sha256": "14cdc30c06e313ce695ec19941a9ee414feb729f728631680bbae4496317637a",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "17303094",
+      "title": "Functional Template Method",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/17303094.json",
+      "sha256": "3e365a257894cb1baa65bd9ff4ad4a6028023d2b419f0208cd922189da63adf1",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "6713128",
+      "title": "Summary",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/6713128.json",
+      "sha256": "1bee68fc65fed227202661a92f93b847d483a4b625f84cb1ab41c5b014d92590",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "6713130",
+      "title": "Overview",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713130.json",
+      "sha256": "134fa4b84ac78cabf8f465133e93fe96a4748d1ca036fdb30c59d289e8e37f86",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "6713134",
+      "title": "Intrusive Visitor",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713134.json",
+      "sha256": "4e2ab1ed042209f61b4426f7e10f5ff11fdaf438316177fe2913583ad3af36ae",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "6713136",
+      "title": "Reflective Visitor",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713136.json",
+      "sha256": "6a23ea1a0062ef9b05f27c213ad283adf4c8cdeb499683c704a375b1b612c494",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "6713138",
+      "title": "Classic Visitor (Double Dispatch)",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713138.json",
+      "sha256": "783b659fff0633ede79c74f451e20e928e2f464da14c4f3360a9be980a545d31",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "28391856",
+      "title": "Reductions and Transforms",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/28391856.json",
+      "sha256": "2bea33606d084556108da83f33cedffc4ee9ff1bba20d866842b39d28de9246b",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "6713142",
+      "title": "Dynamic Visitor via the DLR",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713142.json",
+      "sha256": "fd8de968a5cef973fd2607527bd340537dd67a4ba52d25a130129fa971261008",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "8308620",
+      "title": "Acyclic Visitor",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/8308620.json",
+      "sha256": "2ed38eb5d6b0054c51e0ce5de24c43ce31e65cf0546dacba7337f971a0761537",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "51939095",
+      "title": "Visitor Builder",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51939095.json",
+      "sha256": "4430efc000dbd6d3d908fa6a040ce698753d43adb9af4fdbbde8cf774f203c27",
+      "cueCount": 282
+    },
+    {
+      "lectureId": "6713144",
+      "title": "Summary",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/6713144.json",
+      "sha256": "ab702f249233e159cbb18ba7ca1818349c94f1dbc038623cf8768d791299f68d",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "6713146",
+      "title": "Creational Paterns Summary",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/6713146.json",
+      "sha256": "2a9439350e0d1588af0b1f8d99a8e83b52c2d4d664393883bfa6de932298dcbc",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "6906058",
+      "title": "Structural Patterns Summary",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/6906058.json",
+      "sha256": "c5872708595be8978f06cc17dc8b1df66fe616d2605e89e62b4d9b1c859d126f",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "6906060",
+      "title": "Behavioral Patterns Summary",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/6906060.json",
+      "sha256": "3fa92ef02eee9438748985384980f29dd66b400742abc13b4714737aae61687d",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "6906166",
+      "title": "End of Course",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/6906166.json",
+      "sha256": "57dc881376d8e8f3934e12ae998b2be1b13882f13fa08bc1bd07bec5a94cd989",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "31621478",
+      "title": "Duck Typing Mixins",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/31621478.json",
+      "sha256": "2e4311c557e70212d987b997dea48f5be8b551aef08e152714da70e0835d8dd0",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "14715206",
+      "title": "An ASCII C# String",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/14715206.json",
+      "sha256": "f2c3139a022d02eb0166dfc6372571d6f0ae0dbca4f143c9e5f54914ec2531d7",
+      "cueCount": 157
+    },
+    {
+      "lectureId": "8698572",
+      "title": "Continuation Passing Style",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/8698572.json",
+      "sha256": "6789de98d3da6e14950f076737140f015b03d91dae670c536e3399617cadacac",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "8698542",
+      "title": "Local Inversion of Control",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/8698542.json",
+      "sha256": "5e4f18a167da7cca6119c4e43c0946b9b7ae282e1a61c0adc7f4e483327be75f",
+      "cueCount": 202
+    },
+    {
+      "lectureId": "8698530",
+      "title": "DI Container and Event Broker Integration",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/8698530.json",
+      "sha256": "615aa6d5be5178bbd132a1cb430b4a497aaa88d310a867c8c9ee6e8120e9d2f5",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "8698588",
+      "title": "Beyond the Elvis Operator",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/8698588.json",
+      "sha256": "ed74a928bc335b73e97d7d303bd1389db862e0295a97ac78fbe1cdd45ec4ed5c",
+      "cueCount": 160
+    },
+    {
+      "lectureId": "15360284",
+      "title": "CQRS and Event Sourcing",
+      "section": 27,
+      "status": "complete",
+      "path": "lectures/15360284.json",
+      "sha256": "ec910c8a701ca5594614a12e08f5c34efbaea7e9ef568fbb3e32ed3e1d3e46b8",
+      "cueCount": 309
+    },
+    {
+      "lectureId": "24357516",
+      "title": "Overview",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357516.json",
+      "sha256": "29b887d49ebe4cdd657e0c7b6a75dbe1f316bf03f4b92fb05391e6c2dda204ae",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "24357544",
+      "title": "Builder",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357544.json",
+      "sha256": "6d03422d393de6009e8d2b7356d9d2df0fcc434f5dac38bbd16a970d0b537934",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "24357548",
+      "title": "Decorator",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357548.json",
+      "sha256": "0d46c83463f092a080f50e88bbccf12c315476145f1d3ec663be5562e32a19d0",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "24357554",
+      "title": "Factory",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357554.json",
+      "sha256": "87a07f8b96b5e3615293662fe1c9fa5c26b2dfff71ea7c69a30e2810be17fa74",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "24357556",
+      "title": "Interpreter",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357556.json",
+      "sha256": "9c5f5745dfa27bb9509d088d6ed0f4f12a696ebd3f5720f7e3c3d737bf77f6f5",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "24357574",
+      "title": "Strategy",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357574.json",
+      "sha256": "bc01860a7eaa7bea2541eaf4a4fd99761dd1a4988d381a47827b175d2278cb14",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "24357580",
+      "title": "Template Method",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357580.json",
+      "sha256": "1ae06f32572d30e15929c87a2a36b32279f4205a7ca31573f3ad4ade221acc0a",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "24357518",
+      "title": "Summary",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/24357518.json",
+      "sha256": "67a526bbe5193adaf60573d02e728453ec10219fee1d3d2b9288337b8a40a6f2",
+      "cueCount": 32
+    }
+  ]
+}

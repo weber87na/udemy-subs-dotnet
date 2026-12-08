@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7213755:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7213755",
+    "slug": "ai-assisted-legacy-code-review-and-modernization",
+    "title": "AI Code Review & Legacy Modernization with GitHub Copilot",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 63,
+    "articles": 8,
+    "cues": 2201
+  },
+  "lectures": [
+    {
+      "lectureId": "56582991",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56582991.json",
+      "sha256": "33f43a61de4bb03df5e2c936091d37732a15c9fe9e86fb5a84b4b4ab9f35556b",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "56664139",
+      "title": "Section Overview",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56664139.json",
+      "sha256": "b5ae77fb495e81933e940263c979d47ba214b62fbdcb662cf6e01b3834df406c",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "56582997",
+      "title": "School Management Application Scenario",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56582997.json",
+      "sha256": "1dc963f37a36c57eb32f1f4b58dba0a7068e3efa135a618cb9c54a4e3c73e0f5",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "56582999",
+      "title": "What Makes a Legacy Codebase and Modernization Risky?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56582999.json",
+      "sha256": "950dc9f2925b8b366bd03c89adafdd2ba47bbb5a0d540fb391a520ed79523ac3",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56583005",
+      "title": "What a Professional Modernization Should Cover",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56583005.json",
+      "sha256": "5c7e4672551c8ecea774e5993178163454d710dd19b665564a1dfb6b3b0bd792",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56583007",
+      "title": "Where AI Fits in Legacy Code Review",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56583007.json",
+      "sha256": "7df2a1be7efa7e8afbdc8c0279a42beb7c5f0f3fbc34a5e6056499bba855befa",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56583009",
+      "title": "Responsible AI Usage for Code Review",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56583009.json",
+      "sha256": "4b38316bc77c717d15e75627643879beef7ec209ec53d2d9c624b09936a608f7",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "56583011",
+      "title": "The End-to-End Review Workflow",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56583011.json",
+      "sha256": "4279632036f25d37edd5558ead07164a187fd8378c2b961199ad0531eb388317",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "56677465",
+      "title": "Section Review",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56677465.json",
+      "sha256": "7f4427f7781b7ef46e84935be0c23b22e34657db2c8a296a592b790747a8711a",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "56583453",
+      "title": "Section Overview",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583453.json",
+      "sha256": "b96f67f3f76c0f11899624889382e6f46c7134fab13c168d08ac2ec57ea91c4d",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "56682835",
+      "title": "Section Source Code",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583021",
+      "title": "Configure Environment and Development Tools [Demo]",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583021.json",
+      "sha256": "7bee6555fe0b3cc0463b9cf57feaf67f8c2fdd686fd831076d47aa91165987c3",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "56583017",
+      "title": "Clone and Open the Legacy Project  [Demo]",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583017.json",
+      "sha256": "a58ba864fd65e094f9c744692ae7836357cb9c5919850f21f669f804a65aff16",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56583027",
+      "title": "Setup Local Development Database  [Demo]",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583027.json",
+      "sha256": "444155c84ba8d955c79d96451900728660bc3557bace621bbb4304063082f9ea",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56583025",
+      "title": "Build and Run the Sample Project  [Demo]",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583025.json",
+      "sha256": "b0b76dbda2dbe818cb63bd45887c9685abfb78ab87c91731fb0eab03e3a0619d",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "56583029",
+      "title": "Create the Baseline Assessment Checklist  [Demo]",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583029.json",
+      "sha256": "9da2373ce01c2fcb1651ef40418cb2c72011b5275a04f147e49b0c1b5042b9ec",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "56583457",
+      "title": "Section Review",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56583457.json",
+      "sha256": "7ebe86759447ece36db9e0f138429e3eb27ebd0c90ac5303992073f43c4e1a3b",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "56583459",
+      "title": "Section Overview",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583459.json",
+      "sha256": "76a79b66239fa129f30e93de17e9aeef6ae15b0ff71155d122410086a814dee8",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56695755",
+      "title": "Section Source Code",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583041",
+      "title": "GitHub Copilot Review Features Overview",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583041.json",
+      "sha256": "e209e1525909f09d6a29069b5072e1178bf72fd928258ce0f0dd5cf559e8056d",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "56583047",
+      "title": "Review the Repository Copilot Instructions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583047.json",
+      "sha256": "fe16ed5df43695d3b1856acb6b44c01ebfad5bbd63c0597c5723122a31dc8484",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56583051",
+      "title": "Create a Code Review Prompt Library [Demo]",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583051.json",
+      "sha256": "30b4157dcfa2d2fb7778bc4d570769b8f17e0ad6d86bad186b7f642292beb06f",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "56583057",
+      "title": "Write a High-Quality Review Prompt [Demo]",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583057.json",
+      "sha256": "ced78dff45911c6a28cc2bf390eee56d383de003eb12d9dbe707164357d13e0e",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "56694709",
+      "title": "Create a Feature Review Prompt [Demo]",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56694709.json",
+      "sha256": "8a821f9ce42938abe0dabbce0c04aeb769a66303b0c58a461e6e7563890b9fd7",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "56583465",
+      "title": "Section Review",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56583465.json",
+      "sha256": "062bd5f39022aa409db69ad0564077772f49f091eac130e63bf50514207883c8",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "56583469",
+      "title": "Section Overview",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56583469.json",
+      "sha256": "55ab0c57323bea279c449766357cd684d89368d14dd87b8eb62fd0618d5a3d1d",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "56740173",
+      "title": "Section Source Code",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583073",
+      "title": "Ask AI to Summarize the Codebase [Demo]",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56583073.json",
+      "sha256": "8f78e5b12d326eff4ca0701a8e7931366bfd6ae9167292c9e5b78784cc369358",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "56750439",
+      "title": "Trace a Standard CRUD Workflow [Demo]",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56750439.json",
+      "sha256": "bd5c672c54016d495cda1e6b3ba1ec16cb2fa5ab9155c2d304336b0a093b9bd3",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56695827",
+      "title": "Trace a Cross-Cutting Workflow [Demo]",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56695827.json",
+      "sha256": "8feb2fffa99b70fe5a4aeeb092cb2233f3be3e87d3cd491a58a5029a3258bed3",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "56583079",
+      "title": "Identify Hidden Business Rules [Demo]",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56583079.json",
+      "sha256": "a49d4d184e3fb462b49d679c8b4ef83e418740b62c6cd190d3cda759de56e94d",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "56583085",
+      "title": "When to Stop Documenting and Start Reviewing",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56583085.json",
+      "sha256": "9948b85638ce007257403020083ca31c0e5d7e8453bf7e4b32df7515e0b15243",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "56583473",
+      "title": "Section Review",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56583473.json",
+      "sha256": "d2468dab081b3ff32bde3076bda9a5634e495a996c597b9a37751a78d6b19e80",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "56767157",
+      "title": "Section Overview",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767157.json",
+      "sha256": "86c416c6570add5f818d222352a564b07a17b25a767fa0c81f392b623da1dbc9",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "56973885",
+      "title": "Section Source Code",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "56767165",
+      "title": "From Understanding to Risk Triage",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767165.json",
+      "sha256": "f29d368ba54258b6043dcca538111b871363ae2f37c1892de985cfdd0cce8f24",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "56767175",
+      "title": "Technical Debt Snapshot [Demo]",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767175.json",
+      "sha256": "f302e6b7e4dcfed1e28bcf274991b712066f128bec717a13969c611c93c01ddd",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56767181",
+      "title": "Security, Privacy, and Access Control Snapshot [Demo]",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767181.json",
+      "sha256": "93b4506b5a40a5acd7d80cb3dad35c3b420ce83fcbb0f21fefa7ee7dd46da893",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56767189",
+      "title": "Dependency and Modernization Readiness Snapshot [Demo]",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767189.json",
+      "sha256": "b48b7e54d25b25d82b3e064bbb37d9bcb9a571a3db9586970bd8ffb841ba7129",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56767205",
+      "title": "Build the Consolidated Tech Debt Register [Demo]",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767205.json",
+      "sha256": "b8385bfd6cb5e105966ba478af92fb38fb30c6491ad9f87acea5e86d3343c9b7",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "56767163",
+      "title": "Section Review",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56767163.json",
+      "sha256": "a61bbfb2c8c3ef7c7c9c48d8ecf360e6a3e2d0f39537563f2a85b0737ce82ac3",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "56583501",
+      "title": "Section Overview",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56583501.json",
+      "sha256": "3ba8e443e7acd0e819de4d37d68fdd0b54088ab1bdf403cd1cbededfed3bb9f6",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "56973867",
+      "title": "Section Source Code",
+      "section": 7,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583157",
+      "title": "Why Tests Come Before Refactoring and Modernization",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56583157.json",
+      "sha256": "a9d5ed9d4368f8a17fa5580db7e14f5a8ee4e7a25b26718071e7da3334c4e234",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "56583217",
+      "title": "Generate and Review Test Ideas with AI [Demo]",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56583217.json",
+      "sha256": "230f468e16c4f21f856e8565529da2d9e01feaf3fdddffe965feb2ffd5ce528e",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "56800487",
+      "title": "Generate and Review Unit Tests [Demo]",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56800487.json",
+      "sha256": "d8f0180c039e49c543aa1321acfd33c80b0acabb855af00e7d306d319ad22a35",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56810097",
+      "title": "Generate and Review Integration Tests [Demo]",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56810097.json",
+      "sha256": "427aa788f8ae6c750da5f3ade0d3cda4be7a9e2954ee9d790760423eb895aa11",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "56804203",
+      "title": "Guided Lab - Generate Test Gap Report [Optional]",
+      "section": 7,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583505",
+      "title": "Section Review",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56583505.json",
+      "sha256": "8fddbe393ebbfb2ef2bcb77ba07c4dd69bc78c560b39c72cd3ad0e343a67b6c1",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "56583507",
+      "title": "Section Overview",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56583507.json",
+      "sha256": "761e9d78429229ebec22db947285533e9b08635e143538325e892bc6fa9d45e9",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "56876975",
+      "title": "Section Source Code",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583235",
+      "title": "When a Controlled Rewrite Is Safer Than Refactoring",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56583235.json",
+      "sha256": "91199e5de0d267269e9553e0e72a50ab176811faf02fd2028b3e58d64435f930",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "56695921",
+      "title": "Refactor Small Code Seams Safely",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56695921.json",
+      "sha256": "81bbf46c21bed1d2f888b91596d333a78f2595f02d9e5608ea5dfe4640f56b7f",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "56812055",
+      "title": "Rewriting a Module With AI-Assistance",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56812055.json",
+      "sha256": "d028671c7cdaf3a3e200c9ba8c6dc16bdf41bbb9fbb3262d48c5c7fea2d56771",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "56871915",
+      "title": "Deciding What to Refactor or Rewrite",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56871915.json",
+      "sha256": "d1d9f57abd556abdf6da6650593f9aa25e11a794692623e4b8b52d66ce0ca75f",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "56583509",
+      "title": "Section Review",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56583509.json",
+      "sha256": "9513a0eb5fb582f27e004426751956a7718bc0db08718e8ab3fe54d37c2cf6b1",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "56583525",
+      "title": "Section Overview",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56583525.json",
+      "sha256": "05415e43ca66986a83e22ac9f987b1dd0a10a024ac06a93537ffe08010579e2c",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "56973893",
+      "title": "Section Source Code and Reference PR",
+      "section": 9,
+      "status": "article"
+    },
+    {
+      "lectureId": "56583327",
+      "title": "Prepare a Pull Request with AI",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56583327.json",
+      "sha256": "692cf0ba299323950f0fe2a65f4ecd707cd5511c4ee3caae5210c5c40233d19d",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56583373",
+      "title": "AI-Assisted PR Review",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56583373.json",
+      "sha256": "278990e39f9cb680d8f07611f20455f28b664b315008fc20a6e49e5add985fff",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "56583527",
+      "title": "Section Review",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56583527.json",
+      "sha256": "9b9ac64c104ef0dabb36cf7ca38434a81231277997bed6763d7aaa46e0d6f360",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "56583513",
+      "title": "Section Overview",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56583513.json",
+      "sha256": "1431f6e9b6c9f528c412c0ae5a432f6ddef85c9a193d8814c28701797f1a7f45",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "56583277",
+      "title": "Modernization Is Still Code Review",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56583277.json",
+      "sha256": "f3fd4b503624892f3030e2f853b6c60c1e804f6388f7b761940efd77901f3150",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "56889961",
+      "title": "GitHub Copilot Modernization Agent Capabilities",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56889961.json",
+      "sha256": "6628d8a59d0d6d0516d274066d6fb4ae5aead0c2c13bca6a730b670eec69ca33",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56583303",
+      "title": "Run the GitHub Copilot Modernization Agent - Assessment",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56583303.json",
+      "sha256": "795805cd8f25c6f5700769162a708ae959ae6e1be5e0ef6b4599d0fd87eb8924",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "56890789",
+      "title": "Run the GitHub Copilot Modernization Agent - Plan",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56890789.json",
+      "sha256": "aec0c7382bf9857aa5cd3be4075502d431d0934cb28bbda0542ebb3312af48b2",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56890791",
+      "title": "Run the GitHub Copilot Modernization Agent - Execute",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56890791.json",
+      "sha256": "09bf48e7dd7480cb402e812b982422910264bf9ed69bfb82614fa0ad9c6c611c",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "56891171",
+      "title": "Review and Test Migrated Application",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56891171.json",
+      "sha256": "08d718abafa72720524686d406c1f70f31ef0944ef35a6c8fc6eb33205164564",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "56877027",
+      "title": "Modernization Without the Dedicated Agent",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56877027.json",
+      "sha256": "e0c749f1370dbb878b574b89b41577a52de683fba415dcd9402e5fabeafae00d",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56583517",
+      "title": "Section Review",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56583517.json",
+      "sha256": "9b15766ad7286333aec8c481492509baf00b083b3fc99957d83ee1cf89093cbf",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "56583531",
+      "title": "Conclusion and Next Steps",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56583531.json",
+      "sha256": "339ecf233c2339a52ffaaf7bef9ba70f21bc60777f5ad1a66c9d4a4a02ad6031",
+      "cueCount": 24
+    }
+  ]
+}

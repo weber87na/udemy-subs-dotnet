@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：.NET／C#／ASP.NET",
+  "courses": [
+    {
+      "courseId": "2873706",
+      "slug": "aspnet-core-background-processing-with-hangfire",
+      "title": "ASP.NET CORE: BACKGROUND PROCESSING WITH HANGFIRE",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 7,
+        "articles": 1,
+        "cues": 281
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-2873706-v1.0.0/course-2873706-zh-Hant-v1.0.0.zip",
+        "sha256": "05bdb51689a24567fa67b120b9593d75979ba28d05eaa63c295c8f30a6ef5e27",
+        "bytes": 27192
+      }
+    },
+    {
+      "courseId": "2141590",
+      "slug": "refactoring-csharp",
+      "title": "C# Refactoring | Powerful code optimization",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 14,
+        "articles": 0,
+        "cues": 683
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-2141590-v1.0.0/course-2141590-zh-Hant-v1.0.0.zip",
+        "sha256": "4a25d8ac75a517b3da15d8e4d498fd92b8491a9053f6658eed46b95a81ccdaa2",
+        "bytes": 50133
+      }
+    },
+    {
+      "courseId": "1608768",
+      "slug": "unit-testing-intro",
+      "title": "Beginners Guide to Unit Testing with NUnit and C#",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 30,
+        "articles": 4,
+        "cues": 985
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-1608768-v1.0.0/course-1608768-zh-Hant-v1.0.0.zip",
+        "sha256": "8ab37fc6cff982c53673755040fceeb525feb25fd188830eb333294096c037c3",
+        "bytes": 83463
+      }
+    },
+    {
+      "courseId": "800382",
+      "slug": "api_db_testing",
+      "title": "API and Database Testing with Specflow and C#",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 10,
+        "articles": 0,
+        "cues": 1192
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-800382-v1.0.0/course-800382-zh-Hant-v1.0.0.zip",
+        "sha256": "2ab2f9ca0bad288359057d7b00ec124ec1bb91a2769eb36e67ca8d45ab83ecbb",
+        "bytes": 81503
+      }
+    },
+    {
+      "courseId": "2389098",
+      "slug": "api-with-asp-net-core-mvc",
+      "title": "Async API with Asp.Net Core & EF Core (step by step project)",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 46,
+        "articles": 1,
+        "cues": 2241
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-2389098-v1.0.0/course-2389098-zh-Hant-v1.0.0.zip",
+        "sha256": "ad2c28d427bcbe960daa81abbe443a428368fb2e9ba57a5eb3e08518dea48cb0",
+        "bytes": 173528
+      }
+    },
+    {
+      "courseId": "1455016",
+      "slug": "build-an-app-with-aspnet-core-and-angular-from-scratch",
+      "title": "Build an app with ASPNET Core and Angular from scratch",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 254,
+        "articles": 1,
+        "cues": 23632
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-1455016-v1.0.0/course-1455016-zh-Hant-v1.0.0.zip",
+        "sha256": "c4eb466c2965bc29b9a7bf15debca71309042ed22bdabb8f92d9cbb281adb2fc",
+        "bytes": 1625557
+      }
+    },
+    {
+      "courseId": "4062064",
+      "slug": "net-core-microservices-the-complete-guide-net-6-mvc",
+      "title": ".NET Core Microservices - The Complete Guide [2026]",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 379,
+        "articles": 4,
+        "cues": 16665
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-4062064-v1.0.0/course-4062064-zh-Hant-v1.0.0.zip",
+        "sha256": "34ea1559ef27f17652b15b0bb35c6cf5276c0b205801d018be933bf35d705951",
+        "bytes": 1235740
+      }
+    },
+    {
+      "courseId": "1148688",
+      "slug": "design-patterns-csharp-dotnet",
+      "title": "Design Patterns in C# and .NET",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 174,
+        "articles": 0,
+        "cues": 14776
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-1148688-v1.0.0/course-1148688-zh-Hant-v1.0.0.zip",
+        "sha256": "cd167af62643c1e90a9584ba587d6de09c19e32ee9bf17afff6b88e1c149529c",
+        "bytes": 1100008
+      }
+    },
+    {
+      "courseId": "2158174",
+      "slug": "aspnet-core-razor-pages",
+      "title": "Master ASP.NET Core 3.1 Razor Pages",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 151,
+        "articles": 2,
+        "cues": 5895
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-2158174-v1.0.0/course-2158174-zh-Hant-v1.0.0.zip",
+        "sha256": "2274ebaeee58fc9cc868cff2ee886c1d3a68da19640640242fd75ac3d6666d39",
+        "bytes": 495946
+      }
+    },
+    {
+      "courseId": "3998348",
+      "slug": "complete-guide-to-aspnet-core-identity",
+      "title": "Master ASP.NET Core Identity in .NET10: Auth & Authorization",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 51,
+        "articles": 3,
+        "cues": 5370
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-3998348-v1.0.0/course-3998348-zh-Hant-v1.0.0.zip",
+        "sha256": "1eaa308eacf0b8d88d9680968657815d1b745de73021f5830af6096099ca50e1",
+        "bytes": 321289
+      }
+    },
+    {
+      "courseId": "7213755",
+      "slug": "ai-assisted-legacy-code-review-and-modernization",
+      "title": "AI Code Review & Legacy Modernization with GitHub Copilot",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 63,
+        "articles": 8,
+        "cues": 2201
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-7213755-v1.0.0/course-7213755-zh-Hant-v1.0.0.zip",
+        "sha256": "b3c1c97a33819131d6f3e32beeef2a0fc09ac850e21ff875f2d6db19bcc79d75",
+        "bytes": 265976
+      }
+    }
+  ]
+}

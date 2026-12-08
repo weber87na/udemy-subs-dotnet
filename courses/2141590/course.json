@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2141590:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2141590",
+    "slug": "refactoring-csharp",
+    "title": "C# Refactoring | Powerful code optimization",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 14,
+    "articles": 0,
+    "cues": 683
+  },
+  "lectures": [
+    {
+      "lectureId": "13215582",
+      "title": "Refactoring in C#",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13215582.json",
+      "sha256": "9a56366f3fe74161d1e176e5da012cb607eda86d8472cd64aa9815dc8eaec58a",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "13215724",
+      "title": "Course Structure and Goals",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13215724.json",
+      "sha256": "7ff9dcac11eec6cbb1b35b77b2eedb850319a3ed665c0b9b2acef1092ed4e79b",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "13215792",
+      "title": "Introduce Explaining Variable",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215792.json",
+      "sha256": "bd1a76725790884224725a1f268b01f829ccd34435b0ea7670b6a178c3f99382",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "13215842",
+      "title": "Split Temporary Variable",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215842.json",
+      "sha256": "4d74946637f230598c226eee2909098c3497658629951b1734688752a6ee1220",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "13215844",
+      "title": "Replace With Constant",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215844.json",
+      "sha256": "5f08b1ebb0bf469e88d05e44085eecf5f4501441af663685a9a5450f961d276d",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "13215848",
+      "title": "Simplify Condition",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215848.json",
+      "sha256": "ec509a7e1187d156ed9bdce70bd09c7c85b75f42ca66e0c72852653c009f0bfc",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "13215850",
+      "title": "Split\\Combine Conditional",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215850.json",
+      "sha256": "79e8ed26bd89c677f7fce7fdf3f5f24ee6b2e54cb58559e58662b209f8b01c08",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "13215858",
+      "title": "Replace Conditional With Guard Clause",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215858.json",
+      "sha256": "b6b92db0facc4e8ca4a3a45076b43a18f3e9908c410ad64b30a7eba8203740c0",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "13215860",
+      "title": "Introduce Parameter Object",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215860.json",
+      "sha256": "f86914168b270e8feb0c09091a239f4e6fc6807f607012bd14f9c1c16a02c57b",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "13215864",
+      "title": "Extract Method",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215864.json",
+      "sha256": "b7f3f8af68653797df44eda615ef6d79f332e66507eb352f5f596f98ca992724",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "13215866",
+      "title": "Extract Interface",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215866.json",
+      "sha256": "fb5bd2e2de6ed587e4e9ba4dab6bbb5a0f468825b31e314a36f4193a6d9f454b",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13215878",
+      "title": "Extract Class",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215878.json",
+      "sha256": "963340d8fbce60f567a18ac52f569fb3d5dadee1ab52bbf9b1177fcc08bda75f",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "13215882",
+      "title": "Extract Super Class",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13215882.json",
+      "sha256": "a9cc3bb4f9a334f36b5b26b599b09adea5ad032a7b633ceb424246a0684a2fc4",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "13215750",
+      "title": "Conclusion",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13215750.json",
+      "sha256": "b842873e42a1a74ace72cdd332b7cea599bfdba3f14fbe4fdb82a9bbd6b43c49",
+      "cueCount": 8
+    }
+  ]
+}

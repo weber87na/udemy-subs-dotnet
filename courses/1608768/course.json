@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1608768:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1608768",
+    "slug": "unit-testing-intro",
+    "title": "Beginners Guide to Unit Testing with NUnit and C#",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 30,
+    "articles": 4,
+    "cues": 985
+  },
+  "lectures": [
+    {
+      "lectureId": "9740044",
+      "title": "About the Course",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "10191584",
+      "title": "Download Source Code and Slides",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "21097434",
+      "title": "Join .NET Community of Students",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "9740048",
+      "title": "BONUS",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "9739798",
+      "title": "Outline",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739798.json",
+      "sha256": "210c0709f253c9001f897084869addbaa9575793220a05d1e16ec009063192ff",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "9739812",
+      "title": "What is a Unit Test?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739812.json",
+      "sha256": "e2536c9e7b107b2bed5a8c5c93d5f597354dc61af21d96f5f0f774906b0e7f54",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "9739814",
+      "title": "Unit-Testing Frameworks",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739814.json",
+      "sha256": "a7e49d660b5bde8003c927953843c4f761f49b9ec081eee0fe6fdab7261ec424",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "9739816",
+      "title": "First Unit Test",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739816.json",
+      "sha256": "4e8a1147e6f94955c9c91bacb7c55b271ce4181a6385109d74ae376952cd19e0",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "9739818",
+      "title": "Naming Conventions",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739818.json",
+      "sha256": "5661724c4f868783f92fb595d058daf4fcb5a478d7b578cd43ef7e4b1e4a5fc5",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "9739820",
+      "title": "Running and Debugging Tests in Visual Studio",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739820.json",
+      "sha256": "41da1f4f0232523cf8575c42cc3f7d40d2ba65ecbc472c054d8566aab9c12a08",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "9739824",
+      "title": "Benefits of Unit Testing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739824.json",
+      "sha256": "5353ca90d9cd10ea3723c49a3b64462b48394a5bcf11f58fe69bec4d250dea62",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "9739840",
+      "title": "Who should write unit tests and When?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739840.json",
+      "sha256": "c64b6a9deae2af362a7a149c13e27a8b3ff1cbe805e46add28f24fec721c6e3a",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "9739842",
+      "title": "Programmer's Oath",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739842.json",
+      "sha256": "0f2501e2d630374f7487179c33fa13ab55cdaa23ece4d205c03a99912968073c",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "14515250",
+      "title": "Exercise: Degree Converter",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/14515250.json",
+      "sha256": "907c1d25bf815fe402fa320fa29576af7083c4ce7aa08ee86478b0127fdcd66b",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "14515254",
+      "title": "Solution: Degree Converter",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/14515254.json",
+      "sha256": "2c5e4aaaa824851377e09f5afbf43cf1ed0b482d88f34b5a845f0b85e75d0ffa",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "9739844",
+      "title": "Conclusion",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9739844.json",
+      "sha256": "b98762b95c666e32899672dae2e8cb074f56cd9eb85e3d50c744a1487abe6083",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "9739846",
+      "title": "Outline",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739846.json",
+      "sha256": "109dc82d2349c6fa3c1bbc88a53a1d912fac8c8fc1257466c4169b4422f974e9",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "9739852",
+      "title": "Assert. Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739852.json",
+      "sha256": "20f532dcc0717a34f8182351b8637f837d44adc690e5474c21aa9509aa5e4b76",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "9739854",
+      "title": "Assert. Demo",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739854.json",
+      "sha256": "a3ed801d5e12f8ace9c0bba8c9baf002c76385b2d39b68c7b6abb49fd99c57ab",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "9739856",
+      "title": "Arrange-Act-Assert (AAA)",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739856.json",
+      "sha256": "7d4d06f1095857043014c66fd585058609af0702462f94fcab2434fc6adaff0e",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "9739860",
+      "title": "Running a Test from the Console",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739860.json",
+      "sha256": "b60ac3824617d2ebc5874ff55f698a4c6dd51e2e686cb6e30f0ecef7a10ce4cd",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "9739866",
+      "title": "SetUp and TearDown",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739866.json",
+      "sha256": "de49c10b4b27a92088d6a668ee4644647d5ee6731e947d522e078819e2060457",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "9739870",
+      "title": "SetUp and TearDown on Higher Levels",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739870.json",
+      "sha256": "2b5ad4146c459ca264b0e1113a76db45005a8cbf613bdf0a84f125f362119ddc",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "9739872",
+      "title": "Parameterized Tests",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739872.json",
+      "sha256": "3ee77f8e3d261530939779a242715c688cf1513a5d9a6e8390e58d05dd47487e",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "9739874",
+      "title": "Grouping and Ignoring",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739874.json",
+      "sha256": "6140961fa26a4610b8c24268d6d4af6c439bac233566976c69099587ca60ee14",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "9739876",
+      "title": "Code Coverage",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739876.json",
+      "sha256": "c9e1c4c7579d896e2f6622239a30c69d12ea8a4d5b6d3903ddd35ee6708459b6",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "11881392",
+      "title": "Exercise: FizzBuzz",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881392.json",
+      "sha256": "6d0a52f04f8eb5722eeba795cc52f731922932a5041602e1dbb04f5978751077",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "11881398",
+      "title": "Solution: FizzBuzz",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881398.json",
+      "sha256": "37b5ca21382a4beffc036b463e863e9c0b657aeed8fb7eb449a083c63431e21d",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "11881394",
+      "title": "Exercise: Roman Numerals",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881394.json",
+      "sha256": "c6f8b509de28821dec9c2fc3df081994ba78ae2e76390de9e792ce4361bb6cea",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "11881400",
+      "title": "Solution: Roman Numerals",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881400.json",
+      "sha256": "2353ac520e788f55efe220725049ac30c5324929d5d41d4006a0f004952ffb99",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "11881396",
+      "title": "Exercise: Stack",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881396.json",
+      "sha256": "7e35a9c1aec7896913224c0eb399a389c44ae643eaf68099997bc56f57f32545",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "11881402",
+      "title": "Solution: Stack",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11881402.json",
+      "sha256": "229eb2ee78f91ba18ecf3498d6b0b2263f3b8875c6c21a986f9de28322fa3549",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "9739880",
+      "title": "Conclusion",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/9739880.json",
+      "sha256": "b1c6d925b256cdc8a8e06938cee9dcd3fa5ee59394ee0c97d5ee0d4267f58d7c",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "10191580",
+      "title": "BONUS-Video",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10191580.json",
+      "sha256": "c77401b089687803e3e767cd841c1dc8841a1e396c691af23b13cbadb52e6e3d",
+      "cueCount": 15
+    }
+  ]
+}

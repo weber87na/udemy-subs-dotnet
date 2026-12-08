@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2389098:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2389098",
+    "slug": "api-with-asp-net-core-mvc",
+    "title": "Async API with Asp.Net Core & EF Core (step by step project)",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 46,
+    "articles": 1,
+    "cues": 2241
+  },
+  "lectures": [
+    {
+      "lectureId": "14918436",
+      "title": "First Look at What We'll be Creating",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/14918436.json",
+      "sha256": "7bc5931022c4c015f896b1133aa9abbcdd11215573eaf6031bdd4de94ecda321",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "14931494",
+      "title": "Source Code, Help, Discounts, and Misc",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/14931494.json",
+      "sha256": "0643843e5c695744ac7904a0b33840105f246c539ca337e95e13d636095a8dbd",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "14918760",
+      "title": "Creating the Project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918760.json",
+      "sha256": "efa4cf0a76772efae20485f92eff11820bd36a73fc69e3e6568822ce6bda297f",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "14918778",
+      "title": "Creating Models",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918778.json",
+      "sha256": "d41b61cf08de2617c506ed3df0204c1cf9f04b2a7e796b360bf6cc59a45493c8",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "14918780",
+      "title": "Setting up DbContext",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918780.json",
+      "sha256": "d4c982024de239d1d58664fb84c17f37ff2aeb1a8bc2af26454f3f823dadfdee",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "14918782",
+      "title": "Configuring Connection String",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918782.json",
+      "sha256": "151c4023db7fe02f1d25585d7f0242bc8fb8e4fbeac779a86cbc43b9310887f3",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "14918784",
+      "title": "Seeding The Database",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918784.json",
+      "sha256": "e18bf2f34135fd9362dcb2e95f6cff39a0815ff26b46d1136e984e8ee88994b1",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "14918786",
+      "title": "Creating and Verifying the Database",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/14918786.json",
+      "sha256": "600db736cb8d3a04d53c01abfd3df8621eef51504e1e6196be5aee9290384575",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "14918798",
+      "title": "Creating Repository Interface",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14918798.json",
+      "sha256": "20bbba450d2ba84d452c702d5aa6c4bdf8a2d7849788459a312a34bf2136bd63",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "14918802",
+      "title": "Creating Interface for Events",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14918802.json",
+      "sha256": "db33b444a918f87993588fde09315afd3cd3fbc47e459df2b3ea305eb60a543d",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "14918804",
+      "title": "Creating Interface for Gigs",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14918804.json",
+      "sha256": "9a73b28c5507628ce4367c83dde1030fdcc3178cd47cc970bef5cff931570f8e",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "14918808",
+      "title": "Creating Interface for Comedians",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14918808.json",
+      "sha256": "17aca35c9a394c8c07fa5ecaa38a5c887cfd57b8649b73e8e524d6e71e01a728",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "14918816",
+      "title": "Creating Repository Interface",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/14918816.json",
+      "sha256": "34fbe18ac453244f922cde9f4eb42af741066d01677ef86af6499d641b081097",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "14918814",
+      "title": "Implementing Interface Methods for Add, Delete and Update",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/14918814.json",
+      "sha256": "fe5241ab380325c5faa06e114845aaa8b8692f42da7eba7289c8d54431b6b429",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "14918820",
+      "title": "Implementing Get Methods for Comedians Interface",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/14918820.json",
+      "sha256": "03e3543d53bc227232219ab55aca8aa77116fdcaed3deeff51c37e8b544f4a26",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "14918822",
+      "title": "Implementing Get Methods for Events Interface",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/14918822.json",
+      "sha256": "c94acb5d0ebafffc26005d0804867c67603d3be164091a08f8c64c5bb7296f93",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "14918824",
+      "title": "Implementing Get Methods for Gigs Interface",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/14918824.json",
+      "sha256": "cc60a407f8e6469357a5d33f7f2679f91b6cc0c6a6989d3645ad8a95c01a2a85",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "14918872",
+      "title": "Creating Events Controller",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918872.json",
+      "sha256": "ef639c6988c04cea1c1c4c0677eaa6be068851e802229447a9ddd9f7dfe73229",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "14918878",
+      "title": "Creating GetEvents Action",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918878.json",
+      "sha256": "b21bc8615da3ef32def25e9d48b1ddb97e8a550f67dc901fcfa18352dd90ee43",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "14918882",
+      "title": "Setting Reference Loop Handling Service",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918882.json",
+      "sha256": "807f4c4e3c5369e1360e63ad5c8e39981e827875b50789aa15a2cbb3ea12d740",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "14918898",
+      "title": "Creating Data Transfer Objects (DTO) Classes",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918898.json",
+      "sha256": "b35f4057f3b1d0b63f8da12bf89dc2d1f5ffe17d6fe284c25e7e93f3d1e381f9",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "14918902",
+      "title": "Adding AutoMapper",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918902.json",
+      "sha256": "7809a2d0e78eb56170aec8c1b95bbd8157f5c6c9e1bf29cbc3e8acab27a9a222",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "14918908",
+      "title": "Creating GetEvent Action",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918908.json",
+      "sha256": "c8f83b11ef782e90aa7b101a7effb4ba04853ca7e6477978652ec80f06319f00",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "14918916",
+      "title": "Creating Search By Date Action",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918916.json",
+      "sha256": "1f945eba79745a2624944d54491e7d1f633a1ebe1d9c69d67e43dde049eb5659",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "14918926",
+      "title": "Creating Post Action For Creating an Event",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918926.json",
+      "sha256": "ecb6f04fe505a10af47e98e719bc8c14d6bdba75158fe53d603df0e461119584",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "14918932",
+      "title": "Testing and Debugging Foreign Keys Relationships",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918932.json",
+      "sha256": "1a4aab8a291faff5e55a40e04d2c4f09df75a495a2f911d76ce0f98e92f2f6c8",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "14918938",
+      "title": "Finishing and Testing Creation of an Event",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918938.json",
+      "sha256": "73639a881e12e64bac6273d43c361ac2a22295bb4957db0f2c8be14ac63a47d5",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "14918942",
+      "title": "Creating Put Action for Event",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918942.json",
+      "sha256": "3451ad3647dfcd86db0437d2adf7538ea991bbb02e41b464e511bbedf9cdef28",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "14918950",
+      "title": "Configuring AutoMapper Profile and Testing Update",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918950.json",
+      "sha256": "709680a47b242323a9848fac50860f12bc5c8b2e380f3b17b2917ec4ec09a713",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "14918958",
+      "title": "Creating a Delete Action for Event",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/14918958.json",
+      "sha256": "5f4ba76a344c3e7f5d030ded9f3f86d4842ea8fb58ba7365f65e67e7e7dc2313",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "14918976",
+      "title": "Creating Comedians Controller",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918976.json",
+      "sha256": "b2ef6a67b403db7d30bc789e3cc84891ecda900c80cb904545f455bdb67262ca",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "14918978",
+      "title": "Creating GetComedians Action",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918978.json",
+      "sha256": "0793703fc1f727f436c62c64246eadc331480d18f747bfe23af731121f2452ac",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "14918980",
+      "title": "Creating GetComedian Action",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918980.json",
+      "sha256": "8dd5af5196395010a49acf6b626a66e43c30970a13a59b7613a6d03c0ac4c630",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "14918982",
+      "title": "Creating GetComediansByEvent Action",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918982.json",
+      "sha256": "f50de2d2338b7a0b1db563b8ee61549702b69fd936023566dfd6c9dafb5fe115",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "14918988",
+      "title": "Testing Get Requests For Comedians",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918988.json",
+      "sha256": "723c2f2cb9d465285f0d83cdd813f7d4512e789b3d93adafa53217e13db95bc6",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "14918992",
+      "title": "Setting Up Profile For Gigs and Comedians Relationship",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918992.json",
+      "sha256": "d9723492d849711900ecd7321107ba19a4b0c0bd53bac58d53f4e13f7ce2aa8e",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "14918994",
+      "title": "Creating Post Action for Comedian",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14918994.json",
+      "sha256": "9e889b6ff13f0717a142863610c07a1d5984af1b062e4add9aa2bc4ec19268f7",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "14919000",
+      "title": "Creating Put Action for Comedian",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14919000.json",
+      "sha256": "fe05c0828b8c786c83c2d314b1266276e399f4e0917da85cce2548cd7f4a705c",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "14919006",
+      "title": "Creating Delete Action for Comedian",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/14919006.json",
+      "sha256": "9fb7338966b5c21f67b6db01ba0527e4d26a81b254006f68c388b63d3e7e87e9",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "14919016",
+      "title": "Creating HttpGet Actions for Gigs",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919016.json",
+      "sha256": "513240438c2a3f7ad172cefe63dd4162569adada6712c8ac36cc8e2e49b2106f",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "14919022",
+      "title": "Testing HttpGet Requests for Gigs",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919022.json",
+      "sha256": "fcf62d445c1620beb8c647cffef11f98650a5d13263ca7d2811c009366675d37",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "14919028",
+      "title": "Creating Post, Put, and Delete Actions for Gigs",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919028.json",
+      "sha256": "106fb1ccd34838efbe0bc088026edbe7ac15bd327528e5d41629a3b1eb86fdef",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "14919032",
+      "title": "Testing Post, Put, and Delete HttpRequests for Gigs",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919032.json",
+      "sha256": "1d8fc689c0e3e95ca4c3d19b8d58eda934a854a66bbbe2632257907da9743355",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "14919036",
+      "title": "Creating Post, Put, and Delete Actions for Venues",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919036.json",
+      "sha256": "ce9604cfc03faab2d8ed96ead25bab219156da9b9e3eceb674bdc309bcbc50f2",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "14919040",
+      "title": "Testing Post, Put, and Delete HttpRequests for Venues",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/14919040.json",
+      "sha256": "8537c13bb76539fd32479b4384a7d411eb4f746376bb7cef6e676fd06465d3a7",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "14955778",
+      "title": "Look back at what you learned",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/14955778.json",
+      "sha256": "43cdf116ecb8621219af2ffbefc7024ed13fdf7dbacfefd4a582a87ff1310d45",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "17083938",
+      "title": "Bonus Lecture",
+      "section": 8,
+      "status": "article"
+    }
+  ]
+}
