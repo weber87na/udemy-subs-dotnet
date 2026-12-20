@@ -1,0 +1,235 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423981",
+  "title": "Download llava vision model for Ollama",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d457b1fce71a2640a2e04bb183d51872279632de916d42fa334d7a8d05a67e47",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 4.8,
+      "en": "In this video we are going to download Level Vision model for Olema.",
+      "zh": "這堂課要下載 Ollama 的 LLaVA 視覺模型。"
+    },
+    {
+      "start": 5.16,
+      "end": 15.92,
+      "en": "We will walk through the process of running the Olema container locally, finding the level model in Olmert's model library and downloading it for on premises computer vision task.",
+      "zh": "介紹如何在本機執行 Ollama 容器，在模型庫找到 LLaVA，再下載供內部部署的電腦視覺任務使用。"
+    },
+    {
+      "start": 16.16,
+      "end": 22.76,
+      "en": "By the end, we will be ready to do image analysis using the lever on our local machine with Olema.",
+      "zh": "最後就能在本機透過 Ollama 與 LLaVA 分析影像。"
+    },
+    {
+      "start": 23.2,
+      "end": 26.44,
+      "en": "So first of all, let's see what's available on Olema.",
+      "zh": "先看看 Ollama 有哪些選擇。"
+    },
+    {
+      "start": 26.68,
+      "end": 33.48,
+      "en": "If you go to the Olema website with Olema, you will find a massive library of open source models.",
+      "zh": "前往 Ollama 網站，可以找到大量開放原始碼模型。"
+    },
+    {
+      "start": 33.6,
+      "end": 35.88,
+      "en": "You can click the models in here.",
+      "zh": "點選 Models。"
+    },
+    {
+      "start": 36.12,
+      "end": 41.12,
+      "en": "And here you can see that we can filter with the vision models by clicking this button.",
+      "zh": "點這個按鈕，可以篩選視覺模型。"
+    },
+    {
+      "start": 41.36,
+      "end": 46.84,
+      "en": "And here you can see the all Vision and multi models inside of the Olema ecosystem.",
+      "zh": "這裡能看到 Ollama 生態系中的視覺與多模態模型。"
+    },
+    {
+      "start": 47.24,
+      "end": 51.2,
+      "en": "After filtering vision models you can see listing in here.",
+      "zh": "篩選後，模型就列在這裡。"
+    },
+    {
+      "start": 51.4,
+      "end": 56.48,
+      "en": "So one of the most popular and important model in this category is lava.",
+      "zh": "其中最受歡迎、重要的模型之一是 LLaVA。"
+    },
+    {
+      "start": 56.76,
+      "end": 58.48,
+      "en": "So let's click the lava.",
+      "zh": "點選 LLaVA。"
+    },
+    {
+      "start": 58.76,
+      "end": 62.76,
+      "en": "Lava stands for the Large Language and Vision Assistant.",
+      "zh": "LLaVA 代表 Large Language and Vision Assistant。"
+    },
+    {
+      "start": 63,
+      "end": 73.49,
+      "en": "It is a powerful model that combines great language component with a vision component, ideal for tasks like object recognition, scene description, and visual query.",
+      "zh": "它結合強大的語言與視覺元件，適合物件辨識、場景描述與視覺查詢。"
+    },
+    {
+      "start": 73.85,
+      "end": 78.33,
+      "en": "And this is the model we are going to use in here for that purpose.",
+      "zh": "這就是我們要使用的模型。"
+    },
+    {
+      "start": 78.37,
+      "end": 84.21000000000001,
+      "en": "Please open your Docker desktop and find your container into your Docker desktop.",
+      "zh": "開啟 Docker Desktop，找到容器。"
+    },
+    {
+      "start": 84.37,
+      "end": 87.89,
+      "en": "I'm going to come here and find our container.",
+      "zh": "我在這裡找到容器，"
+    },
+    {
+      "start": 88.33,
+      "end": 90.45,
+      "en": "Here you can see the ulema in here.",
+      "zh": "可以看到 Ollama。"
+    },
+    {
+      "start": 90.61,
+      "end": 100.61,
+      "en": "I'm going to start the container on Docker desktop and go to the container and open the exact column in order to start interactive terminal.",
+      "zh": "啟動容器，進入後開啟 Exec 分頁，啟動互動式終端機。"
+    },
+    {
+      "start": 101.05,
+      "end": 103.81,
+      "en": "As you remember that we can use commands in here.",
+      "zh": "還記得，可以在這裡輸入命令。"
+    },
+    {
+      "start": 103.81,
+      "end": 110.61,
+      "en": "So I'm going to use list and verify that we have only two module under the container in Docker desktop.",
+      "zh": "用 list 確認 Docker Desktop 容器目前只有兩個模型。"
+    },
+    {
+      "start": 110.77000000000001,
+      "end": 115.05,
+      "en": "Now we are going to download one more module for the vision operations.",
+      "zh": "現在再下載一個視覺模型。"
+    },
+    {
+      "start": 115.05,
+      "end": 117.41,
+      "en": "So come here and copy this command.",
+      "zh": "到這裡複製命令。"
+    },
+    {
+      "start": 117.61,
+      "end": 124.37,
+      "en": "And after that I'm going to come here and we will run this command which is the Ulema Runlevel.",
+      "zh": "接著執行 ollama run llava。"
+    },
+    {
+      "start": 124.65,
+      "end": 126.73,
+      "en": "And this will begin the download.",
+      "zh": "就會開始下載。"
+    },
+    {
+      "start": 126.73,
+      "end": 132.41,
+      "en": "And depending on your internet connection, this might take a few minutes to download.",
+      "zh": "依網路速度，可能需要幾分鐘。"
+    },
+    {
+      "start": 132.41,
+      "end": 134.21,
+      "en": "Vision modules can be ready.",
+      "zh": "視覺模型可能較大。"
+    },
+    {
+      "start": 134.61,
+      "end": 141.13,
+      "en": "Okay, the download is completed as the vision modules can be quite large, about 4.1GB.",
+      "zh": "好了，下載完成。這個視覺模型約 4.1 GB。"
+    },
+    {
+      "start": 141.32999999999998,
+      "end": 146.97,
+      "en": "It takes more minutes for me and due to we use the run command.",
+      "zh": "我花了幾分鐘，因為使用 run 命令，"
+    },
+    {
+      "start": 147.01,
+      "end": 149.41,
+      "en": "This will be download level model.",
+      "zh": "它會先下載 LLaVA，"
+    },
+    {
+      "start": 149.41,
+      "end": 153.77,
+      "en": "And after that run this level model inside of the container.",
+      "zh": "再於容器內執行。"
+    },
+    {
+      "start": 154.13,
+      "end": 163.49,
+      "en": "But instead of using level model in here, I'm going to use Ctrl D and use that list command to verify",
+      "zh": "不在這裡操作模型，先用 Ctrl+D 離開，再用 list 確認"
+    },
+    {
+      "start": 163.53,
+      "end": 166.05,
+      "en": "our model listing our container.",
+      "zh": "容器中的模型清單。"
+    },
+    {
+      "start": 166.09,
+      "end": 173.13,
+      "en": "Here you can see that the level latest model in your list right alongside with any other models.",
+      "zh": "可以看到 llava:latest，與其他模型並列。"
+    },
+    {
+      "start": 173.13,
+      "end": 177.57,
+      "en": "We have downloaded lemma 3.2 and all mini embeddings model.",
+      "zh": "先前下載了 Llama 3.2 與 all-minilm 嵌入模型。"
+    },
+    {
+      "start": 177.61,
+      "end": 181.41,
+      "en": "Now we can see lemma model under the R lemma container.",
+      "zh": "現在 Ollama 容器也能看到 LLaVA。"
+    },
+    {
+      "start": 181.77,
+      "end": 183.13,
+      "en": "So what is next?",
+      "zh": "接下來呢？"
+    },
+    {
+      "start": 183.37,
+      "end": 188.41,
+      "en": "The next we are going to ready to make image analysis with local model.",
+      "zh": "接著準備以本機模型進行影像分析。"
+    }
+  ]
+}

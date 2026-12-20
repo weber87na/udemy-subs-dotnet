@@ -1,0 +1,637 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525089",
+  "title": "Run & Test .NET Chat App RAG Solution",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4793de69e197c6c7c8b537f4f57c76b402c68a235c69e33131019d7d099e558c",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.24,
+      "en": "In this video, we are going to run and test our dotnet chat application with rake solution.",
+      "zh": "這堂課會執行並測試 .NET RAG 聊天應用程式。"
+    },
+    {
+      "start": 6.52,
+      "end": 10.4,
+      "en": "Now it is time to configure, launch and interact with the application.",
+      "zh": "現在要設定、啟動並與應用程式互動，"
+    },
+    {
+      "start": 10.52,
+      "end": 14.6,
+      "en": "In order to see the retrieval augmented generation process in action.",
+      "zh": "看看檢索增強生成的實際運作。"
+    },
+    {
+      "start": 14.92,
+      "end": 18.44,
+      "en": "First of all we have to configure access to GitHub modules.",
+      "zh": "首先設定 GitHub Models 存取。"
+    },
+    {
+      "start": 18.64,
+      "end": 24.08,
+      "en": "So before running the application, ensure that you set up the secret credentials for GitHub modules.",
+      "zh": "執行前，確認已設定 GitHub Models 的祕密認證資料。"
+    },
+    {
+      "start": 24.28,
+      "end": 28.88,
+      "en": "Right click and you can click the Manage User Secrets and add a secret.",
+      "zh": "按右鍵選 Manage User Secrets，加入祕密。"
+    },
+    {
+      "start": 29.12,
+      "end": 34.72,
+      "en": "And after that we are going to run the application with right click Set as Startup Project.",
+      "zh": "接著按右鍵，設為啟始專案，執行應用程式。"
+    },
+    {
+      "start": 34.84,
+      "end": 38.72,
+      "en": "But before starting the application I am going to change our GitHub modules.",
+      "zh": "不過啟動之前，我要更改 GitHub Models 模型。"
+    },
+    {
+      "start": 38.72,
+      "end": 45.44,
+      "en": "If you go to the Program.cs as you remember that this template, generate these codes and connect the GPT for Omni.",
+      "zh": "到 Program.cs，還記得範本原先連接的是 GPT-4o mini。"
+    },
+    {
+      "start": 45.72,
+      "end": 55.32,
+      "en": "Since GPT five is launched, I'm going to change four oh to five in order to access the latest GPT five mini model and save this Program.cs.",
+      "zh": "因為 GPT-5 已推出，我把 4o 改成 5，存取新的 GPT-5 mini，再儲存 Program.cs。"
+    },
+    {
+      "start": 55.48,
+      "end": 57.32,
+      "en": "Now we can run this application.",
+      "zh": "現在可以執行。"
+    },
+    {
+      "start": 58.44,
+      "end": 61.34,
+      "en": "So after that we will see console logs.",
+      "zh": "接著會看到主控台記錄。"
+    },
+    {
+      "start": 61.34,
+      "end": 66.1,
+      "en": "As you can see that this will be starting processing the example emergency kit.",
+      "zh": "這裡開始處理範例緊急求生包。"
+    },
+    {
+      "start": 66.14,
+      "end": 67.94,
+      "en": "Here you can see the console logs.",
+      "zh": "可以看到主控台記錄。"
+    },
+    {
+      "start": 67.94,
+      "end": 73.74,
+      "en": "First of all the first log comes from the processing example emergency survival Kit PDF.",
+      "zh": "第一筆記錄是處理範例 Emergency Survival Kit PDF。"
+    },
+    {
+      "start": 73.94,
+      "end": 77.14,
+      "en": "And after that processing example GPS the watch PDF.",
+      "zh": "接著處理範例 GPS Watch PDF。"
+    },
+    {
+      "start": 77.42,
+      "end": 78.74,
+      "en": "That means this will be.",
+      "zh": "也就是"
+    },
+    {
+      "start": 78.78,
+      "end": 82.9,
+      "en": "Start processing these two PDF files under the data folder.",
+      "zh": "開始處理 Data 資料夾中的兩份 PDF。"
+    },
+    {
+      "start": 83.06,
+      "end": 86.34,
+      "en": "And after that is set ingestion is up to date.",
+      "zh": "之後顯示 Ingestion is up to date。"
+    },
+    {
+      "start": 86.5,
+      "end": 90.22,
+      "en": "That means the application is starting the ingestion process.",
+      "zh": "這代表應用程式啟動了資料匯入流程。"
+    },
+    {
+      "start": 90.22,
+      "end": 92.9,
+      "en": "How the application starting with ingestion.",
+      "zh": "啟動時如何匯入資料？"
+    },
+    {
+      "start": 92.9,
+      "end": 99.53999999999999,
+      "en": "As you remember that if you go back to our solution and go to the programs, yes, you can see that at the end of the program.",
+      "zh": "回到方案的 Program.cs，可以看到程式結尾，"
+    },
+    {
+      "start": 99.62,
+      "end": 99.94,
+      "en": "Yes.",
+      "zh": "也就是 Program.cs，"
+    },
+    {
+      "start": 99.94,
+      "end": 108.53999999999999,
+      "en": "After configuring all these dependency injections and building the web application here, you can see that we are using data ingestion that ingest data.",
+      "zh": "完成相依性注入設定並建立網頁應用程式後，會使用資料匯入的"
+    },
+    {
+      "start": 108.53999999999999,
+      "end": 109.34,
+      "en": "Async method.",
+      "zh": "IngestDataAsync 方法。"
+    },
+    {
+      "start": 109.5,
+      "end": 112.97999999999999,
+      "en": "When starting application this will be looking to data directory.",
+      "zh": "啟動時會檢查 Data 目錄。"
+    },
+    {
+      "start": 113.02000000000001,
+      "end": 118.18,
+      "en": "It has found the sample PDF file under the data folder and process them.",
+      "zh": "找到範例 PDF 並加以處理。"
+    },
+    {
+      "start": 118.18,
+      "end": 119.66,
+      "en": "It is extracting the text.",
+      "zh": "擷取文字、"
+    },
+    {
+      "start": 119.8,
+      "end": 128.52,
+      "en": "creating embeddings and saving everything to our local disk vector store where these all embeddings and vectors are stored into our application.",
+      "zh": "產生嵌入向量，再全部存進本機磁碟向量儲存庫。"
+    },
+    {
+      "start": 128.64,
+      "end": 134.48,
+      "en": "If you right click the chat application and open in the File Explorer, if you go to your bin debug",
+      "zh": "在聊天應用程式按右鍵，用檔案總管開啟，進入 bin/Debug/"
+    },
+    {
+      "start": 134.64,
+      "end": 146.36,
+      "en": "net nine and go to the this file you can go to at the end of this file and see the vector store database, which is our SQLite database storing the all vectors and embeddings.",
+      "zh": "net9.0，再到這個位置，就能看到儲存向量與嵌入資料的 SQLite 向量儲存庫資料庫。"
+    },
+    {
+      "start": 146.6,
+      "end": 152.44,
+      "en": "So after that we can go to our web application and it has start our web application.",
+      "zh": "之後可以前往已啟動的網頁應用程式。"
+    },
+    {
+      "start": 152.44,
+      "end": 155.96,
+      "en": "And here you can see our chat window and chat application.",
+      "zh": "這裡是聊天視窗。"
+    },
+    {
+      "start": 155.96,
+      "end": 159.07999999999998,
+      "en": "It is clean, simple and ready for our questions.",
+      "zh": "乾淨、簡單，已準備好接受問題。"
+    },
+    {
+      "start": 159.28,
+      "end": 164.96,
+      "en": "Let's ask it something that it could only know if it has actually read the sample documents.",
+      "zh": "問一個只有讀過範例文件才知道答案的問題。"
+    },
+    {
+      "start": 165.07999999999998,
+      "end": 169.72,
+      "en": "And we will ask a question about what is included in the survival kit.",
+      "zh": "我們會問：「求生包裡包含什麼？」"
+    },
+    {
+      "start": 169.92000000000002,
+      "end": 176.48,
+      "en": "As you remember that we have a PDF regarding the survival kit, and this will be retrieved from this document.",
+      "zh": "還記得有一份求生包 PDF，答案會從那份文件檢索。"
+    },
+    {
+      "start": 176.6,
+      "end": 185.02,
+      "en": "So I am going to write this question and hit enter to ask our AI model, which is about ingested data from the example PDF file.",
+      "zh": "輸入問題並按 Enter，詢問 AI 模型關於範例 PDF 匯入資料的內容。"
+    },
+    {
+      "start": 186.14,
+      "end": 190.9,
+      "en": "So let's wait for a while and wait for the GPT five mini responding to us.",
+      "zh": "稍等 GPT-5 mini 回應。"
+    },
+    {
+      "start": 190.94,
+      "end": 194.1,
+      "en": "Here you can see that now it is preparing his.",
+      "zh": "可以看到，它正在準備"
+    },
+    {
+      "start": 196.38,
+      "end": 202.22,
+      "en": "It is response by checking our PDF ingested document and combining with the LLM response.",
+      "zh": "回應，查閱已匯入的 PDF 文件，並結合 LLM 的回答。"
+    },
+    {
+      "start": 203.1,
+      "end": 210.02,
+      "en": "After waiting for a certain time, we will see response comes from the LLM including the citations.",
+      "zh": "等一會兒，就會看到包含引用來源的 LLM 回應。"
+    },
+    {
+      "start": 213.66,
+      "end": 218.78,
+      "en": "Here you can see the response comes from GPT five including the citations.",
+      "zh": "這裡是 GPT-5 的回應，附有引用來源。"
+    },
+    {
+      "start": 218.78,
+      "end": 221.86,
+      "en": "You can see that it is detailed and it is accurate.",
+      "zh": "內容詳細而準確。"
+    },
+    {
+      "start": 221.86,
+      "end": 225.46,
+      "en": "And most importantly look at these citations at the end.",
+      "zh": "最重要的是看結尾的引用。"
+    },
+    {
+      "start": 225.54,
+      "end": 228.02,
+      "en": "This is the power of the reg application.",
+      "zh": "這就是 RAG 應用程式的能力。"
+    },
+    {
+      "start": 228.06,
+      "end": 235.3,
+      "en": "The AI isn't just giving us an answer, it is showing us it is work and the application responds with the answer to the question.",
+      "zh": "AI 不只給答案，也展示依據，應用程式會回應問題，"
+    },
+    {
+      "start": 235.3,
+      "end": 238.1,
+      "en": "Provide the citations, valid the font data.",
+      "zh": "並提供引用，驗證資料來源。"
+    },
+    {
+      "start": 238.26,
+      "end": 243.36,
+      "en": "You can click one of the citations to be directed to the relevant section of the example files.",
+      "zh": "點選引用，就能前往範例檔案的相關段落。"
+    },
+    {
+      "start": 243.44,
+      "end": 245.6,
+      "en": "For example, I am going to click first one.",
+      "zh": "例如，我點第一個。"
+    },
+    {
+      "start": 245.8,
+      "end": 248.8,
+      "en": "And here you can see that we clicked the citation.",
+      "zh": "這裡點下引用後，"
+    },
+    {
+      "start": 248.8,
+      "end": 256.28,
+      "en": "And it takes us directly to the source of the PDF and even highlights the exact passage it used to formulate the answer.",
+      "zh": "就直接前往原始 PDF，甚至反白標出形成答案時使用的確切段落。"
+    },
+    {
+      "start": 256.4,
+      "end": 263.32,
+      "en": "This is how Rec builds user trust and ensures the AI's answers are grounded in the facts from your documents.",
+      "zh": "RAG 透過這種方式建立信任，讓答案以文件中的事實為依據。"
+    },
+    {
+      "start": 263.68,
+      "end": 266.36,
+      "en": "So now we can send a follow up question.",
+      "zh": "接著可以追問。"
+    },
+    {
+      "start": 266.44,
+      "end": 277.72,
+      "en": "After answering this question, you can see that we asked for the what is included in the survival kit, and after that, you can see that we have some of the follow up questions that we can ask the AI.",
+      "zh": "我們剛問求生包包含什麼，回答後也會看到一些可詢問 AI 的後續問題。"
+    },
+    {
+      "start": 277.96,
+      "end": 282.36,
+      "en": "So now I am going to send another question for the LLM.",
+      "zh": "現在再送一個問題給 LLM。"
+    },
+    {
+      "start": 282.36,
+      "end": 287.96,
+      "en": "Here you can see that I have asked which part of these are essential for the cold weather.",
+      "zh": "我問：「其中哪些物品對寒冷天氣是必要的？」"
+    },
+    {
+      "start": 288.24,
+      "end": 294.48,
+      "en": "So as you can see that I am not saying again survival kit and hit the enter or click the send button.",
+      "zh": "可以看到，我沒再次提到求生包，直接按 Enter 或 Send。"
+    },
+    {
+      "start": 294.68,
+      "end": 298.25,
+      "en": "Notice that I didn't need to say survival kit again.",
+      "zh": "注意，不必再說一次求生包。"
+    },
+    {
+      "start": 298.57,
+      "end": 305.29,
+      "en": "The AI used the history of our chat to understand my question, and again, as you can see that it gives",
+      "zh": "AI 利用聊天歷程理解問題，再給出"
+    },
+    {
+      "start": 305.33,
+      "end": 311.49,
+      "en": "a specific helpful answer, complete with citations pointing to the relevant section in the document.",
+      "zh": "具體有用的答案，也附上文件相關段落的引用。"
+    },
+    {
+      "start": 311.73,
+      "end": 316.85,
+      "en": "If you can click the citation, you can see the related part into our PDF files.",
+      "zh": "點引用，就能看到 PDF 的相關部分。"
+    },
+    {
+      "start": 317.05,
+      "end": 321.69,
+      "en": "So as you can see that we have successfully get response from our git application.",
+      "zh": "我們已成功從聊天應用程式取得回應。"
+    },
+    {
+      "start": 321.69,
+      "end": 328.33,
+      "en": "But before running this follow up question, I understand that GPT five is more tidy rate limiting settings.",
+      "zh": "不過在送出追問前，我發現 GPT-5 的速率限制比較嚴格。"
+    },
+    {
+      "start": 328.33,
+      "end": 331.01,
+      "en": "It is hard to get response from GPT five.",
+      "zh": "比較難取得 GPT-5 回應。"
+    },
+    {
+      "start": 331.21,
+      "end": 338.13,
+      "en": "For that reason, before sending the follow up questions, I am going to open the R program CS and go back to GPT four.",
+      "zh": "因此，追問之前，我會開啟 Program.cs，換回 GPT-4，"
+    },
+    {
+      "start": 338.73,
+      "end": 339.97,
+      "en": "In the program stage.",
+      "zh": "在 Program.cs 裡修改。"
+    },
+    {
+      "start": 340.01,
+      "end": 345.21,
+      "en": "By this way, we can get results very fast and very big rate meetings.",
+      "zh": "這樣能更快取得結果，速率限制也比較寬鬆。"
+    },
+    {
+      "start": 345.53,
+      "end": 349.45,
+      "en": "So if you remember our codes, first of all, we ingest the documents.",
+      "zh": "回顧程式，首先會在"
+    },
+    {
+      "start": 349.45,
+      "end": 355.17,
+      "en": "When the application is starting and the application scanned our data folder, generating the embeddings",
+      "zh": "應用程式啟動時匯入文件，掃描 Data 資料夾，替新增的 PDF 或文字檔產生嵌入向量，"
+    },
+    {
+      "start": 355.17,
+      "end": 365.71,
+      "en": "for any new PDFs or text file and also these embeddings after that stored locally with using the SQLite local database enabling to face semantic lookup.",
+      "zh": "再用 SQLite 本機資料庫儲存，供快速語意查找。"
+    },
+    {
+      "start": 365.99,
+      "end": 370.75,
+      "en": "And after that when we are sending the user prompt into our chat window.",
+      "zh": "接著將使用者提示詞送到聊天視窗時，"
+    },
+    {
+      "start": 370.99,
+      "end": 371.27,
+      "en": "This.",
+      "zh": "這個流程"
+    },
+    {
+      "start": 371.27,
+      "end": 382.99,
+      "en": "Basically each user prompt is also converted into embeddings, which the application compares against the document embeddings to find relevant passages, and after that this will be perform vector search",
+      "zh": "也會把每個提示詞轉成嵌入向量，與文件嵌入向量比較，找出相關段落，再執行向量搜尋，"
+    },
+    {
+      "start": 383.03,
+      "end": 383.55,
+      "en": "retrieval.",
+      "zh": "也就是檢索與"
+    },
+    {
+      "start": 383.55,
+      "end": 384.51,
+      "en": "Augmented part.",
+      "zh": "增強的部分。"
+    },
+    {
+      "start": 384.63,
+      "end": 389.23,
+      "en": "We said that it is using function calling to perform the vector search operation.",
+      "zh": "我們透過函式呼叫執行向量搜尋。"
+    },
+    {
+      "start": 389.47,
+      "end": 392.31,
+      "en": "And lastly this will be response generation.",
+      "zh": "最後是產生回應。"
+    },
+    {
+      "start": 392.35,
+      "end": 401.31,
+      "en": "Once the relevant passage are retrieved, the LM compose a final answer referencing the retrieval documents and send back to our this response.",
+      "zh": "取得相關段落後，LLM 會參照檢索文件組成最終答案，再傳回回應。"
+    },
+    {
+      "start": 401.59000000000003,
+      "end": 407.43,
+      "en": "So now we are going to put breakpoint and understand how we can perform the vector search operation.",
+      "zh": "現在設中斷點，了解向量搜尋如何執行。"
+    },
+    {
+      "start": 407.63,
+      "end": 411.03,
+      "en": "So now I am going to stop again and start from scratch.",
+      "zh": "我先停止，再重新開始。"
+    },
+    {
+      "start": 411.03,
+      "end": 415.35,
+      "en": "But before that I am going to go to the Chat razor page in here.",
+      "zh": "不過先到 Chat.razor 頁面。"
+    },
+    {
+      "start": 415.67,
+      "end": 424.85,
+      "en": "And in this page I'm going to scroll down and find the search async function that we registered as a tool in the beginning of the on initialize method.",
+      "zh": "往下找到 SearchAsync，它在初始化方法開頭註冊為工具。"
+    },
+    {
+      "start": 424.93,
+      "end": 435.93,
+      "en": "So if you go to search async and put a breakpoint, we can understand that when we decide to trigger search async method when we are talking with the LM into chat window.",
+      "zh": "在 SearchAsync 設中斷點，就能了解與 LLM 聊天時，何時會觸發這個方法。"
+    },
+    {
+      "start": 436.09,
+      "end": 442.05,
+      "en": "So now let's restart our application with a debugger attached and ask two very different question.",
+      "zh": "現在附加偵錯器，重新啟動應用程式，問兩個很不同的問題。"
+    },
+    {
+      "start": 442.25,
+      "end": 444.09,
+      "en": "Let me run this application.",
+      "zh": "先執行應用程式。"
+    },
+    {
+      "start": 444.33,
+      "end": 447.37,
+      "en": "So we will ask first a simple conversational prompt.",
+      "zh": "第一個是簡單的對話提示詞。"
+    },
+    {
+      "start": 447.37,
+      "end": 451.01,
+      "en": "For example come here and ask for the how are you?",
+      "zh": "例如問：「你好嗎？」"
+    },
+    {
+      "start": 451.21,
+      "end": 455.73,
+      "en": "It is not related for our documents so see how it going responding.",
+      "zh": "它和文件無關，看看如何回答。"
+    },
+    {
+      "start": 455.93,
+      "end": 460.81,
+      "en": "As you can see that the LM return response but not trigger our function.",
+      "zh": "可以看到，LLM 回答了，但沒有觸發函式。"
+    },
+    {
+      "start": 460.81,
+      "end": 461.85,
+      "en": "So nothing happened.",
+      "zh": "所以沒有發生其他事。"
+    },
+    {
+      "start": 461.89,
+      "end": 463.73,
+      "en": "Our breakpoint was not hit.",
+      "zh": "中斷點沒有命中。"
+    },
+    {
+      "start": 463.93,
+      "end": 470.29,
+      "en": "The AI correctly determined that it didn't need to search any documents to answer this simple question.",
+      "zh": "AI 正確判斷，這個簡單問題不必搜尋文件。"
+    },
+    {
+      "start": 470.65,
+      "end": 472.21,
+      "en": "Okay, now for the real test.",
+      "zh": "現在進行真正測試。"
+    },
+    {
+      "start": 472.25,
+      "end": 475.89,
+      "en": "Let's ask a question that requires knowledge from the documents.",
+      "zh": "問一個需要文件知識的問題。"
+    },
+    {
+      "start": 475.90999999999997,
+      "end": 481.23,
+      "en": "For example, I am going to ask which sensors are included in Trailmaster GPC watch.",
+      "zh": "例如：「Trailmaster GPS 手錶包含哪些感測器？」"
+    },
+    {
+      "start": 481.39,
+      "end": 488.31,
+      "en": "This is related PDFs and expecting to trigger our search function to perform the vector search operation.",
+      "zh": "這與 PDF 有關，預期會觸發搜尋函式，執行向量搜尋。"
+    },
+    {
+      "start": 488.43,
+      "end": 493.55,
+      "en": "So please ask this question and it will trigger the function and perform the vector search.",
+      "zh": "送出問題，就會觸發函式並搜尋。"
+    },
+    {
+      "start": 493.59,
+      "end": 498.03,
+      "en": "As you can see that the breakpoint hit the or search async method.",
+      "zh": "可以看到，命中了 SearchAsync 的中斷點。"
+    },
+    {
+      "start": 498.03,
+      "end": 505.63,
+      "en": "And this is going to perform vector search operation in order to retrieve information and augment the prompt and get response from the LM.",
+      "zh": "接著執行向量搜尋，檢索資訊並增強提示詞，取得 LLM 回應。"
+    },
+    {
+      "start": 506.19,
+      "end": 512.79,
+      "en": "Hit F5 and continue our search operation and LM will be conclude the reason.",
+      "zh": "按 F5 繼續，讓 LLM 完成推理。"
+    },
+    {
+      "start": 513.59,
+      "end": 524.75,
+      "en": "As you can see that LM intelligently decide to call this search tool to retrieve the information from the vector database, and we have just covered the direct process in the act.",
+      "zh": "LLM 智慧地決定呼叫 Search 工具，從向量資料庫取回資訊，我們剛才就觀察了 RAG 的實際流程。"
+    },
+    {
+      "start": 524.75,
+      "end": 530.39,
+      "en": "And this will be returning a well-defined and accurate response according to these citations.",
+      "zh": "這會根據引用來源，傳回清楚而準確的答案。"
+    },
+    {
+      "start": 530.63,
+      "end": 536.27,
+      "en": "So this is a simple implementation of our regular workflow and using the function calling.",
+      "zh": "以上是利用函式呼叫，實作 RAG 流程的簡單示範。"
+    }
+  ]
+}

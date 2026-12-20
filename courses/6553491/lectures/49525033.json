@@ -1,0 +1,637 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525033",
+  "title": "Invoke .NET functions using GH gpt-5-mini model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2d87c10b9c229f602592810ad6cafbf2dbdf60858dee3c39a76e63383155ad1b",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.6,
+      "en": "In this video, we are going to invoke the Net functions using the GPT five mini model.",
+      "zh": "這堂課要透過 GPT-5 mini 呼叫 .NET 函式。"
+    },
+    {
+      "start": 5.92,
+      "end": 8.56,
+      "en": "That means we will explore how to invoke.",
+      "zh": "也就是探索如何從大型語言模型呼叫"
+    },
+    {
+      "start": 8.72,
+      "end": 18.24,
+      "en": "Net functions from a large language model, specifically GitHub modules, GPT five mini model, and using the Microsoft Extensions API package.",
+      "zh": ".NET 函式，具體使用 GitHub Models 的 GPT-5 mini 與 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 18.6,
+      "end": 27.16,
+      "en": "By enabling the function calling, we can make our AI interactions more powerful and structured, letting the LLM call our own.",
+      "zh": "啟用函式呼叫後，AI 互動會更強大、更有結構，讓 LLM 呼叫我們自己的"
+    },
+    {
+      "start": 27.32,
+      "end": 28.76,
+      "en": "Net methods directly.",
+      "zh": ".NET 方法。"
+    },
+    {
+      "start": 29.32,
+      "end": 34.68,
+      "en": "So in many cases, we want an AI model to do more than just generate the text.",
+      "zh": "很多時候，希望 AI 不只是產生文字。"
+    },
+    {
+      "start": 34.68,
+      "end": 39.48,
+      "en": "So we may want to call external APIs from the LLM, invoke the.",
+      "zh": "可能希望它呼叫外部 API，或呼叫"
+    },
+    {
+      "start": 39.64,
+      "end": 47.84,
+      "en": "Net functions to perform calculations or queries, or return the structured data in JSON, rather than just free form text.",
+      "zh": ".NET 函式執行計算與查詢，或傳回 JSON 結構化資料，而非自由文字。"
+    },
+    {
+      "start": 48.16,
+      "end": 53.84,
+      "en": "With using the Microsoft Extensions API package, we can easily hook these capabilities into our.",
+      "zh": "透過 Microsoft.Extensions.AI，可以輕鬆將這些能力接到"
+    },
+    {
+      "start": 54,
+      "end": 59.32,
+      "en": "Net code so the AI can request specific functions and handle them gracefully.",
+      "zh": ".NET 程式，讓 AI 要求執行特定函式，並妥善處理。"
+    },
+    {
+      "start": 59.72,
+      "end": 64.22,
+      "en": "So now let me explain how the function calling works in our example.",
+      "zh": "先說明範例中的函式呼叫流程。"
+    },
+    {
+      "start": 64.58,
+      "end": 66.26,
+      "en": "So it starts with the user.",
+      "zh": "從使用者開始。"
+    },
+    {
+      "start": 66.38,
+      "end": 73.53999999999999,
+      "en": "User asks a question prompt that requires external information like what is the weather in Istanbul?",
+      "zh": "使用者提出需要外部資訊的問題，例如伊斯坦堡的天氣如何？"
+    },
+    {
+      "start": 74.02,
+      "end": 85.26,
+      "en": "After that, the LM analyzes this and it thinks that I don't know the weather, but the developer gave me a tool which called Get Current Weather and I should use that tool with the location.",
+      "zh": "LLM 分析後，認為自己不知道天氣，但開發者提供了 GetCurrentWeather 工具，應以地點"
+    },
+    {
+      "start": 85.26,
+      "end": 93.3,
+      "en": "Istanbul and the LM then makes a request back to the Our.net application and saying that please execute",
+      "zh": "伊斯坦堡來呼叫。接著 LLM 向 .NET 應用程式送回要求，"
+    },
+    {
+      "start": 93.38,
+      "end": 100.53999999999999,
+      "en": "get current weather function for me for Istanbul parameter and our dotnet application runs the C sharp method.",
+      "zh": "請它以 Istanbul 參數執行 GetCurrentWeather，應用程式便執行 C# 方法。"
+    },
+    {
+      "start": 100.7,
+      "end": 104.86,
+      "en": "And then the method returns, for example 16 degrees and sunny.",
+      "zh": "方法可能傳回 16 度、晴天。"
+    },
+    {
+      "start": 105.25999999999999,
+      "end": 108.18,
+      "en": "And our app sent that result back to the LM.",
+      "zh": "應用程式再將結果送回 LLM。"
+    },
+    {
+      "start": 108.3,
+      "end": 114.86,
+      "en": "And finally the LM takes that piece of data and formulates a natural human friendly response.",
+      "zh": "最後，LLM 依這份資料組成自然、友善的人類語言回應。"
+    },
+    {
+      "start": 114.86,
+      "end": 118.94,
+      "en": "Like the weather in Istanbul is currently 16 degrees and sunny.",
+      "zh": "例如：伊斯坦堡目前 16 度，天氣晴朗。"
+    },
+    {
+      "start": 119.38,
+      "end": 123.26,
+      "en": "This entire back and forth happens seamlessly behind the scenes.",
+      "zh": "整個來回流程都在背景順暢進行。"
+    },
+    {
+      "start": 123.54,
+      "end": 128.32,
+      "en": "Our job is to set up the tools and let the AI figure out when to use them.",
+      "zh": "我們只需設定工具，讓 AI 判斷何時使用。"
+    },
+    {
+      "start": 128.44,
+      "end": 131.28,
+      "en": "So now let's develop this function into our.",
+      "zh": "現在在"
+    },
+    {
+      "start": 131.44,
+      "end": 132.4,
+      "en": "Net application.",
+      "zh": ".NET 應用程式中實作。"
+    },
+    {
+      "start": 132.44,
+      "end": 134.6,
+      "en": "Please open the R solution.",
+      "zh": "開啟方案。"
+    },
+    {
+      "start": 134.88,
+      "end": 138.96,
+      "en": "And now I have created a console application which called function call.",
+      "zh": "我已建立名為 FunctionCall 的主控台應用程式，"
+    },
+    {
+      "start": 139,
+      "end": 140.84,
+      "en": "Under the section five lm.",
+      "zh": "放在 Section5-LLMs 底下。"
+    },
+    {
+      "start": 141.04,
+      "end": 143.36,
+      "en": "And here you can see our console application.",
+      "zh": "這裡可以看到這個應用程式。"
+    },
+    {
+      "start": 143.6,
+      "end": 151.16,
+      "en": "As always we need to install our packages including the Microsoft Extensions AI, OpenAI and configure the user secrets.",
+      "zh": "同樣需要安裝 Microsoft.Extensions.AI、OpenAI 等套件，並設定 User Secrets。"
+    },
+    {
+      "start": 151.36,
+      "end": 154.64,
+      "en": "I am going to copy the old package from the text completion.",
+      "zh": "我會從 TextCompletion 複製之前的套件。"
+    },
+    {
+      "start": 154.68,
+      "end": 160.92000000000002,
+      "en": "Here you can see all packages that we have installed our previous examples under the text completion.",
+      "zh": "這裡是先前範例安裝的全部套件，"
+    },
+    {
+      "start": 161.07999999999998,
+      "end": 164.92000000000002,
+      "en": "In order to connect GitHub modules and GPT five mini module.",
+      "zh": "用來連接 GitHub Models 與 GPT-5 mini。"
+    },
+    {
+      "start": 165.2,
+      "end": 171.56,
+      "en": "And for that purpose, I'm going to copy this item group and go back to function calling and paste at this place.",
+      "zh": "複製這個 ItemGroup，再回到 FunctionCall 貼上。"
+    },
+    {
+      "start": 171.72,
+      "end": 174.36,
+      "en": "By this way, I don't need to install one by one.",
+      "zh": "就不用逐一安裝。"
+    },
+    {
+      "start": 174.4,
+      "end": 177.4,
+      "en": "Right click dependencies and manage NuGet packages.",
+      "zh": "在 Dependencies 按右鍵，選 Manage NuGet Packages。"
+    },
+    {
+      "start": 177.52,
+      "end": 183.24,
+      "en": "You can see that we have already installed these four packages for our function calling example.",
+      "zh": "可以看到函式呼叫範例已安裝四個套件。"
+    },
+    {
+      "start": 183.4,
+      "end": 193.46,
+      "en": "In order to communicate with the GPT five mini from the GitHub modules after installing these packages, the next thing is we need to configure user secrets for GitHub token.",
+      "zh": "安裝後，為了連線到 GitHub Models 的 GPT-5 mini，還要設定 GitHub 權杖的 User Secrets。"
+    },
+    {
+      "start": 193.46,
+      "end": 200.3,
+      "en": "You can right click and manage user secrets and copy and paste your user secret for GitHub authentication",
+      "zh": "按右鍵選 Manage User Secrets，複製貼上 GitHub 驗證所需的祕密，"
+    },
+    {
+      "start": 200.3,
+      "end": 206.42000000000002,
+      "en": "as a GitHub modules token, and paste your token that we have get from the developer settings from GitHub.",
+      "zh": "以 GitHub Models 權杖設定，填入先前在 GitHub 開發人員設定取得的權杖。"
+    },
+    {
+      "start": 206.62,
+      "end": 212.7,
+      "en": "So now we can start writing the code in our program.cs under the function called console application.",
+      "zh": "現在可以在 FunctionCall 的 Program.cs 撰寫程式。"
+    },
+    {
+      "start": 213.1,
+      "end": 219.18,
+      "en": "Basically, we will use Microsoft Extension app package to send and receive requests to the AI model.",
+      "zh": "基本上透過 Microsoft.Extensions.AI 與 AI 模型傳送、接收請求。"
+    },
+    {
+      "start": 219.38,
+      "end": 225.06,
+      "en": "But this time, in order to enable function calling, we can create our jet client directly.",
+      "zh": "但這次為了啟用函式呼叫，不能直接建立聊天用戶端。"
+    },
+    {
+      "start": 225.3,
+      "end": 227.82,
+      "en": "We need to use the chat client builder.",
+      "zh": "需要 ChatClientBuilder。"
+    },
+    {
+      "start": 228.02,
+      "end": 232.38,
+      "en": "So let me develop first and after that I will explain all the codes one by one.",
+      "zh": "我先開發，再逐一說明。"
+    },
+    {
+      "start": 232.78,
+      "end": 237.14,
+      "en": "First of all, I'm going to get the credentials from the user secrets.",
+      "zh": "首先從 User Secrets 取得認證資訊，"
+    },
+    {
+      "start": 239.82,
+      "end": 241.62,
+      "en": "With these using statements.",
+      "zh": "使用這些 using 陳述式。"
+    },
+    {
+      "start": 241.66,
+      "end": 248.94,
+      "en": "And after that I am going to create a chat client object with using the Chat Client Builder class.",
+      "zh": "接著透過 ChatClientBuilder 類別建立聊天用戶端物件。"
+    },
+    {
+      "start": 249.94,
+      "end": 256.44,
+      "en": "By this way we can activate function calling and after that, of course, we need to define chat options.",
+      "zh": "這樣就能啟用函式呼叫，然後定義 ChatOptions，"
+    },
+    {
+      "start": 256.68,
+      "end": 263.64,
+      "en": "In order to define our function and adding the tools under the chat options.",
+      "zh": "在其中定義函式，並加入 Tools。"
+    },
+    {
+      "start": 263.84,
+      "end": 272.68,
+      "en": "And after defining the chat options, I'm going to create a chat history and make a backend for conversation, as we did in the chatbot.",
+      "zh": "設定 ChatOptions 後，建立聊天歷程，像聊天機器人一樣進行往返對話。"
+    },
+    {
+      "start": 272.92,
+      "end": 276.52,
+      "en": "Here you can see that we have finished the code into our program.cs.",
+      "zh": "這裡已完成 Program.cs 程式。"
+    },
+    {
+      "start": 276.56,
+      "end": 278.56,
+      "en": "So now let me explain the codes.",
+      "zh": "現在說明。"
+    },
+    {
+      "start": 278.64,
+      "end": 285.12,
+      "en": "First of all, we get the credentials from the user secret as we did before and after getting the credentials",
+      "zh": "先像之前一樣從使用者祕密取得認證資訊，取得認證資訊"
+    },
+    {
+      "start": 285.12,
+      "end": 293.92,
+      "en": "and options, we use naive OpenAI client with passing these credentials and options and get the chat client object from the OpenAI GPT five mini.",
+      "zh": "與選項後，建立新的 OpenAIClient，並取得 OpenAI GPT-5 mini 的聊天用戶端。"
+    },
+    {
+      "start": 294.24,
+      "end": 304.76,
+      "en": "But this time we wrap our standard client logic in the builder, which is a chat client builder, and then one crucial method, which is the use function invocation.",
+      "zh": "但這次用 ChatClientBuilder 包裝一般用戶端邏輯，再呼叫關鍵方法 UseFunctionInvocation。"
+    },
+    {
+      "start": 304.8,
+      "end": 310.92,
+      "en": "This is the magic switch that tells our client that it is allowed to use the tools we are about to give",
+      "zh": "這個開關告訴用戶端，可以使用即將提供的"
+    },
+    {
+      "start": 310.92,
+      "end": 320.67,
+      "en": "it, and this enable LM to request custom functions during the Into conversation, and after that we define a chat options including the tools.",
+      "zh": "工具，讓 LLM 在對話中要求自訂函式；接著定義包含工具的 ChatOptions。"
+    },
+    {
+      "start": 320.83,
+      "end": 326.79,
+      "en": "So basically we define the function name under the tools which name is get current weather.",
+      "zh": "基本上在 Tools 中定義名為 GetCurrentWeather 的函式。"
+    },
+    {
+      "start": 326.99,
+      "end": 331.19,
+      "en": "And the model sees location and unit parameter for this method.",
+      "zh": "模型會看到 location 與 unit 參數。"
+    },
+    {
+      "start": 331.47,
+      "end": 334.99,
+      "en": "And the function returns a simple string describing the weather.",
+      "zh": "函式傳回描述天氣的簡單字串。"
+    },
+    {
+      "start": 334.99,
+      "end": 340.83,
+      "en": "Here you can see the simple string that returning from the function if you break down this carefully.",
+      "zh": "這裡能看到函式傳回的字串。仔細拆解一下，"
+    },
+    {
+      "start": 340.99,
+      "end": 350.03,
+      "en": "First of all, under the tools we have defined a function factory and create method and this takes two arguments location and unit.",
+      "zh": "Tools 裡使用 AIFunctionFactory.Create，接收 location 與 unit 兩個引數。"
+    },
+    {
+      "start": 350.27,
+      "end": 355.11,
+      "en": "And inside of this operation we basically implement C sharp function.",
+      "zh": "在這個操作中實作 C# 函式。"
+    },
+    {
+      "start": 355.39,
+      "end": 361.11,
+      "en": "This is our actual code a lambda that takes a location and unit and return a string.",
+      "zh": "實際程式是接收 location、unit 並傳回字串的 Lambda。"
+    },
+    {
+      "start": 361.43,
+      "end": 365.79,
+      "en": "And after that we are defining the tool name which is the function name.",
+      "zh": "接著定義工具名稱，也就是函式名稱，"
+    },
+    {
+      "start": 365.99,
+      "end": 368.15,
+      "en": "And this is the get current weather.",
+      "zh": "即 GetCurrentWeather。"
+    },
+    {
+      "start": 368.15,
+      "end": 372.71,
+      "en": "And this is the name the line will use internally to request this function.",
+      "zh": "模型內部就會使用這個名稱要求執行函式。"
+    },
+    {
+      "start": 372.99,
+      "end": 377.27,
+      "en": "And lastly we have give the definition and description about these tools.",
+      "zh": "最後，提供工具的定義與描述。"
+    },
+    {
+      "start": 377.27,
+      "end": 377.95,
+      "en": "Function.",
+      "zh": "這個函式"
+    },
+    {
+      "start": 378.15,
+      "end": 380.57,
+      "en": "Get the current weather in a given location.",
+      "zh": "會取得指定地點的目前天氣。"
+    },
+    {
+      "start": 380.85,
+      "end": 382.41,
+      "en": "This is the most important part.",
+      "zh": "這是最重要的部分。"
+    },
+    {
+      "start": 382.45,
+      "end": 389.33,
+      "en": "The LM read this description to understand what tool does and decide when it is appropriate to use it.",
+      "zh": "LLM 會閱讀描述，了解工具用途，判斷何時適合使用。"
+    },
+    {
+      "start": 389.49,
+      "end": 397.49,
+      "en": "A good description is key to reliable function calling from the LM and after defining the chat options, tools and AI function.",
+      "zh": "好的描述是可靠函式呼叫的關鍵。定義 ChatOptions、Tools 與 AI 函式後，"
+    },
+    {
+      "start": 397.73,
+      "end": 403.17,
+      "en": "So we will use these chat options under the our get response async method.",
+      "zh": "在 GetResponseAsync 傳入這些 ChatOptions。"
+    },
+    {
+      "start": 403.17,
+      "end": 409.25,
+      "en": "But before that, as you can see that we basically define a chat history and start with the system role.",
+      "zh": "不過在此之前，先建立聊天歷程，以 system 角色開始，"
+    },
+    {
+      "start": 409.29,
+      "end": 411.69,
+      "en": "Defining that giving a persona.",
+      "zh": "定義人物形象："
+    },
+    {
+      "start": 411.73,
+      "end": 416.33,
+      "en": "You are a hiking enthusiast and people discover the hike rates and so on.",
+      "zh": "你是一位健行愛好者，協助人們發現健行路線等等。"
+    },
+    {
+      "start": 416.61,
+      "end": 421.25,
+      "en": "And after that we are adding the chat history with a user role, which is our prompt.",
+      "zh": "接著加入 user 角色的提示詞。"
+    },
+    {
+      "start": 421.37,
+      "end": 425.69,
+      "en": "I said that I live in Istanbul and I am looking for a moderate intensity hike.",
+      "zh": "我說：我住伊斯坦堡，想進行中等強度健行。"
+    },
+    {
+      "start": 425.85,
+      "end": 427.45,
+      "en": "What is the current weather like?",
+      "zh": "目前天氣如何？"
+    },
+    {
+      "start": 427.61,
+      "end": 432.53,
+      "en": "So we are asking weather and according to that we are expecting some hike location.",
+      "zh": "先詢問天氣，再期待依此提供健行地點。"
+    },
+    {
+      "start": 432.73,
+      "end": 437.69,
+      "en": "So we will combine these chat history Console.WriteLine into our application.",
+      "zh": "在應用程式中組合這些聊天歷程與 Console.WriteLine。"
+    },
+    {
+      "start": 437.69,
+      "end": 443.71,
+      "en": "And after that we basically use chat client and get response async think pacing this story.",
+      "zh": "接著使用聊天用戶端的 GetResponseAsync，傳入歷程。"
+    },
+    {
+      "start": 443.71,
+      "end": 446.19,
+      "en": "But importantly this time we also pacing.",
+      "zh": "但這次最重要的是，還要傳入"
+    },
+    {
+      "start": 446.19,
+      "end": 449.75,
+      "en": "The chat options that we have defined are tools and function.",
+      "zh": "定義了工具與函式的 ChatOptions。"
+    },
+    {
+      "start": 449.75,
+      "end": 456.90999999999997,
+      "en": "Inside the chat options, we have defined a tools array that include all our.net functions that the model can invoke.",
+      "zh": "ChatOptions 的工具陣列包含模型可以呼叫的所有 .NET 函式。"
+    },
+    {
+      "start": 457.15,
+      "end": 462.83,
+      "en": "The AI will detect when it needs to call, get current weather, and automatically handle the function call.",
+      "zh": "AI 會偵測何時需要 GetCurrentWeather，並自動處理函式呼叫。"
+    },
+    {
+      "start": 463.15,
+      "end": 475.03,
+      "en": "And we will set up our chat history with a system prompt and the user prompt that is specifically designed to trigger our weather function, and after that, we get a response from the chat client object.",
+      "zh": "我們以系統提示詞與刻意觸發天氣函式的使用者提示詞設定歷程，再從聊天用戶端取得回應。"
+    },
+    {
+      "start": 475.27,
+      "end": 480.75,
+      "en": "And basically the key difference is here that we can call the get response async method.",
+      "zh": "主要差異就在這裡，呼叫 GetResponseAsync 時，"
+    },
+    {
+      "start": 480.79,
+      "end": 485.95,
+      "en": "And now we're passing the our Chat options object which contains our list of available tools.",
+      "zh": "會傳入包含可用工具清單的 ChatOptions 物件。"
+    },
+    {
+      "start": 486.15,
+      "end": 493.87,
+      "en": "And after that let's decide to run either returns a direct textual answer or calls our function behind the scenes.",
+      "zh": "讓模型決定直接傳回文字，或在背景呼叫函式。"
+    },
+    {
+      "start": 493.87,
+      "end": 498.07,
+      "en": "Once resolved, it returns the final text to the user as a response.",
+      "zh": "處理完成後，再將最終文字回傳給使用者。"
+    },
+    {
+      "start": 498.35,
+      "end": 501.83,
+      "en": "So now let's run and see how this application behaves.",
+      "zh": "執行看看應用程式的行為。"
+    },
+    {
+      "start": 502.03,
+      "end": 513.05,
+      "en": "Before that, I am going to put a breakpoint inside of our R, the net function, and figure out that these GPT five mini model decide to call and invoke our Net function or not.",
+      "zh": "在此之前，在 .NET 函式內設中斷點，確認 GPT-5 mini 是否決定呼叫它。"
+    },
+    {
+      "start": 513.21,
+      "end": 519.65,
+      "en": "So I'm going to right click the function call and set as Startup project and start our console application.",
+      "zh": "在 FunctionCall 按右鍵，設為啟始專案，再啟動主控台。"
+    },
+    {
+      "start": 520.37,
+      "end": 526.61,
+      "en": "This time we basically create a console application and send the prompt as a user in here.",
+      "zh": "主控台啟動後，傳送這裡的使用者提示詞。"
+    },
+    {
+      "start": 526.93,
+      "end": 530.53,
+      "en": "So on behind the scenes, LM decide to invoke our.",
+      "zh": "LLM 在背景決定呼叫"
+    },
+    {
+      "start": 530.53,
+      "end": 536.45,
+      "en": "Net function in order to get a our current weather from the location and the unit.",
+      "zh": ".NET 函式，依地點與單位取得目前天氣。"
+    },
+    {
+      "start": 536.65,
+      "end": 543.73,
+      "en": "You can see that we have specified a random temperature and condition and return a string to LM, and after that lm.",
+      "zh": "這裡指定隨機溫度與狀況，將字串傳回 LLM；接著 LLM"
+    },
+    {
+      "start": 543.77,
+      "end": 549.93,
+      "en": "Use this response and create a assistant reply human readable response.",
+      "zh": "利用這個結果，產生人類易讀的助理回覆。"
+    },
+    {
+      "start": 549.93,
+      "end": 553.61,
+      "en": "Here you can see that the assistant responded nice.",
+      "zh": "可以看到助理回應得很好。"
+    },
+    {
+      "start": 553.61,
+      "end": 557.93,
+      "en": "Right now it is a 13 centigrade degree and sunny in Istanbul.",
+      "zh": "伊斯坦堡現在是攝氏 13 度、晴天。"
+    },
+    {
+      "start": 558.17,
+      "end": 565.65,
+      "en": "And after that it said that which is perfect for hiking weather and offer and recommend some of the hiking places in Istanbul.",
+      "zh": "它說這很適合健行，並推薦伊斯坦堡的一些健行地點。"
+    },
+    {
+      "start": 565.89,
+      "end": 569.01,
+      "en": "So we have seen that we have successfully invoked our.",
+      "zh": "我們已成功呼叫自己的 .NET 函式（本句在原字幕結尾截斷）。"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52460045",
+  "title": "Add Chat Capability in EShop integrate GitHub Models OpenAI gpt-5-mini model",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6285d2c86a498901ffb147da3316811e231f2627eef4b279a18b8339909e5210",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 8.56,
+      "en": "In this video, we are going to add chat capability in our eShop application integrating GitHub modules OpenAI GPT five mini model.",
+      "zh": "這堂課會在 EShop 加入聊天能力，整合 GitHub Models 的 OpenAI GPT-5 mini。"
+    },
+    {
+      "start": 8.96,
+      "end": 17.2,
+      "en": "We will walk through setting up a basic LM integration within the microservice solution, and we will focus on the catalog microservices.",
+      "zh": "我們會在微服務方案建立基本的 LLM 整合，重點是 Catalog 微服務。"
+    },
+    {
+      "start": 17.48,
+      "end": 27.8,
+      "en": "Show you how to install necessary packages, configure the secrets, and register the chat client so that your application can generate AI driven responses.",
+      "zh": "示範安裝必要套件、設定祕密資訊及註冊聊天用戶端，讓應用程式產生 AI 回應。"
+    },
+    {
+      "start": 28.36,
+      "end": 33.6,
+      "en": "So for that purpose, please open our solution, which is our microservices.",
+      "zh": "請開啟微服務方案。"
+    },
+    {
+      "start": 33.76,
+      "end": 38.36,
+      "en": "First of all, we need to install the required packages under the catalog microservices.",
+      "zh": "首先在 Catalog 微服務安裝必要套件。"
+    },
+    {
+      "start": 38.56,
+      "end": 44.44,
+      "en": "Because we will integrate catalog microservices with using the GPT five mini model.",
+      "zh": "因為我們會在 Catalog 整合 GPT-5 mini。"
+    },
+    {
+      "start": 44.44,
+      "end": 48.8,
+      "en": "For that purpose, I am going to right click dependencies and manage NuGet packages.",
+      "zh": "在 Dependencies 上按右鍵，選 Manage NuGet Packages。"
+    },
+    {
+      "start": 49.2,
+      "end": 56.96,
+      "en": "And as always, we will start with our abstraction package, which is basically come to blows and Microsoft's Extensions AI packages.",
+      "zh": "如同以往，先安裝抽象層套件 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 57.32,
+      "end": 60.72,
+      "en": "Select this package and download under the catalog microservices.",
+      "zh": "選取套件，安裝至 Catalog 微服務。"
+    },
+    {
+      "start": 62.8,
+      "end": 67.56,
+      "en": "And the next package is Microsoft Extensions, AI and OpenAI.",
+      "zh": "下一個是 Microsoft.Extensions.AI.OpenAI。"
+    },
+    {
+      "start": 67.8,
+      "end": 74.64,
+      "en": "In order to communicate with GPT five mini and you should select to this checkbox, which is the include pre-release.",
+      "zh": "它負責與 GPT-5 mini 通訊，記得勾選 Include prerelease。"
+    },
+    {
+      "start": 74.8,
+      "end": 81.31,
+      "en": "Since this package are still pre-release and include this checkbox and install this package under the catalog.",
+      "zh": "因為套件仍是預發行版本，勾選後安裝至 Catalog"
+    },
+    {
+      "start": 81.31,
+      "end": 82.27,
+      "en": "Microservices.",
+      "zh": "微服務。"
+    },
+    {
+      "start": 83.99,
+      "end": 87.31,
+      "en": "After that, you can confirm from the catalog project file.",
+      "zh": "接著可以查看 Catalog 專案檔確認。"
+    },
+    {
+      "start": 87.35,
+      "end": 92.47,
+      "en": "Here you can see that we have added new two packages into our catalog microservices.",
+      "zh": "這裡可以看到，Catalog 新增了兩個套件。"
+    },
+    {
+      "start": 92.71000000000001,
+      "end": 97.83,
+      "en": "The next step is we are going to configure our GitHub models token as a secret.",
+      "zh": "下一步將 GitHub Models token 設為祕密資訊。"
+    },
+    {
+      "start": 97.83,
+      "end": 109.78999999999999,
+      "en": "For that purpose I am going to right click the catalog and click the Manage User Secrets and access our secret JSON file that we can define our GitHub token in this place.",
+      "zh": "在 Catalog 上按右鍵，選 Manage User Secrets，開啟可填入 GitHub token 的 secrets JSON 檔。"
+    },
+    {
+      "start": 109.78999999999999,
+      "end": 120.07,
+      "en": "Here you can see that we have defined GitHub models token, and you can paste your token that we have get from the developer settings from GitHub in order to access GitHub models.",
+      "zh": "這裡定義了 GitHub Models token，貼上先前在 GitHub Developer Settings 取得的 token，就能存取 GitHub Models。"
+    },
+    {
+      "start": 120.27,
+      "end": 123.83,
+      "en": "So after that we can focus on our implementation.",
+      "zh": "接著進入實作。"
+    },
+    {
+      "start": 123.99,
+      "end": 128.19,
+      "en": "And the next step is we should register the iChat client in the Program.cs.",
+      "zh": "下一步在 Program.cs 註冊 IChatClient。"
+    },
+    {
+      "start": 128.35,
+      "end": 130.55,
+      "en": "Go to catalog and go to Program.cs.",
+      "zh": "開啟 Catalog 的 Program.cs。"
+    },
+    {
+      "start": 130.79,
+      "end": 134.35,
+      "en": "We have installed our packages and configure our secrets.",
+      "zh": "目前已安裝套件並設定祕密資訊。"
+    },
+    {
+      "start": 134.51,
+      "end": 140.27,
+      "en": "Now our final step is to register our client in the Catalog Service Dependency Injection container.",
+      "zh": "最後要將用戶端註冊到 Catalog 服務的相依性注入容器。"
+    },
+    {
+      "start": 140.43,
+      "end": 147.47,
+      "en": "As you remember that in the Program.cs before building the application we can add services into dependency injection container.",
+      "zh": "記得可以在 Program.cs 建置應用程式之前，向容器加入服務。"
+    },
+    {
+      "start": 147.67000000000002,
+      "end": 153.51,
+      "en": "For that purpose, I'm going to come here and paste our code for adding AI chat client.",
+      "zh": "因此在這裡貼上加入 AI 聊天用戶端的程式碼。"
+    },
+    {
+      "start": 153.67000000000002,
+      "end": 162.85,
+      "en": "As you can see that these name need using statement comes because we basically adding our chat client with using credentials options and chat client.",
+      "zh": "需要這些 using 陳述式，因為建立聊天用戶端時會使用認證、選項與聊天用戶端型別。"
+    },
+    {
+      "start": 163.09,
+      "end": 169.57,
+      "en": "So basically we use API key credential to pull our secret into our catalog JSON file.",
+      "zh": "使用 ApiKeyCredential 取得 Catalog 祕密 JSON 檔中的祕密值。"
+    },
+    {
+      "start": 169.89,
+      "end": 175.05,
+      "en": "And after that we define our option an endpoint regarding to our GitHub models.",
+      "zh": "再定義 GitHub Models 的選項與端點。"
+    },
+    {
+      "start": 175.25,
+      "end": 183.21,
+      "en": "And after that we basically get the chat client object with instantiating from OpenAI client passing the credential and option.",
+      "zh": "接著以認證和選項建立 OpenAIClient，取得聊天用戶端物件。"
+    },
+    {
+      "start": 183.33,
+      "end": 189.33,
+      "en": "And after that we use get chat client method in order to specify the exact model that we want to use.",
+      "zh": "再用 GetChatClient 指定實際要使用的模型。"
+    },
+    {
+      "start": 189.53,
+      "end": 196.97,
+      "en": "In this case, we use GPT five mini and returning as chat client method to creating our interface as a chat client.",
+      "zh": "這裡使用 GPT-5 mini，並透過 AsChatClient 轉為聊天用戶端介面。"
+    },
+    {
+      "start": 197.29,
+      "end": 203.25,
+      "en": "And finally, within this line of code, after creating the chat client, we register the chat client",
+      "zh": "最後建立聊天用戶端後，透過這行程式碼，"
+    },
+    {
+      "start": 203.29,
+      "end": 210.61,
+      "en": "object as a chat client into our dependency injection of the catalog microservices by using this method.",
+      "zh": "將物件以 IChatClient 註冊到 Catalog 微服務的相依性注入容器。"
+    },
+    {
+      "start": 210.65,
+      "end": 217.17000000000002,
+      "en": "Basically, this is a helper extension method to register the chat client instance into built in dependency injection.",
+      "zh": "這是一個輔助擴充方法，將聊天用戶端執行個體註冊進內建相依性注入。"
+    },
+    {
+      "start": 217.21,
+      "end": 221.69,
+      "en": "Now we can inject chat client anywhere in our catalog microservice code.",
+      "zh": "現在就能在 Catalog 程式碼的任何位置注入聊天用戶端。"
+    },
+    {
+      "start": 221.69,
+      "end": 227.37,
+      "en": "So we have successfully enabled API from our catalog microservices with using chat client.",
+      "zh": "如此便透過聊天用戶端，替 Catalog 啟用了 AI API 能力。"
+    },
+    {
+      "start": 227.37,
+      "end": 233.65,
+      "en": "And the next step is we will inject and use these chat client interface into our application business logics.",
+      "zh": "下一步會把這個介面注入商務邏輯並使用它。"
+    }
+  ]
+}

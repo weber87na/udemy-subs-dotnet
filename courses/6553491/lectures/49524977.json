@@ -1,0 +1,265 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524977",
+  "title": "Which AI provider should I use for this course ?",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9e6cb3f76934bdc1e9816c7e5b5111f4982e032010468a27240ac0d53b88e436",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7.6,
+      "en": "In this section, we are going to set up NLM providers, including GitHub models and Azure AI foundry.",
+      "zh": "這一節會設定 LLM 提供者，包括 GitHub Models 與 Azure AI Foundry。"
+    },
+    {
+      "start": 8.12,
+      "end": 15.56,
+      "en": "But before that, let's understand that which AI provider should I use and how we can consider and select these AI providers.",
+      "zh": "不過在這之前，先了解該選哪個 AI 提供者，以及評估與選擇的方式。"
+    },
+    {
+      "start": 16.12,
+      "end": 18.56,
+      "en": "So we will explore two main categories.",
+      "zh": "主要分成兩種類別，"
+    },
+    {
+      "start": 18.68,
+      "end": 22.08,
+      "en": "These are the paid services or free services.",
+      "zh": "也就是付費服務與免費服務。"
+    },
+    {
+      "start": 22.2,
+      "end": 26.44,
+      "en": "And we will highlight their benefits and trade offs under these categories.",
+      "zh": "會分別介紹它們的優點與取捨。"
+    },
+    {
+      "start": 26.48,
+      "end": 33.76,
+      "en": "We are going to support four main AI providers during the course, and you are free to pick one of them that suits your requirements.",
+      "zh": "課程支援四種主要 AI 提供者，你可以依需求自由選擇。"
+    },
+    {
+      "start": 33.92,
+      "end": 36.32,
+      "en": "So let me start with the paid services.",
+      "zh": "先從付費服務開始。"
+    },
+    {
+      "start": 36.32,
+      "end": 38.88,
+      "en": "And the first one is Azure AI foundry.",
+      "zh": "第一個是 Azure AI Foundry。"
+    },
+    {
+      "start": 39.08,
+      "end": 43.08,
+      "en": "It is a paid services with access to a wide range of AI models.",
+      "zh": "這是付費服務，可以存取各式各樣的 AI 模型。"
+    },
+    {
+      "start": 43.28,
+      "end": 54.64,
+      "en": "It offers robust security and scalability through Azure's infrastructure, and it is ideal if you already have an Azure subscription and want a fully managed enterprise grade solution.",
+      "zh": "它透過 Azure 基礎架構提供安全性與擴充能力；如果已有 Azure 訂閱，想要全受控的企業級方案，就很適合。"
+    },
+    {
+      "start": 55.16,
+      "end": 58.48,
+      "en": "And the second paid services is OpenAI platform.",
+      "zh": "第二個付費選項是 OpenAI 平台。"
+    },
+    {
+      "start": 58.64,
+      "end": 65.84,
+      "en": "It is again paid service with access to OpenAI models like GPT 4.5, GPT 403 or 4.",
+      "zh": "同樣是付費服務，可以使用 GPT-4.5、GPT-4 系列等 OpenAI 模型（部分模型名稱在原字幕中辨識不清）。"
+    },
+    {
+      "start": 66.08,
+      "end": 76.52,
+      "en": "And these OpenAI models that you can access from OpenAI platform, it needs to create OpenAI API key and need to add credit at least $5 on your account.",
+      "zh": "要從 OpenAI 平台存取這些模型，需要建立 OpenAI API 金鑰，並在帳戶中至少儲值 5 美元。"
+    },
+    {
+      "start": 76.52,
+      "end": 78.03999999999999,
+      "en": "So it is a paid services.",
+      "zh": "所以這是付費服務。"
+    },
+    {
+      "start": 78.52,
+      "end": 81.03999999999999,
+      "en": "And now I am going to go to the free services.",
+      "zh": "接著看看免費服務。"
+    },
+    {
+      "start": 81.03999999999999,
+      "end": 83.88,
+      "en": "And the first free services is GitHub models.",
+      "zh": "第一個是 GitHub Models。"
+    },
+    {
+      "start": 84,
+      "end": 89.32,
+      "en": "It is free to get started and great for experimenting without incurring any cost.",
+      "zh": "可以免費開始使用，很適合不想先付費就進行實驗的人。"
+    },
+    {
+      "start": 89.48,
+      "end": 94.12,
+      "en": "It is easily accessible from codespace or other development environments.",
+      "zh": "從 Codespaces 或其他開發環境都能輕鬆存取。"
+    },
+    {
+      "start": 94.32,
+      "end": 99.92,
+      "en": "It is a convenient way to test different models, understand their capabilities and integrate them into your.",
+      "zh": "能方便測試不同模型、了解能力，並整合到"
+    },
+    {
+      "start": 100.08,
+      "end": 101.2,
+      "en": "Net applications.",
+      "zh": ".NET 應用程式。"
+    },
+    {
+      "start": 101.64,
+      "end": 109.16,
+      "en": "And another free services is Ohyama, which is local AI model hosting running on your own machine or a dev container.",
+      "zh": "另一個免費選項是 Ollama，在自己的電腦或開發容器中託管本機 AI 模型。"
+    },
+    {
+      "start": 109.4,
+      "end": 113.56,
+      "en": "It is perfect if you want offline or privacy focused solutions.",
+      "zh": "適合離線運作或重視隱私的方案。"
+    },
+    {
+      "start": 113.6,
+      "end": 116,
+      "en": "No data needs to leave your environment.",
+      "zh": "資料不需要離開你的環境。"
+    },
+    {
+      "start": 116.03999999999999,
+      "end": 121.44,
+      "en": "However, it can be a hardware intensive and often runs slower than cloud alternatives.",
+      "zh": "不過，硬體需求可能較高，而且通常比雲端方案慢。"
+    },
+    {
+      "start": 121.88,
+      "end": 126.6,
+      "en": "So now let me explain the factors to consider when choosing an AI provider.",
+      "zh": "現在說明選擇 AI 提供者時要考量的因素。"
+    },
+    {
+      "start": 126.92,
+      "end": 129.6,
+      "en": "And the first factor is cost and subscription.",
+      "zh": "第一項是費用與訂閱。"
+    },
+    {
+      "start": 130.04,
+      "end": 132.28,
+      "en": "Azure OpenAI is a premium service.",
+      "zh": "Azure OpenAI 是付費服務。"
+    },
+    {
+      "start": 132.32,
+      "end": 138.64,
+      "en": "If budget or existing subscriptions aren't an issue, this might be your best bet for enterprise scenarios.",
+      "zh": "如果預算或既有訂閱不是問題，它可能很適合企業情境。"
+    },
+    {
+      "start": 138.96,
+      "end": 144.6,
+      "en": "And GitHub models is free, offering a great starting point for learners or small scale projects.",
+      "zh": "GitHub Models 則提供免費使用，是學習者或小型專案很好的起點。"
+    },
+    {
+      "start": 144.88,
+      "end": 150.84,
+      "en": "After finished development phase, you can easily shift to Azure AI services for productions when using",
+      "zh": "開發階段結束後，若原本使用 GitHub Models，就能輕鬆轉向正式環境的 Azure AI 服務，"
+    },
+    {
+      "start": 150.88,
+      "end": 158.28,
+      "en": "the GitHub models with changing API keys is sufficient, and the second consideration is performance and scalability.",
+      "zh": "講師這裡說只需更換 API 金鑰。第二項考量則是效能與擴充能力。"
+    },
+    {
+      "start": 158.52,
+      "end": 162.76,
+      "en": "Azure OpenAI typically provide high availability and can scale easily.",
+      "zh": "Azure OpenAI 通常提供高可用性，也容易擴充。"
+    },
+    {
+      "start": 163.16,
+      "end": 171.88,
+      "en": "Oloma relies on your local hardware, and so performance depends on your system resources, and another consideration is easy to set up.",
+      "zh": "Ollama 依賴本機硬體，所以效能取決於系統資源。另一項考量是設定難易度。"
+    },
+    {
+      "start": 172.04,
+      "end": 176.88,
+      "en": "GitHub modules can be integrated quickly, especially if you are already using GitHub.",
+      "zh": "GitHub Models 很快就能整合，特別是已經使用 GitHub 的情況。"
+    },
+    {
+      "start": 176.88,
+      "end": 184.12,
+      "en": "Codespace and Ohyama setup might be involved initially, but once configured it is entirely self-contained.",
+      "zh": "Codespaces 與 Ollama 初期設定可能較多，但設定完成後就能獨立運作。"
+    },
+    {
+      "start": 184.6,
+      "end": 188.4,
+      "en": "So now I am going to explain our recommended options for this course.",
+      "zh": "接著說明這門課建議的選項。"
+    },
+    {
+      "start": 188.6,
+      "end": 196.2,
+      "en": "This is the free services and we will provide instructions for setting up your environment with GitHub modules and ohyama throughout the course.",
+      "zh": "我們建議使用免費服務，課程會提供 GitHub Models 與 Ollama 的環境設定方式。"
+    },
+    {
+      "start": 196.44,
+      "end": 199.96,
+      "en": "And our primary recommendation is to use GitHub modules.",
+      "zh": "主要建議是使用 GitHub Models，"
+    },
+    {
+      "start": 199.96,
+      "end": 204.07999999999998,
+      "en": "If you are looking for a straightforward free and cloud ready experiences.",
+      "zh": "適合希望有簡單、免費且可立即使用的雲端體驗。"
+    },
+    {
+      "start": 204.44,
+      "end": 208.72,
+      "en": "But if you prefer random modules locally, Ohyama is an excellent choice.",
+      "zh": "如果偏好在本機執行模型，Ollama 是很好的選擇。"
+    },
+    {
+      "start": 208.72,
+      "end": 211.52,
+      "en": "Just be aware of potential performance tradeoffs.",
+      "zh": "只是要留意可能的效能取捨。"
+    },
+    {
+      "start": 211.72,
+      "end": 217.76,
+      "en": "But during the course, we will use GitHub modules and ohyama when developing our AI driven applications.",
+      "zh": "課程開發 AI 應用程式時，會同時示範 GitHub Models 與 Ollama。"
+    }
+  ]
+}

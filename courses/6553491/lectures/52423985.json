@@ -1,0 +1,277 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423985",
+  "title": "Introduction-EShop Vector Search w/ .NET Aspire, gpt-5-mini, Qdrant",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0579fcd2bd467b20de4c5a978b7cdb9fc731d58d32f96c8728a3032bffecaef0",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.44,
+      "en": "In this section, we are going to develop our final project, which is a shape vector search application with using the.",
+      "zh": "這個單元要開發最後的專案，也就是 EShop 向量搜尋應用程式，使用"
+    },
+    {
+      "start": 7.6,
+      "end": 11.6,
+      "en": "Net sphere, GPT five mini and Quadrant vector database.",
+      "zh": ".NET Aspire、GPT-5 mini 與 Qdrant 向量資料庫。"
+    },
+    {
+      "start": 12,
+      "end": 14.88,
+      "en": "We will explore how we can extend a typical.",
+      "zh": "我們會探索如何擴充一般的"
+    },
+    {
+      "start": 15.04,
+      "end": 17.92,
+      "en": "Net e-commerce microservice architecture built with.",
+      "zh": ".NET 電子商務微服務架構，這個架構使用"
+    },
+    {
+      "start": 18.08,
+      "end": 22.64,
+      "en": "Net aspire to aiding the AI capabilities for semantic product search.",
+      "zh": ".NET Aspire 建立，再加入產品語意搜尋的 AI 能力。"
+    },
+    {
+      "start": 23,
+      "end": 29.36,
+      "en": "We will walk through adding GitHub models including GPT five mini and text embedding, three small quadrant",
+      "zh": "我們會逐步加入 GitHub Models，包括 GPT-5 mini、text-embedding-3-small，以及 Qdrant"
+    },
+    {
+      "start": 29.36,
+      "end": 37,
+      "en": "vector storage, and end to end integration points for seamless modern AI based search experience in our application.",
+      "zh": "向量儲存，並完成端到端整合，為應用程式提供流暢的現代 AI 搜尋體驗。"
+    },
+    {
+      "start": 37.56,
+      "end": 42.68,
+      "en": "So let me see our starting point, which is distributed microservices with.",
+      "zh": "先來看看起始專案，也就是使用"
+    },
+    {
+      "start": 42.68,
+      "end": 43.48,
+      "en": "Net sphere.",
+      "zh": ".NET Aspire 的分散式微服務。"
+    },
+    {
+      "start": 43.72,
+      "end": 47.6,
+      "en": "So that means we won't be starting from simple console application.",
+      "zh": "這代表我們不會從簡單的主控台應用程式開始。"
+    },
+    {
+      "start": 47.6,
+      "end": 54.16,
+      "en": "This time we will be working inside application a complete distributed system built with.",
+      "zh": "這次會在完整的分散式系統中工作，它使用"
+    },
+    {
+      "start": 54.32,
+      "end": 55.24,
+      "en": "Net aspire.",
+      "zh": ".NET Aspire 建立。"
+    },
+    {
+      "start": 55.52,
+      "end": 67.4,
+      "en": "It follows modern best practices with separate microservices for product catalog and basket Microservices and the client application which is Blazor web front end application.",
+      "zh": "架構遵循現代最佳實務，產品目錄與購物籃各自是獨立的微服務，另有 Blazor Web 前端用戶端。"
+    },
+    {
+      "start": 67.84,
+      "end": 72.92,
+      "en": "So why we are adding the AI capabilities into our existing application.",
+      "zh": "為什麼要替既有應用程式加入 AI 能力？"
+    },
+    {
+      "start": 73.36,
+      "end": 81.08,
+      "en": "So the problem we are going to solve is that it is current product search is very basic and it relies on a simple keyword matching.",
+      "zh": "因為目前的產品搜尋非常基本，只依賴簡單的關鍵字比對。"
+    },
+    {
+      "start": 81.2,
+      "end": 86.8,
+      "en": "So here you can see our product page and the search operations only performing with the keyword matching.",
+      "zh": "這裡可以看到產品頁面，搜尋只會比對關鍵字。"
+    },
+    {
+      "start": 87,
+      "end": 94.4,
+      "en": "For example, if a user search for the something for rainy days they probably won't find a product.",
+      "zh": "例如使用者搜尋「適合雨天的東西」，可能找不到產品，"
+    },
+    {
+      "start": 94.4,
+      "end": 96.36,
+      "en": "Which name is rain jacket?",
+      "zh": "即使產品名稱是雨衣。"
+    },
+    {
+      "start": 96.8,
+      "end": 104.08,
+      "en": "We are going to fix that by teaching that bishop to understand meaning, not just keyword performing the vector search operation.",
+      "zh": "我們要讓 EShop 理解意思，透過向量搜尋來解決問題，而不只是比對關鍵字。"
+    },
+    {
+      "start": 105.68,
+      "end": 114.56,
+      "en": "So in order to build our semantic search feature, we basically integrate the powerful and production ready tools that we are learning about.",
+      "zh": "為了建立語意搜尋功能，會整合前面學過、功能強大且可用於正式環境的工具。"
+    },
+    {
+      "start": 114.8,
+      "end": 121.88,
+      "en": "First of all, for our AI models we will use GitHub models and these will be specifically text embedding",
+      "zh": "首先，AI 模型使用 GitHub Models，具體來說會用"
+    },
+    {
+      "start": 121.92,
+      "end": 128.63,
+      "en": "three small embedding module to convert all product descriptions into powerful numerical vectors, and",
+      "zh": "text-embedding-3-small 嵌入模型，將所有產品說明轉為數值向量，"
+    },
+    {
+      "start": 128.63,
+      "end": 134.31,
+      "en": "the GPT five mini model to potentially add a conversational summary to our search result.",
+      "zh": "並視需要使用 GPT-5 mini 為搜尋結果加上對話式摘要。"
+    },
+    {
+      "start": 134.67,
+      "end": 138.75,
+      "en": "And for our vector databases, we will use quadrant.",
+      "zh": "向量資料庫則使用 Qdrant。"
+    },
+    {
+      "start": 138.87,
+      "end": 145.59,
+      "en": "It is a high performance, open source vector database that is perfect for handling millions of product embeddings.",
+      "zh": "這是高效能的開源向量資料庫，適合處理數百萬筆產品嵌入向量。"
+    },
+    {
+      "start": 145.95,
+      "end": 154.19,
+      "en": "We will edit a new container resource directly into our dotnet aspire environment, which is our distributed environment framework.",
+      "zh": "我們會直接在 .NET Aspire 環境中加入新的容器資源，這就是我們的分散式環境框架。"
+    },
+    {
+      "start": 154.51,
+      "end": 157.63,
+      "en": "And for orchestration of course, we will use the.",
+      "zh": "至於服務協調，當然會使用"
+    },
+    {
+      "start": 157.63,
+      "end": 158.59,
+      "en": "Net aspire.",
+      "zh": ".NET Aspire。"
+    },
+    {
+      "start": 158.82999999999998,
+      "end": 163.82999999999998,
+      "en": "This will be continuous or conductor and managing all our services.",
+      "zh": "它會持續扮演指揮者，管理所有服務，"
+    },
+    {
+      "start": 163.87,
+      "end": 175.07,
+      "en": "The existing microservices and our newly added quadrant vector database and these open source models ensuring they all start up and connect to each other seamlessly.",
+      "zh": "包括既有微服務、新加入的 Qdrant 向量資料庫與這些開源模型，確保能順利啟動並互相連線。"
+    },
+    {
+      "start": 175.47,
+      "end": 178.82999999999998,
+      "en": "So now let me explain our step by step roadmap.",
+      "zh": "現在來說明逐步實作的路線。"
+    },
+    {
+      "start": 178.87,
+      "end": 182.11,
+      "en": "First of all, we will develop our database integration.",
+      "zh": "首先是資料庫整合。"
+    },
+    {
+      "start": 182.23,
+      "end": 191.03,
+      "en": "We will begin by adding the quadrant container to our Arnett expired Air Force project and configuring it to our catalog microservices to connect to it.",
+      "zh": "會先把 Qdrant 容器加入 .NET Aspire AppHost 專案，再設定 Catalog 微服務與它連線。"
+    },
+    {
+      "start": 191.35,
+      "end": 193.19,
+      "en": "And after that, the AI services.",
+      "zh": "接著是 AI 服務。"
+    },
+    {
+      "start": 193.23,
+      "end": 196.35,
+      "en": "We will create a dedicated product AI service class.",
+      "zh": "我們會建立專用的 ProductAIService 類別。"
+    },
+    {
+      "start": 196.35,
+      "end": 206.75,
+      "en": "And this service class will be the brain of our operation, responsible for taking product data, generating the embeddings and storing them into the quadrant vector database.",
+      "zh": "這個服務是整套流程的核心，負責取得產品資料、產生嵌入向量，再存入 Qdrant 向量資料庫。"
+    },
+    {
+      "start": 207.15,
+      "end": 210.15,
+      "en": "And after that we will expose API endpoint.",
+      "zh": "接著提供 API 端點。"
+    },
+    {
+      "start": 210.19,
+      "end": 217.63,
+      "en": "That means we will then expose our new search capability by adding a semantic search endpoint to our catalog API.",
+      "zh": "也就是在 Catalog API 加入語意搜尋端點，對外提供新的搜尋能力。"
+    },
+    {
+      "start": 217.87,
+      "end": 223.59,
+      "en": "And this endpoint will our call from the front end microservices and client web application.",
+      "zh": "前端微服務與 Web 用戶端會呼叫這個端點。"
+    },
+    {
+      "start": 224.07,
+      "end": 226.67000000000002,
+      "en": "And lastly we will develop the user interface.",
+      "zh": "最後開發使用者介面。"
+    },
+    {
+      "start": 226.71,
+      "end": 233.71,
+      "en": "We will switch to Blazor front end and build a new search page that allows the user to type natural language queries.",
+      "zh": "切到 Blazor 前端，建立讓使用者輸入自然語言查詢的新搜尋頁面。"
+    },
+    {
+      "start": 233.91,
+      "end": 236.55,
+      "en": "And finally we will perform end to end test.",
+      "zh": "最後進行端到端測試。"
+    },
+    {
+      "start": 236.59,
+      "end": 245.15,
+      "en": "We will run the entire distributed application and test our new semantic search feature, watching all the pieces together in perfect harmony.",
+      "zh": "執行整套分散式應用程式，測試新的語意搜尋功能，觀察各部分如何共同運作。"
+    },
+    {
+      "start": 245.55,
+      "end": 247.67,
+      "en": "So now let's get started.",
+      "zh": "現在就開始吧。"
+    }
+  ]
+}

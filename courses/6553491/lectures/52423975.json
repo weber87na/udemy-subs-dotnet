@@ -1,0 +1,625 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423975",
+  "title": "Build Image Analysis App w/ .NET and GH Models - OpenAI gpt-5-mini",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "905cfad0f8060b5931afdb4db6607405dc1e07703cbf02254cf6c19800981e61",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.44,
+      "en": "In this video we are going to develop image analysis, application With.net and GitHub modules.",
+      "zh": "這堂課使用 .NET 與 GitHub Models 開發影像分析應用程式。"
+    },
+    {
+      "start": 6.72,
+      "end": 13.12,
+      "en": "We will build dotnet console application from scratch that can load the local image file and send to",
+      "zh": "從頭建立 .NET 主控台應用程式，載入本機影像檔，再送給"
+    },
+    {
+      "start": 13.16,
+      "end": 19.76,
+      "en": "the GPT five mini module and get back an intelligent textual analysis of what is in the image.",
+      "zh": "GPT-5 mini，取得對影像內容的智慧文字分析。"
+    },
+    {
+      "start": 20,
+      "end": 21.44,
+      "en": "So let's get started.",
+      "zh": "開始吧。"
+    },
+    {
+      "start": 21.92,
+      "end": 28.64,
+      "en": "Please open the Visual Studio and I have created a new solution folder which is the section eight vision.",
+      "zh": "開啟 Visual Studio，我已建立 Section8-Vision 方案資料夾。"
+    },
+    {
+      "start": 28.84,
+      "end": 33.52,
+      "en": "And I have created a console application which called Image Analysis.",
+      "zh": "並建立名為 ImageAnalysis 的主控台應用程式。"
+    },
+    {
+      "start": 33.64,
+      "end": 42.92,
+      "en": "After that, I have already installed a required packages in the image analysis that we have already do when we are developing section five, six and seven.",
+      "zh": "也已安裝必要套件，和第 5、6、7 單元一樣。"
+    },
+    {
+      "start": 43.12,
+      "end": 51.8,
+      "en": "These are the common packages including the Microsoft Extension, AI, Microsoft Extension, AI, OpenAI and configuration and User Secrets.",
+      "zh": "包括 Microsoft.Extensions.AI、Microsoft.Extensions.AI.OpenAI、Configuration 與 User Secrets。"
+    },
+    {
+      "start": 52.04,
+      "end": 58.52,
+      "en": "So after installing the required packages, make sure that you have added the secrets as we expected before.",
+      "zh": "安裝後，確認像先前一樣加入祕密設定。"
+    },
+    {
+      "start": 58.72,
+      "end": 64.16,
+      "en": "As you remember that we can right click the Our Console application and click the Manage User secrets.",
+      "zh": "還記得，在主控台專案按右鍵，選 Manage User Secrets，"
+    },
+    {
+      "start": 64.28,
+      "end": 66.8,
+      "en": "In order to access secrets JSON file.",
+      "zh": "就能存取 secrets.json。"
+    },
+    {
+      "start": 66.8,
+      "end": 71.36,
+      "en": "And after that we will add a GitHub modules token into our JSON file.",
+      "zh": "再加入 GitHub Models 權杖。"
+    },
+    {
+      "start": 71.36,
+      "end": 80.24,
+      "en": "I am not going to explain again, but after installing these packages and configuring our secrets JSON, we can start preparing our image folder.",
+      "zh": "不重複說明。安裝套件並設定 secrets.json 後，就可以準備影像資料夾。"
+    },
+    {
+      "start": 80.28,
+      "end": 83.96000000000001,
+      "en": "That means our application needs to animate to analyze.",
+      "zh": "應用程式需要可分析的影像。"
+    },
+    {
+      "start": 84.16,
+      "end": 87.76,
+      "en": "So now let's create a new folder and name it as images.",
+      "zh": "新增資料夾，命名為 images。"
+    },
+    {
+      "start": 87.88,
+      "end": 90.32,
+      "en": "Right click Add new folder.",
+      "zh": "按右鍵選 Add New Folder，"
+    },
+    {
+      "start": 91,
+      "end": 92.44,
+      "en": "Which name is images.",
+      "zh": "名稱填 images。"
+    },
+    {
+      "start": 93.12,
+      "end": 95.72,
+      "en": "So inside this folder I'll add a picture.",
+      "zh": "在裡面加入圖片。"
+    },
+    {
+      "start": 95.72,
+      "end": 97.4,
+      "en": "I have some cars picture.",
+      "zh": "我準備了一張車輛圖片。"
+    },
+    {
+      "start": 97.72,
+      "end": 102.16,
+      "en": "So for that purpose I am going to right click and open folder in the File Explorer.",
+      "zh": "按右鍵，在檔案總管開啟資料夾。"
+    },
+    {
+      "start": 102.4,
+      "end": 105.2,
+      "en": "And I am going to put a cars png file.",
+      "zh": "放入 cars.png。"
+    },
+    {
+      "start": 105.2,
+      "end": 107.6,
+      "en": "So I am going to paste our cars image.",
+      "zh": "將車輛影像貼進來。"
+    },
+    {
+      "start": 107.6,
+      "end": 113.47999999999999,
+      "en": "You can double click this image and you can see that this will be including cars in a traffic jam.",
+      "zh": "按兩下圖片，可以看到塞車時的車輛。"
+    },
+    {
+      "start": 113.47999999999999,
+      "end": 116.47999999999999,
+      "en": "So we are going to analyze these cars image.",
+      "zh": "接著就分析這張車輛影像。"
+    },
+    {
+      "start": 116.72,
+      "end": 121.2,
+      "en": "So after that you can see that we have image under the images folder.",
+      "zh": "可以看到圖片位於 images 資料夾。"
+    },
+    {
+      "start": 121.2,
+      "end": 125.24,
+      "en": "But now for a critical build step that will save you a lot of headaches.",
+      "zh": "接著是能避免許多問題的重要建置步驟。"
+    },
+    {
+      "start": 125.4,
+      "end": 132.19,
+      "en": "We will need to telnet to actually copy this image file to our application's output directory when we build it.",
+      "zh": "必須告訴 .NET，建置時要把影像複製到應用程式輸出目錄。"
+    },
+    {
+      "start": 132.39,
+      "end": 136.19,
+      "en": "For that purpose, I'm going to right click on the cars PNG file.",
+      "zh": "在 cars.png 按右鍵，"
+    },
+    {
+      "start": 136.35,
+      "end": 142.55,
+      "en": "And if you click the properties you can find the copy to Output directory settings.",
+      "zh": "點 Properties，找到 Copy to Output Directory。"
+    },
+    {
+      "start": 142.82999999999998,
+      "end": 145.55,
+      "en": "You should change it to the copy if never.",
+      "zh": "改為 Copy If Newer。"
+    },
+    {
+      "start": 145.55,
+      "end": 152.31,
+      "en": "So that means we should change this configuration from the Do Not Copy to copy if never.",
+      "zh": "也就是從 Do Not Copy 改成 Copy If Newer。"
+    },
+    {
+      "start": 152.63,
+      "end": 164.51,
+      "en": "In order to copy this directory into our output file and save this file, you can see that whenever change this property, this will be changed in the our project file, and this ensures our application",
+      "zh": "這樣會複製到輸出目錄。儲存後，也能看到專案檔的設定改變，確保應用程式"
+    },
+    {
+      "start": 164.51,
+      "end": 168.07,
+      "en": "can always find the image file when we running this application.",
+      "zh": "執行時一定找得到影像檔。"
+    },
+    {
+      "start": 168.35,
+      "end": 174.51,
+      "en": "So now after making these configurations and we can go to the Program.cs please open the Program.cs.",
+      "zh": "設定完成後，開啟 Program.cs。"
+    },
+    {
+      "start": 174.51,
+      "end": 177.55,
+      "en": "And we are going to write our image analysis logic.",
+      "zh": "撰寫影像分析邏輯。"
+    },
+    {
+      "start": 177.59,
+      "end": 178.71,
+      "en": "Let me develop first.",
+      "zh": "先開發，"
+    },
+    {
+      "start": 178.71,
+      "end": 180.83,
+      "en": "And after that I will explain one by one.",
+      "zh": "再逐一說明。"
+    },
+    {
+      "start": 184.39,
+      "end": 188.15,
+      "en": "First of all we will get the credentials from the secrets.",
+      "zh": "首先從祕密設定取得認證資訊。"
+    },
+    {
+      "start": 189.99,
+      "end": 193.51,
+      "en": "And after that I am going to create a client object.",
+      "zh": "接著建立用戶端物件。"
+    },
+    {
+      "start": 197.67000000000002,
+      "end": 202.82999999999998,
+      "en": "And after that I am going to develop our actual logic in here.",
+      "zh": "再實作真正的分析邏輯。"
+    },
+    {
+      "start": 203.19,
+      "end": 208.59,
+      "en": "Of course, I need to remove OpenAI chat to use Microsoft Extension's AI.",
+      "zh": "當然，要移除 OpenAI.Chat 的 using，改用 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 208.99,
+      "end": 211.03,
+      "en": "Yes, we have complete our code.",
+      "zh": "程式完成了。"
+    },
+    {
+      "start": 211.03,
+      "end": 215.03,
+      "en": "Let me check the chat client in here we have defined as a client.",
+      "zh": "確認這裡的聊天用戶端，變數名稱是 client。"
+    },
+    {
+      "start": 215.03,
+      "end": 225.39,
+      "en": "So that's why I'm going to change as a client for response instead of message we have to write the messages zero index okay I have completed the development.",
+      "zh": "所以回應處改用 client，訊息則改為 messages 的第 0 個索引。開發完成。"
+    },
+    {
+      "start": 225.43,
+      "end": 227.35,
+      "en": "Now let me explain one by one.",
+      "zh": "現在逐一說明。"
+    },
+    {
+      "start": 227.39,
+      "end": 234.79,
+      "en": "First of all, as always we get credentials from the user secrets, including our endpoint and credential values.",
+      "zh": "同樣先從 User Secrets 取得端點與認證資訊。"
+    },
+    {
+      "start": 235.07,
+      "end": 245.67,
+      "en": "And after that, after getting a standard credential setup, we will create our iChat client interface from the OpenAI client with the credentials and options.",
+      "zh": "設定好認證後，以 OpenAIClient 和這些認證與選項建立 IChatClient。"
+    },
+    {
+      "start": 245.79,
+      "end": 251.15,
+      "en": "And we get the chat client from the OpenAI GPT five mini as I chat client interface.",
+      "zh": "再從 OpenAI GPT-5 mini 取得聊天用戶端，轉成 IChatClient 介面。"
+    },
+    {
+      "start": 251.51,
+      "end": 256.14,
+      "en": "After that, we defined two different prompts that we want to test.",
+      "zh": "接著定義兩種要測試的提示詞。"
+    },
+    {
+      "start": 256.5,
+      "end": 260.5,
+      "en": "The first one is will be a general request to describe the image.",
+      "zh": "第一種是一般的影像描述請求。"
+    },
+    {
+      "start": 260.74,
+      "end": 265.18,
+      "en": "And the second one will be more specific an unethical question.",
+      "zh": "第二種是更具體的分析問題。"
+    },
+    {
+      "start": 265.22,
+      "end": 267.46,
+      "en": "We will start by testing the first prompt.",
+      "zh": "先測試第一個提示詞。"
+    },
+    {
+      "start": 267.46,
+      "end": 274.74,
+      "en": "And after that we basically create a system prompt for useful assistant that describe the image using a direct style.",
+      "zh": "建立系統提示詞，要求實用的助理以直接的風格描述影像。"
+    },
+    {
+      "start": 274.94,
+      "end": 281.1,
+      "en": "And we basically setting the first describe prompt or user prompt and creating our chat messages.",
+      "zh": "將第一個描述提示詞設為使用者提示詞，建立聊天訊息。"
+    },
+    {
+      "start": 281.46,
+      "end": 287.06,
+      "en": "For now, the most important part is how do we actually add an image into our conversation?",
+      "zh": "現在最重要的是，如何把影像加入對話？"
+    },
+    {
+      "start": 287.1,
+      "end": 289.65999999999997,
+      "en": "First of all, we build a chat message list.",
+      "zh": "首先建立 ChatMessage 清單。"
+    },
+    {
+      "start": 289.86,
+      "end": 297.94,
+      "en": "And after that you can see in here we basically read the image bytes and create new image content part and add it to the message.",
+      "zh": "接著讀取影像位元組，建立影像內容並加入訊息。"
+    },
+    {
+      "start": 298.1,
+      "end": 301.66,
+      "en": "So here you can see that the image file name is a PNG.",
+      "zh": "這裡的檔名是 PNG，"
+    },
+    {
+      "start": 301.94,
+      "end": 304.1,
+      "en": "You can see from our image folder.",
+      "zh": "可以在影像資料夾看到，"
+    },
+    {
+      "start": 304.1,
+      "end": 306.14,
+      "en": "You can see on the Visual Studio.",
+      "zh": "也能在 Visual Studio 看到。"
+    },
+    {
+      "start": 306.14,
+      "end": 311.9,
+      "en": "And after that we basically get the current directory and we will create an image path.",
+      "zh": "取得目前目錄，組合影像路徑。"
+    },
+    {
+      "start": 312.06,
+      "end": 318.5,
+      "en": "And after that if you look at this line of code you can see that we basically read our image into byte array.",
+      "zh": "這一行將影像讀成位元組陣列。"
+    },
+    {
+      "start": 318.78,
+      "end": 323.5,
+      "en": "We can use file dot, read all bytes and add into the AI content.",
+      "zh": "透過 File.ReadAllBytes，加入 AIContent。"
+    },
+    {
+      "start": 323.7,
+      "end": 327.82,
+      "en": "So then we create a data context object which is the AR content.",
+      "zh": "再建立 DataContent，也就是一種 AIContent。"
+    },
+    {
+      "start": 327.82,
+      "end": 333.42,
+      "en": "And this is the spatial container for non-text data in Microsoft Extension's AI packages.",
+      "zh": "這是 Microsoft.Extensions.AI 用來保存非文字資料的特殊容器。"
+    },
+    {
+      "start": 333.65999999999997,
+      "end": 337.65999999999997,
+      "en": "And we tell it that the data is should be image and PNG.",
+      "zh": "指定資料類型是 image/png，"
+    },
+    {
+      "start": 337.98,
+      "end": 340.1,
+      "en": "And we create this AI content.",
+      "zh": "建立這個 AIContent。"
+    },
+    {
+      "start": 340.14,
+      "end": 346.14,
+      "en": "Finally, we basically add this new chat message to our list that contain our image.",
+      "zh": "最後，將包含影像的新 ChatMessage 加入清單。"
+    },
+    {
+      "start": 346.34000000000003,
+      "end": 354.3,
+      "en": "And our conversation now consists of our text prompt and visual data of the image with adding this content as messages.",
+      "zh": "這樣對話就包含文字提示詞與影像的視覺資料。"
+    },
+    {
+      "start": 354.46,
+      "end": 364.02,
+      "en": "So at the final step, we basically send the messages to the our clients get response async in order to interact with the GPT five mini Multimodule.",
+      "zh": "最後將訊息送給用戶端的 GetResponseAsync，與多模態 GPT-5 mini 互動。"
+    },
+    {
+      "start": 364.18,
+      "end": 368.82,
+      "en": "And this will be returning a response and we are listing the response as a Console.WriteLine.",
+      "zh": "取得回應後，用 Console.WriteLine 顯示。"
+    },
+    {
+      "start": 369.1,
+      "end": 371.74,
+      "en": "So we have completed our code section in here.",
+      "zh": "程式部分完成了。"
+    },
+    {
+      "start": 371.78,
+      "end": 377.42,
+      "en": "Now I am going to run this application in order to test and explain these cars PNG.",
+      "zh": "現在執行，測試如何描述 cars.png。"
+    },
+    {
+      "start": 377.82,
+      "end": 382.45,
+      "en": "So okay let me right click the image analyze and set a startup project.",
+      "zh": "在 ImageAnalysis 按右鍵，設為啟始專案。"
+    },
+    {
+      "start": 382.45,
+      "end": 384.73,
+      "en": "And I'm going to run this application.",
+      "zh": "執行應用程式。"
+    },
+    {
+      "start": 386.97,
+      "end": 389.45,
+      "en": "So our console application has started.",
+      "zh": "主控台啟動了。"
+    },
+    {
+      "start": 389.61,
+      "end": 391.45,
+      "en": "The console prints are prompt.",
+      "zh": "主控台印出提示詞，"
+    },
+    {
+      "start": 391.45,
+      "end": 392.93,
+      "en": "And the model's response.",
+      "zh": "以及模型回應。"
+    },
+    {
+      "start": 393.49,
+      "end": 396.01,
+      "en": "As you can see that our prompt is described.",
+      "zh": "可以看到提示詞要求描述"
+    },
+    {
+      "start": 396.01,
+      "end": 398.49,
+      "en": "Image and image file is a PNG.",
+      "zh": "影像，檔案是 cars.png。"
+    },
+    {
+      "start": 398.77,
+      "end": 402.33,
+      "en": "And here you can see the error response including the all details.",
+      "zh": "這裡是 AI 回應，包含所有細節。"
+    },
+    {
+      "start": 402.53,
+      "end": 408.49,
+      "en": "The AI has correctly identified the scene a busy street with traffic and different colored cars.",
+      "zh": "AI 正確辨識出繁忙街道、交通與不同顏色的車輛。"
+    },
+    {
+      "start": 408.73,
+      "end": 412.01,
+      "en": "It has successfully seen and interpreted our picture.",
+      "zh": "成功看懂並解讀圖片。"
+    },
+    {
+      "start": 412.05,
+      "end": 417.89,
+      "en": "Now we can go further and make some analytical ability to see more detailed this image.",
+      "zh": "接著更進一步，利用分析能力查看更細的資訊。"
+    },
+    {
+      "start": 418.09000000000003,
+      "end": 420.33,
+      "en": "I'll go back to our application.",
+      "zh": "回到應用程式。"
+    },
+    {
+      "start": 420.33,
+      "end": 422.77,
+      "en": "Let me close this console application.",
+      "zh": "先關閉主控台。"
+    },
+    {
+      "start": 422.77,
+      "end": 426.89,
+      "en": "And if you go back to our image, you can see that we have two prompts.",
+      "zh": "回到影像分析程式，可以看到有兩個提示詞。"
+    },
+    {
+      "start": 427.05,
+      "end": 430.57,
+      "en": "And we analyze the first prompt with general describing the image.",
+      "zh": "先前用第一個提示詞一般性描述影像。"
+    },
+    {
+      "start": 430.73,
+      "end": 437.37,
+      "en": "So I'm going to change the prompt as a how many red cars are in the picture and what other car colors are there.",
+      "zh": "現在改問：圖片中有幾輛紅色車？還有哪些其他車色？"
+    },
+    {
+      "start": 437.57,
+      "end": 440.93,
+      "en": "So we are going to switch the user from to prompt analyze.",
+      "zh": "將使用者提示詞切換成 promptAnalyze。"
+    },
+    {
+      "start": 440.93,
+      "end": 446.93,
+      "en": "And we will rerun our application and see how it answers the question about car colors and count.",
+      "zh": "重新執行，看看它如何回答顏色與數量。"
+    },
+    {
+      "start": 447.09,
+      "end": 452.09000000000003,
+      "en": "So now I'm going to come here instead of the user prompt to prompt describe I'm going to copy this prompt",
+      "zh": "不再將 promptDescribe 設為使用者提示詞，改複製"
+    },
+    {
+      "start": 452.09000000000003,
+      "end": 460.21,
+      "en": "analyze and change as prompt analyze and leave as it is for all codes to understanding and analyzing more detailed.",
+      "zh": "promptAnalyze，其他程式保留，讓模型做更詳細的理解與分析。"
+    },
+    {
+      "start": 460.37,
+      "end": 466.73,
+      "en": "So after changing this prompt analyze into user prompt I am going to run again this console application.",
+      "zh": "變更使用者提示詞後，再執行主控台。"
+    },
+    {
+      "start": 466.93,
+      "end": 469.65,
+      "en": "This time we will ask about the car colors.",
+      "zh": "這次會詢問車輛顏色。"
+    },
+    {
+      "start": 469.93,
+      "end": 474.89,
+      "en": "And we expect that GPT five mini analyzing the car colors accordingly.",
+      "zh": "預期 GPT-5 mini 會據此分析顏色。"
+    },
+    {
+      "start": 474.93,
+      "end": 481.57,
+      "en": "As you can see that the prompt is showing in here and we are going to analyze the same image which is the car behind you.",
+      "zh": "這裡顯示提示詞，分析的仍是相同的 cars.png。"
+    },
+    {
+      "start": 481.77,
+      "end": 485.09,
+      "en": "And here you can see the response comes from GPT five mini.",
+      "zh": "這裡是 GPT-5 mini 傳回的回應。"
+    },
+    {
+      "start": 485.33,
+      "end": 495.49,
+      "en": "It didn't just give a general description, it answered our specific question correctly, identifying the number of the red cars and listing the other colors it could see.",
+      "zh": "它不只一般性描述，而是正確回答具體問題，指出紅車數量並列出其他可見顏色。"
+    },
+    {
+      "start": 495.77,
+      "end": 498.29,
+      "en": "This demonstrates through visual reasoning.",
+      "zh": "這展示了視覺推理能力。"
+    },
+    {
+      "start": 498.45,
+      "end": 502.81,
+      "en": "As you can see, that we have successfully developed image analyze application in the.",
+      "zh": "我們已成功使用"
+    },
+    {
+      "start": 502.81,
+      "end": 505.85,
+      "en": "Net using the GitHub models GPT five mini.",
+      "zh": ".NET 與 GitHub Models 的 GPT-5 mini 開發影像分析應用程式。"
+    }
+  ]
+}

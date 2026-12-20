@@ -1,0 +1,883 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423989",
+  "title": "Starting Point: EShop Distributed Microservices Architecture with .NET Aspire",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8352dfe2cbcd6388c54f52df30646e93334976ceb0eb38d93404884abc0595c1",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 8.48,
+      "en": "In this video, we are going to learn our starting project, which is eShop distributed microservice architecture with dotnet aspire.",
+      "zh": "這堂課會了解起始專案，也就是使用 .NET Aspire 的 EShop 分散式微服務架構。"
+    },
+    {
+      "start": 8.88,
+      "end": 15.72,
+      "en": "So we will take a guided tour of this project, and we will explore how this simple microservice project",
+      "zh": "我們會帶大家瀏覽這個專案，看看簡單的微服務專案"
+    },
+    {
+      "start": 15.72,
+      "end": 23.32,
+      "en": "is structured and how it uses dotnet aspire for streamlined service defaults and hosting and how to run the application.",
+      "zh": "如何組織、如何透過 .NET Aspire 簡化共用服務設定與裝載，以及如何執行應用程式。"
+    },
+    {
+      "start": 23.32,
+      "end": 25.56,
+      "en": "And we will perform end to end use case.",
+      "zh": "也會實際操作端到端使用案例。"
+    },
+    {
+      "start": 25.84,
+      "end": 33.96,
+      "en": "Ultimately, we will prepare it for API integrations in future steps to enable the semantic search and other intelligent features.",
+      "zh": "最後替後續 API 整合做好準備，加入語意搜尋及其他智慧功能。"
+    },
+    {
+      "start": 34.28,
+      "end": 37.56,
+      "en": "So now let's focus on our microservices.",
+      "zh": "現在聚焦在微服務。"
+    },
+    {
+      "start": 37.88,
+      "end": 41.72,
+      "en": "As you remember that our source code on available on GitHub.",
+      "zh": "大家應該記得，原始碼放在 GitHub。"
+    },
+    {
+      "start": 41.92,
+      "end": 47.24,
+      "en": "And here you can see our source repository which is named JNI for dotnet.",
+      "zh": "這裡就是名為 genai-for-dotnet 的原始碼儲存庫。"
+    },
+    {
+      "start": 47.52,
+      "end": 58.92,
+      "en": "So if you go to this link and clone this repository you can access the our starting point microservices under the final project start microservice solution.",
+      "zh": "開啟這個連結並複製儲存庫後，就能在 final-project 的 start 微服務方案找到起點。"
+    },
+    {
+      "start": 59.16,
+      "end": 60.73,
+      "en": "Let me show you on GitHub.",
+      "zh": "在 GitHub 上示範給大家看。"
+    },
+    {
+      "start": 60.77,
+      "end": 62.73,
+      "en": "Here you can see our repository.",
+      "zh": "這裡是儲存庫。"
+    },
+    {
+      "start": 62.77,
+      "end": 65.85,
+      "en": "Jennifer dot net under my account on GitHub.",
+      "zh": "位於我的 GitHub 帳號下，名稱是 genai-for-dotnet。"
+    },
+    {
+      "start": 66.09,
+      "end": 69.09,
+      "en": "So as you can see that so far we have developed.",
+      "zh": "到目前為止，我們已開發了"
+    },
+    {
+      "start": 69.13,
+      "end": 69.73,
+      "en": "Jen AI.",
+      "zh": "GenAI"
+    },
+    {
+      "start": 70.09,
+      "end": 75.17,
+      "en": "Net solution and all development examples is stored under the Jennifer.",
+      "zh": ".NET 方案，所有範例都放在 GenAI"
+    },
+    {
+      "start": 75.41,
+      "end": 77.01,
+      "en": "Net solution including.",
+      "zh": ".NET 方案中，包括"
+    },
+    {
+      "start": 77.05,
+      "end": 80.28999999999999,
+      "en": "Chat application embeddings image analysis and so on.",
+      "zh": "聊天應用程式、嵌入向量、影像分析等等。"
+    },
+    {
+      "start": 80.57,
+      "end": 86.25,
+      "en": "So now we are going to develop our final project which is our microservices.",
+      "zh": "現在要開發最後的微服務專案。"
+    },
+    {
+      "start": 86.28999999999999,
+      "end": 90.13,
+      "en": "For that purpose this time we will locate the final project folder.",
+      "zh": "因此這次要進入 final-project 資料夾。"
+    },
+    {
+      "start": 90.13,
+      "end": 94.72999999999999,
+      "en": "And inside of this folder we have a two separate folder start and end.",
+      "zh": "裡面有 start 與 end 兩個獨立資料夾。"
+    },
+    {
+      "start": 94.97,
+      "end": 102.13,
+      "en": "In order to start from the basic microservices without any AI integration, we will open the start folder",
+      "zh": "要從尚未整合 AI 的基本微服務開始，就開啟 start 資料夾，"
+    },
+    {
+      "start": 102.13,
+      "end": 110.45,
+      "en": "and open the our microservices, and we will develop and add AI features one by one in this section to reach the end section.",
+      "zh": "再開啟微服務方案；這個單元會逐步加入 AI 功能，最後完成 end 資料夾中的版本。"
+    },
+    {
+      "start": 110.72999999999999,
+      "end": 114.13,
+      "en": "For that purpose, you can come here and clone this repository.",
+      "zh": "可以到這裡複製儲存庫。"
+    },
+    {
+      "start": 114.37,
+      "end": 118.05,
+      "en": "After clone this repository, you can see the folder structure in here.",
+      "zh": "複製完成後，會看到這個資料夾結構。"
+    },
+    {
+      "start": 118.33,
+      "end": 121.22,
+      "en": "Go to the final project and open the start.",
+      "zh": "進入 final-project，再開啟 start。"
+    },
+    {
+      "start": 121.42,
+      "end": 128.06,
+      "en": "Open the eShop microservices and click this solution in order to open our starter application, which",
+      "zh": "開啟 EShop 微服務，點選這個方案，載入起始應用程式，"
+    },
+    {
+      "start": 128.06,
+      "end": 135.9,
+      "en": "is eShop microservices to implement microservice architecture using the dotnet aspire and distributed environment.",
+      "zh": "它使用 .NET Aspire 與分散式環境來實作微服務架構。"
+    },
+    {
+      "start": 136.1,
+      "end": 138.82,
+      "en": "So let me explain our initial solution.",
+      "zh": "現在說明初始方案。"
+    },
+    {
+      "start": 138.82,
+      "end": 141.38,
+      "en": "First of all, I'm going to close all the folders.",
+      "zh": "先將所有資料夾收合。"
+    },
+    {
+      "start": 141.62,
+      "end": 144.38,
+      "en": "So the first folder is SPI folder.",
+      "zh": "第一個是 Aspire 資料夾。"
+    },
+    {
+      "start": 144.57999999999998,
+      "end": 149.06,
+      "en": "And this is the our brain of our orchestration and distributed environment.",
+      "zh": "這是服務協調與分散式環境的核心。"
+    },
+    {
+      "start": 149.1,
+      "end": 157.3,
+      "en": "The first project is our conductor that defines and launches all the services, including the App.post, as a infrastructure, as code style.",
+      "zh": "第一個專案像指揮者，以基礎設施即程式碼的方式，透過 AppHost 定義並啟動所有服務。"
+    },
+    {
+      "start": 157.62,
+      "end": 165.22,
+      "en": "And the Service Defaults project provides a shared configurations like health checks and logging that are applied to all microservices.",
+      "zh": "Service Defaults 專案提供健康檢查與記錄等共用設定，套用到所有微服務。"
+    },
+    {
+      "start": 165.46,
+      "end": 167.3,
+      "en": "So this is our aspire folder.",
+      "zh": "這就是 Aspire 資料夾。"
+    },
+    {
+      "start": 167.3,
+      "end": 169.62,
+      "en": "And also we have a front end folder.",
+      "zh": "另外還有前端資料夾。"
+    },
+    {
+      "start": 169.78,
+      "end": 174.78,
+      "en": "This contains our client web application which is a Blazor front end application.",
+      "zh": "裡面包含用戶端 Web 應用程式，也就是 Blazor 前端。"
+    },
+    {
+      "start": 175.06,
+      "end": 180.31,
+      "en": "This is the user interface what the consumer sees and interact with each app application.",
+      "zh": "這是消費者與 EShop 互動時看到的使用者介面。"
+    },
+    {
+      "start": 180.63,
+      "end": 184.83,
+      "en": "And we have a services folder and this is the heart of our backend logic.",
+      "zh": "接著是 services 資料夾，也就是後端邏輯的核心。"
+    },
+    {
+      "start": 185.11,
+      "end": 190.71,
+      "en": "Each folder represents a separate independent microservices with a single clear responsibility.",
+      "zh": "每個資料夾都是獨立的微服務，各自有明確的單一職責。"
+    },
+    {
+      "start": 191.03,
+      "end": 197.27,
+      "en": "The catalog microservices basically manage our product information, names, description and prices,",
+      "zh": "Catalog 微服務管理產品資訊、名稱、說明與價格，"
+    },
+    {
+      "start": 197.43,
+      "end": 209.31,
+      "en": "and basket microservices is responsible for the user's temporary shopping cart and ordering microservice handle the final checkout process, converting a basket into permanent order record.",
+      "zh": "Basket 微服務負責使用者的暫存購物車；Ordering 微服務則處理最後結帳，將購物籃轉成永久的訂單記錄。"
+    },
+    {
+      "start": 209.59,
+      "end": 217.99,
+      "en": "So now let's examine the code structure and briefly look at the most important class in a field this project and to see how they are connected.",
+      "zh": "現在看看程式碼結構，簡單檢視各專案重要的類別與檔案，以及彼此如何連接。"
+    },
+    {
+      "start": 218.23,
+      "end": 222.31,
+      "en": "So the first project is aspire folder and a Post project.",
+      "zh": "首先是 Aspire 資料夾與 AppHost 專案。"
+    },
+    {
+      "start": 222.51,
+      "end": 224.51,
+      "en": "And typically this is the entry point.",
+      "zh": "它通常就是進入點。"
+    },
+    {
+      "start": 224.51,
+      "end": 231.11,
+      "en": "If you are running the everything in one place, we will start a post project as a done at Aspire Distributed Environment.",
+      "zh": "若要一次執行全部服務，就以 AppHost 專案啟動 .NET Aspire 分散式環境。"
+    },
+    {
+      "start": 231.11,
+      "end": 233.43,
+      "en": "And the important class is Program.cs.",
+      "zh": "重要的檔案是 Program.cs。"
+    },
+    {
+      "start": 233.71,
+      "end": 238.92000000000002,
+      "en": "You can see the Program.cs and this is the typical infrastructure as code style.",
+      "zh": "這裡是 Program.cs，採用典型的基礎設施即程式碼風格。"
+    },
+    {
+      "start": 238.92000000000002,
+      "end": 242.92,
+      "en": "And we will develop all these infrastructure using the C sharp language.",
+      "zh": "所有基礎設施都會用 C# 開發。"
+    },
+    {
+      "start": 242.96,
+      "end": 249.12,
+      "en": "Here you can see that this will be operating as a banking services and our projects as microservices.",
+      "zh": "這裡會管理支援服務，以及作為微服務的專案。"
+    },
+    {
+      "start": 249.32,
+      "end": 251.6,
+      "en": "And we have our client application.",
+      "zh": "另外還有用戶端應用程式。"
+    },
+    {
+      "start": 251.8,
+      "end": 262.8,
+      "en": "So if you look at our banking services we have activated PostgreSQL database as a catalog, DB cache as a basket db SQL server for ordering DB.",
+      "zh": "看看支援服務，包含 Catalog DB 使用的 PostgreSQL、Basket DB 使用的快取，以及 Ordering DB 使用的 SQL Server。"
+    },
+    {
+      "start": 263.2,
+      "end": 271.32,
+      "en": "And you can see the projects including the catalog basket and ordering microservices with referencing their databases and cache layers.",
+      "zh": "這裡也列出 Catalog、Basket 與 Ordering 專案，分別參照各自的資料庫和快取層。"
+    },
+    {
+      "start": 271.52,
+      "end": 275.84000000000003,
+      "en": "And also you can see the relationship between basket and ordering microservices.",
+      "zh": "也能看到 Basket 與 Ordering 微服務之間的關係。"
+    },
+    {
+      "start": 276.08,
+      "end": 279.48,
+      "en": "And this is representing our Blazor front end application.",
+      "zh": "這裡代表 Blazor 前端應用程式。"
+    },
+    {
+      "start": 279.48,
+      "end": 285.6,
+      "en": "That is the client application with external HTTP endpoints that expose for the regular users.",
+      "zh": "這個用戶端透過外部 HTTP 端點供一般使用者存取。"
+    },
+    {
+      "start": 285.84000000000003,
+      "end": 291.92,
+      "en": "So aspire uses this file to define each microservice as a resource and wired them together.",
+      "zh": "Aspire 透過這份檔案，把各個微服務定義成資源並連接起來。"
+    },
+    {
+      "start": 292.2,
+      "end": 296.73,
+      "en": "This is where we will add our coordinate vector database in the next videos.",
+      "zh": "接下來幾堂課就會在這裡加入 Qdrant 向量資料庫。"
+    },
+    {
+      "start": 296.93,
+      "end": 300.33,
+      "en": "So after that we can continue our microservices.",
+      "zh": "接著繼續看微服務。"
+    },
+    {
+      "start": 300.33,
+      "end": 305.93,
+      "en": "If you go to services and go to the catalog microservices, and if you look at the program.cs of the",
+      "zh": "進入 services，再進入 Catalog 微服務，查看它的 Program.cs，"
+    },
+    {
+      "start": 305.93,
+      "end": 314.89,
+      "en": "catalog microservices, you can see that we basically activate and adding registering our PostgreSQL related database Dbcontext object.",
+      "zh": "可以看到這裡加入並註冊與 PostgreSQL 資料庫相關的 DbContext 物件。"
+    },
+    {
+      "start": 315.05,
+      "end": 317.53,
+      "en": "And we will add a scope as a product services.",
+      "zh": "也以 Scoped 生命週期註冊 ProductService。"
+    },
+    {
+      "start": 317.69,
+      "end": 328.93,
+      "en": "That means internally we will use an layer architecture, including the our data layer, to representing and managing our data from the PostgreSQL database catalog DB.",
+      "zh": "這代表內部使用分層架構，透過資料層表達並管理 PostgreSQL 中的 Catalog DB 資料。"
+    },
+    {
+      "start": 329.25,
+      "end": 334.21,
+      "en": "And also we have a models folder for entity basic entity definition.",
+      "zh": "models 資料夾用來定義基本實體。"
+    },
+    {
+      "start": 334.21,
+      "end": 345.85,
+      "en": "And we have a services folder for managing business interaction and business services inside of the product services with injecting dbcontext and performing Crud operations and business logic in here.",
+      "zh": "services 資料夾則管理商務互動；ProductService 注入 DbContext，在這裡執行 CRUD 與商務邏輯。"
+    },
+    {
+      "start": 346.09000000000003,
+      "end": 352.37,
+      "en": "And finally we have an endpoint folder in order to expose these Crud operations under the slash products",
+      "zh": "最後有 endpoints 資料夾，將這些 CRUD 操作公開在 /products"
+    },
+    {
+      "start": 352.37,
+      "end": 358.9,
+      "en": "endpoint to perform microservice Interactions from the R client application, which is the front end application.",
+      "zh": "端點，供前端用戶端與微服務互動。"
+    },
+    {
+      "start": 359.14,
+      "end": 362.5,
+      "en": "You can also see these endpoint definitions under the catalog.",
+      "zh": "在 Catalog 中也能看到這些端點定義。"
+    },
+    {
+      "start": 363.54,
+      "end": 372.86,
+      "en": "Here you can see that we can call these http get post and put request in order to perform the business logic for the catalog microservices.",
+      "zh": "可透過 HTTP GET、POST 與 PUT 請求，執行 Catalog 微服務的商務邏輯。"
+    },
+    {
+      "start": 373.26,
+      "end": 377.9,
+      "en": "So as the same way we follow the same architecture style for each microservices.",
+      "zh": "其他微服務也遵循相同的架構風格。"
+    },
+    {
+      "start": 378.1,
+      "end": 383.98,
+      "en": "If you look at the basket microservices and go to Program.cs, you can see that this time we added Redis",
+      "zh": "看看 Basket 微服務的 Program.cs，這次加入的是 Redis"
+    },
+    {
+      "start": 383.98,
+      "end": 391.54,
+      "en": "Distributed Cache as a backend services for microservices and follow the same steps to following the architecture.",
+      "zh": "分散式快取，作為微服務的支援服務，其餘也採用相同架構。"
+    },
+    {
+      "start": 391.7,
+      "end": 401.94,
+      "en": "We have models for shopping cart and shopping cart items, and we have a services to perform business logic in here for create update and check out the basket.",
+      "zh": "models 包含 ShoppingCart 與 ShoppingCartItem，services 則負責建立、更新與結帳購物籃的商務邏輯。"
+    },
+    {
+      "start": 402.06,
+      "end": 409.18,
+      "en": "And we have endpoints in order to expose our basket microservice interactions to the front end client application.",
+      "zh": "也透過端點，向前端用戶端公開 Basket 微服務的操作。"
+    },
+    {
+      "start": 409.38,
+      "end": 414.88,
+      "en": "And we also have additional API clients to interact with the basket and Ordering microservices.",
+      "zh": "另有 API 用戶端，處理 Basket 與 Ordering 微服務之間的互動。"
+    },
+    {
+      "start": 415.28,
+      "end": 419.44,
+      "en": "You can also see HTTP interactions from the HTTP file.",
+      "zh": "HTTP 檔案裡也能看到 HTTP 互動。"
+    },
+    {
+      "start": 419.48,
+      "end": 431.08,
+      "en": "To see our HTTP get, post and delete operations with the payload definitions under these HTTP files and following the same structure, you can come here and expand the microservices.",
+      "zh": "檔案中列出 HTTP GET、POST 與 DELETE 操作，以及測試載荷定義。其他微服務也可以依相同方式展開。"
+    },
+    {
+      "start": 431.32,
+      "end": 432.64,
+      "en": "And everything is similar.",
+      "zh": "所有結構都很相似。"
+    },
+    {
+      "start": 432.64,
+      "end": 433.36,
+      "en": "For models.",
+      "zh": "至於模型，"
+    },
+    {
+      "start": 433.36,
+      "end": 442.12,
+      "en": "We use order as a domain, and we have a server data folder in order to integrate with the order Dbcontext and SQL server database.",
+      "zh": "使用 Order 作為領域實體，另有資料資料夾，整合 Order DbContext 與 SQL Server 資料庫。"
+    },
+    {
+      "start": 442.12,
+      "end": 445.6,
+      "en": "And we have a services folder to perform business logic in here.",
+      "zh": "services 資料夾用來處理商務邏輯。"
+    },
+    {
+      "start": 445.72,
+      "end": 452.24,
+      "en": "And lastly we have endpoints in order to expose minimal API endpoints to the front end client application.",
+      "zh": "最後以 endpoints 向前端用戶端公開 Minimal API 端點。"
+    },
+    {
+      "start": 452.44,
+      "end": 462.92,
+      "en": "To see HTTP interactions, you can come here and open the ordering HTTP and see our Crud operation, exposing a different endpoints to showing our payload.",
+      "zh": "若要查看 HTTP 互動，可開啟 Ordering 的 HTTP 檔，查看不同 CRUD 端點與載荷。"
+    },
+    {
+      "start": 463.24,
+      "end": 466.2,
+      "en": "And finally we can examine our front end folder.",
+      "zh": "最後看看前端資料夾。"
+    },
+    {
+      "start": 466.2,
+      "end": 470.4,
+      "en": "Under the front end folder we have a client application which is the web application.",
+      "zh": "其中有 Web 用戶端應用程式。"
+    },
+    {
+      "start": 470.6,
+      "end": 477.21,
+      "en": "This is typical Blazor web application that include the modules about all these microservices DTO objects.",
+      "zh": "這是典型的 Blazor Web 應用程式，包含各微服務的 DTO 模型。"
+    },
+    {
+      "start": 477.40999999999997,
+      "end": 482.69,
+      "en": "And also we have API clients in order to interact for internal backend microservices.",
+      "zh": "另外也有 API 用戶端，與內部後端微服務互動。"
+    },
+    {
+      "start": 482.85,
+      "end": 490.81,
+      "en": "These are the basket catalog and ordering API client to send HTTP methods and retrieve information and perform the use cases.",
+      "zh": "包括 Basket、Catalog 與 Ordering API 用戶端，負責傳送 HTTP 方法、取得資訊並完成使用案例。"
+    },
+    {
+      "start": 491.01,
+      "end": 494.05,
+      "en": "And finally, and the important part is components.",
+      "zh": "最後也是重要的部分，就是 components。"
+    },
+    {
+      "start": 494.17,
+      "end": 502.29,
+      "en": "If you open the components and go to page, this is where we are implementing application page and holding the Blazor UI.",
+      "zh": "展開 components，再進入 pages，這裡實作應用程式頁面與 Blazor UI。"
+    },
+    {
+      "start": 502.49,
+      "end": 510.09,
+      "en": "And this will be interacting with API clients with using the type HTTP clients to communicate with our backend microservices.",
+      "zh": "它透過具型別的 HTTP 用戶端，與 API 用戶端及後端微服務通訊。"
+    },
+    {
+      "start": 510.17,
+      "end": 515.13,
+      "en": "For example, if you open the products razor page, you can see the injections in here.",
+      "zh": "例如開啟 Products Razor 頁面，就能看到這些注入項目。"
+    },
+    {
+      "start": 515.33,
+      "end": 516.93,
+      "en": "And this is the HTML part.",
+      "zh": "這裡是 HTML 部分。"
+    },
+    {
+      "start": 516.97,
+      "end": 518.57,
+      "en": "We are listing the products.",
+      "zh": "我們會列出產品。"
+    },
+    {
+      "start": 518.57,
+      "end": 528.17,
+      "en": "And here you can see that we are going to interacting using the catalog API client to get the product with sending the HTTP get request to the our product microservices.",
+      "zh": "這裡透過 Catalog API 用戶端，向產品微服務傳送 HTTP GET 請求以取得產品。"
+    },
+    {
+      "start": 528.37,
+      "end": 536.02,
+      "en": "And after that you can see we can also perform add to cart with interacting to basket microservices, adding item in the shopping cart, and so on.",
+      "zh": "接著也能與 Basket 微服務互動，將項目加入購物車等等。"
+    },
+    {
+      "start": 536.46,
+      "end": 543.94,
+      "en": "So this is typical implementation of the microservice architecture using the dotnet aspire distributed framework.",
+      "zh": "這就是使用 .NET Aspire 分散式框架的典型微服務架構實作。"
+    },
+    {
+      "start": 544.18,
+      "end": 547.7,
+      "en": "So now I am going to run this application for that purpose.",
+      "zh": "現在要執行應用程式。"
+    },
+    {
+      "start": 547.74,
+      "end": 553.26,
+      "en": "Right click the post and set a startup project before starting Our.net aspire project.",
+      "zh": "在 AppHost 上按右鍵，設為啟始專案。在啟動 .NET Aspire 之前，"
+    },
+    {
+      "start": 553.3,
+      "end": 559.34,
+      "en": "Make sure that your Docker desktop is up and running because on behind the scenes, the post program",
+      "zh": "請確認 Docker Desktop 已啟動，因為幕後會由 Aspire 執行 AppHost 的"
+    },
+    {
+      "start": 559.34,
+      "end": 571.14,
+      "en": "says will be executed by the net aspire and creating a container about the backing services including the PostgreSQL database, Redis distributed cache, SQL server database and so on.",
+      "zh": "Program.cs，建立支援服務容器，包括 PostgreSQL、Redis 分散式快取、SQL Server 等等。"
+    },
+    {
+      "start": 571.5,
+      "end": 580.26,
+      "en": "So now with opening our Docker desktop, I am going to run the dotnet aspire a post project and to see and start our distributed environment.",
+      "zh": "開啟 Docker Desktop 後，執行 .NET Aspire AppHost，啟動分散式環境。"
+    },
+    {
+      "start": 580.26,
+      "end": 584.18,
+      "en": "And we will see all the containers under our dotnet aspire dashboard.",
+      "zh": "接著能在 .NET Aspire 儀表板看到所有容器。"
+    },
+    {
+      "start": 584.5,
+      "end": 588.54,
+      "en": "Here you can see that Our.net aspire is trying to open running.",
+      "zh": "這裡可以看到 .NET Aspire 正在啟動。"
+    },
+    {
+      "start": 588.78,
+      "end": 594.23,
+      "en": "As you can see that our distributed Repeated applications Redis, PostgreSQL and SQL server.",
+      "zh": "分散式應用程式的 Redis、PostgreSQL 與 SQL Server"
+    },
+    {
+      "start": 594.23,
+      "end": 600.83,
+      "en": "Database is up and running and here you can see our backend microservices catalog basket and ordering.",
+      "zh": "資料庫已順利執行，這裡也有後端 Catalog、Basket 與 Ordering 微服務。"
+    },
+    {
+      "start": 600.83,
+      "end": 604.87,
+      "en": "And this is the our web application front end client application in here.",
+      "zh": "這裡則是前端 Web 用戶端。"
+    },
+    {
+      "start": 605.19,
+      "end": 611.07,
+      "en": "When you run the first time in this project, this will take some time in order to download and running",
+      "zh": "第一次執行這個專案時，需要一些時間下載並啟動"
+    },
+    {
+      "start": 611.07,
+      "end": 620.75,
+      "en": "these backend services and your microservices in dotnet aspire dashboard, we can also see the graph of our distributed environment and distributed components.",
+      "zh": "這些支援服務與微服務。Aspire 儀表板也能顯示分散式環境及元件的關聯圖。"
+    },
+    {
+      "start": 620.75,
+      "end": 623.67,
+      "en": "Here you can see the graph view of the architecture.",
+      "zh": "這裡是架構的圖形檢視。"
+    },
+    {
+      "start": 623.87,
+      "end": 630.75,
+      "en": "We have a client web application and send request to the catalog basket and ordering internal microservices",
+      "zh": "有用戶端 Web 應用程式，向內部 Catalog、Basket 與 Ordering 微服務傳送請求，"
+    },
+    {
+      "start": 630.95,
+      "end": 641.83,
+      "en": "and these internal microservices using backend services, including the catalog DB into PostgreSQL database server and ordering database using the SQL server database.",
+      "zh": "這些內部微服務使用支援服務，包括 PostgreSQL 伺服器上的 Catalog DB，以及 SQL Server 上的 Ordering DB。"
+    },
+    {
+      "start": 642.03,
+      "end": 646.55,
+      "en": "And here you can see the basket is using the Redis cache as a cache container.",
+      "zh": "這裡也能看到 Basket 使用 Redis 快取容器。"
+    },
+    {
+      "start": 646.83,
+      "end": 652.44,
+      "en": "So this is the good illustration to see interaction with our microservices and baking services.",
+      "zh": "這張圖很適合用來了解微服務與支援服務之間的互動。"
+    },
+    {
+      "start": 652.68,
+      "end": 656.92,
+      "en": "So now I will go back to Table View and go to the web application.",
+      "zh": "現在回到表格檢視，進入 Web 應用程式。"
+    },
+    {
+      "start": 656.92,
+      "end": 661.04,
+      "en": "And we are going to perform end to end use case from our client application.",
+      "zh": "接著從用戶端執行端到端使用案例。"
+    },
+    {
+      "start": 661.08,
+      "end": 664.96,
+      "en": "Here you can see the URL and endpoint about the web application.",
+      "zh": "這裡是 Web 應用程式的 URL 與端點。"
+    },
+    {
+      "start": 665,
+      "end": 671.08,
+      "en": "If you click this URL this will start our client application as a Blazor web application.",
+      "zh": "點選 URL，會啟動 Blazor Web 用戶端。"
+    },
+    {
+      "start": 671.2,
+      "end": 676.04,
+      "en": "First we are going to open the products page in order to display our products.",
+      "zh": "首先開啟產品頁，顯示所有產品。"
+    },
+    {
+      "start": 676.2,
+      "end": 681.48,
+      "en": "So our Blazor web application will be made an API call to the catalog microservices.",
+      "zh": "Blazor Web 應用程式會呼叫 Catalog 微服務的 API。"
+    },
+    {
+      "start": 681.64,
+      "end": 685.8,
+      "en": "So click the products and see the all products into our application.",
+      "zh": "點選 Products，就能看到全部產品。"
+    },
+    {
+      "start": 685.96,
+      "end": 696.32,
+      "en": "So when I click the products this will be send http get request to product microservices that we can see the traces under the Our.net dashboard and go to traces.",
+      "zh": "點選後會向產品微服務送出 HTTP GET 請求，也能在 .NET 儀表板的 Traces 中查看追蹤。"
+    },
+    {
+      "start": 696.36,
+      "end": 699.04,
+      "en": "You can come here and open these traces.",
+      "zh": "可以在這裡開啟追蹤。"
+    },
+    {
+      "start": 699.04,
+      "end": 703,
+      "en": "And here you can see that we will send request from the web application.",
+      "zh": "可以看到請求由 Web 應用程式送出，"
+    },
+    {
+      "start": 703,
+      "end": 710.01,
+      "en": "And this will be hit http get request to the products endpoint into downstream product microservices.",
+      "zh": "以 HTTP GET 存取下游產品微服務的 products 端點。"
+    },
+    {
+      "start": 710.21,
+      "end": 719.89,
+      "en": "And this will be retrieve this information and run the select statement to the PostgreSQL database and returning to all the products to our web application.",
+      "zh": "接著從 PostgreSQL 執行 SELECT 取得資訊，將所有產品傳回 Web 應用程式。"
+    },
+    {
+      "start": 720.17,
+      "end": 723.49,
+      "en": "So at this point we can continue our internet use case.",
+      "zh": "此時就能繼續端到端使用案例。"
+    },
+    {
+      "start": 723.61,
+      "end": 726.69,
+      "en": "Let me add some of the items into the shopping cart.",
+      "zh": "先把一些項目加入購物車。"
+    },
+    {
+      "start": 726.69,
+      "end": 731.73,
+      "en": "For example, I am going to add a hiking poles and also add a survival kit.",
+      "zh": "例如加入登山杖，再加入求生工具組。"
+    },
+    {
+      "start": 732.05,
+      "end": 740.69,
+      "en": "So each item when I click this button, this web application making an extra call to the basket microservices to update our shopping cart session.",
+      "zh": "每次按下按鈕，Web 應用程式都會額外呼叫 Basket 微服務，更新購物車工作階段。"
+    },
+    {
+      "start": 740.69,
+      "end": 742.45,
+      "en": "You can also follow from the traces.",
+      "zh": "也可以透過追蹤查看。"
+    },
+    {
+      "start": 742.45,
+      "end": 753.09,
+      "en": "If you come here and see that we are going to send http post request to the post basket endpoint in order to add item into shopping cart as a distributed cache.",
+      "zh": "這裡會向 POST Basket 端點傳送 HTTP POST 請求，將項目加入分散式快取中的購物車。"
+    },
+    {
+      "start": 753.29,
+      "end": 757.97,
+      "en": "So at this point you can come here and go to the shopping cart and see the details.",
+      "zh": "接著可以進入購物車，查看詳細內容。"
+    },
+    {
+      "start": 757.97,
+      "end": 760.17,
+      "en": "In here we have two items.",
+      "zh": "裡面有兩個項目。"
+    },
+    {
+      "start": 760.17,
+      "end": 763.25,
+      "en": "I am going to continue the checkout operation.",
+      "zh": "現在繼續執行結帳。"
+    },
+    {
+      "start": 763.41,
+      "end": 766.17,
+      "en": "Now let's go to the cart and click the checkout.",
+      "zh": "到購物車點選 Checkout。"
+    },
+    {
+      "start": 766.17,
+      "end": 771.1,
+      "en": "And this action gathers our basket data and send it to the ordering microservices.",
+      "zh": "這個動作會收集購物籃資料，送往 Ordering 微服務，"
+    },
+    {
+      "start": 771.22,
+      "end": 773.3,
+      "en": "In order to create a permanent order.",
+      "zh": "以建立永久的訂單。"
+    },
+    {
+      "start": 773.46,
+      "end": 779.54,
+      "en": "So for that purpose, I am going to create a first name last name with random naming.",
+      "zh": "因此我會隨意填入名字與姓氏。"
+    },
+    {
+      "start": 781.98,
+      "end": 787.14,
+      "en": "And now I am going to click the checkout button to converting this shopping cart as a order.",
+      "zh": "現在點選 Checkout，將購物車轉成訂單。"
+    },
+    {
+      "start": 787.14,
+      "end": 790.26,
+      "en": "So click the checkout operation and we have a breakpoint.",
+      "zh": "點選後遇到中斷點。"
+    },
+    {
+      "start": 790.26,
+      "end": 795.66,
+      "en": "I'm going to hit F5 and this is going to performing the checkout operation successfully.",
+      "zh": "按 F5 繼續，就會順利完成結帳。"
+    },
+    {
+      "start": 795.66,
+      "end": 802.42,
+      "en": "If you go to the orders or click to see orders, we can visit the order page and see our completed order.",
+      "zh": "進入 Orders，或點選查看訂單，就能在訂單頁看到完成的訂單。"
+    },
+    {
+      "start": 802.66,
+      "end": 809.14,
+      "en": "We have just performed an end to end transaction that touch almost every microservices in our application.",
+      "zh": "我們剛剛完成了端到端交易，幾乎經過應用程式中的所有微服務。"
+    },
+    {
+      "start": 809.14,
+      "end": 819.66,
+      "en": "So as you can see that our microservice architecture worked for basic scenario perfectly, but we want to add AI capabilities like semantic search or advanced Q&A.",
+      "zh": "微服務架構能順利處理基本情境，但我們還想加入語意搜尋或進階問答等 AI 能力。"
+    },
+    {
+      "start": 820.06,
+      "end": 828.58,
+      "en": "That's where we will integrate an LLM like GPT five mini or text embedding TD small embedding model into our microservice architecture.",
+      "zh": "接下來會把 GPT-5 mini 或 text-embedding-3-small 這類模型整合進微服務架構。"
+    }
+  ]
+}

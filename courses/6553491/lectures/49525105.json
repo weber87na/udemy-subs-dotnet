@@ -1,0 +1,493 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525105",
+  "title": "Build .NET Chat App w/ RAG Template using Ollama and all-minilm",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bcbdf06363a5c3c41967375b32d05be6c1eb3200369a1782357cf0031b7b1e76",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5.48,
+      "en": "In this video we are going to develop dotnet chat application with react template.",
+      "zh": "這堂課會使用 RAG 範本開發 .NET 聊天應用程式。"
+    },
+    {
+      "start": 5.48,
+      "end": 16.24,
+      "en": "Using the Ulema and all mini lm, we will take the Net chat web application template and configure it to use Ulema as both chat LM and embedding generator.",
+      "zh": "使用 Ollama 與 all-minilm，讓 .NET Chat Web App 範本的聊天 LLM 與嵌入向量產生器，都採用 Ollama。"
+    },
+    {
+      "start": 16.48,
+      "end": 24.76,
+      "en": "So by the end you will have a retrieval augmented generation chat application powered entirely by local AR models using the Ulema.",
+      "zh": "完成後，就能得到完全由 Ollama 本機 AI 模型驅動的 RAG 聊天應用程式。"
+    },
+    {
+      "start": 25.2,
+      "end": 28.52,
+      "en": "So let's start by creating a new project for that purpose.",
+      "zh": "先建立新專案。"
+    },
+    {
+      "start": 28.52,
+      "end": 36.84,
+      "en": "Please open the Visual Studio and go to under the section seven rec solution folder and right click Add New Project.",
+      "zh": "開啟 Visual Studio，在第七章 RAG 方案資料夾按右鍵，新增專案。"
+    },
+    {
+      "start": 37.24,
+      "end": 41.08,
+      "en": "So we are going to add a new AI chat application template for that purpose.",
+      "zh": "加入新的 AI 聊天應用程式範本。"
+    },
+    {
+      "start": 41.08,
+      "end": 52.72,
+      "en": "I'm going to come here and search for the AI templates and click the AI chat web application and give the name as Chat Application Rec Oyama and click the next button.",
+      "zh": "搜尋 AI 範本，選 AI Chat Web App，名稱設為 ChatApp_RAG_Ollama，再按 Next。"
+    },
+    {
+      "start": 53.2,
+      "end": 56.12,
+      "en": "Now we are going to configure this chat application.",
+      "zh": "現在設定聊天應用程式。"
+    },
+    {
+      "start": 56.12,
+      "end": 59.8,
+      "en": "But this time we will select some different provider framework.",
+      "zh": "不過這次選不同的提供者。框架"
+    },
+    {
+      "start": 59.8,
+      "end": 60.84,
+      "en": "Should be a latest.",
+      "zh": "應該選最新的"
+    },
+    {
+      "start": 60.84,
+      "end": 63.32,
+      "en": "Net framework and AI service provider.",
+      "zh": ".NET 框架；AI 服務提供者，"
+    },
+    {
+      "start": 63.32,
+      "end": 68.51,
+      "en": "This time we are going to select Ulama for local development and for vector store.",
+      "zh": "這次選擇 Ollama，供本機開發。向量儲存庫，"
+    },
+    {
+      "start": 68.55,
+      "end": 71.07,
+      "en": "We will stick with the local on disk option.",
+      "zh": "則維持 Local on disk 選項。"
+    },
+    {
+      "start": 71.27,
+      "end": 73.55,
+      "en": "Now we are going to create this project.",
+      "zh": "現在建立專案。"
+    },
+    {
+      "start": 73.55,
+      "end": 75.15,
+      "en": "Please click the create button.",
+      "zh": "按 Create。"
+    },
+    {
+      "start": 75.51,
+      "end": 83.11,
+      "en": "And this template is now scaffolding a project that is preconfigured from the start to work with a local server.",
+      "zh": "範本會建立從一開始就預先設定為使用本機伺服器的專案。"
+    },
+    {
+      "start": 83.35,
+      "end": 91.67,
+      "en": "So using this template save time by auto configuring your web UI vector store and basic code for ingestion, embedding and chat.",
+      "zh": "它會自動設定網頁介面、向量儲存庫，以及資料匯入、嵌入向量與聊天的基本程式，節省時間。"
+    },
+    {
+      "start": 91.95,
+      "end": 99.27000000000001,
+      "en": "All we have to do now is wired up with Olma and if you follow the readme file, you can see that AI chat with custom data.",
+      "zh": "只需接上 Ollama。README 介紹與自訂資料對話的 AI Chat。"
+    },
+    {
+      "start": 99.47,
+      "end": 103.55,
+      "en": "And if you scroll down now we are going to configure the AI module provider.",
+      "zh": "往下看，接著設定 AI 模型提供者。"
+    },
+    {
+      "start": 103.55,
+      "end": 106.87,
+      "en": "And we need to setting up local environment using Tuolema.",
+      "zh": "需要建立使用 Ollama 的本機環境。"
+    },
+    {
+      "start": 107.11,
+      "end": 111.35,
+      "en": "Because this project is configured to use Olma and Olma modules.",
+      "zh": "因為這個專案設定為使用 Ollama 與 Ollama 模型。"
+    },
+    {
+      "start": 111.55,
+      "end": 118.47,
+      "en": "After installing Olma, you can choose and install modules including the lemma 3.2 and all mini Elm.",
+      "zh": "安裝 Ollama 後，可選擇並安裝 Llama 3.2、all-minilm 等模型。"
+    },
+    {
+      "start": 118.75,
+      "end": 125.07,
+      "en": "After installing the Olma, you can run the lemma pull command in order to get these modules from the lemma.",
+      "zh": "使用 ollama pull 命令，就能從 Ollama 取得模型。"
+    },
+    {
+      "start": 125.39,
+      "end": 128.85,
+      "en": "But before that, let's examine our generated codes.",
+      "zh": "不過先檢視產生的程式碼。"
+    },
+    {
+      "start": 128.89,
+      "end": 131.53,
+      "en": "Here you can see that the application come in here.",
+      "zh": "這裡可以看到應用程式。"
+    },
+    {
+      "start": 131.53,
+      "end": 135.25,
+      "en": "And I am going to start with the Program.cs with project created.",
+      "zh": "我先從建立好的專案 Program.cs 開始。"
+    },
+    {
+      "start": 135.29,
+      "end": 137.49,
+      "en": "We can examine the program.cs.",
+      "zh": "看看 Program.cs。"
+    },
+    {
+      "start": 137.69,
+      "end": 142.21,
+      "en": "This time you can see that we have created a chat client and embedding generator.",
+      "zh": "這次同樣建立了聊天用戶端與嵌入向量產生器。"
+    },
+    {
+      "start": 142.21,
+      "end": 144.77,
+      "en": "But this time we will use API client.",
+      "zh": "不過使用的是 Ollama API 用戶端。"
+    },
+    {
+      "start": 144.77,
+      "end": 156.21,
+      "en": "And in order to generate the chat client and the embedding generator, the template has automatically wired up our core services to use the API client for our conversational AI.",
+      "zh": "為了建立聊天用戶端與嵌入向量產生器，範本已自動將核心服務接到這個 API 用戶端。"
+    },
+    {
+      "start": 156.45,
+      "end": 161.41,
+      "en": "The chat client is configured to use a powerful model like llama 3.2.",
+      "zh": "聊天用戶端設定為使用 Llama 3.2 這類模型。"
+    },
+    {
+      "start": 161.45,
+      "end": 167.57,
+      "en": "As you can see that we use API client and give the URI for the localhost and the default port number",
+      "zh": "建立聊天用戶端時，傳入 localhost 的 URI 與 Ollama"
+    },
+    {
+      "start": 167.57,
+      "end": 174.53,
+      "en": "on the llama, and give the model name as a llama 3.2 when creating chat client and for creating our",
+      "zh": "預設連接埠，並指定模型名稱 llama3.2。至於"
+    },
+    {
+      "start": 174.57,
+      "end": 183.77,
+      "en": "vector embeddings here, you can see that the embedding generator interface is configured to use a specialized lightweight model like all mini LM.",
+      "zh": "嵌入向量，產生器介面設定為使用 all-minilm 這種專用輕量模型。"
+    },
+    {
+      "start": 184.01,
+      "end": 192.24,
+      "en": "If you come here, you can see that we will create new client and give the URL and the port number for the container.",
+      "zh": "這裡建立新的用戶端，傳入容器的 URL 與連接埠。"
+    },
+    {
+      "start": 192.24,
+      "end": 198.04,
+      "en": "And after that you can see that for embedding generator we use all mini model which is the embedding model.",
+      "zh": "產生嵌入向量時，則使用 all-minilm 嵌入模型。"
+    },
+    {
+      "start": 198.28,
+      "end": 206.8,
+      "en": "After creating a chat client and embedding generator in the process, we basically register these objects into the built in dependency injection.",
+      "zh": "建立兩個物件後，在 Program.cs 將它們註冊到內建相依性注入容器。"
+    },
+    {
+      "start": 206.84,
+      "end": 216.6,
+      "en": "Here you can see that we have injected the chat client and embedding generator as a chat client and embedding generator variable, and the rest of the codes are similar.",
+      "zh": "可以看到註冊了聊天用戶端與嵌入向量產生器，其餘程式碼相同。"
+    },
+    {
+      "start": 216.6,
+      "end": 222.72,
+      "en": "You can see that we have created a vector store pad and vector store connection string for the SQLite",
+      "zh": "這裡建立向量儲存庫路徑，以及 SQLite 的連線字串，"
+    },
+    {
+      "start": 222.88,
+      "end": 230.44,
+      "en": "in order to store vector embeddings into SQLite database and register these data ingestion and semantic search operation.",
+      "zh": "將嵌入向量存進 SQLite，並註冊資料匯入與語意搜尋操作。"
+    },
+    {
+      "start": 230.64,
+      "end": 237.07999999999998,
+      "en": "If you scroll down at the end of this program, you can see that when the application starting this will be ingest data.",
+      "zh": "程式結尾，應用程式啟動時會執行 IngestDataAsync，"
+    },
+    {
+      "start": 237.07999999999998,
+      "end": 237.8,
+      "en": "Async method.",
+      "zh": "也就是這個非同步資料匯入方法。"
+    },
+    {
+      "start": 237.8,
+      "end": 240.96,
+      "en": "Basically ingest the data from the data folder.",
+      "zh": "從 Data 資料夾匯入資料。"
+    },
+    {
+      "start": 240.96,
+      "end": 244.88,
+      "en": "This PDF file separating chunks and storing in the vector store.",
+      "zh": "將 PDF 切成區塊，存進向量儲存庫。"
+    },
+    {
+      "start": 245.2,
+      "end": 251.08,
+      "en": "So after understanding these codes we can go to the R components and services.",
+      "zh": "了解後，再看看元件與服務。"
+    },
+    {
+      "start": 251.28,
+      "end": 253.74,
+      "en": "All these codes Remain similar.",
+      "zh": "這些程式碼都維持相同。"
+    },
+    {
+      "start": 253.94,
+      "end": 257.26,
+      "en": "We only change the provider and models that we are using.",
+      "zh": "只更改使用的提供者與模型。"
+    },
+    {
+      "start": 257.26,
+      "end": 260.5,
+      "en": "You can check the page and chat resource page.",
+      "zh": "可以查看 Pages 裡的 Chat.razor。"
+    },
+    {
+      "start": 260.5,
+      "end": 264.18,
+      "en": "You can see the the system prompt and all codes remain the same.",
+      "zh": "系統提示詞與所有程式碼都一樣，"
+    },
+    {
+      "start": 264.38,
+      "end": 268.22,
+      "en": "When we are developing rack based application using the ulema.",
+      "zh": "只是這次使用 Ollama 建立 RAG 應用程式。"
+    },
+    {
+      "start": 268.5,
+      "end": 271.38,
+      "en": "So now I'm going to run this application.",
+      "zh": "現在執行應用程式。"
+    },
+    {
+      "start": 271.38,
+      "end": 278.5,
+      "en": "Before we run the application, we need to make sure that our local AI server is ready and has the right models for that purpose.",
+      "zh": "執行之前，必須確認本機 AI 伺服器已準備好，並具備正確模型。"
+    },
+    {
+      "start": 278.5,
+      "end": 285.38,
+      "en": "I am going to start the Docker desktop, and inside of Docker Desktop we have a container that we have",
+      "zh": "啟動 Docker Desktop，在裡面找到"
+    },
+    {
+      "start": 285.38,
+      "end": 296.86,
+      "en": "downloaded previously and start this container and click the exact column in order to enable interactive Terminal and start the running commands or commands in here.",
+      "zh": "先前下載的容器，啟動後按 Exec 分頁，啟用互動終端機來執行命令。"
+    },
+    {
+      "start": 297.18,
+      "end": 304.1,
+      "en": "At this point, I am going to run the Olama list command and hit enter and verify that I have already",
+      "zh": "這裡執行 ollama list，按 Enter，確認已"
+    },
+    {
+      "start": 304.1,
+      "end": 310.06,
+      "en": "installed all mini Alem and Lemma 3.2 that we are going to use when running this application.",
+      "zh": "安裝應用程式使用的 all-minilm 與 Llama 3.2。"
+    },
+    {
+      "start": 310.18,
+      "end": 316.37,
+      "en": "If you are missing either one of the model, just use lemma pull command in order to download it.",
+      "zh": "缺少任何一個模型，就用 ollama pull 下載。"
+    },
+    {
+      "start": 316.41,
+      "end": 319.13,
+      "en": "With that, our local environment is ready for launch.",
+      "zh": "至此，本機環境已準備好啟動。"
+    },
+    {
+      "start": 319.17,
+      "end": 326.97,
+      "en": "After that, I'm going to come here and right click this project and set a startup project and run this application.",
+      "zh": "回到專案，按右鍵設為啟始專案並執行。"
+    },
+    {
+      "start": 327.81,
+      "end": 332.89,
+      "en": "As the application starts, you will see the familiar ingestion process in the console window.",
+      "zh": "啟動時，主控台會出現熟悉的匯入流程。"
+    },
+    {
+      "start": 332.93,
+      "end": 336.61,
+      "en": "You can see that exit process the local documents.",
+      "zh": "可以看到它處理本機文件。"
+    },
+    {
+      "start": 336.77,
+      "end": 338.21,
+      "en": "Once the UI loads.",
+      "zh": "介面載入後，"
+    },
+    {
+      "start": 338.25,
+      "end": 341.21,
+      "en": "Let's ask it the same question that we have used before.",
+      "zh": "詢問之前用過的相同問題。"
+    },
+    {
+      "start": 341.37,
+      "end": 343.77,
+      "en": "What is included in the survival kit?",
+      "zh": "「求生包裡包含什麼？」"
+    },
+    {
+      "start": 343.93,
+      "end": 349.13,
+      "en": "So come here and type the question and hit enter or click the send button.",
+      "zh": "輸入問題，按 Enter 或 Send。"
+    },
+    {
+      "start": 349.73,
+      "end": 353.37,
+      "en": "So as you can see that please pay attention to the experience.",
+      "zh": "請注意這次的使用體驗。"
+    },
+    {
+      "start": 353.61,
+      "end": 361.81,
+      "en": "You will likely hear your computer's fans zipping up, and the response might take a few more seconds to appear than it did before.",
+      "zh": "你可能會聽到電腦風扇加速，回應也可能比之前"
+    },
+    {
+      "start": 361.85,
+      "end": 369.81,
+      "en": "Between using the cloud services and, you might even see a log in the console that says something like surging survival kit contents.",
+      "zh": "使用雲端服務時多花幾秒，甚至主控台會出現「搜尋求生包內容」之類的記錄。"
+    },
+    {
+      "start": 369.89,
+      "end": 372.69,
+      "en": "You can check the hour window in here.",
+      "zh": "可以查看這裡的視窗。"
+    },
+    {
+      "start": 373.89,
+      "end": 383.39,
+      "en": "So this is your own CPU doing all the heavy lifting, both the semantic search with the aluminum and the final text generation with the lemma 3.2.",
+      "zh": "此時是自己的 CPU 處理所有工作，包括 all-minilm 的語意搜尋，以及 Llama 3.2 的最終文字生成。"
+    },
+    {
+      "start": 383.99,
+      "end": 386.23,
+      "en": "And here you can see the answer.",
+      "zh": "這裡可以看到答案。"
+    },
+    {
+      "start": 386.27,
+      "end": 387.83,
+      "en": "It is works perfectly.",
+      "zh": "運作正常。"
+    },
+    {
+      "start": 388.11,
+      "end": 397.71,
+      "en": "We have a fully functional RAC application with accurate and cited answers, and not a single piece of our data ever left our machine to generate this response.",
+      "zh": "我們得到能提供準確答案與引用的完整 RAG 應用程式，產生回應時沒有任何資料離開本機。"
+    },
+    {
+      "start": 397.95,
+      "end": 405.51,
+      "en": "You can click the citation and get the response in which part of the documents with using the lemma 3.2 models.",
+      "zh": "點引用，就能查看 Llama 3.2 回答所依據的文件段落。"
+    },
+    {
+      "start": 405.51,
+      "end": 409.51,
+      "en": "So this is exactly similar experience with the cloud providers.",
+      "zh": "體驗與雲端提供者相似。"
+    },
+    {
+      "start": 409.63,
+      "end": 418.71,
+      "en": "Initial response might be slower than a cloud based model, but this approach keeps your data on your machine and perfect for privacy or offline scenarios.",
+      "zh": "初始回應可能較慢，但資料留在本機，很適合隱私或離線情境。"
+    },
+    {
+      "start": 419.11,
+      "end": 425.23,
+      "en": "So running locally can be resource intensive, and especially for large or complex queries.",
+      "zh": "本機執行可能耗費較多資源，尤其是大型或複雜查詢。"
+    },
+    {
+      "start": 425.23,
+      "end": 430.19,
+      "en": "You can consider a GPU or more powerful CPU if performance is lagging.",
+      "zh": "若效能不足，可考慮 GPU 或更強的 CPU。"
+    },
+    {
+      "start": 430.23,
+      "end": 435.75,
+      "en": "As you can see that we have developed a complete, private and offline capable RAC chat application",
+      "zh": "我們使用 .NET AI 範本與 Ollama，開發了完整、私有且可離線的 RAG 聊天應用程式，"
+    },
+    {
+      "start": 435.75,
+      "end": 442.79,
+      "en": "using the dotnet AI template and Oloma, including the lemma 3.2 and all embeddings model.",
+      "zh": "包含 Llama 3.2 與嵌入模型。"
+    }
+  ]
+}

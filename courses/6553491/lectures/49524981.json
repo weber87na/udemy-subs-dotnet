@@ -1,0 +1,241 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524981",
+  "title": "Azure OpenAI from Azure AI Foundry and OpenAI platform (Paid Services)",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5e664be1ddd3329501e6a333751a5270768d2c3e2c0aa66564c34ac0316b24ee",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.76,
+      "en": "In this video we are going to learn Azure AI foundry and OpenAI platform which is paid services.",
+      "zh": "這部影片會介紹 Azure AI Foundry 與 OpenAI 平台，兩者都是付費服務。"
+    },
+    {
+      "start": 7,
+      "end": 15.36,
+      "en": "So we are going to walk through the basics of Azure AI foundry, which is a Microsoft platform for exploring, deploying and integrating AI models.",
+      "zh": "先了解 Azure AI Foundry 的基礎，它是微軟用來探索、部署與整合 AI 模型的平台。"
+    },
+    {
+      "start": 15.84,
+      "end": 21.56,
+      "en": "So first of all, I'm going to open the Azure.microsoft.com and go to the Azure AI services.",
+      "zh": "首先開啟 azure.microsoft.com，再前往 Azure AI Services。"
+    },
+    {
+      "start": 21.8,
+      "end": 29.32,
+      "en": "And if you scroll down you can see that we can build intelligent applications with industry leading AI, which is the Azure AI foundry.",
+      "zh": "往下捲動，可以看到利用業界領先的 AI 建立智慧應用程式，也就是 Azure AI Foundry。"
+    },
+    {
+      "start": 29.76,
+      "end": 37.2,
+      "en": "So Azure AI foundry is an online marketplace and management portal that showcases a broad catalog of the AI models.",
+      "zh": "Azure AI Foundry 是線上市集與管理入口網站，展示豐富的 AI 模型目錄。"
+    },
+    {
+      "start": 37.36,
+      "end": 46.76,
+      "en": "You can use it to discover, evaluate and deploy advanced AI models ranging from specialized text analysis to more general purpose language models.",
+      "zh": "可以探索、評估與部署進階 AI 模型，從專門的文字分析，到較通用的語言模型都有。"
+    },
+    {
+      "start": 47.08,
+      "end": 56.2,
+      "en": "And keep in mind that most deployments here incur user charge, and that means you will need an active Azure subscription and you have to pay these services.",
+      "zh": "請記得，多數部署都會收取使用費，因此需要有效的 Azure 訂閱，也必須付費。"
+    },
+    {
+      "start": 56.44,
+      "end": 60.48,
+      "en": "So now I am going to navigate to Azure AI foundry portal.",
+      "zh": "現在前往 Azure AI Foundry 入口網站。"
+    },
+    {
+      "start": 60.68,
+      "end": 63.47,
+      "en": "If you go to the AI I that azure.com.",
+      "zh": "開啟 ai.azure.com，"
+    },
+    {
+      "start": 63.51,
+      "end": 66.59,
+      "en": "You can reach the Azure AI foundry for your account.",
+      "zh": "就能進入自己帳戶的 Azure AI Foundry。"
+    },
+    {
+      "start": 66.63,
+      "end": 70.23,
+      "en": "Here you can see the landing page that we are going to explore the models.",
+      "zh": "這裡是首頁，可以從這裡探索模型。"
+    },
+    {
+      "start": 70.35,
+      "end": 76.87,
+      "en": "If you click this Explore Models button, you can see all of the models representing the Azure AI foundry.",
+      "zh": "按 Explore Models，就能看到 Azure AI Foundry 提供的所有模型。"
+    },
+    {
+      "start": 77.11,
+      "end": 85.19,
+      "en": "If you see this page, you can see that you will find everything from disk to GPT 4.5 or 5 four models,",
+      "zh": "在這個頁面，可以找到 DeepSeek、GPT-4.5 等模型（部分名稱在原字幕中辨識不清），"
+    },
+    {
+      "start": 85.19,
+      "end": 89.95,
+      "en": "with each model detailing its specific capabilities and recommended use cases.",
+      "zh": "每個模型都有特定能力與建議使用情境的說明。"
+    },
+    {
+      "start": 90.11,
+      "end": 101.67,
+      "en": "For example, I am going to open all three mini, and if you go to the details of this model page, you can see the details including the key capabilities, features and model variants, and so on.",
+      "zh": "例如開啟 o3-mini，進入模型詳細資料頁面，就能看到主要能力、功能與模型變體等資訊。"
+    },
+    {
+      "start": 102.03,
+      "end": 106.55,
+      "en": "And also you can see very good benchmark representation for each model.",
+      "zh": "這裡也提供各模型很完整的效能評測資訊。"
+    },
+    {
+      "start": 106.67,
+      "end": 113.78999999999999,
+      "en": "You can compare with the AI quality, estimated cost, latency and throughput with different models in this page.",
+      "zh": "可以在同一頁比較不同模型的 AI 品質、預估費用、延遲與輸送量。"
+    },
+    {
+      "start": 114.19,
+      "end": 124.55,
+      "en": "So that means by exploring these sections, you will quickly get a sense of which model best align with your project requirements to understanding to be large scale text generation.",
+      "zh": "透過這些區塊，就能快速了解哪個模型符合專案需求，無論是大規模文字生成、"
+    },
+    {
+      "start": 124.65,
+      "end": 127.69,
+      "en": "document classification, or conversational AI.",
+      "zh": "文件分類或對話式 AI。"
+    },
+    {
+      "start": 128.17,
+      "end": 137.13,
+      "en": "As you can see, that Azure AI foundry includes all of the OpenAI models that integrates OpenAI cutting edge models directly into the Azure ecosystem.",
+      "zh": "可以看到，Azure AI Foundry 也包含 OpenAI 模型，將 OpenAI 的先進模型直接整合到 Azure 生態系。"
+    },
+    {
+      "start": 137.41,
+      "end": 146.05,
+      "en": "So, for example, when you select an Azure OpenAI model or Theory Mini or GPT 4.5, you will see the pricing section in here.",
+      "zh": "例如選擇 Azure OpenAI 的 o3-mini 或 GPT-4.5，就會看到這裡的價格區塊。"
+    },
+    {
+      "start": 146.21,
+      "end": 154.77,
+      "en": "If you click the pricing, you can see the Azure OpenAI service pricing that for including all models GPT 4.5 or 1.",
+      "zh": "點選價格，就能查看 Azure OpenAI 服務各模型的費用，包括 GPT-4.5、o1，"
+    },
+    {
+      "start": 155.09,
+      "end": 157.65,
+      "en": "And you can see all three mini and so on.",
+      "zh": "以及 o3-mini 等等。"
+    },
+    {
+      "start": 158.05,
+      "end": 162.85,
+      "en": "So this means there is a great integration with the Azure OpenAI services.",
+      "zh": "這表示它與 Azure OpenAI 服務有完整整合。"
+    },
+    {
+      "start": 162.85,
+      "end": 168.97,
+      "en": "But these are the paid services that you need to click the deploy button into your Azure account.",
+      "zh": "但這些都是付費服務，需要在 Azure 帳戶中按 Deploy，"
+    },
+    {
+      "start": 168.97,
+      "end": 173.65,
+      "en": "And this will be launch a great process to create a project in your Azure subscriptions.",
+      "zh": "接著啟動在 Azure 訂閱中建立專案的流程。"
+    },
+    {
+      "start": 173.81,
+      "end": 180.97,
+      "en": "Once deployed, you can connect to this model through the Rest APIs, client libraries, or dotnet integrations from your application.",
+      "zh": "部署後，就能從應用程式透過 REST API、用戶端程式庫或 .NET 整合功能連到模型。"
+    },
+    {
+      "start": 181.33,
+      "end": 189.12,
+      "en": "So in here you can see that if you go to our Azure AI foundry portal and if you scroll down you can see the build application in code.",
+      "zh": "回到 Azure AI Foundry 入口網站並向下捲動，可以看到以程式碼建立應用程式的區塊。"
+    },
+    {
+      "start": 189.12,
+      "end": 196.88,
+      "en": "And there are great examples using the Azure OpenAI services for creating AI chat, AI agents and other projects in here.",
+      "zh": "這裡有許多使用 Azure OpenAI 服務建立 AI 聊天、AI 代理程式與其他專案的範例。"
+    },
+    {
+      "start": 197.07999999999998,
+      "end": 202.2,
+      "en": "After that, we can continue our next paid services, which is the open AI platform.",
+      "zh": "接著介紹下一個付費服務，也就是 OpenAI 平台。"
+    },
+    {
+      "start": 202.36,
+      "end": 211.28,
+      "en": "If you go to the platform Openai.com, you can access the models that you can use these models from OpenAI platform, which is the cloud platform.",
+      "zh": "前往 platform.openai.com，就能存取 OpenAI 雲端平台提供的模型。"
+    },
+    {
+      "start": 211.4,
+      "end": 216.96,
+      "en": "If you go to models, you can see the reasoning models, including the Audrey, mini, O1 and so on.",
+      "zh": "進入 Models，可以看到 o3-mini、o1 等推理模型。"
+    },
+    {
+      "start": 217,
+      "end": 222.88,
+      "en": "You can see the flagship chat models, cost optimized models and real time models and so on.",
+      "zh": "還有旗艦聊天模型、成本最佳化模型與即時模型等。"
+    },
+    {
+      "start": 223.16,
+      "end": 231.88,
+      "en": "So you can use all these models from the OpenAI platform, and you can see the pricing in here, including to all details and all models from OpenAI.",
+      "zh": "你可以使用 OpenAI 平台的這些模型，也能在這裡查看各模型完整的價格資訊。"
+    },
+    {
+      "start": 232.2,
+      "end": 234.2,
+      "en": "So this is again paid services.",
+      "zh": "所以，它同樣是付費服務。"
+    },
+    {
+      "start": 234.2,
+      "end": 235.88,
+      "en": "And we can create an account.",
+      "zh": "可以先建立帳戶，"
+    },
+    {
+      "start": 235.88,
+      "end": 243.08,
+      "en": "And this will be needs to create OpenAI API key and need to add credit at least $5 on your account.",
+      "zh": "接著建立 OpenAI API 金鑰，並在帳戶中至少儲值 5 美元。"
+    },
+    {
+      "start": 243.56,
+      "end": 249.16,
+      "en": "So after understanding these paid services we are going to continue with our free services.",
+      "zh": "了解這些付費服務後，接下來繼續介紹免費服務。"
+    }
+  ]
+}

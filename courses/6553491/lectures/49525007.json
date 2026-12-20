@@ -1,0 +1,247 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525007",
+  "title": "Streaming LLM Text Completion",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9a043dcbfee41d5d9d57dcff363e37bf77e0737259d565f2a615f75dfa82be41",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5.16,
+      "en": "In this video we are going to develop streaming text completion.",
+      "zh": "這堂課要開發串流文字補全。"
+    },
+    {
+      "start": 5.44,
+      "end": 13.4,
+      "en": "We will learn how to get the response from the LLM incrementally word by word, creating a real time typewriter effect.",
+      "zh": "學習如何逐步、逐字取得 LLM 回應，形成即時打字機效果。"
+    },
+    {
+      "start": 13.64,
+      "end": 18.4,
+      "en": "This dramatically improves the user experience for any interactive applications.",
+      "zh": "這能大幅改善互動應用程式的使用體驗。"
+    },
+    {
+      "start": 18.88,
+      "end": 28.4,
+      "en": "We will do this by placing relevant code inside the regions in Program.cs, allowing us to easily enable or disable different features.",
+      "zh": "會將相關程式放進 Program.cs 的 region 區塊，方便啟用或停用功能。"
+    },
+    {
+      "start": 28.88,
+      "end": 32,
+      "en": "So why we are using regions in C sharp?",
+      "zh": "為什麼在 C# 使用 region？"
+    },
+    {
+      "start": 32.16,
+      "end": 36.52,
+      "en": "A region is just a collapsible block of code that you can label.",
+      "zh": "region 是可命名並收合的程式碼區塊。"
+    },
+    {
+      "start": 36.76,
+      "end": 41.76,
+      "en": "It doesn't change how the code runs, but it makes it much easier to read and manage.",
+      "zh": "它不影響執行方式，但讓程式更容易閱讀與管理。"
+    },
+    {
+      "start": 42.04,
+      "end": 53.76,
+      "en": "It also helps you organize multiple experiments like basic completions, streaming completions, or advanced function coding while keeping them in one file for easy toggling.",
+      "zh": "也能將基本補全、串流補全、進階函式呼叫等實驗整理在同一檔案，方便切換。"
+    },
+    {
+      "start": 54.2,
+      "end": 58.4,
+      "en": "So let's open the R code and go to the R program CS.",
+      "zh": "開啟程式碼，前往 Program.cs。"
+    },
+    {
+      "start": 58.56,
+      "end": 65.32,
+      "en": "So now we are going to start with putting the regions for the basic completion that we have developed in the previous video.",
+      "zh": "先把上一堂建立的基本補全程式放進 region。"
+    },
+    {
+      "start": 65.56,
+      "end": 72.44,
+      "en": "If you come here after the creating a client object I am going to add a region basic completion.",
+      "zh": "建立用戶端物件後，加入 Basic Completion 的 region。"
+    },
+    {
+      "start": 72.72,
+      "end": 78.68,
+      "en": "And after that at the end of this file I'm going to put additional and region tag in here.",
+      "zh": "再於檔案結尾加入 #endregion。"
+    },
+    {
+      "start": 78.68,
+      "end": 83.24,
+      "en": "By this way, we can collapse and open this region using the C sharp features.",
+      "zh": "就能利用 C# 的功能收合或展開區塊。"
+    },
+    {
+      "start": 83.44,
+      "end": 87.76,
+      "en": "So now I am going to comment this basic completion codes in here.",
+      "zh": "現在將基本補全程式註解掉，"
+    },
+    {
+      "start": 88.16,
+      "end": 91.2,
+      "en": "In order to avoid rerun these basic completion.",
+      "zh": "避免再次執行基本補全。"
+    },
+    {
+      "start": 91.48,
+      "end": 96.92,
+      "en": "And when you want to test again the basic completion flow, just uncomment and run this code.",
+      "zh": "想重測基本補全時，只要取消註解並執行。"
+    },
+    {
+      "start": 97.03999999999999,
+      "end": 104.08,
+      "en": "So now I am going to collapse this entire block and start to develop new block at the end of the program CS file.",
+      "zh": "現在收合整個區塊，在 Program.cs 結尾開發新區塊。"
+    },
+    {
+      "start": 104.32,
+      "end": 108.52000000000001,
+      "en": "So now I am going to go to the streaming region for that purpose.",
+      "zh": "接著加入串流區塊。"
+    },
+    {
+      "start": 108.52000000000001,
+      "end": 112.36,
+      "en": "I'm going to start with region streaming.",
+      "zh": "先寫 #region Streaming，"
+    },
+    {
+      "start": 113.12,
+      "end": 116.24000000000001,
+      "en": "And after that I am going to write the and region.",
+      "zh": "再寫 #endregion。"
+    },
+    {
+      "start": 116.47999999999999,
+      "end": 121.4,
+      "en": "And we will develop streaming related operation between these region blocks.",
+      "zh": "在這兩個標記之間開發串流相關操作。"
+    },
+    {
+      "start": 121.56,
+      "end": 124.76,
+      "en": "So now I am going to create the same steps.",
+      "zh": "同樣依照原本步驟，"
+    },
+    {
+      "start": 124.76,
+      "end": 126.28,
+      "en": "We will create the prompt.",
+      "zh": "建立提示詞，"
+    },
+    {
+      "start": 126.28,
+      "end": 132.44,
+      "en": "And after that write the Console.WriteLine from the user prompt and just change the how we can get the",
+      "zh": "用 Console.WriteLine 顯示使用者提示詞，再改變取得"
+    },
+    {
+      "start": 132.44,
+      "end": 142.07999999999998,
+      "en": "response from the LM using the get streaming response async instead of the get response async method, and this method doesn't return a single response.",
+      "zh": "LLM 回應的方式：以 GetStreamingResponseAsync 取代 GetResponseAsync。這個方法不會傳回單一回應，"
+    },
+    {
+      "start": 142.2,
+      "end": 148.36,
+      "en": "Instead, it returns an asynchronous stream that we can iterate over as the data arrives.",
+      "zh": "而是非同步串流，資料抵達時便能逐步迭代。"
+    },
+    {
+      "start": 148.48,
+      "end": 159.07,
+      "en": "Here, you can see that we will get the response stream in here, and after that we use a weight for each loop, which is the standard C syntax for consuming an asynchronous stream.",
+      "zh": "這裡取得回應串流，再用 await foreach 迴圈，這是 C# 消費非同步串流的標準語法。"
+    },
+    {
+      "start": 159.43,
+      "end": 166.15,
+      "en": "And inside of this loop we basically use console write, not using the console right line, because",
+      "zh": "迴圈內使用 Console.Write，不用 Console.WriteLine，因為"
+    },
+    {
+      "start": 166.15,
+      "end": 173.11,
+      "en": "we use console write to print each piece of the message on the same line, creating that smooth typewriter effect.",
+      "zh": "Console.Write 會將每段訊息印在同一行，產生流暢的打字機效果。"
+    },
+    {
+      "start": 173.39,
+      "end": 178.11,
+      "en": "So now let's run this application and see how we can get the response.",
+      "zh": "執行看看如何取得回應。"
+    },
+    {
+      "start": 178.11,
+      "end": 184.75,
+      "en": "As a streaming, I'm going to run the text completion application and see our console write operations.",
+      "zh": "執行 TextCompletion 應用程式，觀察主控台的串流輸出。"
+    },
+    {
+      "start": 184.91,
+      "end": 187.59,
+      "en": "Here you can see the response coming from the LM.",
+      "zh": "這裡是 LLM 傳回的回應。"
+    },
+    {
+      "start": 187.75,
+      "end": 193.15,
+      "en": "And as you can see that we get the response as a streaming effect like typewriter effect.",
+      "zh": "可以看到串流呈現出的打字機效果。"
+    },
+    {
+      "start": 193.19,
+      "end": 198.59,
+      "en": "That means the text flowed on the screen instead of the appearing in one big chunk.",
+      "zh": "文字會逐步出現在畫面上，而非一次顯示一大段。"
+    },
+    {
+      "start": 198.75,
+      "end": 203.03,
+      "en": "And this is the power of streaming for any user facing application.",
+      "zh": "這就是串流對使用者介面的好處。"
+    },
+    {
+      "start": 203.03,
+      "end": 205.95,
+      "en": "This feels much more responsive and interactive.",
+      "zh": "感覺更即時，也更有互動性。"
+    },
+    {
+      "start": 205.99,
+      "end": 215.75,
+      "en": "Streaming is ideal for the chat or interactive UIs where you want the partial answer displayed, or if your LLM can produce extensive text.",
+      "zh": "串流適合聊天、需要先顯示部分答案的互動介面，或 LLM 會產生大量文字的情況。"
+    },
+    {
+      "start": 215.75,
+      "end": 222.63,
+      "en": "In our case, you can see that we have increased the our response as a 200 word in order to see the long responses.",
+      "zh": "這裡把回應長度提高到 200 個單字，以便觀察較長的回應。"
+    },
+    {
+      "start": 222.63,
+      "end": 227.03,
+      "en": "It is more friendlier to show it piece by piece using the streaming functions.",
+      "zh": "透過串流逐段呈現，使用上更友善。"
+    }
+  ]
+}

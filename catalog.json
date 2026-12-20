@@ -188,6 +188,23 @@
         "sha256": "b3c1c97a33819131d6f3e32beeef2a0fc09ac850e21ff875f2d6db19bcc79d75",
         "bytes": 265976
       }
+    },
+    {
+      "courseId": "6553491",
+      "slug": "genai-for-net-build-llm-apps-with-openai-and-ollama",
+      "title": "GenAI for .NET: Build LLM Apps with OpenAI and Ollama",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 70,
+        "articles": 0,
+        "cues": 4181
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-6553491-v1.0.0/course-6553491-zh-Hant-v1.0.0.zip",
+        "sha256": "8e9e94e21700b93515f3e5390859fde4ab6db879013c037e75b2b3870aac4eaa",
+        "bytes": 357073
+      }
     }
   ]
 }

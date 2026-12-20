@@ -1,0 +1,175 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524975",
+  "title": "Semantic Kernel for .NET",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "af3805ea1d9d5f20bf95509e5d61be9274d5e2a60e24169211ca59753d3c9453",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.44,
+      "en": "In this video we are going to learn semantic kernel for dot net which is AI orchestration framework.",
+      "zh": "這部影片會介紹 .NET 的 Semantic Kernel，它是一個 AI 流程協調框架。"
+    },
+    {
+      "start": 6.76,
+      "end": 14.84,
+      "en": "Semantic kernel is an open source SDK designed to streamline the integration of AI capabilities into existing applications.",
+      "zh": "Semantic Kernel 是開放原始碼 SDK，用來簡化把 AI 能力整合到既有應用程式的過程。"
+    },
+    {
+      "start": 15.16,
+      "end": 22.72,
+      "en": "It enables a cohesive solution for enterprise products, and it basically simplifies how you integrate AI functionality.",
+      "zh": "它為企業產品提供整合方案，基本上就是讓 AI 功能更容易整合，"
+    },
+    {
+      "start": 22.76,
+      "end": 28.56,
+      "en": "For example, text generation, image recognition, or embeddings into your applications.",
+      "zh": "例如將文字生成、影像辨識或嵌入向量加入應用程式。"
+    },
+    {
+      "start": 28.96,
+      "end": 33.24,
+      "en": "It reduces the complexities of interacting with different modules or services.",
+      "zh": "它能降低與不同模型或服務互動的複雜度。"
+    },
+    {
+      "start": 33.4,
+      "end": 43.64,
+      "en": "That means with a consistent high level APIs, you can seamlessly switch between OpenAI, Azure, OpenAI, or Hugging Face without rewriting the large chunks of code.",
+      "zh": "也就是透過一致的高層 API，在 OpenAI、Azure OpenAI 或 Hugging Face 之間切換，不需要大幅重寫程式碼。"
+    },
+    {
+      "start": 43.96,
+      "end": 46.96,
+      "en": "It also improving reliability and predictability.",
+      "zh": "同時也能改善可靠性與可預期性。"
+    },
+    {
+      "start": 47.16,
+      "end": 51.56,
+      "en": "It encourages best practices like prompt engineering and planning for AI tasks.",
+      "zh": "它鼓勵採用提示詞工程與 AI 工作規劃等最佳實務。"
+    },
+    {
+      "start": 51.92,
+      "end": 53.84,
+      "en": "You can see the image on the slide.",
+      "zh": "看看投影片上的圖片。"
+    },
+    {
+      "start": 53.88,
+      "end": 56.48,
+      "en": "This is the illustration of the semantic kernel.",
+      "zh": "這是 Semantic Kernel 的示意圖。"
+    },
+    {
+      "start": 56.52,
+      "end": 64.92,
+      "en": "You can write your code in different languages and frameworks, including the dotnet, Java and Python, and you can integrate with the plugins, hook and filters.",
+      "zh": "你可以使用 .NET、Java、Python 等不同語言與框架撰寫程式，並整合外掛、掛鉤與篩選器。"
+    },
+    {
+      "start": 64.92,
+      "end": 71.36,
+      "en": "And using the latest AI models, you can develop intelligent applications with semantic kernel orchestration framework.",
+      "zh": "利用最新的 AI 模型與 Semantic Kernel 流程協調框架，開發智慧應用程式。"
+    },
+    {
+      "start": 71.36,
+      "end": 76.84,
+      "en": "Okay, now let's dive into the main building blocks that make symmetric kernel so effective.",
+      "zh": "接著深入了解 Semantic Kernel 的主要組成。"
+    },
+    {
+      "start": 77.08,
+      "end": 79.68,
+      "en": "And the first core concept is connections.",
+      "zh": "第一個核心概念是連接器。"
+    },
+    {
+      "start": 79.8,
+      "end": 84.12,
+      "en": "It serves as a bridge between your application code and external AI services.",
+      "zh": "它是應用程式程式碼與外部 AI 服務之間的橋梁。"
+    },
+    {
+      "start": 84.36,
+      "end": 88.32,
+      "en": "And the SDK handles the authentication and request response pipelines.",
+      "zh": "SDK 會處理身分驗證，以及請求與回應的管線。"
+    },
+    {
+      "start": 88.6,
+      "end": 91.08,
+      "en": "And the second core concept is plugins.",
+      "zh": "第二個核心概念是外掛。"
+    },
+    {
+      "start": 91.24,
+      "end": 100.88,
+      "en": "It encapsulates functionality that your AI application might need, such as summarizing text, translating language, or combining semantic search with database queries.",
+      "zh": "外掛封裝 AI 應用程式可能需要的功能，例如摘要文字、翻譯語言，或將語意搜尋結合資料庫查詢。"
+    },
+    {
+      "start": 101.16,
+      "end": 103.12,
+      "en": "There are two types of plugin functions.",
+      "zh": "外掛函式分成兩種類型，"
+    },
+    {
+      "start": 103.12,
+      "end": 109.2,
+      "en": "These are the semantic functions, which is the AI model driven functions, and the other one is native functions.",
+      "zh": "一種是由 AI 模型驅動的語意函式，另一種是原生函式。"
+    },
+    {
+      "start": 109.2,
+      "end": 113.03999999999999,
+      "en": "That means you can write standard C-sharp methods as native functions.",
+      "zh": "也就是把一般 C# 方法寫成原生函式。"
+    },
+    {
+      "start": 113.44,
+      "end": 115.75999999999999,
+      "en": "And another core concept is planner.",
+      "zh": "另一個核心概念是規劃器。"
+    },
+    {
+      "start": 115.8,
+      "end": 121.4,
+      "en": "The planner orchestrates user requests by dynamically calling the right plugins and AI models.",
+      "zh": "規劃器透過動態呼叫適合的外掛與 AI 模型，協調使用者請求。"
+    },
+    {
+      "start": 121.72,
+      "end": 125.48,
+      "en": "It effectively breaks down complex tasks into manageable steps.",
+      "zh": "它能有效把複雜工作拆成容易處理的步驟。"
+    },
+    {
+      "start": 125.88,
+      "end": 128.24,
+      "en": "And another core concept is memory.",
+      "zh": "還有一個核心概念是記憶。"
+    },
+    {
+      "start": 128.36,
+      "end": 138.72,
+      "en": "It manages the context and stored data for AI applications, particularly vital for conversation based application, where history and context influence the next AI output.",
+      "zh": "它管理 AI 應用程式的上下文與儲存資料，對於歷史與上下文會影響後續輸出的對話型應用程式尤其重要。"
+    },
+    {
+      "start": 138.96,
+      "end": 143.56,
+      "en": "It is leveraged the vector databases or cache to store and retrieving the embeddings.",
+      "zh": "它會利用向量資料庫或快取，儲存與擷取嵌入向量。"
+    }
+  ]
+}

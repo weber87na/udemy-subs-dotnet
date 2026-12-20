@@ -1,0 +1,433 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525015",
+  "title": "Classification, Summarization, Sentiment Analysis LLM Other Use Cases",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6add96d4bc5d94cb7ddf7e6334e75b37689858f602f6ad3ebaf7e3a6561cdbbe",
+  "cues": [
+    {
+      "start": 0.12,
+      "end": 7.08,
+      "en": "In this video, we are going to develop how to leverage MLM applications for classification, summarization",
+      "zh": "這堂課要利用 LLM 進行分類、摘要"
+    },
+    {
+      "start": 7.24,
+      "end": 13.72,
+      "en": "and sentiment analysis all within the same console application just by switching different code regions.",
+      "zh": "與情緒分析，全部都在同一個主控台應用程式中，只需切換程式區塊。"
+    },
+    {
+      "start": 14,
+      "end": 21.92,
+      "en": "Let's dive in and see how prompt engineering can completely change the function of our application using the OpenAI LMS.",
+      "zh": "看看提示詞工程如何使用 OpenAI LLM，徹底改變應用程式的功能。"
+    },
+    {
+      "start": 22.24,
+      "end": 28.32,
+      "en": "So let me open our Visual Studio and go to the r program.cs of the text completion.",
+      "zh": "開啟 Visual Studio，前往 TextCompletion 的 Program.cs。"
+    },
+    {
+      "start": 28.52,
+      "end": 32.36,
+      "en": "First of all, let me explain this iChat client interface.",
+      "zh": "先說明 IChatClient 介面。"
+    },
+    {
+      "start": 32.4,
+      "end": 37.04,
+      "en": "You might think that this is only for building chatbots, but that is not the case.",
+      "zh": "你可能以為它只能建立聊天機器人，其實並非如此。"
+    },
+    {
+      "start": 37.2,
+      "end": 42.12,
+      "en": "You can think chat in this context is simply a request and response pattern.",
+      "zh": "這裡的聊天，可以理解為請求與回應模式。"
+    },
+    {
+      "start": 42.4,
+      "end": 48.48,
+      "en": "You send a set of instructions and some data and you will get a structured response from the LLM.",
+      "zh": "傳送一組指示與資料，就能取得 LLM 的結構化回應。"
+    },
+    {
+      "start": 48.76,
+      "end": 58.44,
+      "en": "This simple pattern can be adapted for incredible number of tasks including the classification, data extraction, translation, sentiment detection and so on.",
+      "zh": "這個簡單模式可以應用到分類、資料擷取、翻譯、情緒偵測等大量任務。"
+    },
+    {
+      "start": 58.64,
+      "end": 64.18,
+      "en": "So the iChat client interface isn't just a chatbot tool, it is a universal task engine.",
+      "zh": "所以 IChatClient 不只是聊天機器人工具，也能作為通用任務引擎。"
+    },
+    {
+      "start": 64.46,
+      "end": 68.62,
+      "en": "The task it performs is defined entirely by the prompt you give it.",
+      "zh": "執行什麼任務，完全由你提供的提示詞決定。"
+    },
+    {
+      "start": 68.82,
+      "end": 73.42,
+      "en": "So our example will be classification, summarization, and sentiment analysis.",
+      "zh": "這裡的例子是分類、摘要與情緒分析。"
+    },
+    {
+      "start": 73.53999999999999,
+      "end": 79.1,
+      "en": "Before we do that, I'm going to comment this streaming region and collapse this region.",
+      "zh": "先將 Streaming 區塊註解並收合。"
+    },
+    {
+      "start": 79.1,
+      "end": 82.86,
+      "en": "And I'm going to create new regions for our development.",
+      "zh": "再為開發內容建立新區塊。"
+    },
+    {
+      "start": 82.98,
+      "end": 89.22,
+      "en": "So these are the classification region, summarization region and sentiment analysis region.",
+      "zh": "包括 Classification、Summarization 與 Sentiment Analysis。"
+    },
+    {
+      "start": 89.38,
+      "end": 91.9,
+      "en": "Let's start with the classification example.",
+      "zh": "先從分類範例開始。"
+    },
+    {
+      "start": 92.14,
+      "end": 97.82,
+      "en": "Imagine that you have a user feedback and you want to automatically sort it into categories.",
+      "zh": "假設有使用者回饋，希望自動分成不同類別。"
+    },
+    {
+      "start": 97.97999999999999,
+      "end": 100.62,
+      "en": "We can instruct the LM to do this for us.",
+      "zh": "可以指示 LLM 協助處理。"
+    },
+    {
+      "start": 100.78,
+      "end": 104.46000000000001,
+      "en": "So let's add the following code in the classification region part.",
+      "zh": "在 Classification 區塊加入以下程式碼。"
+    },
+    {
+      "start": 104.7,
+      "end": 107.14,
+      "en": "And after that I will explain one by one.",
+      "zh": "接著逐一說明。"
+    },
+    {
+      "start": 107.34,
+      "end": 112.18,
+      "en": "As you can see that we have defined a specific prompt for the classification task.",
+      "zh": "這裡為分類任務定義了特定提示詞。"
+    },
+    {
+      "start": 112.42,
+      "end": 118.38,
+      "en": "We provide the exact categories we want and give it the data and ask it to perform the task.",
+      "zh": "明確提供所需類別與資料，要求模型執行任務。"
+    },
+    {
+      "start": 118.53999999999999,
+      "end": 124.97,
+      "en": "We explicitly asked the LM to assign each of the users statement to one of these four categories.",
+      "zh": "明確要求 LLM 將每則使用者陳述分到這四個類別之一。"
+    },
+    {
+      "start": 125.17,
+      "end": 128.61,
+      "en": "These are the complete suggestion, praise, and other.",
+      "zh": "分別是抱怨、建議、讚美與其他。"
+    },
+    {
+      "start": 128.85,
+      "end": 130.57,
+      "en": "And also we provide the data.",
+      "zh": "同時也提供資料。"
+    },
+    {
+      "start": 130.77,
+      "end": 137.77,
+      "en": "And after that, we paste this prompt as we follow the previous examples using the iChat client and Getresponse async.",
+      "zh": "接著和先前範例一樣，透過 IChatClient 的 GetResponseAsync 傳入提示詞。"
+    },
+    {
+      "start": 137.97,
+      "end": 141.73,
+      "en": "And after that writeline this lm response to the console.",
+      "zh": "再將 LLM 回應印到主控台。"
+    },
+    {
+      "start": 141.89,
+      "end": 145.05,
+      "en": "So now let me run this application and see the response.",
+      "zh": "執行應用程式，看看回應。"
+    },
+    {
+      "start": 146.21,
+      "end": 154.13,
+      "en": "So basically the model is typically returned as four categories under a short label for each item.",
+      "zh": "模型通常會依這四種類別，為每個項目回傳簡短標籤。"
+    },
+    {
+      "start": 154.37,
+      "end": 158.61,
+      "en": "As you can see that these are returning for statement after.",
+      "zh": "可以看到這裡傳回四則陳述的分類。"
+    },
+    {
+      "start": 158.61,
+      "end": 160.09,
+      "en": "These are examples.",
+      "zh": "以下是例子。"
+    },
+    {
+      "start": 160.13,
+      "end": 161.57,
+      "en": "The first one is praise.",
+      "zh": "第一個是讚美。"
+    },
+    {
+      "start": 161.61,
+      "end": 163.29,
+      "en": "The second one is suggestion.",
+      "zh": "第二個是建議。"
+    },
+    {
+      "start": 163.49,
+      "end": 166.81,
+      "en": "Third one is complaint and the last one is also praise.",
+      "zh": "第三個是抱怨，最後一個也是讚美。"
+    },
+    {
+      "start": 166.97,
+      "end": 177.37,
+      "en": "So we can use this classification example in a real world usage including the support tickets, user feedbacks or email triaging whenever text needs to.",
+      "zh": "實際上可用於客服單、使用者回饋或電子郵件分流，只要文字需要"
+    },
+    {
+      "start": 177.41,
+      "end": 178.95,
+      "en": "Quick categorization.",
+      "zh": "快速分類都適用。"
+    },
+    {
+      "start": 178.99,
+      "end": 183.71,
+      "en": "Now we can go to the our next example, which is the summarization for that purpose.",
+      "zh": "接著進行下一個範例，也就是摘要。"
+    },
+    {
+      "start": 183.75,
+      "end": 190.55,
+      "en": "Again I am going to comment this region and collapse classification and focus on summarization.",
+      "zh": "同樣先註解並收合 Classification，再聚焦 Summarization。"
+    },
+    {
+      "start": 190.87,
+      "end": 194.23,
+      "en": "So let me develop first and after that I will explain again.",
+      "zh": "先完成程式，接著說明。"
+    },
+    {
+      "start": 194.47,
+      "end": 199.19,
+      "en": "So as you suggested that we only change summary prompt in this case.",
+      "zh": "如你所想，這次只修改摘要提示詞。"
+    },
+    {
+      "start": 199.43,
+      "end": 201.95,
+      "en": "And after that the rest of the codes are same.",
+      "zh": "其他程式碼都一樣。"
+    },
+    {
+      "start": 201.95,
+      "end": 207.27,
+      "en": "We are using the chat client and Getresponse async method with passing the summary prompt.",
+      "zh": "使用聊天用戶端的 GetResponseAsync，傳入摘要提示詞。"
+    },
+    {
+      "start": 207.31,
+      "end": 217.07,
+      "en": "If you look at the summary prompt, you can see that in the first sentence, we explicitly define our task which summarize the following block in one concise sentences.",
+      "zh": "第一句明確定義任務：把下面的部落格內容摘要為一句精簡的句子。"
+    },
+    {
+      "start": 217.35,
+      "end": 221.99,
+      "en": "So that means we added a constraint which is the one concise sentence.",
+      "zh": "也就是加入「一句精簡句子」的限制。"
+    },
+    {
+      "start": 222.23,
+      "end": 226.11,
+      "en": "This is a key technique to control the length and format of the output.",
+      "zh": "這是控制輸出長度與格式的重要技巧。"
+    },
+    {
+      "start": 226.19,
+      "end": 227.99,
+      "en": "So let's see how it does.",
+      "zh": "來看看效果。"
+    },
+    {
+      "start": 228.15,
+      "end": 239.77,
+      "en": "So basically we pass a chunk of text from a block which is the microservice architecture, and instruct this model to summarize these Sentences into one concise sentence.",
+      "zh": "傳入一段介紹微服務架構的部落格文字，要求模型摘要為一句精簡句子。"
+    },
+    {
+      "start": 239.77,
+      "end": 242.53,
+      "en": "So let's run this application and see the response.",
+      "zh": "執行應用程式，看看回應。"
+    },
+    {
+      "start": 242.85,
+      "end": 248.41,
+      "en": "So basically you can see that the model returns a short paragraph over summary.",
+      "zh": "模型傳回了一小段摘要。"
+    },
+    {
+      "start": 248.57,
+      "end": 252.37,
+      "en": "As you can see the response it captured the key points perfectly.",
+      "zh": "可以看到，它完整掌握了重點。"
+    },
+    {
+      "start": 252.61,
+      "end": 259.05,
+      "en": "And this is useful for summarizing articles reports or meeting transcripts in real world examples.",
+      "zh": "實際上可用來摘要文章、報告或會議逐字稿。"
+    },
+    {
+      "start": 259.37,
+      "end": 266.05,
+      "en": "So now I am going to comment this summary operation and go to the our last example.",
+      "zh": "現在註解摘要操作，進入最後一個範例。"
+    },
+    {
+      "start": 266.05,
+      "end": 269.73,
+      "en": "Collapse the summarization and focus on the sentiment analysis.",
+      "zh": "收合 Summarization，聚焦 Sentiment Analysis。"
+    },
+    {
+      "start": 269.97,
+      "end": 279.93,
+      "en": "Again I am going to copy paste the codes and after that I will explain, as you suggested, we have a define analyze prompt and the rest of the codes remains the same.",
+      "zh": "同樣先貼上程式再說明。我們定義了分析提示詞，其餘程式碼不變。"
+    },
+    {
+      "start": 279.97,
+      "end": 284.33,
+      "en": "Get response from the LM and please focus on this analyze prompt.",
+      "zh": "從 LLM 取得回應，重點看這個分析提示詞。"
+    },
+    {
+      "start": 284.53,
+      "end": 286.93,
+      "en": "This prompt is our most complex yet.",
+      "zh": "這是目前最複雜的提示詞。"
+    },
+    {
+      "start": 286.97,
+      "end": 289.69,
+      "en": "We are asking the model to do two things.",
+      "zh": "我們要求模型做兩件事。"
+    },
+    {
+      "start": 289.69,
+      "end": 294.25,
+      "en": "Provide a line by line analysis and then give an overall summary.",
+      "zh": "逐行分析，再提供整體摘要。"
+    },
+    {
+      "start": 294.45,
+      "end": 298.92,
+      "en": "This shows how you can chain instructions together in a single prompt.",
+      "zh": "這展示如何在單一提示詞中串接多項指示。"
+    },
+    {
+      "start": 299,
+      "end": 304.88,
+      "en": "So now let me run this prompt in order to perform sentiment analysis for these lines.",
+      "zh": "執行這個提示詞，分析這些文字的情緒。"
+    },
+    {
+      "start": 305,
+      "end": 306.32,
+      "en": "These are the four lines.",
+      "zh": "共有四行。"
+    },
+    {
+      "start": 306.32,
+      "end": 310.6,
+      "en": "We are going to analyze each line and provide an overall sentiment summary.",
+      "zh": "逐行分析，再提供整體情緒摘要。"
+    },
+    {
+      "start": 310.8,
+      "end": 314.04,
+      "en": "So let me run these text completion application.",
+      "zh": "執行 TextCompletion 應用程式。"
+    },
+    {
+      "start": 314.24,
+      "end": 321.2,
+      "en": "So here you can see that the model returns an assignment response detailing sentiments for each review.",
+      "zh": "這裡是模型傳回的回應，詳細列出每則評論的情緒。"
+    },
+    {
+      "start": 321.44,
+      "end": 326.08,
+      "en": "In example of the you can see positive negative neutral and mixed.",
+      "zh": "例如正面、負面、中立與混合。"
+    },
+    {
+      "start": 326.2,
+      "end": 331.24,
+      "en": "And at the end we have a concluding statement about overall sentiments.",
+      "zh": "最後還有整體情緒的總結。"
+    },
+    {
+      "start": 331.52,
+      "end": 336.44,
+      "en": "So we can use this prompt and this sentiment analysis in real world.",
+      "zh": "這個提示詞與情緒分析可以應用到實際情境。"
+    },
+    {
+      "start": 336.56,
+      "end": 346.84000000000003,
+      "en": "And this approach can be extended to tasks like topic classification, keyword extraction or more sophisticated NLP task, simplified by adjusting the prompt.",
+      "zh": "也能擴充到主題分類、關鍵字擷取或更複雜的自然語言處理任務，只需調整提示詞。"
+    },
+    {
+      "start": 347.08,
+      "end": 354.04,
+      "en": "As you can see that we have successfully completed our classification, summarization and sentiment analysis from our.",
+      "zh": "我們已成功從"
+    },
+    {
+      "start": 354.04,
+      "end": 356.72,
+      "en": "Net application to OpenAI LMS.",
+      "zh": ".NET 應用程式透過 OpenAI LLM 完成分類、摘要與情緒分析。"
+    }
+  ]
+}

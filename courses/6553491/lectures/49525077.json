@@ -1,0 +1,181 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525077",
+  "title": "Why Need Retrieval-Augmented Generation (RAG) ? Why is RAG Important ?",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ce02c39f8608ddd90f5f775ab710b2efdc3abe1f7035ab6c42652ce1f512c8d7",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7.48,
+      "en": "In this video we are going to learn why do we need retrieval augmented generation and why is Reg important?",
+      "zh": "這堂課要了解為什麼需要檢索增強生成，以及 RAG 為什麼重要。"
+    },
+    {
+      "start": 8.08,
+      "end": 12.56,
+      "en": "Llms are powerful, but they are limited to the data they were trained on.",
+      "zh": "LLM 很強大，但受限於訓練資料。"
+    },
+    {
+      "start": 13.16,
+      "end": 23.44,
+      "en": "Their knowledge becomes static the moment training stops, meaning that they lack of access to real time or specialized information like company specific data.",
+      "zh": "訓練停止的那一刻，知識就固定下來，無法存取即時或公司專屬資料等特定資訊。"
+    },
+    {
+      "start": 24.16,
+      "end": 26.08,
+      "en": "This is where Ray comes into play.",
+      "zh": "這就是 RAG 發揮作用的地方。"
+    },
+    {
+      "start": 26.32,
+      "end": 35.48,
+      "en": "Ray combines a retrieval mechanism with the generative power of the llms, making it highly effective for tasks that require accuracy and up to date knowledge.",
+      "zh": "RAG 結合檢索機制與 LLM 的生成能力，非常適合需要準確性與最新知識的工作。"
+    },
+    {
+      "start": 36.2,
+      "end": 40.48,
+      "en": "So now let's understand the limitations of traditional language models.",
+      "zh": "先了解傳統語言模型的限制。"
+    },
+    {
+      "start": 40.92,
+      "end": 43.84,
+      "en": "And the first limitation is outdated information.",
+      "zh": "第一個限制是資訊過時。"
+    },
+    {
+      "start": 44.2,
+      "end": 50.96,
+      "en": "A typical LLM like GPT 3 or 4 is trained on large dataset, but this data is static.",
+      "zh": "GPT-3 或 GPT-4 等典型 LLM 雖然以大量資料訓練，但資料是靜態的。"
+    },
+    {
+      "start": 51.2,
+      "end": 58,
+      "en": "Once the training is complete, the model has no way of learning new information unless it is retrained.",
+      "zh": "訓練完成後，除非重新訓練，否則模型無法學到新資訊。"
+    },
+    {
+      "start": 58.28,
+      "end": 61.28,
+      "en": "This means the model's knowledge could be outdated.",
+      "zh": "這代表模型知識可能過時。"
+    },
+    {
+      "start": 61.28,
+      "end": 69.08,
+      "en": "For example, if it was trained in 2021, it won't have any information from 2022 or beyond.",
+      "zh": "例如，若訓練資料到 2021 年，就不會知道 2022 年以後的資訊。"
+    },
+    {
+      "start": 69.56,
+      "end": 70.68,
+      "en": "And second limitation.",
+      "zh": "第二個限制，"
+    },
+    {
+      "start": 70.68,
+      "end": 81.24,
+      "en": "We can say that hallucinations llms sometimes generate hallucinations, meaning they produce information that seems plausible but is actually incorrect or made up.",
+      "zh": "是幻覺。LLM 有時會產生看似合理，實際上卻不正確或捏造的資訊。"
+    },
+    {
+      "start": 81.6,
+      "end": 89.23,
+      "en": "This happens because the LLM is trying to predict the next word in a sequence without truly understanding the facts.",
+      "zh": "因為 LLM 是在預測序列的下一個詞，而不是真正理解事實。"
+    },
+    {
+      "start": 89.63,
+      "end": 93.03,
+      "en": "And another limitation can be lack of contextual knowledge.",
+      "zh": "另一個限制是缺乏上下文知識。"
+    },
+    {
+      "start": 93.39,
+      "end": 99.31,
+      "en": "Llms are also limited in their ability to access context specific or proprietary knowledge.",
+      "zh": "LLM 存取特定情境或專有知識的能力也有限。"
+    },
+    {
+      "start": 99.59,
+      "end": 109.15,
+      "en": "For instance, an LLM might be great at generating general knowledge, but it can provide information from specific product, manual, or private databases.",
+      "zh": "例如，LLM 可能很擅長一般知識，但原字幕此處稱，它能提供特定產品手冊或私有資料庫的資訊（與前文限制敘述矛盾，待核對）。"
+    },
+    {
+      "start": 109.99000000000001,
+      "end": 111.87,
+      "en": "So now let's understand that.",
+      "zh": "接著了解，"
+    },
+    {
+      "start": 111.91,
+      "end": 113.27000000000001,
+      "en": "Why do we need Rag?",
+      "zh": "為什麼需要 RAG？"
+    },
+    {
+      "start": 113.31,
+      "end": 117.19,
+      "en": "The first reason is Rag solves the problem of static knowledge.",
+      "zh": "第一個原因是解決靜態知識的問題。"
+    },
+    {
+      "start": 117.35,
+      "end": 124.83,
+      "en": "Unlike traditional models that can only use the data they were trained on, Rag allows the model to retrieve real time information.",
+      "zh": "不同於只能使用訓練資料的傳統模型，RAG 能讓模型檢索即時資訊。"
+    },
+    {
+      "start": 124.99,
+      "end": 130.67,
+      "en": "This means that if a user asks about a product feature or the latest research, the model can pull the",
+      "zh": "使用者詢問產品功能或最新研究時，模型便能從外部來源，取得"
+    },
+    {
+      "start": 130.67,
+      "end": 137.63,
+      "en": "most relevant and current data from external sources and also rag provide to access to external sources.",
+      "zh": "最相關、最新的資料；RAG 也提供存取外部來源的能力。"
+    },
+    {
+      "start": 137.63,
+      "end": 148.19,
+      "en": "And Rag doesn't just rely on its training data, it pulls the information from external sources such as the product manuals, research papers, APIs, or even live websites.",
+      "zh": "RAG 不只依靠訓練資料，還會從產品手冊、研究論文、API，甚至即時網站取得資訊。"
+    },
+    {
+      "start": 148.39,
+      "end": 156.03,
+      "en": "This makes the model much more versatile and accurate in providing answers, and also rag combined knowledge with the context.",
+      "zh": "這使模型回答更靈活、準確，也將知識與上下文結合。"
+    },
+    {
+      "start": 156.07,
+      "end": 161.55,
+      "en": "Rag is like giving the model the ability to search for answers beyond its memory.",
+      "zh": "RAG 就像讓模型具備超出自身記憶，搜尋答案的能力。"
+    },
+    {
+      "start": 161.59,
+      "end": 165.67000000000002,
+      "en": "Combining general knowledge with specific contextual information.",
+      "zh": "將一般知識與特定上下文資訊結合。"
+    },
+    {
+      "start": 165.99,
+      "end": 172.51,
+      "en": "This is critical for real world applications where users expect up to date and fact based responses.",
+      "zh": "對使用者期待最新且有事實依據回應的真實應用程式來說，這非常重要。"
+    }
+  ]
+}

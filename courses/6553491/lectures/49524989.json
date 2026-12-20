@@ -1,0 +1,211 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524989",
+  "title": "Create Access Token for GitHub Models",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d0503f1b7bade4885578435a7b0981fa5813f30c1b76b5c4a914e77d5288efb2",
+  "cues": [
+    {
+      "start": 0.24,
+      "end": 4.2,
+      "en": "In this video we are going to create access token for GitHub models.",
+      "zh": "這部影片會為 GitHub Models 建立存取權杖。"
+    },
+    {
+      "start": 4.44,
+      "end": 12.68,
+      "en": "We will cover the crucial steps of creating a personal access token so that our applications can seamlessly integrate with GitHub models.",
+      "zh": "會介紹建立個人存取權杖的重要步驟，讓應用程式順利整合 GitHub Models。"
+    },
+    {
+      "start": 13.08,
+      "end": 19.84,
+      "en": "As you remember that we have interact with the OpenAI, GPT four under the GitHub marketplace and the models.",
+      "zh": "還記得，我們先前曾在 GitHub Marketplace 的 Models 中，與 OpenAI GPT-4 模型互動。"
+    },
+    {
+      "start": 20.08,
+      "end": 22.52,
+      "en": "So in order to use this model from our.",
+      "zh": "若要從"
+    },
+    {
+      "start": 22.64,
+      "end": 26.84,
+      "en": "Net applications, we can click this button and we can understand the steps.",
+      "zh": ".NET 應用程式使用這個模型，可以按這個按鈕，查看操作步驟。"
+    },
+    {
+      "start": 26.84,
+      "end": 29.8,
+      "en": "And the first step is create a personal access token.",
+      "zh": "第一步就是建立個人存取權杖。"
+    },
+    {
+      "start": 30.12,
+      "end": 37,
+      "en": "The token acts as a key that validates your identity, ensuring only authorized requests are sent to GitHub models.",
+      "zh": "權杖就像驗證身分的金鑰，確保只有獲授權的請求會送到 GitHub Models。"
+    },
+    {
+      "start": 37,
+      "end": 43.72,
+      "en": "And without it, your application or codespace won't be able to pull or push changes related to AI features.",
+      "zh": "沒有它，應用程式或 Codespace 就無法拉取或推送 AI 功能相關的變更。"
+    },
+    {
+      "start": 44.12,
+      "end": 53.72,
+      "en": "Once our token is configured, our dotnet application can interact with the GitHub models behind the scenes, making requests for AI completions or embeddings.",
+      "zh": "設定好權杖後，.NET 應用程式就能在背景與 GitHub Models 互動，要求 AI 補全或產生嵌入向量。"
+    },
+    {
+      "start": 54,
+      "end": 58.04,
+      "en": "So now I am going to follow the steps to create a personal access token.",
+      "zh": "現在依照步驟建立個人存取權杖。"
+    },
+    {
+      "start": 58.04,
+      "end": 62.44,
+      "en": "So how can we generate a personal access token for GitHub models?",
+      "zh": "那麼，如何為 GitHub Models 產生個人存取權杖？"
+    },
+    {
+      "start": 62.64,
+      "end": 64.8,
+      "en": "You can come here and click this button.",
+      "zh": "可以直接按這裡的按鈕，"
+    },
+    {
+      "start": 64.8,
+      "end": 70.46000000000001,
+      "en": "Or you can go to github.com and login to github.com and go to your personal settings.",
+      "zh": "也可以登入 github.com，再前往個人設定。"
+    },
+    {
+      "start": 70.46000000000001,
+      "end": 75.14,
+      "en": "Come here, select this button and go to the settings.",
+      "zh": "點這個按鈕，再進入 Settings。"
+    },
+    {
+      "start": 76.02,
+      "end": 82.18,
+      "en": "After that in the settings page, you can go at the end of this menu and open the Developer Settings.",
+      "zh": "在設定頁面捲到選單底部，開啟 Developer Settings。"
+    },
+    {
+      "start": 82.66,
+      "end": 91.26,
+      "en": "Under the Developer Settings, we can select the Personal Access Token and we can select the Fine grade tokens in order to generate a new token.",
+      "zh": "在 Developer Settings 裡選 Personal Access Tokens，再選 Fine-grained tokens，產生新權杖。"
+    },
+    {
+      "start": 91.5,
+      "end": 94.86,
+      "en": "As you can see that I have generated previous token in here.",
+      "zh": "可以看到，我之前已經產生過權杖。"
+    },
+    {
+      "start": 94.9,
+      "end": 98.22,
+      "en": "Now we are going to create a new token for that purpose.",
+      "zh": "現在要另外建立一個。"
+    },
+    {
+      "start": 98.22,
+      "end": 102.78,
+      "en": "Please click the Generate New Token button and you can provide the description.",
+      "zh": "請按 Generate New Token，再填入說明，"
+    },
+    {
+      "start": 102.78,
+      "end": 104.02000000000001,
+      "en": "For example token name.",
+      "zh": "例如權杖名稱。"
+    },
+    {
+      "start": 104.02000000000001,
+      "end": 109.46000000000001,
+      "en": "You can choose JNI Dash net and you can specify the description.",
+      "zh": "可以取名 genai-net，並填寫描述。"
+    },
+    {
+      "start": 109.58,
+      "end": 116.25999999999999,
+      "en": "If you scroll down you can configure resource owner and expiration date according to your course progress.",
+      "zh": "往下捲動，依照課程進度設定資源擁有者與到期日。"
+    },
+    {
+      "start": 116.38,
+      "end": 119.46000000000001,
+      "en": "And if you scroll down, repository access should be public.",
+      "zh": "繼續往下，Repository access 應設為 Public"
+    },
+    {
+      "start": 119.46000000000001,
+      "end": 131.18,
+      "en": "Repositories and permissions are important because for this course we create fine grained personal access token and it need the permission in order to access GitHub models for that purpose.",
+      "zh": "repositories。權限很重要，因為這門課會建立細部權限個人存取權杖，需要授予存取 GitHub Models 的權限。"
+    },
+    {
+      "start": 131.18,
+      "end": 137.71,
+      "en": "Click the add permissions and search for the models and click the models section in here.",
+      "zh": "因此按 Add Permissions，搜尋 models，再選這裡的 Models。"
+    },
+    {
+      "start": 137.87,
+      "end": 148.95,
+      "en": "In order to give our access token the GitHub models as a read only, you must give models read permissions to the token or it will return unauthorized exception.",
+      "zh": "要讓權杖以唯讀方式存取 GitHub Models，必須授予 Models: Read 權限，否則會收到未授權例外。"
+    },
+    {
+      "start": 148.99,
+      "end": 159.47,
+      "en": "Note that the token will be sent to the Microsoft service, and if you need extra capabilities in the future, you can come here and revisit this page and adjust the scopes accordingly.",
+      "zh": "請注意，權杖會傳給微軟服務；若日後需要額外能力，可以回到這頁調整權限範圍。"
+    },
+    {
+      "start": 159.67000000000002,
+      "end": 169.79,
+      "en": "But at first we need a GitHub models read only permission, and if you scroll down, you can click the generate token in order to create fine grained token for our GitHub.",
+      "zh": "目前只需要 GitHub Models 的唯讀權限；往下捲動，按 Generate Token，就能建立 GitHub 的細部權限權杖。"
+    },
+    {
+      "start": 169.82999999999998,
+      "end": 177.43,
+      "en": "If you click the Generate Token button in this page, you can access your fine grained token in order to access our GitHub models.",
+      "zh": "在這頁按 Generate Token，就能取得用來存取 GitHub Models 的細部權限權杖。"
+    },
+    {
+      "start": 177.43,
+      "end": 182.43,
+      "en": "Here you can see an example of the fine grained token as you can see in the slide.",
+      "zh": "投影片上可以看到細部權限權杖的範例。"
+    },
+    {
+      "start": 182.63,
+      "end": 188.99,
+      "en": "After generating, copy this token immediately because it won't be shown again and keep it in a safe",
+      "zh": "產生後請立刻複製，因為之後不會再次顯示，並存放在安全的"
+    },
+    {
+      "start": 188.99,
+      "end": 196.03,
+      "en": "location such as an environment variable or password manager as a user sectors into Our.net projects.",
+      "zh": "位置，例如環境變數、密碼管理器，或 .NET 專案的 User Secrets。"
+    },
+    {
+      "start": 196.03,
+      "end": 200.39,
+      "en": "I will show how to integrate and save this token into our applications.",
+      "zh": "之後會示範如何整合並儲存這個權杖。"
+    }
+  ]
+}

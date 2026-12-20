@@ -1,0 +1,241 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52501133",
+  "title": "Develop Traditional Search in ProductService.cs Business Class",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "56e3737b89cdd44fdffc6efe56e74b3ee025a93688bd977ad78b34711154d899",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5.6,
+      "en": "In this video we are going to develop traditional search in product service business class.",
+      "zh": "這堂課會在 ProductService 商務類別開發傳統搜尋。"
+    },
+    {
+      "start": 5.88,
+      "end": 9.76,
+      "en": "Here you can see our product listing page in our application.",
+      "zh": "這裡是應用程式的產品清單頁。"
+    },
+    {
+      "start": 9.88,
+      "end": 16.8,
+      "en": "First of all, we will implement a familiar traditional keyword based search in our existing product service.",
+      "zh": "先在既有 ProductService 實作熟悉的關鍵字搜尋。"
+    },
+    {
+      "start": 17.2,
+      "end": 23.44,
+      "en": "After that, we will set up the placeholder for our new intelligent semantic search in the product AI service.",
+      "zh": "再在 ProductAIService 準備新的智慧語意搜尋骨架。"
+    },
+    {
+      "start": 23.76,
+      "end": 29.52,
+      "en": "So that means we will focus on a quick keyword approach for exact match on the product names.",
+      "zh": "也就是先以簡單的關鍵字方式，精確比對產品名稱。"
+    },
+    {
+      "start": 29.88,
+      "end": 35.48,
+      "en": "For that purpose, please open our Visual Studio and go to the Our Services folder.",
+      "zh": "請開啟 Visual Studio，進入 services 資料夾。"
+    },
+    {
+      "start": 35.68,
+      "end": 44.36,
+      "en": "After defining our product and product vector domain entities, the next layer is Business Services and we will focus on the product service.",
+      "zh": "定義 Product 與 ProductVector 領域實體後，下一層是商務服務，先看 ProductService。"
+    },
+    {
+      "start": 44.36,
+      "end": 44.84,
+      "en": "Due to.",
+      "zh": "接著，"
+    },
+    {
+      "start": 44.88,
+      "end": 49.48,
+      "en": "We will create a simple keyword search that looks for matches in the product name.",
+      "zh": "建立簡單的關鍵字搜尋，比對產品名稱。"
+    },
+    {
+      "start": 49.64,
+      "end": 56.48,
+      "en": "As you can see that under the product service class, we have a different use case methods to implement our business operations.",
+      "zh": "ProductService 中已有不同使用案例的方法，實作商務操作。"
+    },
+    {
+      "start": 56.64,
+      "end": 58.84,
+      "en": "Please go to at the end of this class.",
+      "zh": "到類別最後。"
+    },
+    {
+      "start": 58.84,
+      "end": 66.88,
+      "en": "And as you can see the last method we have already developed these traditional keyword search with using the search product async method.",
+      "zh": "最後一個 SearchProductAsync 方法，就是已實作的傳統關鍵字搜尋。"
+    },
+    {
+      "start": 66.88,
+      "end": 69.8,
+      "en": "And this is taking as a string query parameter.",
+      "zh": "它接收 query 字串參數。"
+    },
+    {
+      "start": 69.88,
+      "end": 74.08,
+      "en": "So basically we use simple Entity framework core operations.",
+      "zh": "基本上是簡單的 Entity Framework Core 操作。"
+    },
+    {
+      "start": 74.08,
+      "end": 79.76,
+      "en": "We are using where clause with the contains method in order to filter our products table.",
+      "zh": "透過 Where 子句與 Contains，篩選 Products 資料表。"
+    },
+    {
+      "start": 80.08,
+      "end": 85.48,
+      "en": "It will return any product whose name property contains the text from the user's query.",
+      "zh": "只要 Name 包含使用者查詢文字，就傳回該產品。"
+    },
+    {
+      "start": 85.84,
+      "end": 94.16,
+      "en": "This is fast, efficient, and perfect for when a user knows exactly what they are looking for, like searching for tent or sleeping bag.",
+      "zh": "速度快、效率高，適合使用者清楚知道目標，例如搜尋帳篷或睡袋。"
+    },
+    {
+      "start": 94.52000000000001,
+      "end": 101.96000000000001,
+      "en": "Okay, with developing this method, under the Product service class, we have complete traditional search operation for business layer.",
+      "zh": "在 ProductService 完成這個方法後，商務層的傳統搜尋就完成了。"
+    },
+    {
+      "start": 102.2,
+      "end": 107.16,
+      "en": "So now let's prepare the foundation for our more advanced AI powered search.",
+      "zh": "現在準備更進階的 AI 搜尋基礎。"
+    },
+    {
+      "start": 107.47999999999999,
+      "end": 118.6,
+      "en": "As you remember that when we are explaining our vector search and retrieval augmented generation, this will involve embedding vector database belongs are dedicated to product AI service class.",
+      "zh": "先前向量搜尋與 RAG 涉及嵌入向量、向量資料庫的操作，都放在專用的 ProductAIService。"
+    },
+    {
+      "start": 118.84,
+      "end": 126.28,
+      "en": "For that purpose please open the product AI service class and we will explain step by step how we can perform these operations.",
+      "zh": "開啟 ProductAIService，逐步說明如何實作。"
+    },
+    {
+      "start": 126.48,
+      "end": 133.52,
+      "en": "So please open our Visual Studio solution and this time go to the Business Services and focus on the product AI services.",
+      "zh": "請在 Visual Studio 方案進入商務服務，聚焦 ProductAIService。"
+    },
+    {
+      "start": 133.76,
+      "end": 143.72,
+      "en": "As you can see that in the product AI service class, we implement AI based features like support async method to implementing AI features into our product page.",
+      "zh": "這個類別目前透過 SupportAsync，為產品頁實作 AI 功能。"
+    },
+    {
+      "start": 143.92000000000002,
+      "end": 148.36,
+      "en": "So after that I'm going to come here and develop new function.",
+      "zh": "接著新增一個函式。"
+    },
+    {
+      "start": 148.36,
+      "end": 159.77,
+      "en": "So we are going to add a new method here with the exactly same name and signature that we have developed under the product services, which is a search product async and getting to query as a parameter.",
+      "zh": "這個方法會與 ProductService 的 SearchProductAsync 使用完全相同名稱與簽章，接收 query 參數。"
+    },
+    {
+      "start": 159.97,
+      "end": 161.93,
+      "en": "So go back to our I service.",
+      "zh": "回到 AI 服務。"
+    },
+    {
+      "start": 161.97,
+      "end": 164.69,
+      "en": "Let me develop first and after that I will explain.",
+      "zh": "先實作，再說明。"
+    },
+    {
+      "start": 164.69,
+      "end": 170.65,
+      "en": "But for now we will just leave command that outline the steps we will implement in our upcoming videos.",
+      "zh": "目前只留下註解，列出接下來幾堂課要實作的步驟。"
+    },
+    {
+      "start": 170.85,
+      "end": 174.53,
+      "en": "So here you can see that I have added public async task.",
+      "zh": "這裡加入 public async Task，"
+    },
+    {
+      "start": 174.57,
+      "end": 182.49,
+      "en": "I enumerable product and give the name as exactly same search product async and we have only taking one string query parameter.",
+      "zh": "傳回 IEnumerable<Product>，方法同樣命名為 SearchProductAsync，只接收 query 字串。"
+    },
+    {
+      "start": 182.49,
+      "end": 185.21,
+      "en": "In this case this will be our user prompt.",
+      "zh": "這裡就是使用者的提示詞。"
+    },
+    {
+      "start": 185.41,
+      "end": 190.29,
+      "en": "So as you can see the body of this method we have some of the commands.",
+      "zh": "方法本文目前只有一些註解。"
+    },
+    {
+      "start": 190.29,
+      "end": 193.29,
+      "en": "And this method will be much more sophisticated.",
+      "zh": "這個方法會複雜得多。"
+    },
+    {
+      "start": 193.53,
+      "end": 202.85,
+      "en": "It will orchestrate a multi-step process between our AI services and databases in order to find products based on meanings, not just keywords.",
+      "zh": "它會協調 AI 服務與資料庫的多步驟處理，依意思而非僅關鍵字找產品。"
+    },
+    {
+      "start": 202.85,
+      "end": 206.97,
+      "en": "We have just created the skeleton that we are about to bring to life.",
+      "zh": "目前只是建立即將實作的骨架。"
+    },
+    {
+      "start": 206.97,
+      "end": 212.49,
+      "en": "So these are the use the embedding generator to turn user query into vector.",
+      "zh": "首先使用嵌入向量產生器，將使用者查詢轉為向量。"
+    },
+    {
+      "start": 212.73,
+      "end": 219.85,
+      "en": "And after that we use I vectors to interface to search quadrant vector database for the most similar product vectors.",
+      "zh": "再透過向量儲存庫介面，搜尋 Qdrant 中最相似的產品向量。"
+    },
+    {
+      "start": 220.05,
+      "end": 231.09,
+      "en": "And after that we will get the id matching products from the search result and retrieve the full product details from our database and return the list of products to our application.",
+      "zh": "最後從搜尋結果取得產品 ID，再從資料庫讀取完整產品資訊，將清單傳回應用程式。"
+    }
+  ]
+}

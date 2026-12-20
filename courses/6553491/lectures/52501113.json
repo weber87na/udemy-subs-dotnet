@@ -1,0 +1,361 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52501113",
+  "title": "Client Integration Packages for Qdrant and Extensions.VectorData",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9bc713056bcbfda22cd46accedc4332986ebca7e83c0a17421c9d7593cc4c4dd",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7,
+      "en": "In this video, we are going to develop client integration packages for Quadrant and extension vector data.",
+      "zh": "這堂課會設定 Qdrant 與 Extensions.VectorData 的用戶端整合套件。"
+    },
+    {
+      "start": 7.36,
+      "end": 13.12,
+      "en": "We will walk through how to set up quadrant as a vector database in our dotnet microservices.",
+      "zh": "我們會逐步在 .NET 微服務中設定 Qdrant 向量資料庫，"
+    },
+    {
+      "start": 13.28,
+      "end": 18,
+      "en": "And we will leverage Microsoft Extensions vector data abstraction library.",
+      "zh": "並運用 Microsoft.Extensions.VectorData 抽象程式庫。"
+    },
+    {
+      "start": 18.56,
+      "end": 26.44,
+      "en": "So as you remember that we use extensions vector data abstractions when implementing Greg and our vector search operations.",
+      "zh": "先前實作 RAG 與向量搜尋時，也使用過 VectorData 抽象層。"
+    },
+    {
+      "start": 26.68,
+      "end": 34.32,
+      "en": "They provide common interfaces, support vector and text search and decouple your application from vendor SDKs.",
+      "zh": "它提供共用介面、支援向量與文字搜尋，讓應用程式不必綁定廠商 SDK。"
+    },
+    {
+      "start": 34.52,
+      "end": 43.72,
+      "en": "So now let's understand the library stack that we are going to use in order to connect our application to quadrant vector database in a modern, flexible way.",
+      "zh": "現在了解如何透過現代且有彈性的程式庫堆疊，將應用程式連接 Qdrant。"
+    },
+    {
+      "start": 44,
+      "end": 46.4,
+      "en": "We need a few layers of libraries.",
+      "zh": "需要幾層程式庫，"
+    },
+    {
+      "start": 46.64,
+      "end": 48.44,
+      "en": "You can think of it like a cake.",
+      "zh": "可以想像成蛋糕。"
+    },
+    {
+      "start": 48.56,
+      "end": 51.56,
+      "en": "Each layer has a specific and important job.",
+      "zh": "每一層都有特定且重要的工作。"
+    },
+    {
+      "start": 51.92,
+      "end": 55.88,
+      "en": "The layer one is the foundation Microsoft Extensions vector data.",
+      "zh": "第一層是基礎 Microsoft.Extensions.VectorData。"
+    },
+    {
+      "start": 56.08,
+      "end": 59.48,
+      "en": "This library is like Entity Framework for vectors.",
+      "zh": "它就像向量版的 Entity Framework。"
+    },
+    {
+      "start": 59.64,
+      "end": 67.16,
+      "en": "It defines the standard interfaces like I vector store, which give us a unified way to perform, create,",
+      "zh": "定義 IVectorStore 等標準介面，讓我們以統一方式建立、"
+    },
+    {
+      "start": 67.16,
+      "end": 73.68,
+      "en": "read, update and search operations without having to worry about which specific database we are using.",
+      "zh": "讀取、更新與搜尋，不必擔心實際使用哪個資料庫。"
+    },
+    {
+      "start": 74.2,
+      "end": 78.96000000000001,
+      "en": "And if we look at the layer two which is the implementation semantic kernel connectors.",
+      "zh": "第二層是實作，也就是 Semantic Kernel Connectors。"
+    },
+    {
+      "start": 79.28,
+      "end": 83.8,
+      "en": "So within layer one we provide abstraction which is just a contract.",
+      "zh": "第一層只提供抽象契約，"
+    },
+    {
+      "start": 83.8,
+      "end": 86.96000000000001,
+      "en": "So we need a real implementation that does the work.",
+      "zh": "因此需要實際執行工作的實作。"
+    },
+    {
+      "start": 86.96000000000001,
+      "end": 90.32,
+      "en": "So this is where the semantic kernel connectors come into play.",
+      "zh": "這就是 Semantic Kernel 連接器的用途。"
+    },
+    {
+      "start": 90.56,
+      "end": 98.84,
+      "en": "The semantic kernel team provide a connector for quadrant database and another for the database and another for the pine cone and so on.",
+      "zh": "團隊提供 Qdrant、其他資料庫及 Pinecone 等連接器。"
+    },
+    {
+      "start": 99.08,
+      "end": 107.92,
+      "en": "These are the concrete drivers that know how to translate our standard C sharp calls into a specific API language that quadrant understands.",
+      "zh": "它們是具體的驅動程式，知道如何把標準 C# 呼叫轉成 Qdrant 能理解的 API。"
+    },
+    {
+      "start": 108.28,
+      "end": 112.28,
+      "en": "And the last layer is the integration aspired client libraries.",
+      "zh": "最後一層是 Aspire 用戶端整合程式庫。"
+    },
+    {
+      "start": 112.52000000000001,
+      "end": 118.56,
+      "en": "Finally, since we are in a dotnet aspire project, we get some extra icing on the cake.",
+      "zh": "既然採用 .NET Aspire，就能再得到額外便利。"
+    },
+    {
+      "start": 118.92,
+      "end": 126.91,
+      "en": "The aspire client libraries like a spy quadrant glut library make dependency injection and configuration effortless.",
+      "zh": "Aspire.Qdrant.Client 這類程式庫，能簡化相依性注入與設定。"
+    },
+    {
+      "start": 127.15,
+      "end": 134.75,
+      "en": "They are designed to automatically read the connection strings that are apples provides and register the necessary database clients for us.",
+      "zh": "它們會自動讀取 AppHost 提供的連接字串，替我們註冊所需的資料庫用戶端。"
+    },
+    {
+      "start": 135.07,
+      "end": 137.47,
+      "en": "So how can we use these libraries?",
+      "zh": "那麼如何使用這些程式庫？"
+    },
+    {
+      "start": 137.71,
+      "end": 144.27,
+      "en": "The easiest way to get started with the Microsoft Extensions vector data abstractions is using any of",
+      "zh": "使用 Microsoft.Extensions.VectorData 抽象層最簡單的方法，就是搭配"
+    },
+    {
+      "start": 144.27,
+      "end": 153.59,
+      "en": "the semantic kernel vector store connectors, and we will be using quadrant vector store implementation and the code will referencing the I record collection.",
+      "zh": "Semantic Kernel 向量儲存庫連接器。我們會用 Qdrant 的實作，而程式碼參照的記錄集合介面，"
+    },
+    {
+      "start": 153.59,
+      "end": 156.15,
+      "en": "Stay consistent across all the connectors.",
+      "zh": "在各連接器之間都保持一致。"
+    },
+    {
+      "start": 156.39,
+      "end": 162.15,
+      "en": "Okay, with that architectural understanding, let's install the necessary packages into our catalog.",
+      "zh": "了解架構後，現在到 Catalog 安裝所需套件。"
+    },
+    {
+      "start": 162.15,
+      "end": 163.19,
+      "en": "Microservices.",
+      "zh": "也就是 Catalog 微服務。"
+    },
+    {
+      "start": 163.59,
+      "end": 165.87,
+      "en": "We need to install two key packages.",
+      "zh": "需要安裝兩個主要套件。"
+    },
+    {
+      "start": 165.87,
+      "end": 168.51,
+      "en": "The first one is Aspire Quadrant client.",
+      "zh": "第一個是 Aspire.Qdrant.Client。"
+    },
+    {
+      "start": 168.71,
+      "end": 175.07,
+      "en": "This is our integration layer that will handle the aspire specific configuration and dependency injection for us.",
+      "zh": "這是整合層，處理 Aspire 專用設定與相依性注入。"
+    },
+    {
+      "start": 175.35,
+      "end": 179.15,
+      "en": "And second Microsoft semantic kernel connectors quadrant.",
+      "zh": "第二個是 Microsoft.SemanticKernel.Connectors.Qdrant。"
+    },
+    {
+      "start": 179.39,
+      "end": 187.19,
+      "en": "This is our implementation layer the actual quadrant driver from the semantic kernel team that works with the vector data abstractions.",
+      "zh": "這是實作層，由 Semantic Kernel 團隊提供、支援 VectorData 抽象層的 Qdrant 驅動程式。"
+    },
+    {
+      "start": 187.43,
+      "end": 188.63,
+      "en": "So let's get started.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 188.63,
+      "end": 193.87,
+      "en": "For that purpose, we can open our application, which is the Icap microservices.",
+      "zh": "開啟 EShop 微服務應用程式。"
+    },
+    {
+      "start": 194.07,
+      "end": 200.27,
+      "en": "And this time I'm going to go to the our consumer service client service which is the catalog microservices.",
+      "zh": "這次進入作為用戶端的消費服務，也就是 Catalog 微服務。"
+    },
+    {
+      "start": 200.39,
+      "end": 204.79,
+      "en": "You can come here and go to catalog microservices and install packages.",
+      "zh": "可以到 Catalog 安裝套件。"
+    },
+    {
+      "start": 204.99,
+      "end": 210.47,
+      "en": "So before that we can also verify the packages into dotnet SP documentation.",
+      "zh": "先在 .NET Aspire 文件核對套件。"
+    },
+    {
+      "start": 210.59,
+      "end": 213.19,
+      "en": "You can see the client integration of the quadrant.",
+      "zh": "這裡是 Qdrant 用戶端整合。"
+    },
+    {
+      "start": 213.23,
+      "end": 217.11,
+      "en": "We need to install packages aspired quadrant dot client.",
+      "zh": "需要安裝 Aspire.Qdrant.Client。"
+    },
+    {
+      "start": 217.27,
+      "end": 227.47,
+      "en": "By this way this will be automatically inject dependency injection and also add required connection string to connect to quadrant database from our catalog microservices.",
+      "zh": "如此便能自動設定相依性注入，加入從 Catalog 連接 Qdrant 所需的連接字串。"
+    },
+    {
+      "start": 227.75,
+      "end": 231.79,
+      "en": "So come to our solution and go to the basket dependencies.",
+      "zh": "回到方案，進入 Basket 的 Dependencies（講師此處名稱與前後文不一致）。"
+    },
+    {
+      "start": 231.82999999999998,
+      "end": 237.43,
+      "en": "Right click manage NuGet packages and browse for the aspired quadrant dot client.",
+      "zh": "按右鍵選 Manage NuGet Packages，搜尋 Aspire.Qdrant.Client。"
+    },
+    {
+      "start": 237.59,
+      "end": 241.03,
+      "en": "Select this package and install under the catalog microservices.",
+      "zh": "選取套件，安裝至 Catalog 微服務。"
+    },
+    {
+      "start": 242.14,
+      "end": 246.74,
+      "en": "After that, we can install our next package, which is our implementation.",
+      "zh": "接著安裝下一個實作套件。"
+    },
+    {
+      "start": 246.74,
+      "end": 251.02,
+      "en": "As you remember that Microsoft Semantic Kernel Connectors and Quadrant.",
+      "zh": "也就是剛才提到的 Microsoft.SemanticKernel.Connectors.Qdrant。"
+    },
+    {
+      "start": 251.3,
+      "end": 255.9,
+      "en": "You can select this package and install this package under the R catalog microservices.",
+      "zh": "選取後安裝至 Catalog 微服務。"
+    },
+    {
+      "start": 256.78,
+      "end": 261.54,
+      "en": "And by this way you can see in here quota catalog microservices.",
+      "zh": "接著可以回到 Catalog 查看。"
+    },
+    {
+      "start": 261.58,
+      "end": 262.62,
+      "en": "Save this file.",
+      "zh": "儲存檔案。"
+    },
+    {
+      "start": 262.82,
+      "end": 264.82,
+      "en": "And we have installed two packages.",
+      "zh": "我們已安裝兩個套件，"
+    },
+    {
+      "start": 264.82,
+      "end": 271.46,
+      "en": "The first one is S by quadrant client and the second one is the Microsoft Semantic Kernel Connectors quadrant.",
+      "zh": "第一個 Aspire.Qdrant.Client，第二個 Microsoft.SemanticKernel.Connectors.Qdrant。"
+    },
+    {
+      "start": 271.74,
+      "end": 279.42,
+      "en": "So this combination allows us to create collections, store embeddings and perform vector queries using a standard pattern.",
+      "zh": "這樣就能遵循標準模式，建立集合、儲存嵌入向量及執行向量查詢。"
+    },
+    {
+      "start": 279.7,
+      "end": 286.22,
+      "en": "And as you notice that we don't need to explicitly install Microsoft Extensions vector data abstractions.",
+      "zh": "你可能注意到，沒有明確安裝 Microsoft.Extensions.VectorData.Abstractions。"
+    },
+    {
+      "start": 286.46,
+      "end": 291.42,
+      "en": "That's because the semantic kernel connectors automatically brings it in the dependency.",
+      "zh": "因為 Semantic Kernel 連接器會將它作為相依套件帶入。"
+    },
+    {
+      "start": 291.65999999999997,
+      "end": 296.94,
+      "en": "It is our foundation, but it comes with included with these quadrant connectors packages.",
+      "zh": "它是基礎層，但已包含在 Qdrant 連接器套件的相依項目中。"
+    },
+    {
+      "start": 297.14,
+      "end": 301.86,
+      "en": "The next step is we are going to register quadrant client services into our catalog.",
+      "zh": "下一步將 Qdrant 用戶端服務註冊到 Catalog"
+    },
+    {
+      "start": 301.86,
+      "end": 302.9,
+      "en": "Microservices.",
+      "zh": "微服務。"
+    }
+  ]
+}

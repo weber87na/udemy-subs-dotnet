@@ -1,0 +1,631 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52460051",
+  "title": "Develop Chat UI Pages to Consume Support Endpoint",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3b662e1ce5b44a0f8881b6eccec9e779399ddb5a902e51e4c811c708224d2f28",
+  "cues": [
+    {
+      "start": 0.12,
+      "end": 7.04,
+      "en": "In this video, we are going to develop chat UI pages to consume the catalog microservices support endpoint.",
+      "zh": "這堂課會開發聊天 UI 頁面，呼叫 Catalog 微服務的客服端點。"
+    },
+    {
+      "start": 7.16,
+      "end": 14.36,
+      "en": "So we will create a floating reusable Blazor chatbox component and add it to our main layout.",
+      "zh": "我們會建立可重複使用的浮動 Blazor Chatbox 元件，加入主要版面配置。"
+    },
+    {
+      "start": 14.52,
+      "end": 19.8,
+      "en": "This will allow our users to get AI powered support from anywhere in the application.",
+      "zh": "讓使用者能在應用程式的任何位置取得 AI 客服支援。"
+    },
+    {
+      "start": 20.12,
+      "end": 22.64,
+      "en": "For that purpose, please open our solution.",
+      "zh": "請開啟方案。"
+    },
+    {
+      "start": 23.36,
+      "end": 26.96,
+      "en": "And this time we are going to focus on the client web application.",
+      "zh": "這次聚焦在用戶端 Web 應用程式。"
+    },
+    {
+      "start": 27.12,
+      "end": 32.12,
+      "en": "So I am going to close all folders and go to front end go to web application.",
+      "zh": "收合所有資料夾，進入 front end，再進入 Web 應用程式。"
+    },
+    {
+      "start": 32.32,
+      "end": 41.16,
+      "en": "And the first step is to teach our Blazor Web Application API client how to talk to our new support endpoint from our catalog microservices.",
+      "zh": "第一步讓 Blazor Web API 用戶端知道如何呼叫新的 Catalog 客服端點。"
+    },
+    {
+      "start": 41.4,
+      "end": 50.48,
+      "en": "For that purpose, let's go to the API clients where we are perform the integrations with backend microservices and locate our catalog API client.",
+      "zh": "進入與後端微服務整合的 API clients，找到 Catalog API 用戶端。"
+    },
+    {
+      "start": 50.68,
+      "end": 57.8,
+      "en": "You can see that in the API client classes, we basically integrate backend microservices to perform our use cases.",
+      "zh": "這些 API 用戶端類別會整合後端微服務，完成使用案例。"
+    },
+    {
+      "start": 58.04,
+      "end": 63.66,
+      "en": "Previously we use http get request to listing products into our client application.",
+      "zh": "先前透過 HTTP GET，在用戶端列出產品。"
+    },
+    {
+      "start": 63.86,
+      "end": 71.58,
+      "en": "So now I am going to come at the end of this catalog API client class and use HTTP client and send http get request.",
+      "zh": "現在到 Catalog API 用戶端類別最後，使用 HttpClient 傳送 HTTP GET，"
+    },
+    {
+      "start": 71.7,
+      "end": 74.34,
+      "en": "Our newly defined support endpoint.",
+      "zh": "呼叫新定義的客服端點。"
+    },
+    {
+      "start": 74.46000000000001,
+      "end": 80.78,
+      "en": "Here you can see that I have developed support agent method with including the query which comes from",
+      "zh": "這裡建立 SupportAgent 方法，帶入"
+    },
+    {
+      "start": 80.78,
+      "end": 89.46000000000001,
+      "en": "the user query from the our user interface, and paste this query into this endpoint URL from our catalog microservices.",
+      "zh": "UI 中使用者輸入的查詢，將它放進 Catalog 微服務的端點 URL。"
+    },
+    {
+      "start": 89.7,
+      "end": 90.9,
+      "en": "And it is very simple.",
+      "zh": "實作很簡單。"
+    },
+    {
+      "start": 90.9,
+      "end": 101.06,
+      "en": "It takes our user's query as a string and make HTTP get request to our products support and query endpoint and return the AIC string response.",
+      "zh": "它取得使用者查詢字串，向 products/support/query 端點送出 HTTP GET，再傳回 AI 回應字串。"
+    },
+    {
+      "start": 101.34,
+      "end": 105.14,
+      "en": "And now our bridge from the front end to the backend is now complete.",
+      "zh": "前端到後端的橋接就完成了。"
+    },
+    {
+      "start": 105.3,
+      "end": 108.97999999999999,
+      "en": "So the next step is we are going to build chatbox component.",
+      "zh": "接著建立 Chatbox 元件。"
+    },
+    {
+      "start": 109.02000000000001,
+      "end": 113.42,
+      "en": "That means we will go to the for our main event which is creating the UI.",
+      "zh": "也就是進入今天的主題，建立 UI。"
+    },
+    {
+      "start": 113.78,
+      "end": 120.92,
+      "en": "For that purpose, please go to the web app and components folder and we are going to add new two items under the components folder.",
+      "zh": "到 Web App 的 components 資料夾，新增兩個項目。"
+    },
+    {
+      "start": 120.96,
+      "end": 125.68,
+      "en": "These are the chat box, Razer, and the corresponding style sheet, which is the chat box.",
+      "zh": "分別是 Chatbox.razor，以及對應的樣式表 Chatbox"
+    },
+    {
+      "start": 125.68,
+      "end": 126.84,
+      "en": "Razer CSS.",
+      "zh": ".razor.css。"
+    },
+    {
+      "start": 127.12,
+      "end": 136.64,
+      "en": "So I'm going to come here and right click any Razer component and give the name as a chat box.",
+      "zh": "在這裡按右鍵新增 Razor 元件，命名為 Chatbox"
+    },
+    {
+      "start": 136.64,
+      "end": 138.72,
+      "en": "Dot Razer and click the add button.",
+      "zh": ".razor，再按 Add。"
+    },
+    {
+      "start": 139.96,
+      "end": 147.2,
+      "en": "And also I am going to add one new item which is the style sheet for this Razer component for that purpose.",
+      "zh": "另外也要新增這個 Razor 元件的樣式表。"
+    },
+    {
+      "start": 147.24,
+      "end": 154.56,
+      "en": "Under the components, right click Add New Item and give the name as a chatbox dot CSS.",
+      "zh": "在 components 按右鍵，選 Add New Item，將 CSS 檔命名為 Chatbox.css。"
+    },
+    {
+      "start": 154.6,
+      "end": 155.64,
+      "en": "Click the add button.",
+      "zh": "按 Add。"
+    },
+    {
+      "start": 155.96,
+      "end": 162.32,
+      "en": "As you can see that after adding the CSS file, it is come to the point where we are developing our chat box Razer.",
+      "zh": "加入 CSS 後，就會出現在開發 Chatbox Razor 元件的位置。"
+    },
+    {
+      "start": 162.48,
+      "end": 166,
+      "en": "And as a sub item we can define our CSS and style sheet.",
+      "zh": "可以將 CSS 樣式表定義為子項目。"
+    },
+    {
+      "start": 166.16,
+      "end": 170.56,
+      "en": "So now let me focus on the chat box Razer page and I am going to develop first.",
+      "zh": "現在聚焦在 Chatbox Razor 頁面，先實作，"
+    },
+    {
+      "start": 170.56,
+      "end": 173.56,
+      "en": "And after that I will explain every step one by one.",
+      "zh": "再逐步說明。"
+    },
+    {
+      "start": 173.84,
+      "end": 176.92000000000002,
+      "en": "Here you can see that our chat box Razer Page.",
+      "zh": "這裡是 Chatbox Razor 頁面。"
+    },
+    {
+      "start": 177.12,
+      "end": 184.34,
+      "en": "First of all we basically inject catalog API client in order to make API calls to the catalog microservices.",
+      "zh": "首先注入 Catalog API 用戶端，向 Catalog 微服務呼叫 API。"
+    },
+    {
+      "start": 184.66,
+      "end": 187.7,
+      "en": "And after that we have developed our HTML part.",
+      "zh": "接著是 HTML 部分。"
+    },
+    {
+      "start": 187.7,
+      "end": 195.86,
+      "en": "And these include a is expanded boolean state and toggle chatbox in order to open and close these chatbox in our window.",
+      "zh": "其中包含 isExpanded 布林狀態，以及開關聊天框的 ToggleChatbox。"
+    },
+    {
+      "start": 196.18,
+      "end": 202.42000000000002,
+      "en": "And after that, if it is expanding, we are basically listing the message from the user and assistant.",
+      "zh": "展開後，會列出使用者與助理的訊息。"
+    },
+    {
+      "start": 202.42000000000002,
+      "end": 210.38,
+      "en": "And also we will write the current message as a user query and click the send button in order to trigger the send message method.",
+      "zh": "使用者輸入目前訊息後，按 Send，觸發 SendMessage。"
+    },
+    {
+      "start": 210.62,
+      "end": 212.18,
+      "en": "So this is the HTML part.",
+      "zh": "以上是 HTML 部分。"
+    },
+    {
+      "start": 212.18,
+      "end": 216.1,
+      "en": "And in order to support this HTML we have three variables.",
+      "zh": "為了支援這些 HTML，我們有三個變數。"
+    },
+    {
+      "start": 216.14,
+      "end": 216.66,
+      "en": "These are.",
+      "zh": "分別是"
+    },
+    {
+      "start": 216.66,
+      "end": 226.94,
+      "en": "The ebullient is expanded and a string for the current message the user is typing, and a list of the chat message records to hold the conversation history.",
+      "zh": "isExpanded 布林值、使用者正在輸入的 currentMessage 字串，以及保存對話歷程的聊天訊息記錄清單。"
+    },
+    {
+      "start": 227.3,
+      "end": 232.98,
+      "en": "And after that we will start with the on initialize method with adding the chat message from the agent.",
+      "zh": "接著在初始化方法中，加入一則助理的聊天訊息。"
+    },
+    {
+      "start": 232.98,
+      "end": 234.42000000000002,
+      "en": "Welcome to sales support.",
+      "zh": "「歡迎使用銷售支援，"
+    },
+    {
+      "start": 234.46,
+      "end": 235.66,
+      "en": "How can I help you?",
+      "zh": "有什麼需要協助的嗎？」"
+    },
+    {
+      "start": 235.98,
+      "end": 240.96,
+      "en": "And after that we will check the state from the toggle chatbox method is expanded.",
+      "zh": "再透過 ToggleChatbox 檢查 isExpanded 狀態。"
+    },
+    {
+      "start": 240.96,
+      "end": 241.88,
+      "en": "True or false.",
+      "zh": "True 或 False。"
+    },
+    {
+      "start": 241.88,
+      "end": 244.32,
+      "en": "We will open and close this chat box.",
+      "zh": "據此開啟或關閉聊天框。"
+    },
+    {
+      "start": 244.64,
+      "end": 247.24,
+      "en": "And after that this is the send message.",
+      "zh": "接著是 SendMessage。"
+    },
+    {
+      "start": 247.36,
+      "end": 250,
+      "en": "And this method is the heart of the R component.",
+      "zh": "這是元件的核心方法。"
+    },
+    {
+      "start": 250,
+      "end": 256.64,
+      "en": "When the user click the send button, we basically add their message into our messages list as a chat",
+      "zh": "使用者按 Send 時，先將訊息加入 messages 清單，作為 Chat"
+    },
+    {
+      "start": 256.68,
+      "end": 262.04,
+      "en": "message and chat message is a record object, including the author and string text.",
+      "zh": "Message；ChatMessage 是記錄型別，包含作者與文字字串。"
+    },
+    {
+      "start": 262.24,
+      "end": 269.88,
+      "en": "As a author, we give the user and the message comes from the R UI, and after that we basically clear the input box.",
+      "zh": "作者設為 user，訊息來自 UI，接著清空輸入框。"
+    },
+    {
+      "start": 269.88,
+      "end": 276.88,
+      "en": "And then this is the key line we call await catalog API client support agent and give the user message.",
+      "zh": "關鍵這行會 await Catalog API 用戶端的 SupportAgent，傳入使用者訊息。"
+    },
+    {
+      "start": 277.08,
+      "end": 283.2,
+      "en": "That means within this line of code we basically send http get request to our catalog microservices.",
+      "zh": "也就是向 Catalog 微服務送出 HTTP GET。"
+    },
+    {
+      "start": 283.4,
+      "end": 286.84000000000003,
+      "en": "That is also called GPT five mini on behind the scenes.",
+      "zh": "幕後也會呼叫 GPT-5 mini。"
+    },
+    {
+      "start": 287.04,
+      "end": 293.88,
+      "en": "So after getting response from the LLM, once the API call return with the API response, we add that",
+      "zh": "取得 LLM 回應、API 呼叫完成後，將"
+    },
+    {
+      "start": 293.88,
+      "end": 300.75,
+      "en": "response to our message list as well as the agent, username and author and change the state.",
+      "zh": "回應加入訊息清單，作者名稱設為 agent，並更新狀態。"
+    },
+    {
+      "start": 300.95,
+      "end": 305.15,
+      "en": "That means we call state has changed method throughout this process.",
+      "zh": "過程中會呼叫 StateHasChanged，"
+    },
+    {
+      "start": 305.15,
+      "end": 310.11,
+      "en": "To tell the blazer to update the UI and display the new messages in real time.",
+      "zh": "通知 Blazor 更新 UI，即時顯示新訊息。"
+    },
+    {
+      "start": 310.11,
+      "end": 314.15,
+      "en": "After that, we have also handle input method in order to provide.",
+      "zh": "另外也有 HandleInput，讓"
+    },
+    {
+      "start": 314.19,
+      "end": 317.63,
+      "en": "When the user click the enter, this will be triggered send message.",
+      "zh": "使用者按 Enter 時觸發 SendMessage。"
+    },
+    {
+      "start": 317.87,
+      "end": 321.27,
+      "en": "So this is the implementation of the Chatbox razor page.",
+      "zh": "這就是 Chatbox Razor 頁面的實作。"
+    },
+    {
+      "start": 321.43,
+      "end": 327.31,
+      "en": "And after that we also need to define our CSS file in order to define a style sheet.",
+      "zh": "還需要 CSS 檔來定義樣式表。"
+    },
+    {
+      "start": 327.55,
+      "end": 333.99,
+      "en": "I won't go through this line by line, but it is a standard CSS that will style our component to look",
+      "zh": "這裡不逐行說明，都是標準 CSS，讓元件看起來"
+    },
+    {
+      "start": 333.99,
+      "end": 343.19,
+      "en": "like a professional chat widget and fix it to the bottom right corner of the screen so you can copy paste the CSS file also from our GitHub repository.",
+      "zh": "像專業的聊天小工具，固定在畫面右下角。可以從 GitHub 儲存庫複製 CSS。"
+    },
+    {
+      "start": 343.47,
+      "end": 354.15,
+      "en": "Within defining our CSS file, we have built our beautiful self-contained chatbox component, but it won't appear anywhere until we place it into our application.",
+      "zh": "定義 CSS 後，獨立的 Chatbox 元件就完成了，但還要放進應用程式才會出現。"
+    },
+    {
+      "start": 354.43,
+      "end": 360.13,
+      "en": "Since we want this support chat to be available on every page, the perfect place for it.",
+      "zh": "因為希望每個頁面都能使用客服聊天，最適合的位置"
+    },
+    {
+      "start": 360.17,
+      "end": 363.53,
+      "en": "It is the main application layout for that purpose.",
+      "zh": "就是應用程式的主要版面配置。"
+    },
+    {
+      "start": 363.57,
+      "end": 367.57,
+      "en": "Please go to the our main layout under the our application.",
+      "zh": "請到應用程式的 Main Layout。"
+    },
+    {
+      "start": 367.57,
+      "end": 372.89,
+      "en": "You can come here and go to the layouts under the component and go to the main layout.",
+      "zh": "可以從 components 進入 layouts，再開啟 Main Layout。"
+    },
+    {
+      "start": 373.33,
+      "end": 377.45,
+      "en": "Here we will add chatbox component into our main layout.",
+      "zh": "在主要版面配置加入 Chatbox 元件，"
+    },
+    {
+      "start": 377.49,
+      "end": 387.41,
+      "en": "To see this from all pages for that purpose, come to point where you define a div and after the div I am going to add our component as a chat box.",
+      "zh": "讓每頁都能看到。到定義 div 的位置，在 div 後加入元件。"
+    },
+    {
+      "start": 387.41,
+      "end": 390.45,
+      "en": "Come here and write the chat box at this point.",
+      "zh": "就在這裡寫入 Chatbox。"
+    },
+    {
+      "start": 390.77,
+      "end": 391.69,
+      "en": "So that's it.",
+      "zh": "這樣就完成了。"
+    },
+    {
+      "start": 391.73,
+      "end": 397.33,
+      "en": "All we need to do is add a single tag for our new component between these two divs.",
+      "zh": "只需在這兩個 div 之間，加上一個新元件標籤。"
+    },
+    {
+      "start": 397.53,
+      "end": 400.81,
+      "en": "And I will add chat box right near the bottom of the file.",
+      "zh": "我會把 Chatbox 加在檔案接近底部的位置。"
+    },
+    {
+      "start": 401.01,
+      "end": 406.09000000000003,
+      "en": "Now this component will be rendered on every single page of our application.",
+      "zh": "現在應用程式每一頁都會呈現這個元件。"
+    },
+    {
+      "start": 406.53,
+      "end": 408.65,
+      "en": "So the development work is done.",
+      "zh": "開發工作完成。"
+    },
+    {
+      "start": 408.69,
+      "end": 413.40999999999997,
+      "en": "Let's run the entire aspire solution and see our finished feature in action.",
+      "zh": "執行整套 Aspire 方案，看看完成的功能。"
+    },
+    {
+      "start": 413.57,
+      "end": 425.11,
+      "en": "For that purpose I am going to open an Expand Aspire folder, right click the post and set a startup project and run this application and make sure that your Docker desktop is up and running on behind",
+      "zh": "展開 Aspire 資料夾，在 AppHost 按右鍵設為啟始專案並執行，同時確認 Docker Desktop 已在"
+    },
+    {
+      "start": 425.11,
+      "end": 425.79,
+      "en": "the scenes.",
+      "zh": "背景啟動。"
+    },
+    {
+      "start": 426.95,
+      "end": 430.27,
+      "en": "Here you can see our application started successfully.",
+      "zh": "應用程式已成功啟動。"
+    },
+    {
+      "start": 430.27,
+      "end": 432.95,
+      "en": "So we are going to open our client application.",
+      "zh": "接著開啟用戶端應用程式。"
+    },
+    {
+      "start": 432.95,
+      "end": 435.39,
+      "en": "Go to Client Application and click the URL.",
+      "zh": "點選用戶端的 URL。"
+    },
+    {
+      "start": 436.03,
+      "end": 444.03,
+      "en": "And you can see that when the app loads, you can immediately see our sales support chat widget in the bottom right corner.",
+      "zh": "載入後，右下角就能立刻看到銷售支援聊天小工具。"
+    },
+    {
+      "start": 444.31,
+      "end": 447.55,
+      "en": "And I can click the header to expand and collapse it.",
+      "zh": "點選標題列可以展開或收合。"
+    },
+    {
+      "start": 447.75,
+      "end": 451.27,
+      "en": "So basically I am going to expand with clicking this header.",
+      "zh": "我會點選標題列將它展開。"
+    },
+    {
+      "start": 451.39,
+      "end": 454.07,
+      "en": "Now let's have a conversation with our AI.",
+      "zh": "現在與 AI 來段對話。"
+    },
+    {
+      "start": 454.39,
+      "end": 457.39,
+      "en": "I'm going to ask a similar question.",
+      "zh": "問一個類似的問題，"
+    },
+    {
+      "start": 457.39,
+      "end": 461.31,
+      "en": "For example what is a good start for a beginner.",
+      "zh": "例如「初學者適合從什麼開始？」"
+    },
+    {
+      "start": 461.31,
+      "end": 462.47,
+      "en": "So hit enter.",
+      "zh": "按 Enter。"
+    },
+    {
+      "start": 463.03,
+      "end": 467.11,
+      "en": "So I'll hit the send button and my message appears instantly.",
+      "zh": "也可以按 Send，訊息會立即出現。"
+    },
+    {
+      "start": 467.27,
+      "end": 468.31,
+      "en": "And in the background.",
+      "zh": "在背景，"
+    },
+    {
+      "start": 468.35,
+      "end": 473.81,
+      "en": "Our Blazor component is calling our API client which is calling the catalog service endpoint.",
+      "zh": "Blazor 元件呼叫 API 用戶端，再呼叫 Catalog 服務端點。"
+    },
+    {
+      "start": 474.05,
+      "end": 482.33,
+      "en": "That endpoint is calling our product AI service, which then calls the iChat client to talk to our LLM, which is the GPT five mini model.",
+      "zh": "端點呼叫 ProductAIService，再透過 IChatClient 與 GPT-5 mini 模型通訊。"
+    },
+    {
+      "start": 482.57,
+      "end": 485.53,
+      "en": "And the response comes all the way back through the chain.",
+      "zh": "回應會沿整條鏈一路傳回。"
+    },
+    {
+      "start": 485.65,
+      "end": 491.85,
+      "en": "And you can see the response at this point, which is a helpful, friendly answer with a product recommendation.",
+      "zh": "這裡可以看到有幫助、友善的回答，也包含產品推薦。"
+    },
+    {
+      "start": 491.85,
+      "end": 496.93,
+      "en": "At the end of this text, you can see that the recommendation is camping tent.",
+      "zh": "文字最後推薦的是露營帳篷。"
+    },
+    {
+      "start": 496.97,
+      "end": 502.69,
+      "en": "It's the same way you can see the whole end to end request from our net sphere and traces.",
+      "zh": "同樣能透過 .NET Aspire 的 Traces 查看完整端到端請求。"
+    },
+    {
+      "start": 502.85,
+      "end": 507.89,
+      "en": "If you come to traces, you can come to the point where we are send request to the AI.",
+      "zh": "在 Traces 中，可以找到向 AI 傳送請求的位置。"
+    },
+    {
+      "start": 508.09,
+      "end": 516.85,
+      "en": "Basically we will come from the client web application send http get request to the slash products, slash support and query to our catalog.",
+      "zh": "由 Web 用戶端向 Catalog 的 /products/support/query 傳送 HTTP GET，"
+    },
+    {
+      "start": 516.85,
+      "end": 523.21,
+      "en": "Microservices and catalog microservices retrieve product from the PostgreSQL database and after that",
+      "zh": "Catalog 微服務從 PostgreSQL 取得產品，再"
+    },
+    {
+      "start": 523.25,
+      "end": 533.45,
+      "en": "send additional Post request to the GitHub models, which is the GPT five mini-module and get response all the way back through that chain and returning the client application.",
+      "zh": "向 GitHub Models 的 GPT-5 mini 額外送出 POST 請求，取得回應後沿呼叫鏈傳回用戶端。"
+    }
+  ]
+}

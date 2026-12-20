@@ -1,0 +1,805 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52332559",
+  "title": "Add Qdrant Vector Database into our RAG Chat App w/ .Net Aspire",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c7ba51ed7dc92452d1fa8f7695f8062e0ec05c44ec8425a42414415108e62e1b",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 9.36,
+      "en": "In this video, we are going to develop our AI application with adding the quadrant vector database into our react application with using the.",
+      "zh": "這堂課會使用 .NET Aspire，"
+    },
+    {
+      "start": 9.52,
+      "end": 10.4,
+      "en": "Net sphere.",
+      "zh": "將 Qdrant 向量資料庫加入 RAG 應用程式。"
+    },
+    {
+      "start": 10.76,
+      "end": 16.36,
+      "en": "So we will build a production grade react application using two powerful modern tools.",
+      "zh": "會使用兩個現代工具，建立正式環境等級的 RAG 應用程式。"
+    },
+    {
+      "start": 16.6,
+      "end": 27.24,
+      "en": "These are the quadrant vector database as our primary and high performance vector database, and dotnet sphere in order to manage and orchestrate all our services.",
+      "zh": "分別是作為主要高效能向量資料庫的 Qdrant，以及管理、協調所有服務的 .NET Aspire。"
+    },
+    {
+      "start": 27.6,
+      "end": 34.04,
+      "en": "And we will use the AI application template to create these multi-service application and see how the.",
+      "zh": "使用 AI 應用程式範本建立多服務應用程式，看看 .NET"
+    },
+    {
+      "start": 34.04,
+      "end": 39.04,
+      "en": "Net sphere makes managing a complex setup surprisingly simple as a backend.",
+      "zh": "Aspire 如何讓後端複雜設定變得簡單，"
+    },
+    {
+      "start": 39.04,
+      "end": 40.08,
+      "en": "Microservices.",
+      "zh": "並協調微服務。"
+    },
+    {
+      "start": 40.48,
+      "end": 47.32,
+      "en": "So now we are going to create a dotnet aspire powered project, and which is our web application template.",
+      "zh": "現在建立由 .NET Aspire 驅動的網頁應用程式專案。"
+    },
+    {
+      "start": 47.32,
+      "end": 57.96,
+      "en": "For that purpose, I am going to open the Our solution in Visual Studio and under the section seven and rage solution folder I'm going to create a new application.",
+      "zh": "開啟 Visual Studio，在第七章 RAG 方案資料夾建立新應用程式。"
+    },
+    {
+      "start": 57.96,
+      "end": 65.84,
+      "en": "Right click Add New project, and we are going to select for the AI template and select the AI chat",
+      "zh": "按右鍵新增專案，搜尋 AI 範本，選 AI Chat"
+    },
+    {
+      "start": 65.88,
+      "end": 74.72,
+      "en": "web application and give the name as a chat app Reg quadrant and select the next and configure our application.",
+      "zh": "Web App，命名 ChatApp_RAG_Qdrant，按 Next 設定。"
+    },
+    {
+      "start": 74.72,
+      "end": 82.08,
+      "en": "This time when we get the configuration screen, we are going to make three key choices for AI Service provider.",
+      "zh": "組態畫面要做三個重要選擇。AI 服務提供者，"
+    },
+    {
+      "start": 82.08,
+      "end": 88.4,
+      "en": "I am going to leave as it is for GitHub models, but most importantly are vector store.",
+      "zh": "我維持 GitHub Models；更重要的是向量儲存庫。"
+    },
+    {
+      "start": 88.44,
+      "end": 93.16,
+      "en": "This time we will select the powerful open source database which is the quadrant.",
+      "zh": "這次選擇強大的開源 Qdrant 資料庫。"
+    },
+    {
+      "start": 93.44,
+      "end": 96.2,
+      "en": "And most importantly we will check the box.",
+      "zh": "另外務必要勾選"
+    },
+    {
+      "start": 96.2,
+      "end": 98.84,
+      "en": "Use dotnet aspire orchestration.",
+      "zh": "Use .NET Aspire orchestration。"
+    },
+    {
+      "start": 99.03999999999999,
+      "end": 109.12,
+      "en": "This is very important to use dotnet aspire orchestration because dotnet aspire will be up and ready contract vector database using the Docker on behind the scenes.",
+      "zh": "這很重要，因為 .NET Aspire 會在背後透過 Docker 啟動 Qdrant 向量資料庫。"
+    },
+    {
+      "start": 109.32,
+      "end": 115.64,
+      "en": "So make sure that your configuration select the quadrant and please check the use aspire orchestration.",
+      "zh": "因此確認選了 Qdrant，也勾選 Aspire 服務協調。"
+    },
+    {
+      "start": 115.88,
+      "end": 123.91,
+      "en": "And after that let's create this project so we will immediately notice the solution looks different with multiple projects.",
+      "zh": "建立後，立刻會看到方案變成多個專案。"
+    },
+    {
+      "start": 124.23,
+      "end": 128.27,
+      "en": "Before we go further, let me explain what is done at aspire.",
+      "zh": "繼續之前，先介紹 .NET Aspire。"
+    },
+    {
+      "start": 128.55,
+      "end": 135.39,
+      "en": "If you go to the dotnet official documentation, you can see dotnet aspire for streamlining your development.",
+      "zh": "到 .NET 官方文件，可以看到 .NET Aspire 協助簡化開發，"
+    },
+    {
+      "start": 135.71,
+      "end": 138.59,
+      "en": "Build, run and test your full stack locally.",
+      "zh": "在本機建置、執行與測試全端應用程式。"
+    },
+    {
+      "start": 138.75,
+      "end": 143.87,
+      "en": "If you scroll down dotnet aspire is using for focusing on code, not infrastructure.",
+      "zh": "往下看，它讓你專注程式碼，而非基礎架構。"
+    },
+    {
+      "start": 144.07,
+      "end": 151.35,
+      "en": "Connect your essential tools and services, which means integrations and built in resilience, observability and security.",
+      "zh": "連接必要工具與服務，也就是整合功能，並內建韌性、可觀測性與安全性。"
+    },
+    {
+      "start": 151.63,
+      "end": 154.43,
+      "en": "And it has built with Docker and deploy to Linux.",
+      "zh": "也搭配 Docker 建置，部署到 Linux。"
+    },
+    {
+      "start": 154.67000000000002,
+      "end": 165.27,
+      "en": "So if you scroll down you can see how we can use The.net aspire to defining our infrastructure and easily define our application and dependencies with writing in the App.post project.",
+      "zh": "再往下看，能透過 AppHost 專案撰寫程式碼，定義基礎架構、應用程式與相依服務。"
+    },
+    {
+      "start": 165.31,
+      "end": 172.07,
+      "en": "And also if you scroll down you can see example of dotnet aspire dashboard with traces and so on.",
+      "zh": "這裡也有包含追蹤等功能的 .NET Aspire 儀表板範例。"
+    },
+    {
+      "start": 172.27,
+      "end": 177.19,
+      "en": "Basically, you can think it as a conductor of your applications orchestrator.",
+      "zh": "基本上，可以把它想成應用程式的指揮家與協調者。"
+    },
+    {
+      "start": 177.43,
+      "end": 180.15,
+      "en": "So our new solution has several parts.",
+      "zh": "新方案有幾個部分。"
+    },
+    {
+      "start": 180.19,
+      "end": 187.99,
+      "en": "As you seen in here, we need a web application, a backend API and a database that will run in Docker.",
+      "zh": "需要網頁應用程式、後端 API，以及執行於 Docker 的資料庫。"
+    },
+    {
+      "start": 188.23,
+      "end": 190.63,
+      "en": "So a spark job to launch all of them.",
+      "zh": "Aspire 的工作是啟動全部服務，"
+    },
+    {
+      "start": 190.67,
+      "end": 199.03,
+      "en": "Make sure they can talk to each other by automatically managing their connection string, and give us a unified dashboard to see what's happening.",
+      "zh": "自動管理連線字串，確保彼此能通訊，並提供統一儀表板觀察運作。"
+    },
+    {
+      "start": 199.15,
+      "end": 204.19,
+      "en": "And it also simplifies the course of local development for multi-service applications.",
+      "zh": "也簡化多服務應用程式的本機開發。"
+    },
+    {
+      "start": 204.51,
+      "end": 207.75,
+      "en": "For that purpose, let me open our application again.",
+      "zh": "重新開啟應用程式。"
+    },
+    {
+      "start": 207.79,
+      "end": 213.55,
+      "en": "You can see that when we are creating our application we have now three projects.",
+      "zh": "建立後，現在有三個專案。"
+    },
+    {
+      "start": 213.67000000000002,
+      "end": 217.59,
+      "en": "These are the Jetpack rack which is the our project.",
+      "zh": "包括聊天 RAG 應用程式的主控專案，"
+    },
+    {
+      "start": 217.75,
+      "end": 220.75,
+      "en": "And this is the chat application service defaults.",
+      "zh": "ServiceDefaults，"
+    },
+    {
+      "start": 220.91,
+      "end": 223.95,
+      "en": "And these are the chat application web application.",
+      "zh": "以及聊天網頁應用程式。"
+    },
+    {
+      "start": 224.11,
+      "end": 226.23,
+      "en": "So these three applications created by the.",
+      "zh": "這三個專案由"
+    },
+    {
+      "start": 226.23,
+      "end": 227.67000000000002,
+      "en": "Net aspire template.",
+      "zh": ".NET Aspire 範本建立。"
+    },
+    {
+      "start": 227.67000000000002,
+      "end": 230.91,
+      "en": "And this time we are going to follow these three application.",
+      "zh": "這次會依序查看三個專案。"
+    },
+    {
+      "start": 231.27,
+      "end": 233.91,
+      "en": "But before that let me read the readme file.",
+      "zh": "不過先讀 README。"
+    },
+    {
+      "start": 233.91,
+      "end": 236.86,
+      "en": "Here you can see that the readme file come here.",
+      "zh": "這裡是 README。"
+    },
+    {
+      "start": 236.86,
+      "end": 240.94,
+      "en": "And this time we are going to follow the configuring the AI module provider.",
+      "zh": "這次依照設定 AI 模型提供者的步驟，"
+    },
+    {
+      "start": 240.94,
+      "end": 244.14,
+      "en": "And we will be using the GitHub modules as we did before.",
+      "zh": "和先前一樣，使用 GitHub Models。"
+    },
+    {
+      "start": 244.38,
+      "end": 251.94,
+      "en": "And in order to use the GitHub modules, this time we are going to manage user secret from the Our App Host project.",
+      "zh": "但這次要從 AppHost 專案管理 User Secrets。"
+    },
+    {
+      "start": 251.94,
+      "end": 258.78,
+      "en": "We are going to right click the Post project and Manage User Secrets and this will open secrets dot JSON file.",
+      "zh": "在 AppHost 按右鍵，選 Manage User Secrets，開啟 secrets.json。"
+    },
+    {
+      "start": 258.94,
+      "end": 261.3,
+      "en": "And we are going to store our API key.",
+      "zh": "在這裡儲存 API 金鑰。"
+    },
+    {
+      "start": 261.5,
+      "end": 264.9,
+      "en": "But this time we will have different key and value.",
+      "zh": "但這次的鍵和值不同。"
+    },
+    {
+      "start": 265.02,
+      "end": 268.98,
+      "en": "We are going to set the secrets from the connection strings OpenAI.",
+      "zh": "祕密的鍵設為 ConnectionStrings:openai。"
+    },
+    {
+      "start": 269.22,
+      "end": 274.98,
+      "en": "And as a value, we need to define endpoints and give the endpoint of the GitHub modules.",
+      "zh": "值裡必須定義 Endpoint，填入 GitHub Models 端點。"
+    },
+    {
+      "start": 274.98,
+      "end": 278.34000000000003,
+      "en": "And after that key should be our GitHub API key.",
+      "zh": "接著 Key 則填入 GitHub API 金鑰。"
+    },
+    {
+      "start": 278.62,
+      "end": 281.14,
+      "en": "So make sure that you have a correct connection.",
+      "zh": "務必正確設定"
+    },
+    {
+      "start": 281.14,
+      "end": 284.78,
+      "en": "Settings OpenAI secret set our App.post project.",
+      "zh": "AppHost 專案的 ConnectionStrings:openai 祕密。"
+    },
+    {
+      "start": 284.78,
+      "end": 288.7,
+      "en": "And after that we are going to setting up local environment for quadrant.",
+      "zh": "再設定 Qdrant 本機環境。"
+    },
+    {
+      "start": 288.82,
+      "end": 297.98,
+      "en": "And this project configured to run quadrant in a Docker container that means Docker Desktop must be installed and running for the project to run successfully.",
+      "zh": "此專案設定成在 Docker 容器執行 Qdrant，因此必須安裝並啟動 Docker Desktop。"
+    },
+    {
+      "start": 298.14,
+      "end": 303.06,
+      "en": "So we are going to start our Docker desktop in order to run quadrant as a Docker container.",
+      "zh": "啟動 Docker Desktop，才能以容器執行 Qdrant。"
+    },
+    {
+      "start": 303.34,
+      "end": 307.46,
+      "en": "So these are the key differences from Our.net aspired solution.",
+      "zh": "這些是 .NET Aspire 方案的主要差異。"
+    },
+    {
+      "start": 307.62,
+      "end": 315.46,
+      "en": "For that purpose, I am going to come here and start from the R equals project, because this is the brain of the dotnet aspire project.",
+      "zh": "現在從 AppHost 專案開始，它是 .NET Aspire 的核心。"
+    },
+    {
+      "start": 315.46,
+      "end": 318.1,
+      "en": "Right click and set a startup project.",
+      "zh": "按右鍵設為啟始專案。"
+    },
+    {
+      "start": 318.46,
+      "end": 324.62,
+      "en": "So if you expand this project, you can see that in the program.cs we are going to perform infrastructure as code.",
+      "zh": "展開後，在 Program.cs 可以看到基礎架構即程式碼的設定。"
+    },
+    {
+      "start": 324.78,
+      "end": 334.06,
+      "en": "And this class include basic infrastructure development for example eight quadrant container as a vector DB into our aspire distributed environment.",
+      "zh": "這裡包含基本基礎架構，例如將 Qdrant 容器作為向量資料庫，加入 Aspire 分散式環境。"
+    },
+    {
+      "start": 334.22,
+      "end": 342.54,
+      "en": "And also this will be adding the project which is the web application Blazor chat web application with referencing to OpenAI and vector DB.",
+      "zh": "也會加入 Blazor 聊天網頁專案，並參照 OpenAI 與向量資料庫。"
+    },
+    {
+      "start": 342.82,
+      "end": 346.46,
+      "en": "Here you can see we have adding the connection string OpenAI.",
+      "zh": "這裡加入了 OpenAI 連線字串。"
+    },
+    {
+      "start": 346.65999999999997,
+      "end": 350.22,
+      "en": "And this is requiring adding the secret into a post project.",
+      "zh": "因此需要在 AppHost 專案加入祕密。"
+    },
+    {
+      "start": 350.38,
+      "end": 356.05,
+      "en": "If you read this documentation, you can see that we need to manage user secret, or we can use the.",
+      "zh": "文件說明可以使用 Manage User Secrets，或"
+    },
+    {
+      "start": 356.05,
+      "end": 360.25,
+      "en": "Net user secrets and set the our key as a connection strings.",
+      "zh": ".NET User Secrets，將鍵設為 ConnectionStrings:openai，"
+    },
+    {
+      "start": 360.29,
+      "end": 368.05,
+      "en": "OpenAI and value should be endpoint definition of the GitHub models, and the key will be GitHub API key for that purpose.",
+      "zh": "值包含 GitHub Models 的 Endpoint，以及 GitHub API 金鑰。"
+    },
+    {
+      "start": 368.05,
+      "end": 371.89,
+      "en": "We should start from here in order to connect and communicate GitHub models.",
+      "zh": "必須先完成，才能與 GitHub Models 通訊。"
+    },
+    {
+      "start": 372.17,
+      "end": 376.41,
+      "en": "If I am going to right click and manage user secrets, come here.",
+      "zh": "在專案按右鍵，管理使用者祕密。"
+    },
+    {
+      "start": 376.41,
+      "end": 379.53,
+      "en": "You can copy and paste this kind of value in here.",
+      "zh": "可以複製貼上這種格式的值。"
+    },
+    {
+      "start": 379.57,
+      "end": 383.49,
+      "en": "Connection strings OpenAI endpoint definition and Key value.",
+      "zh": "也就是 ConnectionStrings:openai，包含 Endpoint 與 Key。"
+    },
+    {
+      "start": 383.77,
+      "end": 386.49,
+      "en": "In this settings you don't need to change endpoint.",
+      "zh": "這些設定中，不需要更改端點。"
+    },
+    {
+      "start": 386.49,
+      "end": 388.53,
+      "en": "This endpoint also working fine.",
+      "zh": "這個端點也能正常運作。"
+    },
+    {
+      "start": 388.53,
+      "end": 393.81,
+      "en": "You only need to change key as a GitHub token when you are getting from the developer settings.",
+      "zh": "只需將 Key 換成從 GitHub 開發者設定取得的權杖。"
+    },
+    {
+      "start": 394.09000000000003,
+      "end": 400.89,
+      "en": "After configuring the secret JSON in the first project, we are going to ready to launch our application.",
+      "zh": "第一個專案的 secrets.json 設好後，就能啟動應用程式。"
+    },
+    {
+      "start": 401.09000000000003,
+      "end": 411.45,
+      "en": "Make sure that your Docker desktop is up and running on behind the scenes, because DotNet will automatically start the quadrant container for us under the Docker desktop.",
+      "zh": "確認 Docker Desktop 已在背景執行，因為 .NET 會自動啟動其中的 Qdrant 容器。"
+    },
+    {
+      "start": 411.73,
+      "end": 413.33,
+      "en": "So now let's run our.",
+      "zh": "現在執行"
+    },
+    {
+      "start": 413.33,
+      "end": 414.89,
+      "en": "Net aspire application.",
+      "zh": ".NET Aspire 應用程式。"
+    },
+    {
+      "start": 414.89,
+      "end": 419.45,
+      "en": "Right click the Apps project set as Startup project and run Https.",
+      "zh": "在 AppHost 按右鍵，設為啟始專案，執行 HTTPS。"
+    },
+    {
+      "start": 421.13,
+      "end": 427.05,
+      "en": "So first of all, as you remember that this is going to open a aspire dashboard.",
+      "zh": "首先會開啟 Aspire 儀表板。"
+    },
+    {
+      "start": 427.05,
+      "end": 433.17,
+      "en": "But when application startup we have some PDF documentation need to ingest.",
+      "zh": "不過啟動時，還有一些 PDF 文件需要匯入。"
+    },
+    {
+      "start": 433.37,
+      "end": 437.69,
+      "en": "Here you can see that dotnet aspire dashboard is up and running.",
+      "zh": "這裡可以看到 .NET Aspire 儀表板已啟動。"
+    },
+    {
+      "start": 437.85,
+      "end": 440.69,
+      "en": "The first thing you see is a dotnet aspire dashboard.",
+      "zh": "首先出現的就是 Aspire 儀表板。"
+    },
+    {
+      "start": 440.85,
+      "end": 442.89,
+      "en": "And this is our mission control.",
+      "zh": "這是我們的控制中心。"
+    },
+    {
+      "start": 442.97,
+      "end": 451.25,
+      "en": "You can see all services listed are front end or back end API services and control container that aspire just started.",
+      "zh": "列出前端、後端 API 與 Aspire 剛啟動的 Qdrant 容器等所有服務。"
+    },
+    {
+      "start": 451.41,
+      "end": 455.40999999999997,
+      "en": "You can click on any of these to see their real time logs.",
+      "zh": "點選任何服務，都能查看即時記錄，"
+    },
+    {
+      "start": 455.40999999999997,
+      "end": 458.93,
+      "en": "Inspect environment variables and see all the endpoints.",
+      "zh": "檢視環境變數與所有端點。"
+    },
+    {
+      "start": 459.17,
+      "end": 463.45,
+      "en": "This is the typical dotnet aspire dashboard that you can see at this point.",
+      "zh": "這就是典型的 .NET Aspire 儀表板。"
+    },
+    {
+      "start": 463.57,
+      "end": 468.24,
+      "en": "In dotnet aspire dashboard, we can see the logs about ingestion Process.",
+      "zh": "在這裡也能查看資料匯入流程的記錄。"
+    },
+    {
+      "start": 468.44,
+      "end": 478.28,
+      "en": "If you come to console logs, you can select the AI chat web application and you can see that we have successfully processing these two PDF file and ingestion is up to date.",
+      "zh": "到 Console Logs，選 AI 聊天網頁應用程式，可以看到兩份 PDF 已成功處理，匯入已是最新。"
+    },
+    {
+      "start": 478.28,
+      "end": 484.76,
+      "en": "You can also see structured logs and see that these two PDF files is processing successfully.",
+      "zh": "也能從 Structured Logs 確認兩份 PDF 處理成功。"
+    },
+    {
+      "start": 485.04,
+      "end": 490.4,
+      "en": "And these are the logs that we can follow from the dotnet aspire dashboard.",
+      "zh": "這些記錄都能透過 Aspire 儀表板追蹤。"
+    },
+    {
+      "start": 490.6,
+      "end": 496.96,
+      "en": "And when we say ingestion process is completed this data should be stored in the vector database.",
+      "zh": "既然匯入完成，資料應該已存進向量資料庫。"
+    },
+    {
+      "start": 496.96,
+      "end": 498.64,
+      "en": "But where did these data go.",
+      "zh": "但資料到底在哪裡？"
+    },
+    {
+      "start": 498.84,
+      "end": 505,
+      "en": "Let's prove it in our new database in dotnet aspire dashboard you can see the vector database in here.",
+      "zh": "到新資料庫確認。Aspire 儀表板上可以看到向量資料庫。"
+    },
+    {
+      "start": 505,
+      "end": 507.68,
+      "en": "And there are two available URLs for vector db.",
+      "zh": "它提供兩個 URL。"
+    },
+    {
+      "start": 507.92,
+      "end": 510.48,
+      "en": "And I am going to click the quadrant dashboard.",
+      "zh": "我點選 Qdrant 儀表板。"
+    },
+    {
+      "start": 510.64,
+      "end": 516.72,
+      "en": "If you click this endpoint URL you can access the quadrant dashboard and it is requiring the API key.",
+      "zh": "點這個端點 URL，就能進入 Qdrant 儀表板，但需要 API 金鑰。"
+    },
+    {
+      "start": 516.88,
+      "end": 520,
+      "en": "If you go back to Our.net file and select this row.",
+      "zh": "回到 .NET Aspire，選取這一列。"
+    },
+    {
+      "start": 520.2,
+      "end": 526.08,
+      "en": "And if you go to the environment variables, you can come here and go to the environment variables.",
+      "zh": "前往環境變數，"
+    },
+    {
+      "start": 527,
+      "end": 529.52,
+      "en": "Here you can see environment variables and API key.",
+      "zh": "這裡可以看到環境變數與 API 金鑰。"
+    },
+    {
+      "start": 529.76,
+      "end": 532.84,
+      "en": "If you click the API key you can show the value.",
+      "zh": "按 API 金鑰，就能顯示值。"
+    },
+    {
+      "start": 532.88,
+      "end": 535.2,
+      "en": "Copy this value and go back to our UI.",
+      "zh": "複製後回到介面，"
+    },
+    {
+      "start": 535.4,
+      "end": 537,
+      "en": "Paste in here and apply.",
+      "zh": "貼到這裡並套用。"
+    },
+    {
+      "start": 537.2,
+      "end": 541.52,
+      "en": "We can access the quadrant database collections and details.",
+      "zh": "現在能存取 Qdrant 的集合與詳細資料。"
+    },
+    {
+      "start": 541.68,
+      "end": 546.44,
+      "en": "In the quadrant dashboard you can see a collection has been created for our documents.",
+      "zh": "儀表板上可以看到，已為文件建立集合。"
+    },
+    {
+      "start": 546.64,
+      "end": 557.52,
+      "en": "And if you explore one of the collections, you can see the points related to our PDF files or vectors that represent the chunks from our PDF files.",
+      "zh": "探索集合，就能看到對應 PDF 的資料點，也就是代表 PDF 文字區塊的向量。"
+    },
+    {
+      "start": 557.68,
+      "end": 565.84,
+      "en": "Here you can see different points and vectors separating the chunks, and these are the embeddings differently and stored in the quadrant databases.",
+      "zh": "這裡有不同區塊的資料點與向量，也就是存進 Qdrant 的嵌入向量。"
+    },
+    {
+      "start": 566.16,
+      "end": 568.56,
+      "en": "And this is the visual proof of that.",
+      "zh": "這是視覺化證據，"
+    },
+    {
+      "start": 568.8,
+      "end": 576,
+      "en": "Our ingestion pipeline worked and our data is in its new high performance quadrant databases.",
+      "zh": "顯示匯入管線已運作，資料已進入新的高效能 Qdrant 資料庫。"
+    },
+    {
+      "start": 576.56,
+      "end": 581.76,
+      "en": "So now we can go to the final step which is basically testing and training our application.",
+      "zh": "現在進入最後一步，測試應用程式。"
+    },
+    {
+      "start": 581.76,
+      "end": 588.35,
+      "en": "If you go back to our dashboard you can see that we have also AI chat web application.",
+      "zh": "回到儀表板，也有 AI 聊天網頁應用程式。"
+    },
+    {
+      "start": 588.35,
+      "end": 592.07,
+      "en": "And we are going to run our Blazor web application in here.",
+      "zh": "我們要從這裡執行 Blazor 網頁應用程式。"
+    },
+    {
+      "start": 592.31,
+      "end": 598.71,
+      "en": "So let's go back to our dashboard and click the endpoint of our AI web application.",
+      "zh": "回到儀表板，點 AI 網頁應用程式的端點。"
+    },
+    {
+      "start": 598.95,
+      "end": 601.39,
+      "en": "And this will open our chat UI window.",
+      "zh": "這會開啟聊天介面。"
+    },
+    {
+      "start": 601.59,
+      "end": 608.03,
+      "en": "And now we are going to ask our familiar question which is the what is included in the survival kit.",
+      "zh": "接著問熟悉的問題：「求生包裡包含什麼？」"
+    },
+    {
+      "start": 608.15,
+      "end": 618.47,
+      "en": "So we expected the work retrieval augmented generation and return back a response from the LM with including and enhancing the data from our PDF files.",
+      "zh": "預期 RAG 流程會結合 PDF 資料，傳回增強後的 LLM 回應。"
+    },
+    {
+      "start": 618.67,
+      "end": 621.91,
+      "en": "Let's click the send button and wait for a while.",
+      "zh": "按 Send，稍等一下。"
+    },
+    {
+      "start": 625.91,
+      "end": 632.15,
+      "en": "As you can see that we have got a successful response from the LM, including the accurate response",
+      "zh": "可以看到，已成功取得 LLM 的準確回應，"
+    },
+    {
+      "start": 632.15,
+      "end": 640.27,
+      "en": "with citations about our survival Kit PDF, and you can see the relevant information from the PDF with clicking the citations.",
+      "zh": "包含求生包 PDF 的引用；點選引用，也能查看 PDF 中的相關資訊。"
+    },
+    {
+      "start": 640.51,
+      "end": 645.11,
+      "en": "We can also follow traces when we are interacting with GitHub modules.",
+      "zh": "與 GitHub Models 互動時，也能追蹤呼叫。"
+    },
+    {
+      "start": 645.27,
+      "end": 650.59,
+      "en": "If you go back to Aspire Zone, aspire has a powerful feature, which is the traces.",
+      "zh": "回到 Aspire，它有一個強大的 Traces 功能。"
+    },
+    {
+      "start": 650.59,
+      "end": 657.63,
+      "en": "If you come here and select the resources for vector db, we can see vector db interaction traces in here.",
+      "zh": "選取向量資料庫資源，可以查看互動追蹤。"
+    },
+    {
+      "start": 657.83,
+      "end": 660.31,
+      "en": "If you click this row, you can see the spans.",
+      "zh": "點這一列，就能看到 Span。"
+    },
+    {
+      "start": 660.35,
+      "end": 665.63,
+      "en": "We basically send requests to our application using the open AI connection string.",
+      "zh": "基本上，我們透過 OpenAI 連線字串，向應用程式送出請求。"
+    },
+    {
+      "start": 665.83,
+      "end": 671.07,
+      "en": "So our pad and request went to our web application which called the backend API.",
+      "zh": "請求到達網頁應用程式，再呼叫後端 API。"
+    },
+    {
+      "start": 671.07,
+      "end": 675.27,
+      "en": "And this API using the connection string automatically provided by the.",
+      "zh": "API 利用 .NET"
+    },
+    {
+      "start": 675.27,
+      "end": 682.71,
+      "en": "Net aspire toolkit to both GitHub modules AI and our quadrant vector database to retrieve the context",
+      "zh": "Aspire 工具自動提供的連線字串，連接 GitHub Models AI 與 Qdrant，檢索上下文，"
+    },
+    {
+      "start": 682.71,
+      "end": 688.63,
+      "en": "and generate the response with most accurate response using the vector database and citations.",
+      "zh": "結合向量資料庫與引用來源，產生最準確的回應。"
+    },
+    {
+      "start": 688.87,
+      "end": 693.23,
+      "en": "And the entire orchestration is working together perfectly in here.",
+      "zh": "整個服務協調流程在這裡一起正常運作。"
+    },
+    {
+      "start": 693.71,
+      "end": 702.67,
+      "en": "As you can see that we have successfully adding vector database as a quadrant vector database and using the dotnet aspire for distributed environment setup.",
+      "zh": "我們已成功加入 Qdrant 向量資料庫，並使用 .NET Aspire 設定分散式環境。"
+    }
+  ]
+}

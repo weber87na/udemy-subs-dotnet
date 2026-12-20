@@ -1,0 +1,91 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524953",
+  "title": "What are Large Language Models (LLMs) ?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9f7370d977f597615dc7f64ed0081c41a39f8fb49f89c76e1d46d2164fb6e0b2",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.96,
+      "en": "In this section, we are going to learn what are large language models, which means llms, and we will",
+      "zh": "這一節會介紹什麼是大型語言模型，也就是 LLM，並且"
+    },
+    {
+      "start": 6.96,
+      "end": 18.12,
+      "en": "explore how large language model works, what is token and tokenization capabilities of LLM use cases and real world applications and limitations of large language models.",
+      "zh": "探索它們的運作方式、詞元與詞元化、使用案例與實際應用，以及大型語言模型的限制。"
+    },
+    {
+      "start": 18.52,
+      "end": 21.16,
+      "en": "Let me start with the what exactly?",
+      "zh": "先從基本問題開始：究竟什麼是"
+    },
+    {
+      "start": 21.4,
+      "end": 22.8,
+      "en": "Large language models.",
+      "zh": "大型語言模型？"
+    },
+    {
+      "start": 23.08,
+      "end": 29.88,
+      "en": "Large language models, or Llms, represent some of the most advanced artificial intelligence systems today.",
+      "zh": "大型語言模型，簡稱 LLM，是當今一些最先進的人工智慧系統。"
+    },
+    {
+      "start": 30.36,
+      "end": 40.64,
+      "en": "They are trained on massive amounts of text data from books, websites, research papers, and conversations, allowing them to understand and generate human like texts.",
+      "zh": "它們以書籍、網站、研究論文及對話等大量文字資料訓練，因此能理解並產生類似人類的文字。"
+    },
+    {
+      "start": 41.12,
+      "end": 50,
+      "en": "Llms have the ability to process, generate, and even interact with the users in natural language that mimics natural human communication.",
+      "zh": "LLM 可以處理、產生自然語言，甚至用接近人類溝通的方式與使用者互動。"
+    },
+    {
+      "start": 50.4,
+      "end": 58.8,
+      "en": "These models are at the heart of the AI chatbots, content creation tools, translation services, and many other innovative applications.",
+      "zh": "這些模型是 AI 聊天機器人、內容創作工具、翻譯服務，以及許多創新應用的核心。"
+    },
+    {
+      "start": 58.8,
+      "end": 64.12,
+      "en": "So Llms are specialized machine learning models designed to work with human language.",
+      "zh": "所以，LLM 是專門處理人類語言的機器學習模型。"
+    },
+    {
+      "start": 64.44,
+      "end": 70.56,
+      "en": "They operate on a massive scale, with some models containing billions or even trillions of parameters.",
+      "zh": "它們規模龐大，有些模型包含數十億，甚至數兆個參數。"
+    },
+    {
+      "start": 70.96000000000001,
+      "end": 77.2,
+      "en": "These parameters represent the model's internal understanding, enabling it to handle a variety of tasks",
+      "zh": "這些參數代表模型內部所學到的理解能力，使它能處理各種工作，"
+    },
+    {
+      "start": 77.2,
+      "end": 83.24,
+      "en": "such as text generation, summarization, question answering, language translation, and even complex",
+      "zh": "例如文字生成、摘要、問答、語言翻譯，甚至複雜的"
+    },
+    {
+      "start": 83.24,
+      "end": 91.48,
+      "en": "dialogue management, and the scale and versatility of the Llms make them essential in building intelligent language applications.",
+      "zh": "對話管理。LLM 的規模與多用途特性，使它成為建立智慧語言應用程式的重要基礎。"
+    }
+  ]
+}

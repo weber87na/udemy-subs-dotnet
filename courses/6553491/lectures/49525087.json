@@ -1,0 +1,721 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525087",
+  "title": "Explore .NET Chat App RAG Solution",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "35c1385dc33a566a86363cc0837880a293fe7033b6dfc31c69fcfa3aa9dd2bd2",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5.2,
+      "en": "In this video we are going to explore dotnet chat application rake solution.",
+      "zh": "這堂課會探索 .NET 聊天應用程式的 RAG 方案。"
+    },
+    {
+      "start": 5.36,
+      "end": 16.36,
+      "en": "That means we will walk through the application architecture, explain the core services it provides and show you how it handles document ingestion, vector search and AI powered chat features.",
+      "zh": "會走訪架構、說明核心服務，並看看如何處理文件匯入、向量搜尋與 AI 聊天功能。"
+    },
+    {
+      "start": 16.84,
+      "end": 20.96,
+      "en": "So let's look at the high level overview of this sample application.",
+      "zh": "先看這個範例應用程式的高層架構。"
+    },
+    {
+      "start": 21.16,
+      "end": 29.52,
+      "en": "Basically this is a Blazor web application and it offers interactive UI that update in real time without page reloads.",
+      "zh": "它是 Blazor 網頁應用程式，提供可即時更新、不需重新載入頁面的互動介面。"
+    },
+    {
+      "start": 29.84,
+      "end": 36.44,
+      "en": "And it has pre-configured with commonly used AI services and data services to get you started quickly.",
+      "zh": "也預先設定常用的 AI 與資料服務，讓你快速開始。"
+    },
+    {
+      "start": 36.8,
+      "end": 47.8,
+      "en": "And also it is provide rich greedy and support retrieval augmented generation so your AI response can be grounded in real time from your own documents, not just the model knowledge.",
+      "zh": "此外還有豐富介面與 RAG 支援，讓 AI 回應即時以自己的文件為依據，而不只依靠模型知識。"
+    },
+    {
+      "start": 48.04,
+      "end": 51.28,
+      "en": "So let me start with the key dependencies and packages.",
+      "zh": "先從主要相依套件開始。"
+    },
+    {
+      "start": 51.4,
+      "end": 58.92,
+      "en": "If you double click this chat application project file, you can see the NuGet packages that are installed automatically from this application.",
+      "zh": "按兩下聊天應用程式的專案檔，就能看到自動安裝的 NuGet 套件。"
+    },
+    {
+      "start": 59.12,
+      "end": 61.63,
+      "en": "First of all, we have a Microsoft Extensions.",
+      "zh": "首先是 Microsoft.Extensions."
+    },
+    {
+      "start": 61.67,
+      "end": 67.19,
+      "en": "AI for offers abstraction using the generative AI models and embedding services.",
+      "zh": "AI，提供生成式 AI 模型與嵌入服務的抽象層。"
+    },
+    {
+      "start": 67.43,
+      "end": 77.15,
+      "en": "And also we have extensions AI open AI NuGet packages to communicating with GitHub models, especially GPT five and text embedding models.",
+      "zh": "還有 Microsoft.Extensions.AI.OpenAI，與 GitHub Models，尤其是 GPT-5 與文字嵌入模型通訊。"
+    },
+    {
+      "start": 77.39,
+      "end": 83.91,
+      "en": "So after that we have a semantic kernel core packages to access vector based operations and annotations.",
+      "zh": "接著是 Semantic Kernel Core 套件，提供向量操作與標註。"
+    },
+    {
+      "start": 84.11,
+      "end": 92.67,
+      "en": "And we have a PDF pig for exploring and open the PDF from the WW root and data folder in order to access",
+      "zh": "也有 PdfPig，用來開啟與讀取 wwwroot/Data 裡的 PDF，存取"
+    },
+    {
+      "start": 92.67,
+      "end": 104.59,
+      "en": "our knowledge base, including two PDF folder and extract PDF and separating the chunks and generate the embeddings for knowledge sharing when we are chat application with this application.",
+      "zh": "包含兩份 PDF 的知識庫，擷取文字、切成區塊並產生嵌入向量，供聊天應用程式使用。"
+    },
+    {
+      "start": 104.83,
+      "end": 106.87,
+      "en": "And after that we have a link async.",
+      "zh": "接著是 LINQ Async。"
+    },
+    {
+      "start": 107.11,
+      "end": 110.91,
+      "en": "And lastly we have connectors for SQLite databases.",
+      "zh": "最後是 SQLite 資料庫連接器。"
+    },
+    {
+      "start": 111.15,
+      "end": 117.47,
+      "en": "So it provides an in-memory or local file based vector store for storing embedding used by the semantic",
+      "zh": "它提供記憶體內或本機檔案式向量儲存庫，儲存語意搜尋"
+    },
+    {
+      "start": 117.47,
+      "end": 127.11,
+      "en": "search and also SQLite database contacts preconfigured Pre-configured for document ingestion, storing references to newly added content in the data folder.",
+      "zh": "使用的嵌入向量；也預設好 SQLite 資料庫內容，追蹤 Data 資料夾新增的文件匯入參照。"
+    },
+    {
+      "start": 127.35,
+      "end": 136.79,
+      "en": "So these dependencies handle 90% of the typical AI application boilerplate, so you can focus on building features and not only low level wiring.",
+      "zh": "這些相依套件處理典型 AI 應用程式約 90% 的樣板工作，讓你專注功能，而非底層串接。"
+    },
+    {
+      "start": 137.07,
+      "end": 142.39,
+      "en": "So after understanding our packages, we can go to the Program.cs where the application starts up in",
+      "zh": "了解套件後，前往應用程式的起點 Program.cs。"
+    },
+    {
+      "start": 142.43,
+      "end": 149.19,
+      "en": "the program says in the program says you can see how services are registered for the dependency injection.",
+      "zh": "這裡可以看到相依性注入的服務註冊方式。"
+    },
+    {
+      "start": 149.43,
+      "end": 155.15,
+      "en": "First of all, as always, we basically get credentials and endpoints from GitHub modules token.",
+      "zh": "首先，和往常一樣，取得 GitHub Models 權杖的認證資料與端點。"
+    },
+    {
+      "start": 155.35,
+      "end": 158.07,
+      "en": "And after that we will create new OpenAI client.",
+      "zh": "接著建立新的 OpenAIClient。"
+    },
+    {
+      "start": 158.23,
+      "end": 164.75,
+      "en": "And in OpenAI client we have get chat client from the GPT four or mini AC chat client.",
+      "zh": "在 OpenAIClient 呼叫 GetChatClient，指定 GPT-4o mini，再呼叫 AsIChatClient。"
+    },
+    {
+      "start": 164.95,
+      "end": 176.63,
+      "en": "This interact with a generative AI model which is the GitHub models GPT four or mini in this example, and handles chat based communication system messages, user prompts, and AI responses.",
+      "zh": "這個範例使用 GitHub Models 的 GPT-4o mini，處理系統訊息、使用者提示詞與 AI 回應等聊天通訊。"
+    },
+    {
+      "start": 176.95,
+      "end": 185.78,
+      "en": "And after that, with OpenAI client, we basically use get embedding client with using the text embedding to be small and as embedding generator.",
+      "zh": "再透過 OpenAIClient 呼叫 GetEmbeddingClient，使用 text-embedding-3-small，轉為嵌入向量產生器。"
+    },
+    {
+      "start": 186.02,
+      "end": 190.18,
+      "en": "And it also basically creates a numeric vector embeddings from text.",
+      "zh": "它會把文字轉成數值嵌入向量，"
+    },
+    {
+      "start": 190.22,
+      "end": 192.66,
+      "en": "Essential for vector search workflows.",
+      "zh": "這對向量搜尋流程很重要。"
+    },
+    {
+      "start": 192.86,
+      "end": 198.34,
+      "en": "And it also used to index our custom documents so they can be discovered by AI queries.",
+      "zh": "也用來索引自訂文件，讓 AI 查詢能找到它們。"
+    },
+    {
+      "start": 198.66,
+      "end": 204.42000000000002,
+      "en": "And after that we as you can see that we have a SQLite database, which is the vector store DB.",
+      "zh": "接著可以看到 SQLite 資料庫，也就是 vector store DB。"
+    },
+    {
+      "start": 204.66,
+      "end": 209.7,
+      "en": "As you remember that when creating this application we configure for the local database.",
+      "zh": "還記得建立應用程式時，設定的是本機資料庫。"
+    },
+    {
+      "start": 209.7,
+      "end": 212.1,
+      "en": "So we will use local SQLite database.",
+      "zh": "因此會使用本機 SQLite。"
+    },
+    {
+      "start": 212.1,
+      "end": 216.82,
+      "en": "When application start up this will be create vector store db under this folder structure.",
+      "zh": "應用程式啟動時，會在這個資料夾結構建立向量儲存庫資料庫。"
+    },
+    {
+      "start": 216.98,
+      "end": 220.94,
+      "en": "And we have create a connection string for the SQLite database.",
+      "zh": "我們也建立了 SQLite 的連線字串。"
+    },
+    {
+      "start": 220.94,
+      "end": 227.82,
+      "en": "And after that we basically adding and registering SQLite database context service to handle the ingesting documents.",
+      "zh": "接著加入並註冊 SQLite 資料庫內容服務，處理文件匯入。"
+    },
+    {
+      "start": 228.02,
+      "end": 236.5,
+      "en": "The application is pre-configured to ingest whatever documents you add to the data folder of the project, including the provided example files.",
+      "zh": "應用程式已設定成會匯入 Data 資料夾內的所有文件，包括範例檔案。"
+    },
+    {
+      "start": 236.5,
+      "end": 242.38,
+      "en": "Here you can see the data folder and this will be provide a complete chat UI using the Blazor components.",
+      "zh": "這裡是 Data 資料夾，也透過 Blazor 元件提供完整聊天介面。"
+    },
+    {
+      "start": 242.62,
+      "end": 249.5,
+      "en": "do UI handle rich formatting for the AI responses, and provide features such as the citation for response data.",
+      "zh": "介面處理 AI 回應的豐富格式，也提供回應資料的引用來源等功能。"
+    },
+    {
+      "start": 249.82,
+      "end": 259.54,
+      "en": "So as you can see that in the program, we basically registered data ingestion, semantic search and also chat client and embedding generator for our application.",
+      "zh": "因此，Program.cs 註冊了資料匯入、語意搜尋、聊天用戶端與嵌入向量產生器。"
+    },
+    {
+      "start": 259.86,
+      "end": 263.78,
+      "en": "And if you scroll down after building the application we configure the pipeline.",
+      "zh": "往下看，建立應用程式後會設定管線。"
+    },
+    {
+      "start": 263.78,
+      "end": 269.98,
+      "en": "And at the end of this program we basically run the ingest data async method from the data ingestion",
+      "zh": "程式結尾呼叫資料匯入類別的 IngestDataAsync，"
+    },
+    {
+      "start": 269.98,
+      "end": 277.78,
+      "en": "class and passing the application services and PDF directory sources in order to retrieve data folder and PDF files.",
+      "zh": "傳入應用程式服務與 PDF 目錄來源，以讀取 Data 資料夾的 PDF。"
+    },
+    {
+      "start": 277.98,
+      "end": 286.9,
+      "en": "So by default, this function will be triggered when the application starts up and ingest the PDF files under the W-w-w data directory.",
+      "zh": "預設會在應用程式啟動時觸發，匯入 wwwroot/Data 下的 PDF 檔案。"
+    },
+    {
+      "start": 287.1,
+      "end": 293.74,
+      "en": "And we can ingest from other sources by implementing the ingestion source and adding the files under data folder.",
+      "zh": "也能實作匯入來源，並在 Data 資料夾加入檔案，從其他來源匯入。"
+    },
+    {
+      "start": 293.94,
+      "end": 304.29,
+      "en": "So if you go to the Ingest data async method, you can see that we basically go to the services folder and ingestion folder and starting exploring our services folder.",
+      "zh": "進入 IngestDataAsync，可以到 Services 與 Ingestion 資料夾，開始探索服務。"
+    },
+    {
+      "start": 304.53,
+      "end": 306.45,
+      "en": "We have seen the core building blocks.",
+      "zh": "核心建構區塊已看過了。"
+    },
+    {
+      "start": 306.45,
+      "end": 310.33,
+      "en": "Now let's look at the custom logic that the template wrote for us.",
+      "zh": "現在看範本替我們寫的自訂邏輯。"
+    },
+    {
+      "start": 310.53,
+      "end": 314.13,
+      "en": "And let's open the service folder and go to the data Ingestor.",
+      "zh": "開啟 Services 資料夾，前往 DataIngestor。"
+    },
+    {
+      "start": 314.33,
+      "end": 324.05,
+      "en": "So this Ingestor service basically monitors our data folder for PDFs or other textual files, extracting the text and generating the embeddings.",
+      "zh": "這個服務會檢查 Data 資料夾裡的 PDF 或其他文字檔，擷取文字並產生嵌入向量。"
+    },
+    {
+      "start": 324.33,
+      "end": 335.89,
+      "en": "And here you can see that we basically using the create scope and get the required services for data Ingestor and run the ingest data async method with passing the source, which is the ingestion source.",
+      "zh": "這裡建立 Scope，取得必要的 DataIngestor 服務，再呼叫 IngestDataAsync，傳入匯入來源。"
+    },
+    {
+      "start": 335.89,
+      "end": 338.25,
+      "en": "In our case this will be pdf source.",
+      "zh": "本例就是 PDF 來源。"
+    },
+    {
+      "start": 338.33,
+      "end": 344.25,
+      "en": "So after that, if you look at the ingest data async method, basically it is monitor the data folder.",
+      "zh": "查看 IngestDataAsync，基本上會檢查 Data 資料夾。"
+    },
+    {
+      "start": 344.40999999999997,
+      "end": 349.53,
+      "en": "And if there is a deleted document, see the deleted document and removing from ingested data.",
+      "zh": "若有文件刪除，就移除已匯入的對應資料。"
+    },
+    {
+      "start": 349.73,
+      "end": 356.21,
+      "en": "And if there is a new or modified documents under the data folder, it is basically Upsert async function.",
+      "zh": "若有新增或修改的文件，就呼叫 UpsertAsync。"
+    },
+    {
+      "start": 356.21,
+      "end": 366.77,
+      "en": "And using this function in order to edit the document collection and separating the chunks with new document and upsert async with the new records under the R chunks collection.",
+      "zh": "透過這個函式更新文件集合，將新文件切成區塊，再以 UpsertAsync 更新區塊集合記錄。"
+    },
+    {
+      "start": 366.77,
+      "end": 373.49,
+      "en": "So that means it updates the vector store and the local SQLite database with the new content and embeddings.",
+      "zh": "也就是用新內容與嵌入向量，更新向量儲存庫和本機 SQLite 資料庫。"
+    },
+    {
+      "start": 373.89,
+      "end": 385.05,
+      "en": "And after generating the embeddings in the application startup, you can see other files for ingestion source adding a new ingestion and you can see PDF directory source in here.",
+      "zh": "啟動時產生嵌入向量後，也能查看其他匯入來源檔案，這裡還有 PdfDirectorySource。"
+    },
+    {
+      "start": 385.21,
+      "end": 395.93,
+      "en": "And we have ingested chunk entity including these attributes vector store key and vector store data and vector store vector and ingested document is the same way.",
+      "zh": "也有 IngestedChunk 實體，包含 VectorStoreKey、VectorStoreData 與 VectorStoreVector 標註；IngestedDocument 也類似。"
+    },
+    {
+      "start": 396.17,
+      "end": 398.65,
+      "en": "And lastly we have a semantic search class.",
+      "zh": "最後是 SemanticSearch 類別。"
+    },
+    {
+      "start": 398.89,
+      "end": 406.17,
+      "en": "This is typically used by embedding generator and our vector store to perform the Rag workflow on each query.",
+      "zh": "它通常搭配嵌入向量產生器與向量儲存庫，替每次查詢執行 RAG 流程。"
+    },
+    {
+      "start": 406.21,
+      "end": 413.09000000000003,
+      "en": "We basically check for the search async method and it generates an embedding for the user prompts.",
+      "zh": "查看 SearchAsync，它會替使用者提示詞產生嵌入向量。"
+    },
+    {
+      "start": 413.09000000000003,
+      "end": 418.25,
+      "en": "Then search the store for relevant documents with calling this search async method.",
+      "zh": "再呼叫 SearchAsync，搜尋儲存庫中的相關文件。"
+    },
+    {
+      "start": 418.25,
+      "end": 427.84,
+      "en": "As you can see, that search async method gets the text from the query text and max result and also apply the vector search options under the ingest chunk.",
+      "zh": "這個方法接收查詢文字、最大結果數，也對 IngestedChunk 套用向量搜尋選項，"
+    },
+    {
+      "start": 427.88,
+      "end": 429.6,
+      "en": "Locate the filters, and so on.",
+      "zh": "指定篩選器等設定。"
+    },
+    {
+      "start": 429.8,
+      "end": 436.36,
+      "en": "This will be run this search algorithm with the nearest search algorithm, and get the list from the vector databases.",
+      "zh": "透過最近鄰搜尋演算法，從向量資料庫取得清單。"
+    },
+    {
+      "start": 436.36,
+      "end": 440.76,
+      "en": "So we can think of these services classes as the backend brain.",
+      "zh": "可以把這些服務類別想成後端大腦，"
+    },
+    {
+      "start": 440.76,
+      "end": 446.72,
+      "en": "Managing the data ingestion, embeddings and retrieval pipeline for our AI based chat application.",
+      "zh": "管理 AI 聊天應用程式的資料匯入、嵌入向量與檢索管線。"
+    },
+    {
+      "start": 447.04,
+      "end": 454.12,
+      "en": "So how does a user interact with all these powerful backend logic and call the search async method with LLM?",
+      "zh": "那麼使用者如何與這些後端邏輯互動，讓 LLM 呼叫 SearchAsync？"
+    },
+    {
+      "start": 454.32,
+      "end": 458.15999999999997,
+      "en": "So let's look at the front end by opening our component folders.",
+      "zh": "開啟 Components，看看前端。"
+    },
+    {
+      "start": 458.15999999999997,
+      "end": 464.96,
+      "en": "If you expand the component folders and go to the page and you can see that we have a chat component under the pages.",
+      "zh": "展開 Components，到 Pages，就能看到聊天元件。"
+    },
+    {
+      "start": 465.15999999999997,
+      "end": 470.76,
+      "en": "And according to chat component the most important component is chat that razor page.",
+      "zh": "其中最重要的是 Chat.razor 頁面。"
+    },
+    {
+      "start": 470.96,
+      "end": 478,
+      "en": "So as you can see that this is the Blazor component which is responsible for the chat window that you will see in the browser.",
+      "zh": "這個 Blazor 元件負責瀏覽器中看到的聊天視窗。"
+    },
+    {
+      "start": 478,
+      "end": 485.23,
+      "en": "If you look at the chat razor page, it starts with injecting chat client, navigation manager and semantic search operation.",
+      "zh": "Chat.razor 首先注入聊天用戶端、NavigationManager 與語意搜尋服務。"
+    },
+    {
+      "start": 485.55,
+      "end": 496.27,
+      "en": "If you look at the r HTML part, you can see that this will be including a separate components including the chat header, chat message list, no message content, and so on.",
+      "zh": "HTML 部分包含多個獨立元件，例如聊天標題、訊息清單與沒有訊息時的內容。"
+    },
+    {
+      "start": 496.55,
+      "end": 501.11,
+      "en": "These are separate chat components that you can examine under the chat folder.",
+      "zh": "可以在 Chat 資料夾檢視這些獨立元件。"
+    },
+    {
+      "start": 501.43,
+      "end": 504.19,
+      "en": "So if you scroll down you can see the code parts.",
+      "zh": "往下是程式碼部分。"
+    },
+    {
+      "start": 504.23,
+      "end": 506.19,
+      "en": "We will start with the system prompt.",
+      "zh": "首先是系統提示詞。"
+    },
+    {
+      "start": 506.19,
+      "end": 512.59,
+      "en": "And if you read the system prompt, we said that you are an assistant who answer questions about information you retrieve.",
+      "zh": "它說明：你是根據檢索資訊回答問題的助理。"
+    },
+    {
+      "start": 512.83,
+      "end": 517.15,
+      "en": "And the important part is do not answer questions about anything else.",
+      "zh": "重點是，不要回答其他主題的問題。"
+    },
+    {
+      "start": 517.39,
+      "end": 521.79,
+      "en": "So we said that use the search tool to find the relevant information.",
+      "zh": "我們要求使用 Search 工具找相關資訊。"
+    },
+    {
+      "start": 521.79,
+      "end": 528.63,
+      "en": "When you did this and you reply with citation in special XML format, you can see XML format in here.",
+      "zh": "回答時使用特定 XML 格式加入引用，這裡能看到格式。"
+    },
+    {
+      "start": 528.87,
+      "end": 530.95,
+      "en": "So always include the citation.",
+      "zh": "永遠包含引用來源。"
+    },
+    {
+      "start": 531.15,
+      "end": 533.55,
+      "en": "And the code must be maximum five words.",
+      "zh": "引用文字最多五個字詞。"
+    },
+    {
+      "start": 533.67,
+      "end": 538.47,
+      "en": "So basically with this system prompt we redirect to LM using the search tool.",
+      "zh": "透過系統提示詞，引導 LLM 使用 Search 工具，"
+    },
+    {
+      "start": 538.47,
+      "end": 543.87,
+      "en": "That means function calling if necessary and locate the data under the data folder Ingestions.",
+      "zh": "也就是必要時進行函式呼叫，從 Data 資料夾匯入內容中定位資料。"
+    },
+    {
+      "start": 544.15,
+      "end": 551.55,
+      "en": "So after the system prompt, you can see that we use chat options, messages, chat message input and suggestions.",
+      "zh": "系統提示詞後，有 ChatOptions、訊息、聊天輸入與建議。"
+    },
+    {
+      "start": 551.75,
+      "end": 559.47,
+      "en": "If you scroll down when the this component initializing, we basically add the messages as a system prompt that we have defined in here.",
+      "zh": "往下看，元件初始化時，會把剛才的系統提示詞加入訊息。"
+    },
+    {
+      "start": 559.63,
+      "end": 568.67,
+      "en": "And after that, the important part in here we are enabling the function calling and set the tools including the AI functions, creating the search async method.",
+      "zh": "這裡的重要部分，是啟用函式呼叫，並把 SearchAsync 建成 AI 函式，加入工具。"
+    },
+    {
+      "start": 568.87,
+      "end": 577.11,
+      "en": "And this method basically perform rack based search and vector search operation using the retrieval augmented generation from the data ingestion files.",
+      "zh": "這個方法會使用匯入資料，執行 RAG 與向量搜尋。"
+    },
+    {
+      "start": 577.39,
+      "end": 585.67,
+      "en": "So after that, you can see that when a user send a query and prompt and hit enter, this will be trigger add user message async method.",
+      "zh": "使用者送出查詢或提示詞，按 Enter 時，就會觸發 AddUserMessageAsync。"
+    },
+    {
+      "start": 585.67,
+      "end": 591.07,
+      "en": "It doesn't just blindly send your question to the AI, instead it uses function calling.",
+      "zh": "它不會直接盲目把問題送給 AI，而是使用函式呼叫。"
+    },
+    {
+      "start": 591.35,
+      "end": 595.75,
+      "en": "The AI chat client has been configured to our semantic search service as a tool.",
+      "zh": "AI 聊天用戶端已將語意搜尋服務設定為工具。"
+    },
+    {
+      "start": 595.99,
+      "end": 604.15,
+      "en": "When you type a message or user prompt, it calls your backend semantic search or chat client logic to get the response that you can see.",
+      "zh": "輸入訊息或提示詞後，會呼叫後端語意搜尋或聊天用戶端邏輯，取得回應。"
+    },
+    {
+      "start": 604.19,
+      "end": 612.58,
+      "en": "Search async in here we will basically use search dot search async method which is located under Services and Semantic search classes.",
+      "zh": "這裡透過 search.SearchAsync，呼叫 Services 裡 SemanticSearch 類別的方法。"
+    },
+    {
+      "start": 612.9,
+      "end": 618.34,
+      "en": "So the AI first decide to use this tool to find the relevant contacts from your documents.",
+      "zh": "AI 先決定使用工具，從文件找出相關上下文。"
+    },
+    {
+      "start": 618.5,
+      "end": 624.02,
+      "en": "And then with that content in hand, it generates its final and factual grounded answer.",
+      "zh": "取得內容後，再產生有事實依據的最終答案。"
+    },
+    {
+      "start": 624.22,
+      "end": 628.42,
+      "en": "It is a complete workflow, orchestrated beautifully behind the scenes.",
+      "zh": "這就是在背後協調完成的完整流程。"
+    },
+    {
+      "start": 628.82,
+      "end": 632.34,
+      "en": "And after that, it is also including the citations.",
+      "zh": "之後還會包含引用來源，"
+    },
+    {
+      "start": 632.54,
+      "end": 638.26,
+      "en": "Display the citations referencing the which documents or text segments contributed the answer.",
+      "zh": "顯示哪些文件或文字區塊促成了答案。"
+    },
+    {
+      "start": 638.58,
+      "end": 646.18,
+      "en": "You can see in here and in the system prompt, we have defined the citation as an XML format we would like to see in the window.",
+      "zh": "系統提示詞也定義了視窗中引用來源要使用的 XML 格式。"
+    },
+    {
+      "start": 646.18,
+      "end": 651.78,
+      "en": "Finally, let's look at the most important part of any application, which is the data itself.",
+      "zh": "最後，來看任何應用程式最重要的部分：資料本身。"
+    },
+    {
+      "start": 652.06,
+      "end": 654.02,
+      "en": "Where does all this knowledge come from?",
+      "zh": "這些知識從哪裡來？"
+    },
+    {
+      "start": 654.22,
+      "end": 658.42,
+      "en": "This comes from the data folder under the w-w-w root file.",
+      "zh": "來自 wwwroot 下的 Data 資料夾。"
+    },
+    {
+      "start": 658.58,
+      "end": 662.62,
+      "en": "You can right click the data folder and open folder in File Explorer.",
+      "zh": "在 Data 按右鍵，用檔案總管開啟。"
+    },
+    {
+      "start": 662.62,
+      "end": 666.7,
+      "en": "And you can see that we have a PDF files if you open one of them.",
+      "zh": "可以看到 PDF 檔案，開啟其中一份，"
+    },
+    {
+      "start": 666.7,
+      "end": 671.54,
+      "en": "This is our knowledge base for RAC pipeline and for chat application.",
+      "zh": "這就是 RAG 管線與聊天應用程式的知識庫。"
+    },
+    {
+      "start": 671.54,
+      "end": 675.5,
+      "en": "You can see introduction about one of the products as a PDF file.",
+      "zh": "這裡是以 PDF 呈現的某項產品介紹。"
+    },
+    {
+      "start": 675.5,
+      "end": 679.86,
+      "en": "So this template includes a few sample PDF files to get you started.",
+      "zh": "範本包含幾份範例 PDF，幫助你開始。"
+    },
+    {
+      "start": 680.1,
+      "end": 683.54,
+      "en": "This is the raw material for our entire RAC pipeline.",
+      "zh": "它們是整條 RAG 管線的原始材料。"
+    },
+    {
+      "start": 683.66,
+      "end": 687.14,
+      "en": "And you can remember that ingestion service that we talk about.",
+      "zh": "還記得剛才介紹的匯入服務，"
+    },
+    {
+      "start": 687.3,
+      "end": 691.18,
+      "en": "It is watching this folder which is the data folder you can see in here.",
+      "zh": "它會檢查這裡的 Data 資料夾。"
+    },
+    {
+      "start": 691.46,
+      "end": 697.42,
+      "en": "And this means if you want to make this chatbot an expert on your company's internal policies, your",
+      "zh": "因此，若想讓聊天機器人熟悉公司的內部政策、"
+    },
+    {
+      "start": 697.42,
+      "end": 705.7,
+      "en": "product manuals, or your personal research notes, all you have to do is drop your own PDF or text files right into this folder.",
+      "zh": "產品手冊或個人研究筆記，只需把自己的 PDF 或文字檔放進這個資料夾。"
+    },
+    {
+      "start": 705.94,
+      "end": 709.62,
+      "en": "The application will automatically process them when the application starts up.",
+      "zh": "應用程式啟動時就會自動處理。"
+    },
+    {
+      "start": 709.62,
+      "end": 717.06,
+      "en": "You can see the program says this will ingest the data async for monitoring the data folder, and after that create embeddings.",
+      "zh": "Program.cs 會執行 IngestDataAsync，檢查 Data 資料夾並產生嵌入向量。"
+    },
+    {
+      "start": 717.06,
+      "end": 721.3,
+      "en": "Make them available for the AI to use its answer in the chat window.",
+      "zh": "讓 AI 在聊天視窗回答時使用。"
+    },
+    {
+      "start": 721.3,
+      "end": 724.46,
+      "en": "So we have successfully examined these RAC application.",
+      "zh": "我們已成功檢視這個 RAG 應用程式。"
+    },
+    {
+      "start": 724.46,
+      "end": 727.14,
+      "en": "In the next video we are going to run this application.",
+      "zh": "下一堂課會執行它。"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524957",
+  "title": "How Large Language Models (LLMs) works ?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "54dd814e998a473f339080d57ffcfda968357440752ed1cb9ad805c85dbdb40b",
+  "cues": [
+    {
+      "start": 0.24,
+      "end": 4.84,
+      "en": "In this video we are going to learn how large language models works.",
+      "zh": "這部影片會介紹大型語言模型如何運作。"
+    },
+    {
+      "start": 5.36,
+      "end": 15.76,
+      "en": "At the heart of every large language model is the transformer architecture, which is introduced in 2017 with the landmark paper attention is All You Need.",
+      "zh": "每個大型語言模型的核心都是 Transformer 架構，源自 2017 年的代表性論文《Attention Is All You Need》。"
+    },
+    {
+      "start": 16.36,
+      "end": 26.72,
+      "en": "This architecture uses a mechanism called self-attention, which allows the model to focus on different parts of the input text and understand the relationships between the words.",
+      "zh": "這個架構使用自注意力機制，讓模型聚焦輸入文字的不同部分，理解詞語之間的關係。"
+    },
+    {
+      "start": 27.28,
+      "end": 34.72,
+      "en": "Unlike older models like RNNs, which is recurrent neural networks, that process takes word by word in a sequence.",
+      "zh": "舊式模型如 RNN，也就是循環神經網路，會依序逐字處理文字，"
+    },
+    {
+      "start": 34.76,
+      "end": 39.24,
+      "en": "Transformers can process all the words in a sentence simultaneously.",
+      "zh": "Transformer 則能同時處理句子中的所有詞語。"
+    },
+    {
+      "start": 40.96,
+      "end": 45.76,
+      "en": "One of the most important features of Llms is their ability to understand context.",
+      "zh": "LLM 最重要的能力之一，就是理解上下文。"
+    },
+    {
+      "start": 45.8,
+      "end": 54.64,
+      "en": "They don't just process the words individually, they look at how those words relate to each other within a sentence or even across multiple sentences.",
+      "zh": "它不只個別處理詞語，還會觀察詞語在同一句，甚至跨句之間的關係。"
+    },
+    {
+      "start": 55.2,
+      "end": 66.24,
+      "en": "This is made possible through the self-attention mechanism, which assigns an attention score to each word, helping the model understand which words are the most important in relation to the others.",
+      "zh": "自注意力機制會為每個詞語分配注意力分數，協助模型判斷哪些詞相對於其他詞更重要。"
+    },
+    {
+      "start": 66.44,
+      "end": 71.38,
+      "en": "For example, in a sentence like the dog chased the ball and it was fast.",
+      "zh": "例如這句話：「狗追著球跑，牠跑得很快。」"
+    },
+    {
+      "start": 71.42,
+      "end": 75.14,
+      "en": "The model understand that it refers to the dog, not the ball.",
+      "zh": "模型能理解 it 指的是狗，而不是球。"
+    },
+    {
+      "start": 76.14,
+      "end": 80.5,
+      "en": "Before an LLM can process the text, it needs to break it down.",
+      "zh": "LLM 處理文字之前，必須先將它拆解成"
+    },
+    {
+      "start": 80.53999999999999,
+      "end": 84.18,
+      "en": "Smaller manageable pieces which are called tokens.",
+      "zh": "較小、容易處理的片段，也就是詞元。"
+    },
+    {
+      "start": 84.62,
+      "end": 92.82,
+      "en": "And these tokens can be entire words, parts of the subwords or even single character, depending on how the model is set up.",
+      "zh": "依模型設定不同，詞元可以是完整單字、子詞，甚至單一字元。"
+    },
+    {
+      "start": 93.1,
+      "end": 98.86,
+      "en": "Tokenization is an essential step because it allows the model to handle texts more efficiently.",
+      "zh": "詞元化很重要，因為它讓模型能更有效率地處理文字。"
+    },
+    {
+      "start": 99.06,
+      "end": 102.02000000000001,
+      "en": "We will explain tokens detailed in the upcoming lectures.",
+      "zh": "後續講座會詳細介紹詞元。"
+    },
+    {
+      "start": 103.3,
+      "end": 112.3,
+      "en": "One of the core tasks of the LLM is text generation, which means predicting the next word in a sentence based on the words that came before it.",
+      "zh": "LLM 的核心工作之一是文字生成，也就是根據前文預測句子中的下一個詞。"
+    },
+    {
+      "start": 112.62,
+      "end": 121.82,
+      "en": "The model generates text, one word or token at a time, and constantly adjusting its prediction based on the context it has learned from the previous word.",
+      "zh": "模型每次產生一個詞或詞元，並持續根據先前文字所形成的上下文調整預測。"
+    },
+    {
+      "start": 121.98,
+      "end": 128.46,
+      "en": "For instance, if you provide the model with the sentence, the sky is and blanks, and after that the",
+      "zh": "例如，給模型「天空是……」這個句子，接著"
+    },
+    {
+      "start": 128.46,
+      "end": 135.46,
+      "en": "LLM might predict the next word to be blue because it is the most likely option given the context of the sentence.",
+      "zh": "LLM 可能預測下一個詞是「藍色」，因為依照這個上下文，這是最有可能的選擇。"
+    },
+    {
+      "start": 135.62,
+      "end": 142.03,
+      "en": "This process continues with the model generating word after word until it completes the desired output.",
+      "zh": "模型會不斷重複這個過程，逐詞產生，直到完成需要的輸出。"
+    },
+    {
+      "start": 142.51,
+      "end": 147.79,
+      "en": "Llms also use a training method which called self-supervised learning.",
+      "zh": "LLM 也使用一種稱為自我監督式學習的訓練方式。"
+    },
+    {
+      "start": 148.19,
+      "end": 154.43,
+      "en": "This means that the model learns to predict the next word in a sentence without needing labeled data.",
+      "zh": "這表示模型不需要人工標記的資料，就能學會預測句子中的下一個詞。"
+    },
+    {
+      "start": 154.79,
+      "end": 158.63,
+      "en": "The text itself provides the necessary information for training.",
+      "zh": "文字本身就提供了訓練所需的資訊。"
+    },
+    {
+      "start": 158.99,
+      "end": 167.03,
+      "en": "By constantly predicting what comes next, the model learns to understand grammar, syntax, and even deeper relationships in the text.",
+      "zh": "模型不斷預測接下來的內容，便學會文法、句法，以及文字中更深層的關係。"
+    },
+    {
+      "start": 167.23,
+      "end": 173.23,
+      "en": "Over time, it becomes more skilled at making accurate predictions and generating coherent language.",
+      "zh": "經過一段時間，就會更擅長準確預測，並產生連貫的語言。"
+    },
+    {
+      "start": 174.27,
+      "end": 182.43,
+      "en": "One of the key insights in the development of Llms is that scaling or making models bigger, that tends to improve performance.",
+      "zh": "LLM 發展的一個關鍵發現，是擴大模型規模通常有助於改善表現。"
+    },
+    {
+      "start": 182.71,
+      "end": 189.31,
+      "en": "Models with more parameters can handle more complex tasks and generate more accurate human like responses.",
+      "zh": "參數更多的模型能處理更複雜的任務，也能產生更準確、接近人類的回應。"
+    },
+    {
+      "start": 189.83,
+      "end": 193.99,
+      "en": "However, with increased size comes greater computational cost.",
+      "zh": "不過，規模增加也代表更高的運算成本。"
+    },
+    {
+      "start": 194.27,
+      "end": 201.82999999999998,
+      "en": "Training and deploying large models like GPT four requires significant hardware resources, making them expensive to run.",
+      "zh": "訓練與部署 GPT-4 這類大型模型，需要大量硬體資源，因此執行成本很高。"
+    },
+    {
+      "start": 201.82999999999998,
+      "end": 204.82999999999998,
+      "en": "So that means larger models perform better.",
+      "zh": "也就是說，較大的模型表現較好，"
+    },
+    {
+      "start": 204.87,
+      "end": 206.87,
+      "en": "They are also more resource intensive.",
+      "zh": "但也更耗費資源。"
+    }
+  ]
+}

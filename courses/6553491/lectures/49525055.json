@@ -1,0 +1,277 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525055",
+  "title": "Create VectorSearch App and Install Packages",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4fc0a92e96f219847dc2eaa3b663aeec421dfba268c6afe5ff6c270aa57ca432",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.6,
+      "en": "In this video we are going to create vector search application and install the required packages.",
+      "zh": "這堂課會建立向量搜尋應用程式，並安裝必要套件。"
+    },
+    {
+      "start": 5.88,
+      "end": 14.12,
+      "en": "And we will set up the dotnet console application that will allow us to create and populate a vector store by generating the embeddings for a data set.",
+      "zh": "我們會設定 .NET 主控台應用程式，替資料集產生嵌入向量，建立並填入向量儲存庫。"
+    },
+    {
+      "start": 14.32,
+      "end": 17.44,
+      "en": "And we will generate an embedding for the user prompt.",
+      "zh": "也會為使用者提示詞產生嵌入向量。"
+    },
+    {
+      "start": 17.6,
+      "end": 22.12,
+      "en": "And after that we will query the vector store using the user prompt embedding.",
+      "zh": "接著使用提示詞的嵌入向量，查詢向量儲存庫。"
+    },
+    {
+      "start": 22.32,
+      "end": 33.8,
+      "en": "And lastly we will display relevant result from the vector search and all these applications that we are going to develop dotnet console application with using and installing these packages, including",
+      "zh": "最後顯示向量搜尋的相關結果。這個 .NET 主控台應用程式會安裝並使用這些套件，包括"
+    },
+    {
+      "start": 33.8,
+      "end": 36.92,
+      "en": "the extensions vector data Abstractions package.",
+      "zh": "Extensions.VectorData.Abstractions。"
+    },
+    {
+      "start": 37.32,
+      "end": 44.76,
+      "en": "And we will primarily use GitHub models, specifically GPT five mini and Text embedding three embedding module at first.",
+      "zh": "首先主要使用 GitHub Models，特別是 GPT-5 mini 與 text-embedding-3 嵌入模型。"
+    },
+    {
+      "start": 44.88,
+      "end": 49.76,
+      "en": "And after that we will also swap these models to the Ulama and lemma 3.2.",
+      "zh": "接著也會把模型切換成 Ollama 與 Llama 3.2。"
+    },
+    {
+      "start": 50.08,
+      "end": 52.12,
+      "en": "So now let's get started.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 52.12,
+      "end": 54.8,
+      "en": "For that purpose, please open the Visual Studio.",
+      "zh": "請先開啟 Visual Studio。"
+    },
+    {
+      "start": 55.12,
+      "end": 59.84,
+      "en": "As you remember that we have created section six vector solution folder.",
+      "zh": "還記得我們建立了第六章的 Vectors 方案資料夾。"
+    },
+    {
+      "start": 59.84,
+      "end": 63.72,
+      "en": "And inside this folder we have created embeddings console application.",
+      "zh": "裡面已建立 Embeddings 主控台應用程式。"
+    },
+    {
+      "start": 63.96,
+      "end": 67.77,
+      "en": "This time I am going to create a new console application for that purpose.",
+      "zh": "這次要建立新的主控台應用程式。"
+    },
+    {
+      "start": 67.77,
+      "end": 71.65,
+      "en": "Right click a new project and add a console application.",
+      "zh": "按右鍵，新增專案，選主控台應用程式。"
+    },
+    {
+      "start": 71.65,
+      "end": 78.28999999999999,
+      "en": "Give the name as a vector search and click the next and set the framework as the latest.",
+      "zh": "名稱設為 VectorSearch，按 Next，框架設成最新的"
+    },
+    {
+      "start": 78.49,
+      "end": 83.09,
+      "en": "Net framework and leave as it is for all configuration and click the create button.",
+      "zh": ".NET 框架，其餘設定不變，再按 Create。"
+    },
+    {
+      "start": 83.61,
+      "end": 89.13,
+      "en": "This will create additional console application under our solution folder for the vector search application.",
+      "zh": "這會在方案資料夾中，新增向量搜尋的主控台應用程式。"
+    },
+    {
+      "start": 89.41,
+      "end": 92.49000000000001,
+      "en": "And first of all we are going to install the required packages.",
+      "zh": "首先安裝必要套件。"
+    },
+    {
+      "start": 92.77000000000001,
+      "end": 104.33,
+      "en": "So as always we will follow the same required packages that we have already do for the previous videos when we are communicating with the OpenAI models, for example, I am going to double click the embedding",
+      "zh": "一樣沿用先前與 OpenAI 模型通訊所需的套件。例如，按兩下 Embeddings"
+    },
+    {
+      "start": 104.33,
+      "end": 105.21000000000001,
+      "en": "project file.",
+      "zh": "專案檔。"
+    },
+    {
+      "start": 105.37,
+      "end": 112.21000000000001,
+      "en": "And here you can see the item group that I am going to copy from the embeddings and go back to our vector search and paste in here.",
+      "zh": "這裡可以看到 ItemGroup，我將它從 Embeddings 複製，貼進 VectorSearch。"
+    },
+    {
+      "start": 112.49000000000001,
+      "end": 117.93,
+      "en": "By this way, I am going to install all packages automatically with setting the project file.",
+      "zh": "透過修改專案檔，就能自動安裝所有套件。"
+    },
+    {
+      "start": 117.93,
+      "end": 122.53,
+      "en": "But of course I am going to remove this system numerics tensors for this one.",
+      "zh": "不過這次要移除 System.Numerics.Tensors。"
+    },
+    {
+      "start": 122.77,
+      "end": 125.13,
+      "en": "And these are the generic NuGet packages.",
+      "zh": "這些是一般 NuGet 套件。"
+    },
+    {
+      "start": 125.13,
+      "end": 132.91,
+      "en": "When we are communicating to OpenAI models, These are the Microsoft extensions, AI, OpenAI, and configuration for the user Secrets.",
+      "zh": "與 OpenAI 模型通訊時，需要 Microsoft.Extensions.AI、OpenAI，以及 User Secrets 的設定套件。"
+    },
+    {
+      "start": 133.19,
+      "end": 140.63,
+      "en": "In addition of these packages, we also need extensions vector data abstractions in order to connect vector databases.",
+      "zh": "此外，還需要 Extensions.VectorData.Abstractions，才能連接向量資料庫。"
+    },
+    {
+      "start": 140.75,
+      "end": 147.27,
+      "en": "For that purpose, I am going to right click dependencies, manage NuGet packages, and browse for the package as a name.",
+      "zh": "因此，在 Dependencies 按右鍵，選 Manage NuGet Packages，再搜尋套件名稱，"
+    },
+    {
+      "start": 147.27,
+      "end": 150.99,
+      "en": "Microsoft Extensions Vector Data Abstractions.",
+      "zh": "Microsoft.Extensions.VectorData.Abstractions。"
+    },
+    {
+      "start": 151.27,
+      "end": 155.55,
+      "en": "So please select this package and install for the vector search application.",
+      "zh": "請選取套件，安裝到 VectorSearch 應用程式。"
+    },
+    {
+      "start": 155.87,
+      "end": 162.11,
+      "en": "And also we need an additional package for the Microsoft Semantic Colonel connectors in memory.",
+      "zh": "另外還需要 Microsoft.SemanticKernel.Connectors.InMemory 套件。"
+    },
+    {
+      "start": 163.23,
+      "end": 165.27,
+      "en": "So these will be preview package.",
+      "zh": "這是預覽版套件。"
+    },
+    {
+      "start": 165.27,
+      "end": 166.03,
+      "en": "For that purpose.",
+      "zh": "因此，"
+    },
+    {
+      "start": 166.03,
+      "end": 172.63,
+      "en": "Please click the Include Pre-release and select this package and install under the R Vector Search Console application.",
+      "zh": "請勾選 Include Prerelease，選取套件並安裝到 VectorSearch 主控台應用程式。"
+    },
+    {
+      "start": 173.79,
+      "end": 179.75,
+      "en": "After that, you can double click the Vector Search Console application and verify our new install NuGet packages.",
+      "zh": "接著按兩下 VectorSearch 專案，確認新安裝的 NuGet 套件。"
+    },
+    {
+      "start": 179.95,
+      "end": 186.75,
+      "en": "We have installed Microsoft Extensions Vector Data Abstraction package, and it simplifies Crud and",
+      "zh": "我們安裝了 Microsoft.Extensions.VectorData.Abstractions，簡化向量資料庫的 CRUD 與"
+    },
+    {
+      "start": 186.75,
+      "end": 196,
+      "en": "search abstractions for the vector databases, letting us interact with them in a consistent manner, regardless of the underlying vector database provider.",
+      "zh": "搜尋抽象層，不論底層提供者是什麼，都能以一致方式互動。"
+    },
+    {
+      "start": 196.32,
+      "end": 207.44,
+      "en": "And also, we have installed Microsoft Semantic Kernel Connectors in memory preview packages that offers an in-memory vector store for storing and querying vector data.",
+      "zh": "也安裝了 Microsoft.SemanticKernel.Connectors.InMemory 預覽套件，提供記憶體內向量儲存庫，儲存與查詢向量資料。"
+    },
+    {
+      "start": 207.56,
+      "end": 210.84,
+      "en": "It is perfect for the local demos or small scale test.",
+      "zh": "這很適合本機示範或小規模測試。"
+    },
+    {
+      "start": 211.12,
+      "end": 218.44,
+      "en": "So after setting these NuGet packages, the next thing I am going to right click and Manage User Secrets.",
+      "zh": "設定好 NuGet 套件後，按右鍵選 Manage User Secrets。"
+    },
+    {
+      "start": 218.48,
+      "end": 226.8,
+      "en": "Since we have create a new console application, we have to set our JSON secrets, which is basically GitHub modules and token.",
+      "zh": "因為建立了新的主控台應用程式，必須設定 JSON 祕密，也就是 GitHub Models 權杖。"
+    },
+    {
+      "start": 226.92000000000002,
+      "end": 235.12,
+      "en": "Here you can see that I am going to set GitHub modules token as a key, and the value should be that we have get from the developer settings from GitHub.",
+      "zh": "這裡設定 GitHub Models token 的鍵，值則使用從 GitHub 開發者設定取得的權杖。"
+    },
+    {
+      "start": 235.4,
+      "end": 240.56,
+      "en": "And after setting the secrets JSON, I'm going to right click and set a startup project.",
+      "zh": "設定 secrets.json 後，按右鍵設為啟始專案，"
+    },
+    {
+      "start": 240.6,
+      "end": 245.36,
+      "en": "This application, which is basically vector search and go to the Program.cs.",
+      "zh": "也就是 VectorSearch，再到 Program.cs。"
+    },
+    {
+      "start": 245.48,
+      "end": 255.68,
+      "en": "And the next step is we are going to develop our Vector Search Console application to define our data, populate our vector store and bring our semantic search application to the life.",
+      "zh": "下一步會開發 VectorSearch 主控台應用程式，定義資料、填入向量儲存庫，讓語意搜尋真正運作。"
+    }
+  ]
+}

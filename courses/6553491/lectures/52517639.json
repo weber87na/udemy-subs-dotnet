@@ -1,0 +1,499 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517639",
+  "title": "Test Search Endpoints from Catalog microservices",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "da1634ebfdf74a6c557969d4000a1d509fe5ca2a49dcf0da8bab0b9965a593c2",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.68,
+      "en": "In this video we are going to test search endpoints from our catalog microservices.",
+      "zh": "這堂課會測試 Catalog 微服務的搜尋端點。"
+    },
+    {
+      "start": 6.04,
+      "end": 8.68,
+      "en": "So our entire backend is now complete.",
+      "zh": "整個後端目前已完成。"
+    },
+    {
+      "start": 8.72,
+      "end": 17.72,
+      "en": "We have built the business logic in our service layer and created the API endpoints to expose it before we even think about building the user interface.",
+      "zh": "商務邏輯已寫在服務層，也建立了公開這些邏輯的 API 端點。在開始思考 UI 之前，"
+    },
+    {
+      "start": 17.88,
+      "end": 24.24,
+      "en": "It is crucial to perform a final backend test to ensure everything is working exactly as expected.",
+      "zh": "務必先做最後的後端測試，確認一切符合預期。"
+    },
+    {
+      "start": 24.44,
+      "end": 32.36,
+      "en": "For that purpose, please open our solution and we will use an HTTP file to directly test our two new search endpoints.",
+      "zh": "開啟方案，使用 HTTP 檔直接測試兩個新搜尋端點。"
+    },
+    {
+      "start": 32.4,
+      "end": 36.56,
+      "en": "The first traditional keyword search and the powerful AI semantic search.",
+      "zh": "包括傳統關鍵字搜尋，以及強大的 AI 語意搜尋。"
+    },
+    {
+      "start": 36.8,
+      "end": 41.32,
+      "en": "So go to the catalog microservices and go to the catalog HTTP file.",
+      "zh": "進入 Catalog 的 Catalog HTTP 檔。"
+    },
+    {
+      "start": 41.52,
+      "end": 46.12,
+      "en": "So in this file we can send HTTP request to our microservices.",
+      "zh": "這份檔案可以向微服務傳送 HTTP 請求。"
+    },
+    {
+      "start": 46.28,
+      "end": 49.08,
+      "en": "We don't use the test the whole end to end application.",
+      "zh": "不必測試整套端到端應用程式。"
+    },
+    {
+      "start": 49.24,
+      "end": 54.08,
+      "en": "If you scroll down you can see that I have added two http get requests.",
+      "zh": "往下捲，可以看到新增了兩個 HTTP GET 請求。"
+    },
+    {
+      "start": 54.12,
+      "end": 58.4,
+      "en": "The first one for the traditional search and the second one for the AI search.",
+      "zh": "第一個是傳統搜尋，第二個是 AI 搜尋。"
+    },
+    {
+      "start": 58.44,
+      "end": 64.22,
+      "en": "As you can see that there is only one key difference between these two http get request.",
+      "zh": "兩個 HTTP GET 只有一項關鍵差異，"
+    },
+    {
+      "start": 64.42,
+      "end": 67.54,
+      "en": "And this is about the endpoint URL definition.",
+      "zh": "就是端點 URL 定義。"
+    },
+    {
+      "start": 67.58,
+      "end": 75.66,
+      "en": "The first one is slash products slash search and print, and the second one is slash products slash search and print.",
+      "zh": "第一個是 /products/search/query，第二個原字幕也辨識為相同路徑（實際為前述 AI 搜尋端點）。"
+    },
+    {
+      "start": 75.82,
+      "end": 80.22,
+      "en": "And the last parameter is user query from our search operations.",
+      "zh": "最後的參數是搜尋時使用者輸入的 query。"
+    },
+    {
+      "start": 80.42,
+      "end": 86.26,
+      "en": "And the first request basically tests our traditional endpoint by searching for the keyword hiking.",
+      "zh": "第一個請求搜尋 hiking，測試傳統端點。"
+    },
+    {
+      "start": 86.62,
+      "end": 88.66,
+      "en": "And the second one is more interesting.",
+      "zh": "第二個更有意思。"
+    },
+    {
+      "start": 88.7,
+      "end": 93.78,
+      "en": "Request will test our search endpoint with conceptual natural language.",
+      "zh": "它會使用概念性的自然語言，測試搜尋端點。"
+    },
+    {
+      "start": 93.78,
+      "end": 96.97999999999999,
+      "en": "And we will ask about something for rainy days.",
+      "zh": "查詢內容是「適合雨天的東西」。"
+    },
+    {
+      "start": 97.3,
+      "end": 103.06,
+      "en": "So now let's run our dotnet application and test our endpoints for that purpose.",
+      "zh": "現在執行 .NET 應用程式，測試端點。"
+    },
+    {
+      "start": 103.06,
+      "end": 105.82,
+      "en": "Right click the post and set a startup project.",
+      "zh": "在 AppHost 上按右鍵，設為啟始專案。"
+    },
+    {
+      "start": 105.86,
+      "end": 111.06,
+      "en": "Run this application and make sure that your Docker desktop is up and running on behind the scenes.",
+      "zh": "執行應用程式，並確認 Docker Desktop 已在背景啟動。"
+    },
+    {
+      "start": 111.7,
+      "end": 115.22,
+      "en": "As you can see that our dotnet aspire dashboard is opening.",
+      "zh": ".NET Aspire 儀表板正在開啟。"
+    },
+    {
+      "start": 115.34,
+      "end": 121.13,
+      "en": "And once all the services in the dashboard show a running state, we can begin our test.",
+      "zh": "儀表板所有服務都顯示 Running 後，就能開始測試。"
+    },
+    {
+      "start": 121.29,
+      "end": 132.49,
+      "en": "So after running all these services, we can go back to our Visual Studio and go to the catalog HTTP file under the catalog Microservices and locate our traditional search.",
+      "zh": "回到 Visual Studio 的 Catalog HTTP 檔，找到傳統搜尋。"
+    },
+    {
+      "start": 132.65,
+      "end": 143.93,
+      "en": "I am going to send http get request to this endpoint to performing the exact matching keyword match search operation from our database, including this hiking keyword.",
+      "zh": "向這個端點傳送 HTTP GET，以 hiking 關鍵字在資料庫執行精確的關鍵字比對。"
+    },
+    {
+      "start": 143.97,
+      "end": 148.41,
+      "en": "So I am going to send the request and this will be perform search operation.",
+      "zh": "現在傳送請求，執行搜尋。"
+    },
+    {
+      "start": 148.41,
+      "end": 154.49,
+      "en": "And as you can see that this is returning hiking poles which is ideal for camping and hiking trips.",
+      "zh": "可以看到傳回 Hiking Poles，適合露營與登山行程。"
+    },
+    {
+      "start": 154.65,
+      "end": 159.13,
+      "en": "And this is the product item from our database including the hiking keyword.",
+      "zh": "這是資料庫中名稱含 hiking 的產品。"
+    },
+    {
+      "start": 159.13,
+      "end": 161.49,
+      "en": "And this product name is hiking poles.",
+      "zh": "產品名稱就是 Hiking Poles。"
+    },
+    {
+      "start": 161.49,
+      "end": 165.01,
+      "en": "So we have successfully tested traditional search operation.",
+      "zh": "傳統搜尋測試成功。"
+    },
+    {
+      "start": 165.13,
+      "end": 168.09,
+      "en": "Now I am going to perform this AI search.",
+      "zh": "接著執行 AI 搜尋。"
+    },
+    {
+      "start": 168.13,
+      "end": 172.85,
+      "en": "As you remember that when we performed search, first of all we generate the embeddings.",
+      "zh": "記得第一次搜尋時，首先需要產生嵌入向量。"
+    },
+    {
+      "start": 172.85,
+      "end": 183.87,
+      "en": "So that means when I hit the send button for the first time, this will be way to generate all the embeddings for our product table, And after that perform the vector search operation.",
+      "zh": "所以第一次按 Send，會先等待所有產品資料產生嵌入向量，再執行向量搜尋。"
+    },
+    {
+      "start": 183.87,
+      "end": 185.55,
+      "en": "So this will take some time.",
+      "zh": "這需要一些時間。"
+    },
+    {
+      "start": 185.55,
+      "end": 189.23,
+      "en": "So let me click Send Request button and see what's happening.",
+      "zh": "按 Send Request，看看發生什麼事。"
+    },
+    {
+      "start": 189.91,
+      "end": 193.59,
+      "en": "So as you can see that I sent request and it is waiting.",
+      "zh": "已傳送請求，目前正在等待。"
+    },
+    {
+      "start": 193.79,
+      "end": 201.23,
+      "en": "So we expect a timeout exception because the first time when we send this will be generate embeddings.",
+      "zh": "預期可能會發生逾時例外，因為第一次要產生嵌入向量。"
+    },
+    {
+      "start": 201.43,
+      "end": 210.31,
+      "en": "But the Net aspire has 22nd timeout time that we can't process in 22nd in generate embeddings and getting response.",
+      "zh": ".NET Aspire 預設的逾時是 20 秒，無法在 20 秒內完成產生向量與取得回應。"
+    },
+    {
+      "start": 210.47,
+      "end": 214.87,
+      "en": "Here you can see that we get a timeout error or failed request.",
+      "zh": "這裡果然出現逾時錯誤，請求失敗。"
+    },
+    {
+      "start": 214.95,
+      "end": 217.95,
+      "en": "Now do not panic and do not stop the application.",
+      "zh": "不用慌，也不要停止應用程式。"
+    },
+    {
+      "start": 218.07,
+      "end": 223.27,
+      "en": "This is completely expected and it is a very important lesson in how this system works.",
+      "zh": "這是預期中的情況，也是理解系統運作方式的重要一課。"
+    },
+    {
+      "start": 223.43,
+      "end": 224.67000000000002,
+      "en": "Here what's happening?",
+      "zh": "究竟發生什麼事？"
+    },
+    {
+      "start": 224.71,
+      "end": 228.59,
+      "en": "The very first time we call this endpoint our product AI service.",
+      "zh": "第一次呼叫端點時，ProductAIService"
+    },
+    {
+      "start": 228.63,
+      "end": 231.39,
+      "en": "Check if the quadrant database is populated.",
+      "zh": "會檢查 Qdrant 是否已填入資料。"
+    },
+    {
+      "start": 231.39,
+      "end": 236.23,
+      "en": "Here you can remember our product as services and go to the our init embedding.",
+      "zh": "回到 ProductAIService 的初始化嵌入方法，"
+    },
+    {
+      "start": 236.39,
+      "end": 242.34,
+      "en": "We basically come to do this if statement and jump into the init embedding async method.",
+      "zh": "這裡進入 if，再跳到 InitEmbeddingAsync。"
+    },
+    {
+      "start": 242.38,
+      "end": 245.06,
+      "en": "Basically it sees that it is empty.",
+      "zh": "它看到集合是空的，"
+    },
+    {
+      "start": 245.1,
+      "end": 249.86,
+      "en": "There is no collection and record into our collection and correctly kick off our init.",
+      "zh": "還沒有集合與記錄，因此正確地啟動 Init"
+    },
+    {
+      "start": 249.9,
+      "end": 251.22,
+      "en": "Embedding async method.",
+      "zh": "EmbeddingAsync。"
+    },
+    {
+      "start": 251.22,
+      "end": 260.1,
+      "en": "And that method has to loop through every single product in our database and make a separate API call to the OpenAI embedding module for each one.",
+      "zh": "這個方法必須走訪資料庫每個產品，分別呼叫 OpenAI 嵌入模型 API。"
+    },
+    {
+      "start": 260.14,
+      "end": 266.5,
+      "en": "This entire process takes time, and this time often longer than the default request timeout time for the.",
+      "zh": "整個流程需要時間，而且經常超過"
+    },
+    {
+      "start": 266.66,
+      "end": 267.5,
+      "en": "Net aspire.",
+      "zh": ".NET Aspire 預設的請求逾時。"
+    },
+    {
+      "start": 267.74,
+      "end": 275.06,
+      "en": "But here's the key even though our initial request failed into our HTTP file, if you go back even though",
+      "zh": "但關鍵是，即使 HTTP 檔中的初始請求失敗，"
+    },
+    {
+      "start": 275.1,
+      "end": 279.82,
+      "en": "it is failed, that embedding process is still running in the background on our catalog.",
+      "zh": "嵌入向量的產生工作仍在背景的 Catalog"
+    },
+    {
+      "start": 279.82,
+      "end": 280.86,
+      "en": "Microservices.",
+      "zh": "微服務繼續執行。"
+    },
+    {
+      "start": 280.9,
+      "end": 283.94,
+      "en": "We just need to give it a minute to finish its work.",
+      "zh": "只要等一分鐘，讓它完成即可。"
+    },
+    {
+      "start": 284.22,
+      "end": 288.34000000000003,
+      "en": "So basically we can confirm that our dotnet aspire dashboard.",
+      "zh": "也能從 .NET Aspire 儀表板確認。"
+    },
+    {
+      "start": 288.42,
+      "end": 300.26,
+      "en": "If you go to dashboard and if you go to the R vector database and quadrant dashboard, you can open the dashboard with getting the environment variable from this vector DB container and get the value.",
+      "zh": "在儀表板找到向量資料庫，從 vectordb 容器的環境變數取得值，開啟並連線 Qdrant 儀表板。"
+    },
+    {
+      "start": 301.76,
+      "end": 304.44,
+      "en": "and connect to quadrant dashboard.",
+      "zh": "連接 Qdrant 儀表板。"
+    },
+    {
+      "start": 304.72,
+      "end": 307.52,
+      "en": "And as you can see that we can see products.",
+      "zh": "可以看到產品"
+    },
+    {
+      "start": 307.52,
+      "end": 318.36,
+      "en": "Vector collection is created successfully under the Quadrant Vector database, including the all product records as a different vector representing our application.",
+      "zh": "向量集合已在 Qdrant 成功建立，每項產品都有對應的向量記錄。"
+    },
+    {
+      "start": 318.36,
+      "end": 320.2,
+      "en": "Generate the embeddings perfectly.",
+      "zh": "嵌入向量已成功產生。"
+    },
+    {
+      "start": 320.4,
+      "end": 328.2,
+      "en": "So after verify these embeddings, we can go back to our application and send additional requests to our AI search operation.",
+      "zh": "確認後回到應用程式，再傳送一次 AI 搜尋請求。"
+    },
+    {
+      "start": 328.24,
+      "end": 331.08,
+      "en": "Come here and send again this AI search.",
+      "zh": "在這裡重新傳送。"
+    },
+    {
+      "start": 331.44,
+      "end": 338.08,
+      "en": "So this time, as you can see, that we get an instant and successful response from our application.",
+      "zh": "這次立刻得到成功的回應。"
+    },
+    {
+      "start": 338.28,
+      "end": 339.52,
+      "en": "And look at the result.",
+      "zh": "看看結果。"
+    },
+    {
+      "start": 339.52,
+      "end": 341.96,
+      "en": "This is returning after rain jacket.",
+      "zh": "傳回的是戶外雨衣。"
+    },
+    {
+      "start": 342.15999999999997,
+      "end": 345.52,
+      "en": "Even we say as something for rainy days.",
+      "zh": "即使輸入的是「適合雨天的東西」，"
+    },
+    {
+      "start": 345.52,
+      "end": 348.15999999999997,
+      "en": "So that means it didn't match the keywords.",
+      "zh": "它並沒有比對關鍵字，"
+    },
+    {
+      "start": 348.28,
+      "end": 358.68,
+      "en": "It matched the meaning, and every subsequent semantic search we perform will now be just as fast as because the data is already in our vector database.",
+      "zh": "而是比對意思。因為資料已在向量資料庫，之後的語意搜尋也會同樣快速。"
+    },
+    {
+      "start": 358.96,
+      "end": 362.71,
+      "en": "So we can also confirm from the R dotnet dashboard.",
+      "zh": "也能從 .NET 儀表板確認。"
+    },
+    {
+      "start": 362.75,
+      "end": 371.23,
+      "en": "If you go back to dashboard and go to the R traces, you can see that the first time when we call a search this will be generate embeddings.",
+      "zh": "回到 Traces，可以看到第一次搜尋時產生了嵌入向量。"
+    },
+    {
+      "start": 371.23,
+      "end": 379.99,
+      "en": "All these are our products that we iterate for each product and generate embeddings with using the OpenAI text embedding tree model.",
+      "zh": "這裡都是逐一走訪的產品，使用 OpenAI text-embedding-3 模型產生嵌入向量。"
+    },
+    {
+      "start": 380.03,
+      "end": 384.75,
+      "en": "After generating embedding, we perform upsert operation into our vector database.",
+      "zh": "產生後，將資料 Upsert 到向量資料庫。"
+    },
+    {
+      "start": 384.87,
+      "end": 387.63,
+      "en": "When we first call these as search endpoint.",
+      "zh": "這些發生在第一次呼叫 AI 搜尋端點時。"
+    },
+    {
+      "start": 387.63,
+      "end": 393.67,
+      "en": "So if you go back, the second search is performed instantly, you can see that the first request takes",
+      "zh": "再看第二次搜尋，它立即完成。第一個請求花了"
+    },
+    {
+      "start": 393.67,
+      "end": 401.79,
+      "en": "one minute 15 seconds, and the second request takes 634 milliseconds that perform directly vector search",
+      "zh": "1 分 15 秒，第二個只花 634 毫秒，直接利用 OpenAI 模型與資料庫執行向量搜尋。"
+    },
+    {
+      "start": 401.83,
+      "end": 406.51,
+      "en": "operation using the OpenAI models and search from the vector database.",
+      "zh": "也就是從向量資料庫搜尋。"
+    },
+    {
+      "start": 406.51,
+      "end": 412.51,
+      "en": "You can see that this time we have only one request to our text embedding generator to generate embedding",
+      "zh": "這次只向文字嵌入向量產生器送出一次請求，產生使用者 query 的"
+    },
+    {
+      "start": 412.51,
+      "end": 421.51,
+      "en": "for user query and performing the HTTP post operation to performing the vectorized search into our quadrant vector database.",
+      "zh": "嵌入向量，再以 HTTP POST 向 Qdrant 執行向量搜尋。"
+    }
+  ]
+}

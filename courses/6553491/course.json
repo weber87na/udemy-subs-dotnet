@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:6553491:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "6553491",
+    "slug": "genai-for-net-build-llm-apps-with-openai-and-ollama",
+    "title": "GenAI for .NET: Build LLM Apps with OpenAI and Ollama",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 70,
+    "articles": 0,
+    "cues": 4181
+  },
+  "lectures": [
+    {
+      "lectureId": "49524879",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/49524879.json",
+      "sha256": "0e61b1deab6c5abb8b5a21bd04a8642a403cc2e71c207e2b497f4f14938ef48a",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "49524887",
+      "title": "Prerequisites, Source Code and Course Slides",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/49524887.json",
+      "sha256": "c44a9084145b2cdfd14b7d22ce9763758e001d4b0bf8faf26eca4278c5f6454b",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "49524899",
+      "title": "Course Projects: Chat, Text Analysis, Vector Search, RAG, EShop Vector Search",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/49524899.json",
+      "sha256": "e77346ed6c39f5fbdb4f9cdd8a50c11f5f2058c45122c4e2ce88679122e2ea6d",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "49524953",
+      "title": "What are Large Language Models (LLMs) ?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/49524953.json",
+      "sha256": "20980b3388dcfeeae556ad3a6131686a8f3af1da90285578b3ecb85539f39d98",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "49524957",
+      "title": "How Large Language Models (LLMs) works ?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/49524957.json",
+      "sha256": "4530295d844d36f7af798d9a4da04c6d0a7a10855d8d3b35388e86abb86eff21",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "49524959",
+      "title": "What is Token And Tokenization ?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/49524959.json",
+      "sha256": "bd7783a7ef2d76f2a274dd922fa7f66d06a6a84afcc67df387d644e09fc236f9",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "49524961",
+      "title": "What are Small Language Models (SLMs) ?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/49524961.json",
+      "sha256": "26c7a9982a8f48f1812427d500c13cd8d4d6b3ed319c8225ed371392cc868101",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "49524963",
+      "title": "What is Prompt and Prompt Engineering ?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/49524963.json",
+      "sha256": "14a7c8f0132de8d565771a29c2b050e999cdc6e0c7bef394401a34186e759c7f",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "49524967",
+      "title": "Why choose .NET to build AI applications ?",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/49524967.json",
+      "sha256": "c1eedb948bb49c2d363bceb7bcf6ce71d14c355df371b5406866507c5ea108aa",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "49524969",
+      "title": "AI frameworks and SDKs for .NET",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/49524969.json",
+      "sha256": "470084c961b97157deb2aec75ad7ffe135bb490d7fcdbab9ccb344d3d7f0b658",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "49524971",
+      "title": "Unified AI building blocks: Microsoft.Extensions.AI (MEAI)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/49524971.json",
+      "sha256": "dce80bca35f54858a5ee181a01670ef9b166079587bfa4f941f3e9886844aa18",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "49524975",
+      "title": "Semantic Kernel for .NET",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/49524975.json",
+      "sha256": "0eab42e4c72de0ce4fdea4e673306770deaa9bc85d94b2bfb2a3099390627ee5",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "49524977",
+      "title": "Which AI provider should I use for this course ?",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524977.json",
+      "sha256": "c17ab1916d59d13cf50e2ede220b69cc95f310a291d1852536af42913278ffc5",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "49524981",
+      "title": "Azure OpenAI from Azure AI Foundry and OpenAI platform (Paid Services)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524981.json",
+      "sha256": "27a3a374e7fa6d467110600d92d860b6416f08c96488c56b0f7e194889a9ecb5",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "49524985",
+      "title": "GitHub Models",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524985.json",
+      "sha256": "8a7ad6e87eb80e82ba57f907adf73e5726bdd91a724b8c3871f1686bebe869cd",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "49524989",
+      "title": "Create Access Token for GitHub Models",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524989.json",
+      "sha256": "ba3a4432349f45d71a632bbf713379bbf1f33b24ca9180b8e9bec0707bf53db6",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "49524991",
+      "title": "Ollama – Run LLMs Locally",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524991.json",
+      "sha256": "a1d7ca4b593b10c5d5d265ab86adbddae644a0dedd38d2383d9086c56718c168",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "49524995",
+      "title": "Download Ollama and llama3.2, all-minilm models with Docker",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49524995.json",
+      "sha256": "6d1bf87d8aa6eea7c1220b83dc2b8a4ed5fa183dc3528bc1d7a4826319cfe558",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "49525001",
+      "title": "Create .NET Solution for Developing AI Projects",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525001.json",
+      "sha256": "2a2e65bac7ec7aa106264165a96b55f743f89b4e99dd4f1841883de625c894f2",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "49525005",
+      "title": "Text Completion LLM with GitHub Models OpenAI gpt-5-mini model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525005.json",
+      "sha256": "bf58c8fd5488001708767bd470b93e13f31b3bd3626c3d266617cf387d5fe819",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "49525007",
+      "title": "Streaming LLM Text Completion",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525007.json",
+      "sha256": "31c079fa5d4b18e326ac1de0ece5646b0691dc789a3114a9433801b4d89a0d1b",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "49525015",
+      "title": "Classification, Summarization, Sentiment Analysis LLM Other Use Cases",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525015.json",
+      "sha256": "cfe80746073045a91e4face1821f574aea7bf4ca1c61a1a70bb0720c0d2185a3",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "49525019",
+      "title": "Structured Output in LLM for Data Extraction Use Case",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525019.json",
+      "sha256": "996b1ee3b98f4ab31a829ffc24e1e498ba7ff62eb91f455fd2595d9b9413a859",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "49525023",
+      "title": "Build AI Chat App with .NET and gpt-5-mini model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525023.json",
+      "sha256": "30af63de3a1e520ed7bf054ae9a07abb2988d26daa6b0207fcf4ebcdc7b54502",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "49525025",
+      "title": "Text Completion LLM with Local Ollama llama3.2 Model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525025.json",
+      "sha256": "fe862577deff3d4159580edd4111ba3e3dd89682c7cdbd332b7329606ec4fe0d",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "49525029",
+      "title": "Run LLM Use Cases with Local Ollama llama3.2 Model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525029.json",
+      "sha256": "3cf48b33d21007631e2763c80203871836681ecdc258676e6b77957db52436eb",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "49525031",
+      "title": "Function Calling in Large Language Models (LLMs)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525031.json",
+      "sha256": "0ad3327aff6dac7dfad1bb230f02e29812fe4070ad69ec8833cbff7d4745c006",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "49525033",
+      "title": "Invoke .NET functions using GH gpt-5-mini model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/49525033.json",
+      "sha256": "9645ed0a375de1dbc87039523fa98935c6311bbc99ad62e65bb00f25cb66581f",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "49525045",
+      "title": "What are Vectors and Vector Embeddings ?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525045.json",
+      "sha256": "9ce3c49fd73e8d95fa3a7f58a2c6f27442a73f496bff70ada3319d9102766222",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "49525047",
+      "title": "Generate Embeddings and Calculate Similarity w/ CosineSimilarity",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525047.json",
+      "sha256": "c703c1786990e1ce3a08c72af8fcc867531cae72534571308261034e93fee3f4",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "49525051",
+      "title": "What is a Vector Database ?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525051.json",
+      "sha256": "37d4199c931308cc8f32c680f1efeb38fb5851c4a66f458fdd70464616d1328d",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "49525053",
+      "title": ".NET AI Vector Search w/ Extensions.VectorData.Abstractions",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525053.json",
+      "sha256": "ad4039b6443f2b71b735e6f2d9485e9a64e363434b4e5466d81070b57b1d2a2c",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "49525055",
+      "title": "Create VectorSearch App and Install Packages",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525055.json",
+      "sha256": "a036bd7dc4d91e0939306553f5e1b1e7d13099a06d11cf64f646348e704c1f1b",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "49525059",
+      "title": "Develop Vector Data Entity and Populate Data",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525059.json",
+      "sha256": "82a669be06322393f4543191f718c792dab0375dfc30e7b39d4eba9ad80d7b70",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "49525063",
+      "title": "Generate Embeddings and Store in In-memory Vector Store",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525063.json",
+      "sha256": "a7b256fddc67e7d2d259e6ce2ccde8413b8d16ae71dead5561fb1e9c0d409f03",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "49525067",
+      "title": "Create Query Embedding and Perform Vector Search",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525067.json",
+      "sha256": "61f87d03d3aa2456662f6d04a176a022884dbd9d49d5c9e91790690dd8bafde5",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "49525069",
+      "title": "Develop .NET AI Vector Search App w/ Ollama and all-minilm embedding model",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/49525069.json",
+      "sha256": "a9905c5c9567bdc797a2c6feca77f8972c1d0bad0d92172d9ec31bc26969807e",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "49525073",
+      "title": "What is Retrieval-Augmented Generation (RAG) ?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525073.json",
+      "sha256": "5c526b85ee828804d8433d2fd463ae4c25b858fa2e60d32bbfd607c3eb5ce89e",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "49525077",
+      "title": "Why Need Retrieval-Augmented Generation (RAG) ? Why is RAG Important ?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525077.json",
+      "sha256": "732ce16020082e962999cbb209fc56f030bd718994034c5d58552dcafb05caf9",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "49525083",
+      "title": "How Does Retrieval-Augmented Generation (RAG) Work ?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525083.json",
+      "sha256": "2fcafb0a065353f21090e05bf30264e3e42b7a59fccd3a015458a31027caafeb",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "49525085",
+      "title": "Build .NET Chat App w/ RAG Template",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525085.json",
+      "sha256": "d7487bd0b9a470cb9a09aee5240b3ee494a8820ee317a7014cf2373dc977d188",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "49525087",
+      "title": "Explore .NET Chat App RAG Solution",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525087.json",
+      "sha256": "bc43f3dd458aca838979e4f7c5b6fdaac08fa3f1ff0b61f19a49bdd64c3c99b2",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "49525089",
+      "title": "Run & Test .NET Chat App RAG Solution",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525089.json",
+      "sha256": "79618cbb460b5d75963f5d20c80caaf19f327b4f529bde1c9a9011988b8d3189",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "49525091",
+      "title": "Extend RAG Chat App with Your Own Documents - Ingest and Embeddings Custom Pdf",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525091.json",
+      "sha256": "d16d8c6943e1f0cbd0f99df25c6e5d1d3415fd017235a0bb9d07c664a124ae33",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "49525099",
+      "title": "Extend RAG Chat App Functionality with Function Calling Tool",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525099.json",
+      "sha256": "9ea7fc6cd28e507ed44f436723597172104f0072a8090b3f7a8dc5f7346dd3ab",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "49525105",
+      "title": "Build .NET Chat App w/ RAG Template using Ollama and all-minilm",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49525105.json",
+      "sha256": "b16c7cae26a6958b47b5aab5f806263abfcc1c877c9a3d65ff749c136871216e",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "52332559",
+      "title": "Add Qdrant Vector Database into our RAG Chat App w/ .Net Aspire",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/52332559.json",
+      "sha256": "396df11e3a7c7d9bcf457799a95b7c2adf762b9f3a6f72f9d4233f3d5ce4a1f8",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "52423971",
+      "title": "Image Recognition with .NET and MEAI",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/52423971.json",
+      "sha256": "8f397c74565da60d8feef8bef6d6fd8be0831c41fb0e2286c9f438ab1ca830d9",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "52423975",
+      "title": "Build Image Analysis App w/ .NET and GH Models - OpenAI gpt-5-mini",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/52423975.json",
+      "sha256": "dac00cf7f08cf88c7325bb7884fcdff7328e7e4b7baa7e29ee7553db961a7b29",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "52423979",
+      "title": "Analysis Traffic Cams with Structured Output",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/52423979.json",
+      "sha256": "7c5a77afd91c9ede7515b606334d6273f58f3184bd31ac7f71c89da938686de2",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "52423981",
+      "title": "Download llava vision model for Ollama",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/52423981.json",
+      "sha256": "cc25243a7bdb525b48250315bd9784bbc7c61af7acb60a91e7cc43d9051e1d6a",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "52423983",
+      "title": "Build Image Analysis App w/ .NET and Ollama llava",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/52423983.json",
+      "sha256": "ff9a69502d5cb81ef49f06b8232529da4c07bcf1ff87b142801ca9edd53bb7df",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "52423985",
+      "title": "Introduction-EShop Vector Search w/ .NET Aspire, gpt-5-mini, Qdrant",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52423985.json",
+      "sha256": "814bfbc7d87c5a097803020c46e437387a088a4d2a291dda6e816b0e317fbf33",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "52423989",
+      "title": "Starting Point: EShop Distributed Microservices Architecture with .NET Aspire",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52423989.json",
+      "sha256": "04cace777533c192ffc778d0482a90f850b56395aed626f603ad7c1e6f860f57",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "52460045",
+      "title": "Add Chat Capability in EShop integrate GitHub Models OpenAI gpt-5-mini model",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52460045.json",
+      "sha256": "55dcb3bc1023c9b8aeb11d86312e14cc383ce3d4d8ccc757b9a777caa4ef373e",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "52460047",
+      "title": "Develop ProductAIService.cs Class for Business Layer - Customer Support Chat AI",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52460047.json",
+      "sha256": "8fee0ddde69d5a9a334747105f0ebc1115cc24eb632af26f433dd1036cf09b0e",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "52460049",
+      "title": "Develop ProductEndpoints Support Query Endpoint for Chat Q&A",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52460049.json",
+      "sha256": "c27943a75b82676c47a479df3e4a4467be2ebe7930ff639ae999a693fa2cbd50",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "52460051",
+      "title": "Develop Chat UI Pages to Consume Support Endpoint",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52460051.json",
+      "sha256": "aa23b01e9178de9c4cc0decd8bb1a1c877615ecd4c4cf39be7f9bf86704b3577",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "52501111",
+      "title": "Add Qdrant Vector Database into .NET Aspire Distributed Environment (Hosting)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501111.json",
+      "sha256": "2e086c67f9f928aefcd07756f152d0da7b9832feb3c7d6012fc86bfe40e43320",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "52501113",
+      "title": "Client Integration Packages for Qdrant and Extensions.VectorData",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501113.json",
+      "sha256": "65707411a3c0cc16223eaf7585a9757c0278515173da8d1ed802954c5b267883",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "52501117",
+      "title": "Register Qdrant Client Services into .Net DI services in Catalog/Program.cs",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501117.json",
+      "sha256": "f18554afa1065f86e30c0ae3c1f4495516fc2b6ff94aefd4fb10efd33d37e58f",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "52501121",
+      "title": "Register EmbeddingGenerator services in Catalog/Program.cs",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501121.json",
+      "sha256": "7a5cdbc14cfaeed3642a90f3c4ccdd7796fa8993543f0ad6109bf502f302dbfe",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "52501129",
+      "title": "Develop ProductVector Domain Entity for Storing Vector Data",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501129.json",
+      "sha256": "12ac325e46e6a55818f7c1f6d3993fb691522d5ed0f120046e7e57377ecf191d",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "52501133",
+      "title": "Develop Traditional Search in ProductService.cs Business Class",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52501133.json",
+      "sha256": "90ec758e483a555e2a38bb7de61714da2c4c5fe0ff2b29b4263ab352e7be5a68",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "52517629",
+      "title": "Develop ProductAIService.cs for Semantic Search Implementation",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52517629.json",
+      "sha256": "c2243fc851a3718f0cbab383941de064b884be0a27ba8555b0f3dcc96809f00c",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "52517635",
+      "title": "Develop Search Endpoints in ProductEndpoints.cs for Semantic Search",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52517635.json",
+      "sha256": "b745fe41617c9f6ef1b930695956ab99c54f104e215b10e91c1680be2460be76",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "52517639",
+      "title": "Test Search Endpoints from Catalog microservices",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52517639.json",
+      "sha256": "307f02e0b5251ac08d55202f0b1489f159a6921907c869c71c78802f4ff77063",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "52517643",
+      "title": "Blazor FrontEnd Search Page Development",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52517643.json",
+      "sha256": "0b30a9d37a05e6c2833f28363a3316ad28631d0045f794dc0dec070a3f230c49",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "52517649",
+      "title": "Test WebApp Blazor Search Page for Semantic Search",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/52517649.json",
+      "sha256": "6ca4a70e65d22e4951c8d5589c860a00ccdc809a194349d8e392f5a64fa80dae",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "52517661",
+      "title": "Thanks",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/52517661.json",
+      "sha256": "085a3eccfa366c5955b7582c1cd1ad880ab417ced6a85adbf186955d95b83704",
+      "cueCount": 11
+    }
+  ]
+}

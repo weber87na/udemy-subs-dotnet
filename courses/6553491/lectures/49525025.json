@@ -1,0 +1,493 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525025",
+  "title": "Text Completion LLM with Local Ollama llama3.2 Model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "de5c8a32cb809e73a4d0dab60e09a2aee18157915b9fed541bba3cd9b15db296",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.16,
+      "en": "In this video we are going to develop text completion LM with using the local Ulema provider and lemma",
+      "zh": "這堂課要透過本機 Ollama 提供者與 Llama"
+    },
+    {
+      "start": 7.16,
+      "end": 16.56,
+      "en": "3.2 model, we will explore how to build a dot net application that runs text completion using local LM from the ulema provider.",
+      "zh": "3.2，開發 .NET 應用程式，執行本機 LLM 文字補全。"
+    },
+    {
+      "start": 16.96,
+      "end": 23.72,
+      "en": "As you remember that our development process starts with using GitHub models with OpenAI GPT five mini",
+      "zh": "還記得開發流程先使用 GitHub Models 的 OpenAI GPT-5 mini，"
+    },
+    {
+      "start": 23.72,
+      "end": 30.08,
+      "en": "model, and now we are going to shifting our provider to Olmaz local llama 3.2 model.",
+      "zh": "現在要切換到 Ollama 的本機 Llama 3.2。"
+    },
+    {
+      "start": 30.32,
+      "end": 36.08,
+      "en": "And we will all using the core packages, which is the Microsoft Extensions AI packages.",
+      "zh": "核心仍使用 Microsoft.Extensions.AI，"
+    },
+    {
+      "start": 36.08,
+      "end": 40.16,
+      "en": "That is abstraction for dotnet development for any LM provider.",
+      "zh": "為 .NET 開發提供跨 LLM 提供者的抽象層。"
+    },
+    {
+      "start": 40.16,
+      "end": 44.28,
+      "en": "So now we are bringing the power of the large language models in-house.",
+      "zh": "現在將大型語言模型的能力帶到內部。"
+    },
+    {
+      "start": 44.6,
+      "end": 51.04,
+      "en": "We will learn how to set up and run a model locally on our own machine using the provider.",
+      "zh": "學習如何在自己的電腦設定並執行本機模型。"
+    },
+    {
+      "start": 51.08,
+      "end": 61.12,
+      "en": "Specifically, we will be using metas powerful llama 3.2 model in order to perform text completion right from dotnet console application.",
+      "zh": "具體使用 Meta 的 Llama 3.2，直接從 .NET 主控台進行文字補全。"
+    },
+    {
+      "start": 61.16,
+      "end": 66.62,
+      "en": "As you remember that we have already learned what is the benefits and use cases.",
+      "zh": "先前已介紹過優點與使用情境。"
+    },
+    {
+      "start": 66.62,
+      "end": 73.98,
+      "en": "It basically offers on premises or local approach to AI models, giving you full control over data and privacy.",
+      "zh": "它提供內部部署或本機 AI 模型方式，讓你完整掌控資料與隱私。"
+    },
+    {
+      "start": 74.18,
+      "end": 80.58,
+      "en": "It is great for environments where internet connectivity is limited or data security is critical.",
+      "zh": "很適合網路受限，或資料安全至關重要的環境。"
+    },
+    {
+      "start": 80.62,
+      "end": 85.62,
+      "en": "Before we start, first of all we need to get Oloma is running on our local computer.",
+      "zh": "開始之前，要先讓 Ollama 在本機執行。"
+    },
+    {
+      "start": 85.9,
+      "end": 90.22,
+      "en": "Oloma acts as a local server that hosts and run our AI models.",
+      "zh": "Ollama 作為本機伺服器，託管並執行 AI 模型。"
+    },
+    {
+      "start": 90.38,
+      "end": 95.02000000000001,
+      "en": "The easiest and most convenient way to manage this with using the Docker desktop.",
+      "zh": "最簡單方便的管理方式是 Docker Desktop。"
+    },
+    {
+      "start": 95.25999999999999,
+      "end": 101.82,
+      "en": "Make sure you have Docker desktop running on your computer, and after that, open your terminal and",
+      "zh": "確認電腦上的 Docker Desktop 正在執行，再開啟終端機，"
+    },
+    {
+      "start": 101.82,
+      "end": 107.3,
+      "en": "we are going to run a single command to pull the official oloma image and start our container.",
+      "zh": "用一個命令下載官方 Ollama 映像並啟動容器。"
+    },
+    {
+      "start": 107.62,
+      "end": 113.74000000000001,
+      "en": "So I have started our Docker desktop and open our terminal, and I am going to run docker run command.",
+      "zh": "我已啟動 Docker Desktop 並開啟終端機，現在執行 docker run。"
+    },
+    {
+      "start": 113.74000000000001,
+      "end": 123.34,
+      "en": "Here you can see that we will basically write down docker run dash t runs the container in the background and dash v which is the volume definition.",
+      "zh": "這裡用 docker run -d 在背景執行容器，-v 則用來定義磁碟區。"
+    },
+    {
+      "start": 123.54,
+      "end": 127.18,
+      "en": "And this will be create a persistent volume which name is Allama.",
+      "zh": "建立名稱為 ollama 的持續性磁碟區。"
+    },
+    {
+      "start": 127.42,
+      "end": 134.68,
+      "en": "And after that dash P defining our port numbers which is the 11434 as a default port number, and we",
+      "zh": "接著用 -p 定義連接埠，預設是 11434，"
+    },
+    {
+      "start": 134.68,
+      "end": 139.48,
+      "en": "will give as a name as a Ooyama come from the Oyama container from the Docker Hub.",
+      "zh": "將容器命名為 ollama，映像來自 Docker Hub 的 Ollama。"
+    },
+    {
+      "start": 139.68,
+      "end": 143.76,
+      "en": "So I'm going to run this command in order to get the container.",
+      "zh": "執行這個命令，取得容器。"
+    },
+    {
+      "start": 143.76,
+      "end": 148.92000000000002,
+      "en": "As you can see that it gets exception that that you have already Oyama on your Docker desktop.",
+      "zh": "這裡出現錯誤，因為 Docker Desktop 已經有 Ollama。"
+    },
+    {
+      "start": 148.92000000000002,
+      "end": 155.12,
+      "en": "So for that purpose I'm going to open the Docker desktop and find my Oyama container.",
+      "zh": "因此開啟 Docker Desktop，找到 Ollama 容器。"
+    },
+    {
+      "start": 155.12,
+      "end": 159.12,
+      "en": "And after that I'm going to start this container into my local computer.",
+      "zh": "接著在本機啟動這個容器。"
+    },
+    {
+      "start": 159.32,
+      "end": 162.4,
+      "en": "So here you can see that we have running container.",
+      "zh": "可以看到容器已在執行。"
+    },
+    {
+      "start": 162.6,
+      "end": 166.2,
+      "en": "If you go to the container you can find the logs about.",
+      "zh": "進入容器，就能找到記錄，"
+    },
+    {
+      "start": 166.2,
+      "end": 169.2,
+      "en": "The container is running on my local computer.",
+      "zh": "確認它在本機執行。"
+    },
+    {
+      "start": 169.44,
+      "end": 173.92000000000002,
+      "en": "So now I am going to go inside of this container in order to run Oyama commands.",
+      "zh": "現在進入容器，執行 Ollama 命令。"
+    },
+    {
+      "start": 173.92000000000002,
+      "end": 181.56,
+      "en": "For that purpose you can go to the exact column, which is basically creating an interactive terminal inside of this container.",
+      "zh": "到 Exec 分頁，基本上就是開啟容器內的互動式終端機。"
+    },
+    {
+      "start": 181.84,
+      "end": 185.2,
+      "en": "So the next thing is we are going to download our first local model.",
+      "zh": "下一步下載第一個本機模型。"
+    },
+    {
+      "start": 185.44,
+      "end": 188.28,
+      "en": "Our server is running but it is empty.",
+      "zh": "伺服器已經啟動，但目前是空的。"
+    },
+    {
+      "start": 188.32,
+      "end": 193.72,
+      "en": "We need to download a model for it is the server and we are going to download lemma 3.2.",
+      "zh": "需要下載模型，這裡下載 Llama 3.2。"
+    },
+    {
+      "start": 193.92,
+      "end": 199.26,
+      "en": "We can do this by executing a command inside of our running Docker container for that purpose.",
+      "zh": "可以在執行中的 Docker 容器內執行命令。"
+    },
+    {
+      "start": 199.26,
+      "end": 202.1,
+      "en": "Come to this point and start writing commands.",
+      "zh": "到這裡開始輸入命令。"
+    },
+    {
+      "start": 202.1,
+      "end": 209.18,
+      "en": "First of all, I'm going to write a list command in order to check that I have any model inside of the container or not.",
+      "zh": "先輸入 list 命令，確認容器內是否已有模型。"
+    },
+    {
+      "start": 209.5,
+      "end": 212.82,
+      "en": "As you can see that I have already downloaded all mini LLM.",
+      "zh": "可以看到我已下載 all-minilm，"
+    },
+    {
+      "start": 212.86,
+      "end": 216.34,
+      "en": "Also lemma 3.2 into my container.",
+      "zh": "還有 Llama 3.2。"
+    },
+    {
+      "start": 216.5,
+      "end": 220.98,
+      "en": "But if you don't download before, you can come here and write the lemma.",
+      "zh": "如果先前沒下載，可以輸入 ollama"
+    },
+    {
+      "start": 221.42000000000002,
+      "end": 223.14,
+      "en": "Pull lemma 3.2.",
+      "zh": "pull llama3.2。"
+    },
+    {
+      "start": 223.3,
+      "end": 229.7,
+      "en": "So if you hit enter this is going to start download, which might take a few minutes when you are first downloading.",
+      "zh": "按 Enter 就會開始下載，第一次可能要花幾分鐘。"
+    },
+    {
+      "start": 229.74,
+      "end": 234.46,
+      "en": "Once it is done, you can verify that the model is installed and ready by running.",
+      "zh": "完成後可以執行模型，確認安裝就緒。"
+    },
+    {
+      "start": 234.74,
+      "end": 244.42,
+      "en": "For example, before sending prompt, I am going to write the run command and give the model name, and after that we can send a message as a prompt in here.",
+      "zh": "例如傳送提示詞前，先輸入 run 命令與模型名稱，再傳送訊息作為提示詞。"
+    },
+    {
+      "start": 244.46,
+      "end": 246.98,
+      "en": "For example, what are microservices.",
+      "zh": "例如詢問：什麼是微服務？"
+    },
+    {
+      "start": 247.62,
+      "end": 255.38,
+      "en": "And you can hit enter and get the response from our local LLM, which is the container inside of lemma 3.2.",
+      "zh": "按 Enter，就能從容器內的本機 Llama 3.2 取得回應。"
+    },
+    {
+      "start": 255.74,
+      "end": 262.49,
+      "en": "Now, after understanding and confirming our LLM is up and running into our Docker desktop on the local.",
+      "zh": "確認本機 Docker Desktop 的 LLM 已啟動後，"
+    },
+    {
+      "start": 262.65,
+      "end": 269.89,
+      "en": "We are going to open the Visual Studio and creating a new console application in order to interact with the provider.",
+      "zh": "開啟 Visual Studio，建立新的主控台應用程式，與提供者互動。"
+    },
+    {
+      "start": 270.09,
+      "end": 276.49,
+      "en": "For that purpose, I am going to come under the section five LM, right click Add New Project, and",
+      "zh": "在 Section5-LLMs 下按右鍵，選 Add New Project，"
+    },
+    {
+      "start": 276.49,
+      "end": 282.77,
+      "en": "I am going to create a new console application and give the name as a text completion underscore Olama.",
+      "zh": "建立主控台應用程式，命名為 TextCompletion_Ollama。"
+    },
+    {
+      "start": 283.09000000000003,
+      "end": 291.09000000000003,
+      "en": "After that, click the next button and select the latest dotnet nine framework and leave as it is other configuration and click the create button.",
+      "zh": "點 Next，選 .NET 9，其他設定保留預設，點 Create。"
+    },
+    {
+      "start": 291.45,
+      "end": 296.93,
+      "en": "This will create a separate console application under our section five lm solution folder.",
+      "zh": "這會在 Section5-LLMs 方案資料夾下建立獨立主控台應用程式。"
+    },
+    {
+      "start": 297.21,
+      "end": 306.69,
+      "en": "So at this point we need to install right packages as you remember that in text completion we are install packages for OpenAI and GPT five mini.",
+      "zh": "接著安裝正確套件。先前 TextCompletion 安裝的是 OpenAI 與 GPT-5 mini 相關套件。"
+    },
+    {
+      "start": 306.85,
+      "end": 314.57,
+      "en": "Now I am going to install similar package, but instead of OpenAI we are going to use Olma as a LM provider.",
+      "zh": "現在安裝類似套件，但將 LLM 提供者由 OpenAI 改成 Ollama。"
+    },
+    {
+      "start": 314.57,
+      "end": 321.65,
+      "en": "For that purpose, I am going to come to the text completion and right click dependencies manage NuGet packages.",
+      "zh": "在 TextCompletion 的 Dependencies 按右鍵，選 Manage NuGet Packages。"
+    },
+    {
+      "start": 321.65,
+      "end": 328.71,
+      "en": "First of all, of course we are going to install main package, which is the Microsoft Extensions AI for abstractions.",
+      "zh": "首先安裝主要抽象套件 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 329.63,
+      "end": 333.19,
+      "en": "And after that, after installing these main packages.",
+      "zh": "安裝主要套件後，"
+    },
+    {
+      "start": 333.19,
+      "end": 337.71,
+      "en": "And as you can see in here, we need to install related packages.",
+      "zh": "還需要相關套件。"
+    },
+    {
+      "start": 337.95,
+      "end": 343.15,
+      "en": "So basically we would like to install Microsoft Extensions AI provider.",
+      "zh": "原本想安裝 Microsoft.Extensions.AI 的 Ollama 提供者套件，"
+    },
+    {
+      "start": 343.35,
+      "end": 347.31,
+      "en": "But if you look at the NuGet packages this package is depreciated.",
+      "zh": "但在 NuGet 上可以看到，該套件已標示為棄用。"
+    },
+    {
+      "start": 347.31,
+      "end": 355.51,
+      "en": "So instead of using this package I'm going to download and install all my package in order to interact with the provider and modules.",
+      "zh": "因此改用 Ollama 的另一個套件，與提供者及模型互動。"
+    },
+    {
+      "start": 355.75,
+      "end": 366.95,
+      "en": "For that purpose, I am going to go back to Visual Studio and come to our packages, right click Dependencies manage NuGet packages, and I am going to browse the package name as Oyama Sharp.",
+      "zh": "回到 Visual Studio，在 Dependencies 按右鍵選 Manage NuGet Packages，搜尋 OllamaSharp。"
+    },
+    {
+      "start": 367.31,
+      "end": 369.63,
+      "en": "So come here and install these packages.",
+      "zh": "安裝這個套件。"
+    },
+    {
+      "start": 371.11,
+      "end": 377.75,
+      "en": "And after that you can confirm that we have download two packages Microsoft Extensions AI and sharp.",
+      "zh": "之後可以確認，已下載 Microsoft.Extensions.AI 與 OllamaSharp 兩個套件。"
+    },
+    {
+      "start": 377.75,
+      "end": 378.75,
+      "en": "And that's all.",
+      "zh": "這樣就夠了。"
+    },
+    {
+      "start": 378.79,
+      "end": 385.99,
+      "en": "We don't need to install some configuration and Secret manager because this is not required any authentication code and anything else.",
+      "zh": "不需要安裝組態或 Secret Manager，因為這裡不需要認證碼等資訊。"
+    },
+    {
+      "start": 386.27,
+      "end": 389.15,
+      "en": "So now we are going to go to the Program.cs.",
+      "zh": "現在到 Program.cs。"
+    },
+    {
+      "start": 389.43,
+      "end": 395.97,
+      "en": "And we are going to use these packages in order to connect and communicate a provider for that purpose.",
+      "zh": "用這些套件連線並與 Ollama 提供者互動。"
+    },
+    {
+      "start": 395.97,
+      "end": 402.97,
+      "en": "I'm going to write the code in the program.cs, and we have only one line of code in here.",
+      "zh": "在 Program.cs 撰寫程式，只需要一行。"
+    },
+    {
+      "start": 403.01,
+      "end": 407.61,
+      "en": "Here you can see that we create a chat client using these two packages.",
+      "zh": "用這兩個套件建立聊天用戶端。"
+    },
+    {
+      "start": 407.85,
+      "end": 410.49,
+      "en": "And again we use chat client interface.",
+      "zh": "同樣使用 IChatClient 介面。"
+    },
+    {
+      "start": 410.49,
+      "end": 421.37,
+      "en": "But this time we use new API client and passing the URI as a localhost 114334, which is the default port number and model name as a lemma 3.2.",
+      "zh": "但這次建立 OllamaApiClient，傳入 localhost:11434 這個預設連接埠，以及 llama3.2 模型名稱（原字幕將連接埠誤辨為 114334）。"
+    },
+    {
+      "start": 421.41,
+      "end": 422.29,
+      "en": "And that's it.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 422.33,
+      "end": 428.09,
+      "en": "We just create a new API client and tell it the URL of our local server.",
+      "zh": "建立 API 用戶端，告訴它本機伺服器的 URL。"
+    },
+    {
+      "start": 428.25,
+      "end": 433.21,
+      "en": "And the port number is you can find from the R Docker desktop with running container.",
+      "zh": "連接埠可從 Docker Desktop 中執行的容器找到。"
+    },
+    {
+      "start": 433.21,
+      "end": 437.97,
+      "en": "And the port number is the default port number from localhost and give the module name in here.",
+      "zh": "使用 localhost 的預設連接埠，再填入模型名稱。"
+    },
+    {
+      "start": 438.21,
+      "end": 440.37,
+      "en": "So now we have a client object.",
+      "zh": "現在就有用戶端物件了。"
+    },
+    {
+      "start": 440.37,
+      "end": 446.77,
+      "en": "We can start reusing the same prompts and logic from our previous lecture that you can find in the program.cs",
+      "zh": "可以重用上一堂的相同提示詞與邏輯，在 TextCompletion 的 Program.cs"
+    },
+    {
+      "start": 446.77,
+      "end": 452.85,
+      "en": "of the text completion, we will develop all these use cases step by step, copy the codes from the",
+      "zh": "可以找到。我們會逐一開發這些案例，從"
+    },
+    {
+      "start": 452.85,
+      "end": 459.01,
+      "en": "text completion project and see the results using the provider and lemma 3.2 module.",
+      "zh": "TextCompletion 複製程式碼，觀察 Ollama 與 Llama 3.2 的結果。"
+    }
+  ]
+}

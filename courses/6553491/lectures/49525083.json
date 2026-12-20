@@ -1,0 +1,307 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525083",
+  "title": "How Does Retrieval-Augmented Generation (RAG) Work ?",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "77ba05c46de65713e8a5b62bfb070cf1b9eb11e46f42ff811a7e824467a15913",
+  "cues": [
+    {
+      "start": 0.24,
+      "end": 5.92,
+      "en": "In this video, we are going to learn the mechanics behind retrieval augmented generation.",
+      "zh": "這堂課會介紹檢索增強生成背後的運作機制。"
+    },
+    {
+      "start": 5.92,
+      "end": 8.76,
+      "en": "That means we will learn how does rake works.",
+      "zh": "也就是 RAG 如何運作。"
+    },
+    {
+      "start": 9.2,
+      "end": 13.44,
+      "en": "So we will be breaking down its core components in three distinct parts.",
+      "zh": "我們把核心流程分成三個部分。"
+    },
+    {
+      "start": 13.6,
+      "end": 17.52,
+      "en": "These are the ingestion, retrieval and generation.",
+      "zh": "分別是資料匯入、檢索與生成。"
+    },
+    {
+      "start": 17.8,
+      "end": 26.44,
+      "en": "These three steps are essential to understanding how rake pulls in data, process it and generate the accurate context aware responses.",
+      "zh": "這三個步驟能幫助理解 RAG 如何取得資料、處理資料，並產生準確、理解上下文的回應。"
+    },
+    {
+      "start": 26.8,
+      "end": 33.04,
+      "en": "So we can say that in the ingestion phase, we will collect and organize information into the knowledge base.",
+      "zh": "在資料匯入階段，蒐集並整理資訊，放進知識庫。"
+    },
+    {
+      "start": 33.32,
+      "end": 41.32,
+      "en": "And in the retrieval phase, we will basically pulling relevant information from the external sources and creating the prompt.",
+      "zh": "在檢索階段，從外部來源取得相關資訊，建立提示詞。"
+    },
+    {
+      "start": 41.52,
+      "end": 51.12,
+      "en": "That means in retrieval step we performing retrieval and augmented, which means it is combined step of retrieving documents and preparing the prompts.",
+      "zh": "也就是檢索步驟包含檢索與增強，結合取得文件和準備提示詞的工作。"
+    },
+    {
+      "start": 51.6,
+      "end": 58.72,
+      "en": "And after that we will go to the generation step that is using that information in order to generate response and return back.",
+      "zh": "接著進入生成階段，利用資訊產生回應，再傳回結果。"
+    },
+    {
+      "start": 59.28,
+      "end": 62.62,
+      "en": "So we will follow these three steps during this video.",
+      "zh": "這堂課會依照這三個步驟說明。"
+    },
+    {
+      "start": 62.62,
+      "end": 66.42,
+      "en": "And let me start with the first step, which is ingestion.",
+      "zh": "先從第一步資料匯入開始。"
+    },
+    {
+      "start": 66.42,
+      "end": 69.1,
+      "en": "Or we can call this step as indexing.",
+      "zh": "也可以稱為建立索引。"
+    },
+    {
+      "start": 69.42,
+      "end": 78.1,
+      "en": "This is the step where the system builds a knowledge base by collecting and organizing information from various sources in the ingestion step.",
+      "zh": "系統透過蒐集、整理不同來源的資訊，建立知識庫。"
+    },
+    {
+      "start": 78.14,
+      "end": 80.62,
+      "en": "First of all, we will collecting the data.",
+      "zh": "首先蒐集資料。"
+    },
+    {
+      "start": 80.94,
+      "end": 85.98,
+      "en": "The ingestion phase involves gathering information from a wide variety of sources.",
+      "zh": "資料匯入階段，會從各式各樣的來源蒐集資訊。"
+    },
+    {
+      "start": 86.1,
+      "end": 96.42,
+      "en": "This could include structured data from databases, unstructured data from documents, real time information from APIs, or any other form of relevant content.",
+      "zh": "可能是資料庫中的結構化資料、文件中的非結構化資料、API 的即時資訊，或其他相關內容。"
+    },
+    {
+      "start": 96.74000000000001,
+      "end": 99.42,
+      "en": "And after that, we will organize the information.",
+      "zh": "接著整理資訊。"
+    },
+    {
+      "start": 99.42,
+      "end": 103.25999999999999,
+      "en": "Once the data is collected, it needs to be organized.",
+      "zh": "蒐集資料後，必須加以整理。"
+    },
+    {
+      "start": 103.25999999999999,
+      "end": 106.66,
+      "en": "That makes it easily accessible for the retrieval step.",
+      "zh": "讓檢索步驟容易存取。"
+    },
+    {
+      "start": 107.1,
+      "end": 111.06,
+      "en": "This typically involves creating indexes with following this flow.",
+      "zh": "通常會按照這個流程建立索引。"
+    },
+    {
+      "start": 111.3,
+      "end": 117.58,
+      "en": "You can see that once collecting data in a document and organizing information, we basically separating",
+      "zh": "蒐集文件資料並整理後，"
+    },
+    {
+      "start": 117.58,
+      "end": 127.52,
+      "en": "the chunks and creating embeddings in order to indexing this information so that specific piece of information can be quickly identified when a query is made.",
+      "zh": "將內容切成文字區塊，產生嵌入向量並建立索引，讓查詢時能快速找到特定資訊。"
+    },
+    {
+      "start": 127.88,
+      "end": 134.32,
+      "en": "So this process involves creating numerical representation of the documents into vector databases.",
+      "zh": "這個過程會把文件的數值表示，放進向量資料庫。"
+    },
+    {
+      "start": 134.36,
+      "end": 140.04,
+      "en": "We will explain this topic later by building a comprehensive knowledge base during the ingestion.",
+      "zh": "之後會詳細說明；在資料匯入時建立完整知識庫，"
+    },
+    {
+      "start": 140.24,
+      "end": 143.07999999999998,
+      "en": "We set the foundation for the retrieval process.",
+      "zh": "就為檢索流程打好基礎。"
+    },
+    {
+      "start": 143.56,
+      "end": 146.04,
+      "en": "So now we can go to the retrieval process.",
+      "zh": "現在進入檢索流程。"
+    },
+    {
+      "start": 146.12,
+      "end": 154.48,
+      "en": "This step is crucial because this is where the system actively search for and pull the relevant information based on the user query.",
+      "zh": "這一步很重要，系統會依據使用者查詢，主動搜尋並取得相關資訊。"
+    },
+    {
+      "start": 154.96,
+      "end": 157.16,
+      "en": "And here how the retrieval process works.",
+      "zh": "檢索流程是這樣運作的。"
+    },
+    {
+      "start": 157.16,
+      "end": 161.24,
+      "en": "First of all, we will search the knowledge base during retrieval.",
+      "zh": "首先搜尋知識庫。"
+    },
+    {
+      "start": 161.28,
+      "end": 163.68,
+      "en": "The system search through the knowledge base.",
+      "zh": "系統會搜尋知識庫。"
+    },
+    {
+      "start": 164,
+      "end": 169.4,
+      "en": "This could be internal databases, documents or external sources like live APIs.",
+      "zh": "可能是內部資料庫、文件，或即時 API 等外部來源。"
+    },
+    {
+      "start": 169.8,
+      "end": 173,
+      "en": "And after that we will identify the relevant data.",
+      "zh": "接著找出相關資料。"
+    },
+    {
+      "start": 173.24,
+      "end": 180.08,
+      "en": "The retrieval system identifies and pulls the most relevant pieces of information related to users query.",
+      "zh": "檢索系統會找出並取得與使用者查詢最相關的資訊。"
+    },
+    {
+      "start": 180.48,
+      "end": 189.35,
+      "en": "This means the AI isn't just guessing based on its training data, it is pulling from real time and often proprietary data sources.",
+      "zh": "也就是 AI 不只依據訓練資料猜測，而會取得即時且經常屬於專有來源的資料。"
+    },
+    {
+      "start": 189.71,
+      "end": 199.07,
+      "en": "This is critical in fields like customer support, research, and enterprise applications where the AI needs to access specific and current information.",
+      "zh": "在客服、研究與企業應用等需要特定最新資訊的領域，這非常重要。"
+    },
+    {
+      "start": 199.47,
+      "end": 209.99,
+      "en": "For example, in a customer service scenario, the model could retrieve the specific troubleshooting steps from a product support document in order to help to resolve an issue.",
+      "zh": "例如在客服情境中，模型可從產品支援文件取得特定疑難排解步驟，協助解決問題。"
+    },
+    {
+      "start": 210.63,
+      "end": 215.15,
+      "en": "And the next step is generation, where we use the retrieval information.",
+      "zh": "下一步是生成，使用檢索到的資訊。"
+    },
+    {
+      "start": 215.15,
+      "end": 220.87,
+      "en": "That means after the relevant information has been retrieved, the next step is generation.",
+      "zh": "取得相關資訊後，就進入生成階段。"
+    },
+    {
+      "start": 221.15,
+      "end": 227.23,
+      "en": "The model now uses the retrieved data in order to create a well-structured and meaningful responses.",
+      "zh": "模型利用這些資料，產生結構清楚且有意義的回應。"
+    },
+    {
+      "start": 227.47,
+      "end": 237.67000000000002,
+      "en": "And first of all, we will, using the retrieve data, the generator, leverage the retrieved information to generate a response that directly addresses the user's query.",
+      "zh": "首先，生成器利用檢索資料，產生直接回答使用者查詢的內容。"
+    },
+    {
+      "start": 238.03,
+      "end": 243.73,
+      "en": "The model synthesized the retrieved information, Combining it into a coherent response.",
+      "zh": "模型將檢索資訊整合成連貫回應。"
+    },
+    {
+      "start": 244.09,
+      "end": 254.45,
+      "en": "For example, if a user asks for troubleshooting advice for a product, the generator can use the retrieved product manual data in order to form a solution.",
+      "zh": "例如，使用者詢問產品故障排除建議，生成器能使用查得的產品手冊資訊，提出解法。"
+    },
+    {
+      "start": 254.85,
+      "end": 262.89,
+      "en": "So that means after using the retrieve data, the second step could be combining knowledge in addition to the retrieved data.",
+      "zh": "使用檢索資料後，第二部分可以是結合原有知識。"
+    },
+    {
+      "start": 263.05,
+      "end": 272.05,
+      "en": "The system also relies on its own pre-trained knowledge in order to fill in the gaps and create a response that is both accurate and contextual.",
+      "zh": "系統也依靠預先訓練的知識填補空缺，產生準確又符合上下文的回應。"
+    },
+    {
+      "start": 272.53,
+      "end": 275.57,
+      "en": "The response is not just a copy paste from the source.",
+      "zh": "回應不只是從來源複製貼上。"
+    },
+    {
+      "start": 275.69,
+      "end": 280.53,
+      "en": "It is generated in a way that fits the context of the user's question.",
+      "zh": "而是依照使用者問題的上下文生成。"
+    },
+    {
+      "start": 281.25,
+      "end": 285.13,
+      "en": "So that means we will produce natural language output.",
+      "zh": "也就是產生自然語言輸出。"
+    },
+    {
+      "start": 285.37,
+      "end": 291.17,
+      "en": "The final result is a natural language response that is easy for the user to understand.",
+      "zh": "最終結果是使用者容易理解的自然語言回應。"
+    },
+    {
+      "start": 291.17,
+      "end": 302.37,
+      "en": "The generated result is a response that reads naturally and it is grounded in a real data, whether that data comes from a product, manual or database, or any external APIs.",
+      "zh": "生成的答案讀起來自然，並以真實資料為依據，不論來自產品手冊、資料庫或外部 API。"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524961",
+  "title": "What are Small Language Models (SLMs) ?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9e7e56fffde53f86a37c253bc5ede53059fb93d75204d9b79ef5a3c026c1610c",
+  "cues": [
+    {
+      "start": 0.28,
+      "end": 4.64,
+      "en": "In this video we are going to learn what is small language models.",
+      "zh": "這部影片會介紹小型語言模型。"
+    },
+    {
+      "start": 5.12,
+      "end": 10,
+      "en": "Small language models are smaller and more efficient version of large language models.",
+      "zh": "小型語言模型是大型語言模型規模較小、更有效率的版本。"
+    },
+    {
+      "start": 10.36,
+      "end": 17.4,
+      "en": "While they may have not the same scale and power, they retain many key functionalities like text generation,",
+      "zh": "雖然規模與能力可能不如大型模型，但仍保留許多核心功能，例如文字生成、"
+    },
+    {
+      "start": 17.4,
+      "end": 22.52,
+      "en": "classification, language understanding, but with significantly fewer parameters.",
+      "zh": "分類與語言理解，同時使用少得多的參數。"
+    },
+    {
+      "start": 23.04,
+      "end": 26.52,
+      "en": "This makes them faster, cheaper and more efficient to run.",
+      "zh": "因此執行速度更快、成本更低，也更有效率。"
+    },
+    {
+      "start": 27.16,
+      "end": 38.96,
+      "en": "Unlike regular large language models, which can have hundreds of billions of parameters, small language models operate with only millions of parameters and making them ideal for scenarios where the resources",
+      "zh": "一般大型語言模型可能有數千億個參數，小型語言模型則可能只有數百萬個參數，因此很適合"
+    },
+    {
+      "start": 38.96,
+      "end": 42.64,
+      "en": "are limited or where we need faster real time performance.",
+      "zh": "資源有限，或需要更快即時效能的情境。"
+    },
+    {
+      "start": 43.52,
+      "end": 46.44,
+      "en": "So why we use small language models?",
+      "zh": "那麼，為什麼要使用小型語言模型？"
+    },
+    {
+      "start": 46.76,
+      "end": 48.76,
+      "en": "The main reason is efficiency.",
+      "zh": "主要原因是效率。"
+    },
+    {
+      "start": 49.16,
+      "end": 59.48,
+      "en": "Large language models are incredibly powerful, but they also require a lot of computational power, memory, and storage, which can make them expensive and slow to run.",
+      "zh": "大型語言模型非常強大，但也需要大量運算能力、記憶體與儲存空間，可能導致成本高昂、執行緩慢。"
+    },
+    {
+      "start": 60.12,
+      "end": 66.04,
+      "en": "On the other hand, small language models are optimized for speed and lower resource consumption and",
+      "zh": "相較之下，小型語言模型針對速度與較低的資源消耗進行最佳化，"
+    },
+    {
+      "start": 66.04,
+      "end": 74.51,
+      "en": "making them ideal for scenarios like real time applications or edge computing, where we don't have the luxury of high performance hardware.",
+      "zh": "適合即時應用或邊緣運算等沒有高效能硬體可用的情境。"
+    },
+    {
+      "start": 75.03,
+      "end": 78.63,
+      "en": "So here you can see different large language models and parameters.",
+      "zh": "這裡可以看到不同大型語言模型及其參數數量。"
+    },
+    {
+      "start": 78.83,
+      "end": 84.23,
+      "en": "These are the ChatGPT for all has 170 trillion parameters.",
+      "zh": "投影片這裡列出 ChatGPT 4o 有 170 兆個參數（原字幕數字，待核對）。"
+    },
+    {
+      "start": 84.43,
+      "end": 88.03,
+      "en": "And Gemini has 540 billion parameters.",
+      "zh": "Gemini 有 5,400 億個參數。"
+    },
+    {
+      "start": 88.19,
+      "end": 91.15,
+      "en": "And llama has 70 billion parameters.",
+      "zh": "Llama 有 700 億個參數。"
+    },
+    {
+      "start": 91.35,
+      "end": 98.39,
+      "en": "But small language models are a few billion parameters and making the same operations with lower scale.",
+      "zh": "小型語言模型則有數十億個參數，以較小規模執行相同類型的操作。"
+    },
+    {
+      "start": 98.50999999999999,
+      "end": 109.03,
+      "en": "For example, Google Gamma has only 2 billion parameters and llama three has small version with 8 billion parameters, and Microsoft Pi three has 3.8 billion parameters.",
+      "zh": "例如 Google Gemma 只有 20 億個參數，Llama 3 有 80 億參數的小型版本，Microsoft Phi-3 則有 38 億個參數。"
+    },
+    {
+      "start": 109.03,
+      "end": 113.43,
+      "en": "And performing the similar tasks like text generation, classification and so on.",
+      "zh": "能執行文字生成、分類等類似任務。"
+    },
+    {
+      "start": 113.87,
+      "end": 120.27,
+      "en": "So that means small language models are also cost effective, especially for companies or projects that",
+      "zh": "因此，小型語言模型也很符合成本效益，尤其適合那些"
+    },
+    {
+      "start": 120.27,
+      "end": 128.63,
+      "en": "don't need the full capabilities of and large language model, but still require some level of natural language understanding or generation.",
+      "zh": "不需要完整大型語言模型能力，但仍需要一定自然語言理解或生成能力的公司與專案。"
+    },
+    {
+      "start": 128.75,
+      "end": 131.79,
+      "en": "You can see the comparison of the small language models in here.",
+      "zh": "這裡可以看到不同小型語言模型的比較，"
+    },
+    {
+      "start": 131.91,
+      "end": 132.63,
+      "en": "Pi three.",
+      "zh": "包括 Phi-3、"
+    },
+    {
+      "start": 132.67,
+      "end": 134.63,
+      "en": "Gamma and Lambda three.",
+      "zh": "Gemma 與 Llama 3"
+    },
+    {
+      "start": 134.63,
+      "end": 137.15,
+      "en": "Small versions with different categories.",
+      "zh": "的小型版本，並依不同面向分類。"
+    }
+  ]
+}

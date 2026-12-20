@@ -1,0 +1,88 @@
+{
+  "courseId": "6553491",
+  "scope": "Non-video activities; metadata only, without fixed video captions",
+  "counts": {
+    "quiz": 7,
+    "rolePlay": 6
+  },
+  "items": [
+    {
+      "itemId": "7169741",
+      "title": "LLM Quiz",
+      "section": 2,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15261",
+      "title": "Explaining Core GenAI Concepts to a Senior Manager",
+      "section": 2,
+      "kind": "role-play"
+    },
+    {
+      "itemId": "7169745",
+      "title": "LLM Provider Quiz",
+      "section": 4,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15263",
+      "title": "Recommending an AI Provider Strategy for a New Project",
+      "section": 4,
+      "kind": "role-play"
+    },
+    {
+      "itemId": "7169781",
+      "title": "Develop LLM Quiz",
+      "section": 5,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15264",
+      "title": "Brainstorming AI Features for a Customer Support Portal",
+      "section": 5,
+      "kind": "role-play"
+    },
+    {
+      "itemId": "7169789",
+      "title": "Embeddings Quiz",
+      "section": 6,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15266",
+      "title": "Pitching Semantic Search to a Business Leader",
+      "section": 6,
+      "kind": "role-play"
+    },
+    {
+      "itemId": "7169791",
+      "title": "RAG Quiz",
+      "section": 7,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15269",
+      "title": "Proposing a RAG Architecture to Fix a Failing Chatbot",
+      "section": 7,
+      "kind": "role-play"
+    },
+    {
+      "itemId": "7636103",
+      "title": "Image Analysis Quiz",
+      "section": 8,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "7169799",
+      "title": "eShop AI Integration Project Quiz",
+      "section": 9,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "15271",
+      "title": "eShop Semantic Search: Final Project Demo to the CTO",
+      "section": 9,
+      "kind": "role-play"
+    }
+  ]
+}

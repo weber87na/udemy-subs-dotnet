@@ -1,0 +1,505 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525069",
+  "title": "Develop .NET AI Vector Search App w/ Ollama and all-minilm embedding model",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "06ec0bcbe53466970cb1cb9d59074a641176616dc11b70dd172da55c6501f841",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 2.48,
+      "en": "In this video we are going to develop.",
+      "zh": "這堂課要開發"
+    },
+    {
+      "start": 2.72,
+      "end": 8.64,
+      "en": "Net AI vector search application with using the lemma and all mini LLM embedding model.",
+      "zh": "使用 Ollama 與 all-minilm 嵌入模型的 .NET AI 向量搜尋應用程式。"
+    },
+    {
+      "start": 9.04,
+      "end": 20.8,
+      "en": "Our goal is to complete the switch our application from using a cloud provider, which is the GitHub models, OpenAI models to a hundred local private AI model running with Ohyama.",
+      "zh": "目標是從 GitHub Models 的 OpenAI 雲端模型，完全切換到透過 Ollama 執行的百分之百本機私有 AI 模型。"
+    },
+    {
+      "start": 21.2,
+      "end": 26.24,
+      "en": "And you are going to be surprised at how little code we need to change to make this happen.",
+      "zh": "你會驚訝，為此需要修改的程式碼非常少。"
+    },
+    {
+      "start": 26.44,
+      "end": 33.76,
+      "en": "This is where a good architecture truly shines with using Microsoft Extensions, AI and vector embedding abstractions.",
+      "zh": "這正是良好架構，以及 Microsoft.Extensions.AI 和嵌入向量抽象層發揮作用的地方。"
+    },
+    {
+      "start": 34.04,
+      "end": 38,
+      "en": "So now I have created the new console application for the Alma.",
+      "zh": "我已建立新的 Ollama 主控台應用程式。"
+    },
+    {
+      "start": 38.2,
+      "end": 44.84,
+      "en": "If you look at our dotnet solution, you can see that under the section six vectors, I have created",
+      "zh": "在 .NET 方案中，第六章的 Vectors 資料夾底下，"
+    },
+    {
+      "start": 44.88,
+      "end": 52.76,
+      "en": "a new vector search underscore console application that we are going to develop similar vector search operations with Alma.",
+      "zh": "建立了 VectorSearch_Ollama，會用 Ollama 開發相同的向量搜尋操作。"
+    },
+    {
+      "start": 53.04,
+      "end": 57.36,
+      "en": "First of all, we need to ensure our local AI server is up and running.",
+      "zh": "首先，確認本機 AI 伺服器正在執行。"
+    },
+    {
+      "start": 57.56,
+      "end": 65.23,
+      "en": "So make sure you have Docker at the sub started and after that you can also make sure that your container is up and running.",
+      "zh": "確認 Docker Desktop 已啟動，容器也正在執行。"
+    },
+    {
+      "start": 65.39,
+      "end": 72.47,
+      "en": "I am going to start the container under my Docker desktop and if you go to the exact column, you can",
+      "zh": "我在 Docker Desktop 啟動容器，然後到 Exec 分頁，"
+    },
+    {
+      "start": 72.67,
+      "end": 78.31,
+      "en": "write the list command and make sure that you have downloaded embedding modules.",
+      "zh": "輸入 list 命令，確認已下載嵌入模型。"
+    },
+    {
+      "start": 78.39,
+      "end": 80.63,
+      "en": "So I'm going to right click and paste in here.",
+      "zh": "我按右鍵貼到這裡。"
+    },
+    {
+      "start": 80.87,
+      "end": 88.07,
+      "en": "So if you write the column list you can see that I have already downloaded all mini LM embedding module from the container.",
+      "zh": "輸入 ollama list，可以看到容器裡已下載 all-minilm 嵌入模型。"
+    },
+    {
+      "start": 88.31,
+      "end": 99.78999999999999,
+      "en": "But if you don't download this container before you can come here and write pull all mini LM and this will be download the embedding module.",
+      "zh": "如果還沒下載，可以輸入 ollama pull all-minilm，下載嵌入模型。"
+    },
+    {
+      "start": 99.78999999999999,
+      "end": 106.83,
+      "en": "And after that you can write again list and make sure that you have an embedding model which name is all mini LM.",
+      "zh": "再執行 list，確認清單中有名為 all-minilm 的模型。"
+    },
+    {
+      "start": 107.27000000000001,
+      "end": 112.87,
+      "en": "And if you go to the R walmart.com you can access the embedding modules.",
+      "zh": "也可以到 ollama.com 查看嵌入模型。"
+    },
+    {
+      "start": 112.91,
+      "end": 114.31,
+      "en": "Go to the models.",
+      "zh": "前往 Models。"
+    },
+    {
+      "start": 114.47,
+      "end": 120.73,
+      "en": "And if you filter by embedding here you can see a mini modules under the ecosystem.",
+      "zh": "以 Embedding 篩選，就能看到生態系中的嵌入模型。"
+    },
+    {
+      "start": 120.89,
+      "end": 130.05,
+      "en": "And we are going to use all mini alarm, because all mini alarm is a lightweight embedding model and it is perfect for local vector search scenarios.",
+      "zh": "我們使用 all-minilm，因為它是輕量的嵌入模型，非常適合本機向量搜尋。"
+    },
+    {
+      "start": 130.05,
+      "end": 134.41,
+      "en": "You can confirm it is installation by rerunning the list command.",
+      "zh": "重新執行 list，就能確認已安裝。"
+    },
+    {
+      "start": 134.65,
+      "end": 144.81,
+      "en": "If you don't have a mini alarm in your list, please go to this page and run all mini alarm command into your container from the Docker desktop.",
+      "zh": "如果清單中沒有 all-minilm，請到這個頁面，將 all-minilm 的命令放進 Docker Desktop 的容器執行。"
+    },
+    {
+      "start": 145.13,
+      "end": 151.69,
+      "en": "And after installing and running up and running our embedding module and container, we can go to the development.",
+      "zh": "嵌入模型安裝好，容器也啟動後，就可以開發。"
+    },
+    {
+      "start": 151.69,
+      "end": 159.05,
+      "en": "Please open the our solution and go to the Vector Search Underscore Console application and go to the Program.cs.",
+      "zh": "開啟方案，到 VectorSearch_Ollama 主控台應用程式的 Program.cs。"
+    },
+    {
+      "start": 159.32999999999998,
+      "end": 162.25,
+      "en": "First of all we need to install the required packages.",
+      "zh": "首先安裝必要套件。"
+    },
+    {
+      "start": 162.49,
+      "end": 168.05,
+      "en": "And our package list is almost identical to the last project that we have developed in the vector search.",
+      "zh": "套件清單幾乎和上一個 VectorSearch 專案相同。"
+    },
+    {
+      "start": 168.09,
+      "end": 178.8,
+      "en": "For that purpose, I am going to double click the vector search project file and copy this item group and paste into our R console application project file.",
+      "zh": "按兩下 VectorSearch 專案檔，複製 ItemGroup，貼到新主控台應用程式的專案檔。"
+    },
+    {
+      "start": 179.32,
+      "end": 182.24,
+      "en": "And here you can see that I have installed the required package.",
+      "zh": "這裡已安裝必要套件。"
+    },
+    {
+      "start": 182.24,
+      "end": 185.28,
+      "en": "Copy and paste from the vector source to vector search lemma.",
+      "zh": "從 VectorSearch 複製貼到 VectorSearch_Ollama。"
+    },
+    {
+      "start": 185.56,
+      "end": 190.68,
+      "en": "But instead of we are using the OpenAI packages I am going to delete this row.",
+      "zh": "但這次不使用 OpenAI 套件，所以刪除這一行。"
+    },
+    {
+      "start": 190.76,
+      "end": 198,
+      "en": "And instead of that we are going to install a lemma sharp library to communicate with our local lemma server.",
+      "zh": "改安裝 OllamaSharp 程式庫，與本機 Ollama 伺服器通訊。"
+    },
+    {
+      "start": 198.32,
+      "end": 210,
+      "en": "And the other package like vector abstractions and semantic kernel in memory remain the same, since we are using the abstractions to communicate with the vector databases.",
+      "zh": "其他向量抽象層與 Semantic Kernel 記憶體內套件不變，因為使用抽象層與向量資料庫通訊。"
+    },
+    {
+      "start": 210,
+      "end": 217.72,
+      "en": "So now I am going to right click dependencies and manage NuGet packages and browse for the lemma sharp",
+      "zh": "在 Dependencies 按右鍵，選 Manage NuGet Packages，搜尋 OllamaSharp，"
+    },
+    {
+      "start": 219.44,
+      "end": 224.04,
+      "en": "and install these packages under our Vector Search Console application.",
+      "zh": "安裝到 VectorSearch 主控台應用程式。"
+    },
+    {
+      "start": 224.04,
+      "end": 228.4,
+      "en": "If you double click the project file, you can see that we have added the lemma sharp.",
+      "zh": "按兩下專案檔，可以看到已加入 OllamaSharp。"
+    },
+    {
+      "start": 228.6,
+      "end": 230.32,
+      "en": "So I am going to put in here.",
+      "zh": "我將它放在這裡。"
+    },
+    {
+      "start": 230.56,
+      "end": 237.51,
+      "en": "So basically we use when we are communicating with the ulama instead of we are using Microsoft extensions.",
+      "zh": "與 Ollama 通訊時，不使用 Microsoft.Extensions.AI.Ollama，"
+    },
+    {
+      "start": 237.55,
+      "end": 238.51,
+      "en": "AI ulama.",
+      "zh": "也就是那個 Ollama 套件。"
+    },
+    {
+      "start": 238.67000000000002,
+      "end": 240.55,
+      "en": "That package is depreciated.",
+      "zh": "那個套件已被淘汰。"
+    },
+    {
+      "start": 240.59,
+      "end": 244.35,
+      "en": "We are going to download this package to use these ulama interactions.",
+      "zh": "我們下載這個套件，處理 Ollama 互動。"
+    },
+    {
+      "start": 244.51,
+      "end": 248.19,
+      "en": "So after installing the required packages we can go to the Program.cs.",
+      "zh": "安裝必要套件後，到 Program.cs。"
+    },
+    {
+      "start": 248.39,
+      "end": 255.07,
+      "en": "And first of all I am going to reuse the movie entity which is our data model from our previous vector search demo.",
+      "zh": "先重用之前向量搜尋示範的電影實體，也就是資料模型。"
+    },
+    {
+      "start": 255.27,
+      "end": 258.23,
+      "en": "But we will place it under the our console application.",
+      "zh": "把它放進新的主控台應用程式。"
+    },
+    {
+      "start": 258.23,
+      "end": 259.07,
+      "en": "For that purpose.",
+      "zh": "為此，"
+    },
+    {
+      "start": 259.07,
+      "end": 264.71,
+      "en": "I am going to copy the whole class and paste under the Vector Search Console application.",
+      "zh": "複製整個類別，貼到 VectorSearch 主控台應用程式。"
+    },
+    {
+      "start": 264.75,
+      "end": 266.91,
+      "en": "Here you can see the our movie class.",
+      "zh": "這裡是 Movie 類別。"
+    },
+    {
+      "start": 267.15,
+      "end": 272.31,
+      "en": "And first of all, in this class I am going to change the namespace according to our project name.",
+      "zh": "首先依照專案名稱，更改命名空間。"
+    },
+    {
+      "start": 272.31,
+      "end": 279.95,
+      "en": "Come here and change the namespace to match folder structure which is a vector search underscore Olema and say this movie class.",
+      "zh": "到這裡，將命名空間改成符合資料夾結構的 VectorSearch_Ollama，再儲存 Movie 類別。"
+    },
+    {
+      "start": 280.19,
+      "end": 284.71,
+      "en": "And after that we can go to the program says that we have developed our actual logic.",
+      "zh": "接著到 Program.cs，開發實際邏輯。"
+    },
+    {
+      "start": 284.90999999999997,
+      "end": 290.99,
+      "en": "And in here I am going to copy the entire logic from our previous project, which is our vector search",
+      "zh": "我從之前的 VectorSearch 專案，複製全部邏輯，"
+    },
+    {
+      "start": 291.03,
+      "end": 298.26,
+      "en": "program sees the vector store creation, the loop to populate it, and the search query and the code to display the result.",
+      "zh": "包括建立向量儲存庫、填入資料的迴圈、搜尋查詢，以及顯示結果的程式。"
+    },
+    {
+      "start": 298.38,
+      "end": 304.34,
+      "en": "So in our program, yes, we can totally copy all the codes and paste into the ulama.",
+      "zh": "在 Program.cs 中，可以完整複製這些程式碼，貼進 Ollama 專案。"
+    },
+    {
+      "start": 304.66,
+      "end": 306.94,
+      "en": "Remove this one and paste in here.",
+      "zh": "移除這段，再貼到這裡。"
+    },
+    {
+      "start": 307.26,
+      "end": 310.34,
+      "en": "So as you can see that we have copied the whole codes.",
+      "zh": "可以看到，全部程式碼已複製。"
+    },
+    {
+      "start": 312.98,
+      "end": 316.5,
+      "en": "And after that I am going to change some codes in here.",
+      "zh": "接著修改部分內容。"
+    },
+    {
+      "start": 316.5,
+      "end": 322.3,
+      "en": "First of all I don't need to get any credentials since we are using a local container.",
+      "zh": "首先，因為使用本機容器，不需要取得認證資料。"
+    },
+    {
+      "start": 322.3,
+      "end": 324.46,
+      "en": "So I am going to delete these codes.",
+      "zh": "因此刪除這些程式碼。"
+    },
+    {
+      "start": 324.46,
+      "end": 329.66,
+      "en": "And also I don't need the configuration using statement and also configuration packages.",
+      "zh": "也不需要 Configuration 的 using 陳述式與套件。"
+    },
+    {
+      "start": 329.82,
+      "end": 333.06,
+      "en": "For that purpose we can double click the project file.",
+      "zh": "按兩下專案檔，"
+    },
+    {
+      "start": 333.06,
+      "end": 340.7,
+      "en": "And I am going to delete this configuration and User secrets packages from our console application.",
+      "zh": "從主控台應用程式移除設定與 User Secrets 套件。"
+    },
+    {
+      "start": 340.7,
+      "end": 343.58,
+      "en": "So make it more simpler our packages.",
+      "zh": "讓套件清單更簡單。"
+    },
+    {
+      "start": 343.58,
+      "end": 345.38,
+      "en": "And if you go back to programs yes.",
+      "zh": "再回到 Program.cs。"
+    },
+    {
+      "start": 345.42,
+      "end": 350.38,
+      "en": "Now we can directly generate our embeddings using the embedding generator.",
+      "zh": "現在能直接透過嵌入向量產生器，產生嵌入向量。"
+    },
+    {
+      "start": 350.38,
+      "end": 356.92,
+      "en": "But this time, instead of we are using the OpenAI client, I am going to delete this code and I am",
+      "zh": "不過這次不使用 OpenAIClient，我將這段刪除，"
+    },
+    {
+      "start": 356.92,
+      "end": 366.04,
+      "en": "going to use naive API client and passing the URI in here, which is our indicating container from the Docker Hub.",
+      "zh": "改用 OllamaApiClient，傳入 URI，指向我們的 Docker 容器。"
+    },
+    {
+      "start": 366.08,
+      "end": 369.68,
+      "en": "The port name is default port name and this is the our localhost.",
+      "zh": "使用預設連接埠與 localhost，"
+    },
+    {
+      "start": 369.68,
+      "end": 378.76,
+      "en": "Exposing our Docker container and give the name of the our model which is the all mini LLM representing our embedding model.",
+      "zh": "對應 Docker 容器公開的服務，再指定模型名稱 all-minilm，也就是嵌入模型。"
+    },
+    {
+      "start": 378.76,
+      "end": 384.96,
+      "en": "And we will be creating a client API and accessing the embedding generator as a generator variable.",
+      "zh": "建立 API 用戶端後，取得嵌入向量產生器，存進 generator 變數。"
+    },
+    {
+      "start": 384.96,
+      "end": 385.84,
+      "en": "And that's it.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 385.88,
+      "end": 389.8,
+      "en": "We only change the embedding generator from GitHub models to Oyama.",
+      "zh": "只把嵌入向量產生器從 GitHub Models 換成 Ollama。"
+    },
+    {
+      "start": 390.08,
+      "end": 396.52,
+      "en": "And that's the only change we need to make because we wrote our code against the embedding generator interface.",
+      "zh": "這是唯一需要的變更，因為程式是針對嵌入向量產生器介面撰寫。"
+    },
+    {
+      "start": 396.76,
+      "end": 400.36,
+      "en": "And all we have to do is provide a different implementation.",
+      "zh": "只需提供不同實作。"
+    },
+    {
+      "start": 400.4,
+      "end": 407.28,
+      "en": "The rest of our application, the data population, the surging, the result handling remains completely untouched.",
+      "zh": "資料填入、搜尋、結果處理等其餘應用程式內容，都完全不用改。"
+    },
+    {
+      "start": 407.44,
+      "end": 411.35,
+      "en": "This is the power of the flexibility that good abstraction gives us.",
+      "zh": "這就是良好抽象層提供的彈性。"
+    },
+    {
+      "start": 411.63,
+      "end": 421.71,
+      "en": "So now, after completed, our program says, I am going to run this vector search on my application, right click and set a startup project and run this application.",
+      "zh": "完成 Program.cs 後，在 VectorSearch_Ollama 按右鍵，設為啟始專案並執行。"
+    },
+    {
+      "start": 422.03,
+      "end": 428.83,
+      "en": "When our Docker desktop is up and running, we will see how we can apply vector search operation.",
+      "zh": "Docker Desktop 啟動後，就能看看向量搜尋結果。"
+    },
+    {
+      "start": 428.87,
+      "end": 433.03,
+      "en": "Here you can see that this will be returned interstellar and inception.",
+      "zh": "這裡傳回 Interstellar 與 Inception。"
+    },
+    {
+      "start": 433.03,
+      "end": 438.83,
+      "en": "Because our last user query is a science fiction movie about space travel.",
+      "zh": "因為上一個查詢是「關於太空旅行的科幻電影」。"
+    },
+    {
+      "start": 439.07,
+      "end": 450.67,
+      "en": "And if we come here and change our user query and run again, you can see that this time we will see the title comes Lion King and Shrek.",
+      "zh": "若回來更改查詢並再次執行，這次就會看到 The Lion King 與 Shrek。"
+    },
+    {
+      "start": 451.07,
+      "end": 462.35,
+      "en": "As you can see that we get the same semantic relevance result for the family friendly movie, but this time the entire process from generating the embeddings to performing the search happened right here",
+      "zh": "同樣取得符合「適合全家觀賞的電影」的語意相關結果，但這次從產生嵌入向量到搜尋的整個過程，"
+    },
+    {
+      "start": 462.35,
+      "end": 463.90999999999997,
+      "en": "on our local machine.",
+      "zh": "都發生在本機電腦。"
+    },
+    {
+      "start": 463.95,
+      "end": 468.55,
+      "en": "No data ever left our computer and no API calls were made to the cloud.",
+      "zh": "資料沒有離開電腦，也沒有呼叫雲端 API。"
+    }
+  ]
+}

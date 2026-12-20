@@ -1,0 +1,175 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524971",
+  "title": "Unified AI building blocks: Microsoft.Extensions.AI (MEAI)",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "17471e4f3d247569012ff105dca205f8b4453ba1e5b7a316e43af376094b4eb7",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 11.36,
+      "en": "In this video, we are going to learn Microsoft's Extensions AI library, and this library includes a set of unified abstractions designed to bring generative AI capabilities into the.",
+      "zh": "這部影片會介紹 Microsoft.Extensions.AI 程式庫，它包含一組統一抽象層，讓生成式 AI 能力進入"
+    },
+    {
+      "start": 11.36,
+      "end": 12.48,
+      "en": "Net applications.",
+      "zh": ".NET 應用程式。"
+    },
+    {
+      "start": 12.76,
+      "end": 23.16,
+      "en": "These libraries let you build AI solutions with minimal concern for the underlying service provider, whether it is Azure, OpenAI, OpenAI, or local installation.",
+      "zh": "透過這些程式庫建立 AI 解決方案時，不必太在意底層服務提供者，無論是 Azure OpenAI、OpenAI 或本機安裝。"
+    },
+    {
+      "start": 23.6,
+      "end": 25.64,
+      "en": "So here you can see the illustration.",
+      "zh": "這裡可以看到示意圖。"
+    },
+    {
+      "start": 25.64,
+      "end": 33.76,
+      "en": "As you can see that Microsoft's Extensions AI library acts as a bridge between your application and various AI services.",
+      "zh": "Microsoft.Extensions.AI 程式庫就像應用程式與各種 AI 服務之間的橋梁。"
+    },
+    {
+      "start": 34.08,
+      "end": 40.36,
+      "en": "Rather than coding directly against a vendor specific API, you work with the high level interfaces",
+      "zh": "不必直接針對特定廠商的 API 撰寫程式，而是使用高層介面，"
+    },
+    {
+      "start": 40.36,
+      "end": 49.92,
+      "en": "like iChat client I embedding client interfaces, and this ensures you can swap out any AI provider without rewriting connection codes.",
+      "zh": "例如 IChatClient 與 IEmbeddingClient 等介面，因此切換 AI 提供者時，不需要重寫連線程式碼。"
+    },
+    {
+      "start": 50.32,
+      "end": 52.44,
+      "en": "So this diagram illustrates an example.",
+      "zh": "這張圖展示了一個例子。"
+    },
+    {
+      "start": 52.44,
+      "end": 63.2,
+      "en": "For example, this is your code and you call the I client interface from the Microsoft Extensions AI including standard interface for chat embedding and tool calling.",
+      "zh": "這是你的程式碼，呼叫 Microsoft.Extensions.AI 的用戶端介面，當中有聊天、嵌入與工具呼叫的標準介面。"
+    },
+    {
+      "start": 63.48,
+      "end": 69.88,
+      "en": "And the provider implementation can be Azure AI or Azure, OpenAI or any other vendors.",
+      "zh": "提供者實作可以來自 Azure AI、Azure OpenAI，或其他廠商。"
+    },
+    {
+      "start": 69.88,
+      "end": 79,
+      "en": "Because everything referenced with the same abstraction definition your application remain flexible and future proof and you can easily change your provider.",
+      "zh": "因為所有實作都參照相同的抽象定義，應用程式能保持彈性，也方便未來切換提供者，"
+    },
+    {
+      "start": 79,
+      "end": 79.08,
+      "en": "Either.",
+      "zh": "同樣不受限制。"
+    },
+    {
+      "start": 79.52,
+      "end": 82.08,
+      "en": "So we will work with the abstractions using these.",
+      "zh": "所以，我們會使用這些抽象層，"
+    },
+    {
+      "start": 82.08,
+      "end": 93.88,
+      "en": "Microsoft's extension API and these abstractions can be a chat, for example, chat for the question answering or conversation based usage, such as retrieving data or summarizing context.",
+      "zh": "透過 Microsoft.Extensions.AI 實作聊天，例如問答或多輪對話，也能擷取資料或摘要上下文。"
+    },
+    {
+      "start": 93.92,
+      "end": 101.28,
+      "en": "Or we can use embedding generation to power the vector search and letting us find semantic match in a large corporate.",
+      "zh": "也可以利用嵌入向量來支援向量搜尋，在大量文字資料中找出語意相符的內容。"
+    },
+    {
+      "start": 101.56,
+      "end": 107.12,
+      "en": "And also we can use tool calling to let the AI call out other services or APIs.",
+      "zh": "還能使用工具呼叫，讓 AI 呼叫其他服務或 API。"
+    },
+    {
+      "start": 107.36,
+      "end": 114.16,
+      "en": "With using the Microsoft Extension AI, we can code these features in a consistent manner across different providers.",
+      "zh": "透過 Microsoft.Extensions.AI，就能以一致方式跨不同提供者實作這些功能。"
+    },
+    {
+      "start": 114.6,
+      "end": 117.68,
+      "en": "So here you can see an example of the chat client.",
+      "zh": "這裡可以看到聊天用戶端的例子。"
+    },
+    {
+      "start": 117.92,
+      "end": 120.92,
+      "en": "As you can see that the chat client is definition in here.",
+      "zh": "聊天用戶端的定義就在這裡。"
+    },
+    {
+      "start": 120.92,
+      "end": 124.16,
+      "en": "First of all we can referencing a chat interface.",
+      "zh": "首先參照 IChatClient 介面。"
+    },
+    {
+      "start": 124.16,
+      "end": 128.76,
+      "en": "And you can inject or instantiate one client class for the local development.",
+      "zh": "可以為本機開發注入或建立一個用戶端類別的執行個體。"
+    },
+    {
+      "start": 128.88,
+      "end": 131.6,
+      "en": "In local development we can use chat client.",
+      "zh": "本機開發時可以使用聊天用戶端，"
+    },
+    {
+      "start": 131.72,
+      "end": 135.32,
+      "en": "And also in production we can use Azure AI chat client.",
+      "zh": "正式環境則可以使用 Azure AI 聊天用戶端。"
+    },
+    {
+      "start": 135.48,
+      "end": 139.32,
+      "en": "So this will be a range inside of the dotnet application.",
+      "zh": "這些都能在 .NET 應用程式內安排。"
+    },
+    {
+      "start": 139.32,
+      "end": 146.68,
+      "en": "By using the chat client and using the Microsoft Extensions library and both class implement a chat client interface.",
+      "zh": "透過聊天用戶端與 Microsoft.Extensions.AI 程式庫，兩個類別都實作 IChatClient 介面。"
+    },
+    {
+      "start": 146.68,
+      "end": 151.36,
+      "en": "So your code that calls to get response async method remains unchanged.",
+      "zh": "因此，呼叫 GetResponseAsync 方法的程式碼不需要變更。"
+    },
+    {
+      "start": 151.36,
+      "end": 158.64,
+      "en": "So during the course we will use chat client for local development and we will use Microsoft Extension AI abstractions.",
+      "zh": "課程中會使用聊天用戶端進行本機開發，並搭配 Microsoft.Extensions.AI 抽象層。"
+    }
+  ]
+}

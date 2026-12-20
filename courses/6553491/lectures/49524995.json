@@ -1,0 +1,427 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524995",
+  "title": "Download Ollama and llama3.2, all-minilm models with Docker",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e44503a05cd2e6c70fa455d84413d5534b186d9ded814b0bd62facf07173c840",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.24,
+      "en": "In this video we are going to download a container into our Docker desktop.",
+      "zh": "這部影片會在 Docker Desktop 下載一個容器。"
+    },
+    {
+      "start": 5.48,
+      "end": 13.08,
+      "en": "That means we will walk through the steps to set up the Olema, which is a local AI environment that runs seamlessly on Docker.",
+      "zh": "也就是逐步建立 Ollama 這個能在 Docker 中執行的本機 AI 環境。"
+    },
+    {
+      "start": 13.36,
+      "end": 19.36,
+      "en": "By the end, you will have a container up and running ready to pull and manage different AI models.",
+      "zh": "完成後，就會有正在執行的容器，可以拉取與管理不同 AI 模型。"
+    },
+    {
+      "start": 20.08,
+      "end": 26.64,
+      "en": "So now let me open the Walmart.com, which is illustrating our everything that we are going to use.",
+      "zh": "現在開啟 ollama.com，這裡展示了會使用的內容。"
+    },
+    {
+      "start": 26.64,
+      "end": 29.72,
+      "en": "So we can download the Olema in our local computer.",
+      "zh": "可以直接把 Ollama 下載到本機電腦，"
+    },
+    {
+      "start": 29.72,
+      "end": 31.08,
+      "en": "We click this button.",
+      "zh": "按這個按鈕即可。"
+    },
+    {
+      "start": 31.08,
+      "end": 38.32,
+      "en": "Or we can use Docker Desktop in order to use containerize Olema container into our local computer.",
+      "zh": "也可以透過 Docker Desktop，在本機使用容器化的 Ollama。"
+    },
+    {
+      "start": 38.52,
+      "end": 41.08,
+      "en": "So we will prefer to use Docker environment.",
+      "zh": "我們會選擇 Docker 環境，"
+    },
+    {
+      "start": 41.28,
+      "end": 46.08,
+      "en": "We want to full control over the AI stack and we need work offline.",
+      "zh": "因為希望完全掌控 AI 技術堆疊，也需要離線工作，"
+    },
+    {
+      "start": 46.08,
+      "end": 50.32,
+      "en": "And we have privacy concerns about sending data to cloud services.",
+      "zh": "而且對把資料送到雲端服務有隱私考量。"
+    },
+    {
+      "start": 50.32,
+      "end": 57.76,
+      "en": "For that reason we are going to use Olema in our local computer and we will activate this Olema into our Docker desktop.",
+      "zh": "所以要在本機使用 Ollama，並在 Docker Desktop 啟動它。"
+    },
+    {
+      "start": 58,
+      "end": 68.32,
+      "en": "Before that, you have to download Docker desktop under your computer and after that, you can access the Docker desktop and open your Docker desktop into your local environment.",
+      "zh": "在這之前，必須先下載 Docker Desktop，然後在本機環境開啟它。"
+    },
+    {
+      "start": 68.44,
+      "end": 76.96000000000001,
+      "en": "After starting Docker Desktop into your computer, the next step is we are going to run and download our container into Docker desktop.",
+      "zh": "電腦啟動 Docker Desktop 後，下一步就是下載並執行容器。"
+    },
+    {
+      "start": 77.08,
+      "end": 81.64,
+      "en": "For that reason, I'm going to open the Docker Hub and search for the container.",
+      "zh": "為此，我開啟 Docker Hub，搜尋這個容器。"
+    },
+    {
+      "start": 81.84,
+      "end": 90.44,
+      "en": "And this is the official container under the club that we are going to use this container in order to access and interact with the LMS.",
+      "zh": "這是要使用的官方容器映像，用來存取並與 LLM 互動。"
+    },
+    {
+      "start": 90.56,
+      "end": 97.36,
+      "en": "In this page we are going to use docker run command in order to create a container into our local environment.",
+      "zh": "這個頁面會使用 docker run 命令，在本機建立容器。"
+    },
+    {
+      "start": 97.36,
+      "end": 101.56,
+      "en": "Here you can see the command in here we are going to use CPU only.",
+      "zh": "這裡可以看到命令，我們會使用僅 CPU 的設定。"
+    },
+    {
+      "start": 101.75999999999999,
+      "end": 106.08,
+      "en": "And I'm going to copy this command and open a PowerShell window.",
+      "zh": "先複製命令，再開啟 PowerShell 視窗，"
+    },
+    {
+      "start": 106.84,
+      "end": 109.72,
+      "en": "And here you can see that I'm going to paste in here.",
+      "zh": "然後貼到這裡。"
+    },
+    {
+      "start": 110.28,
+      "end": 116.8,
+      "en": "So we are going to use Docker run command T means that this is running on the detached mode dash v.",
+      "zh": "使用 docker run，其中 -d 表示以背景分離模式執行；-v"
+    },
+    {
+      "start": 116.84,
+      "end": 124.56,
+      "en": "And giving this path means that we are going to create a Docker volume to persist the configuration and the models to download.",
+      "zh": "後面的路徑則用來建立 Docker 磁碟區，持久儲存設定與下載的模型。"
+    },
+    {
+      "start": 124.56,
+      "end": 131.52,
+      "en": "So this is important to pass this dash V in order to create volume and store all of the models inside of this volume.",
+      "zh": "所以傳入 -v 很重要，它會建立磁碟區，並將所有模型存放在裡面。"
+    },
+    {
+      "start": 131.68,
+      "end": 137.04,
+      "en": "And Dash P is defining the port number which is the default port number 11434.",
+      "zh": "-p 則指定連接埠，預設是 11434。"
+    },
+    {
+      "start": 137.07999999999998,
+      "end": 143.6,
+      "en": "And we are exposing this port number into our local computer and the stage name, and give this container as a name.",
+      "zh": "把這個連接埠對應到本機，再用 --name 指定容器名稱。"
+    },
+    {
+      "start": 143.6,
+      "end": 149.52,
+      "en": "And the last configuration is Olema Olema, which is the official Docker image into the Docker Hub.",
+      "zh": "最後的 ollama/ollama，就是 Docker Hub 上的官方 Docker 映像。"
+    },
+    {
+      "start": 149.68,
+      "end": 160.92000000000002,
+      "en": "So after writing this command you are going to hit enter and this will be run this docker command and download this image into your Docker desktop which is the local environment.",
+      "zh": "輸入命令後按 Enter，就會執行 docker 命令，把映像下載到本機的 Docker Desktop。"
+    },
+    {
+      "start": 161.68,
+      "end": 168.4,
+      "en": "After waiting a certain of time, you can see that we have completed the run command in order to see running containers.",
+      "zh": "稍等一段時間，docker run 就完成了。若要查看執行中的容器，"
+    },
+    {
+      "start": 168.4,
+      "end": 170.68,
+      "en": "I am going to run docker PS command.",
+      "zh": "可以執行 docker ps。"
+    },
+    {
+      "start": 172.6,
+      "end": 176.4,
+      "en": "Here you can see that our container is up and running.",
+      "zh": "這裡可以看到，容器已經啟動。"
+    },
+    {
+      "start": 176.6,
+      "end": 178.92000000000002,
+      "en": "You can also verify from the Docker desktop.",
+      "zh": "也可以從 Docker Desktop 確認。"
+    },
+    {
+      "start": 178.92000000000002,
+      "end": 186.12,
+      "en": "If you open the Docker desktop, you can see that our container is up and running in my local computer and Docker desktop.",
+      "zh": "開啟 Docker Desktop，就能看到容器正在我的本機執行。"
+    },
+    {
+      "start": 186.16,
+      "end": 193.76,
+      "en": "So the next step is we are going to download and pulling the large language models into a container and running in Docker.",
+      "zh": "接下來，要把大型語言模型拉取到 Docker 容器裡執行。"
+    },
+    {
+      "start": 193.76,
+      "end": 198.2,
+      "en": "And now we are going to pull the models into our container for that purpose.",
+      "zh": "現在開始拉取模型。"
+    },
+    {
+      "start": 198.24,
+      "end": 199.84,
+      "en": "I'm going back to Walmart.com.",
+      "zh": "先回到 ollama.com，"
+    },
+    {
+      "start": 199.84,
+      "end": 203.76,
+      "en": "And here you can see the models in here listed Walmart.com.",
+      "zh": "這裡列出可用的模型，"
+    },
+    {
+      "start": 204,
+      "end": 209.16,
+      "en": "And these are including geometry, deep Llama Pi and so on.",
+      "zh": "包括 Gemma、DeepSeek、Llama、Phi 等等。"
+    },
+    {
+      "start": 209.36,
+      "end": 215.36,
+      "en": "So you can categorize and filter these embedding models, visual models and tools in here.",
+      "zh": "可以依嵌入模型、視覺模型與工具等類別篩選。"
+    },
+    {
+      "start": 215.68,
+      "end": 218.2,
+      "en": "So at this point I am going to come to all models.",
+      "zh": "現在開啟全部模型，"
+    },
+    {
+      "start": 218.2,
+      "end": 221.72,
+      "en": "And if you scroll down you can see that we are going to use llama models.",
+      "zh": "向下捲動，找到要使用的 Llama 模型。"
+    },
+    {
+      "start": 221.76,
+      "end": 226.88,
+      "en": "Llama 3.3 is a large language models and it is about 43GB.",
+      "zh": "Llama 3.3 是大型語言模型，大小約 43 GB。"
+    },
+    {
+      "start": 227.12,
+      "end": 233.52,
+      "en": "Instead of that I am going to use small language models during the course, which is the llama 3.2.",
+      "zh": "不過課程會改用小型語言模型，也就是 Llama 3.2。"
+    },
+    {
+      "start": 233.56,
+      "end": 240.16,
+      "en": "If you open this llama 3.2, this is the small language that has 1,000,000,003 billion parameters.",
+      "zh": "開啟 Llama 3.2，可以看到有 10 億與 30 億參數的版本。"
+    },
+    {
+      "start": 240.28,
+      "end": 243.96,
+      "en": "I'm going to use 3 billion parameters, which is only two gigabytes.",
+      "zh": "我會使用 30 億參數的版本，大小只有 2 GB。"
+    },
+    {
+      "start": 243.96,
+      "end": 245.92,
+      "en": "And it is also a very good performance.",
+      "zh": "而且效能也很好。"
+    },
+    {
+      "start": 245.96,
+      "end": 252.56,
+      "en": "You can use this command and lemma 3.2 in order to download this model into our lemma container.",
+      "zh": "可以使用這裡的 llama3.2 命令，把模型下載到 Ollama 容器。"
+    },
+    {
+      "start": 252.76,
+      "end": 257.12,
+      "en": "But before that, I need to open an interactive terminal and run this command.",
+      "zh": "但在這之前，要先開啟互動終端機，再執行命令。"
+    },
+    {
+      "start": 257.12,
+      "end": 258,
+      "en": "For that purpose.",
+      "zh": "為此，"
+    },
+    {
+      "start": 258,
+      "end": 265,
+      "en": "You can go back to our command window in here and start our interactive terminal with writing the Docker",
+      "zh": "回到命令視窗，輸入 docker"
+    },
+    {
+      "start": 265.04,
+      "end": 270.4,
+      "en": "exec dash it, which is the interactive terminal lemma is a container name.",
+      "zh": "exec -it 開啟互動終端機，ollama 是容器名稱。"
+    },
+    {
+      "start": 270.4,
+      "end": 273.64,
+      "en": "And we will start the bash scripting and hit enter.",
+      "zh": "接著啟動 Bash，再按 Enter。"
+    },
+    {
+      "start": 273.96,
+      "end": 277.6,
+      "en": "After that we can run the commands at this place.",
+      "zh": "之後就能在這裡執行命令。"
+    },
+    {
+      "start": 277.6,
+      "end": 282.48,
+      "en": "Or you can open the our Docker desktop and go to the container.",
+      "zh": "也可以開啟 Docker Desktop，進入容器，"
+    },
+    {
+      "start": 282.68,
+      "end": 286,
+      "en": "And after that you can click this exec column.",
+      "zh": "再點選 Exec 分頁。"
+    },
+    {
+      "start": 286,
+      "end": 290.68,
+      "en": "By this way you can connect the interactive terminal directly on Docker Desktop.",
+      "zh": "這樣也能直接透過 Docker Desktop，連到互動終端機。"
+    },
+    {
+      "start": 290.96,
+      "end": 297.08,
+      "en": "So when you are open the interactive terminal, the next step is we are going to download lemma 3.2.",
+      "zh": "開啟互動終端機後，下一步就是下載 llama3.2。"
+    },
+    {
+      "start": 297.28,
+      "end": 298.04,
+      "en": "For that purpose.",
+      "zh": "為此，"
+    },
+    {
+      "start": 298.04,
+      "end": 302.48,
+      "en": "You can come here and copy this command and go back to our interactive terminal.",
+      "zh": "可以複製這裡的命令，再回到互動終端機。"
+    },
+    {
+      "start": 302.52,
+      "end": 305.2,
+      "en": "Before that I am going to run Allama list.",
+      "zh": "在那之前，我先執行 ollama list。"
+    },
+    {
+      "start": 306.12,
+      "end": 308.32,
+      "en": "This command is returning.",
+      "zh": "這個命令傳回的結果顯示，"
+    },
+    {
+      "start": 308.56,
+      "end": 310.92,
+      "en": "There is no model under the Oyama container.",
+      "zh": "Ollama 容器裡目前沒有模型。"
+    },
+    {
+      "start": 310.92,
+      "end": 316.24,
+      "en": "So now I'm going to right click and paste, which is the Oyama run lemma 3.2 and hit enter.",
+      "zh": "現在按右鍵貼上 ollama run llama3.2，再按 Enter。"
+    },
+    {
+      "start": 316.6,
+      "end": 325.32,
+      "en": "This is going to pull these lemma 3.2 model under my container and Docker desktop which is our local computer and local environment.",
+      "zh": "它會把 llama3.2 模型拉取到 Docker Desktop 的容器，也就是我們的本機環境。"
+    },
+    {
+      "start": 325.48,
+      "end": 330.48,
+      "en": "This will take some time in order to download two gigabyte into our container.",
+      "zh": "下載這個 2 GB 模型需要一點時間。"
+    },
+    {
+      "start": 330.52,
+      "end": 338.12,
+      "en": "After completing the download operation, you can see that this will be directly run lemma 3.2 model under the container.",
+      "zh": "下載完成後，就會直接在容器中執行 llama3.2。"
+    },
+    {
+      "start": 338.36,
+      "end": 341.92,
+      "en": "And at this point you can send a message and prompt to the our model.",
+      "zh": "這時可以傳送訊息與提示詞給模型。"
+    },
+    {
+      "start": 341.92,
+      "end": 346.76,
+      "en": "For example, I am going to send explain microservices in 20 words and hit the enter.",
+      "zh": "例如輸入「用 20 個詞解釋微服務」，再按 Enter。"
+    },
+    {
+      "start": 346.96,
+      "end": 353.28,
+      "en": "This is going to run our lemma 3.2 and getting response from the lemma model from our container.",
+      "zh": "這會在容器中執行 llama3.2，並取得模型回應。"
+    },
+    {
+      "start": 353.6,
+      "end": 360.96,
+      "en": "So as you can see that we have successfully download and set up Oyama in Docker Desktop and download our lemma 3.2 models.",
+      "zh": "可以看到，我們已成功在 Docker Desktop 下載並設定 Ollama，也下載了 llama3.2 模型。"
+    },
+    {
+      "start": 361.08,
+      "end": 370.56,
+      "en": "Now it is time to use our dotnet application and dotnet development in order to integrate Oyama and Lemma 3.2 and GitHub models in the next sections.",
+      "zh": "接下來幾節，就要用 .NET 應用程式整合 Ollama、Llama 3.2 與 GitHub Models。"
+    }
+  ]
+}

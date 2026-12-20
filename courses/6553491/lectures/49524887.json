@@ -1,0 +1,265 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524887",
+  "title": "Prerequisites, Source Code and Course Slides",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e1758a3b0a3ce4b89cfa45b619d3416f1d0a8e0e872382d12643149e732cec07",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 8.16,
+      "en": "In this video, we are going to learn the prerequisites for this course, how to access the source code and where to find the course slides.",
+      "zh": "這部影片會介紹課程的先備條件、如何取得原始碼，以及到哪裡下載課程投影片。"
+    },
+    {
+      "start": 8.48,
+      "end": 10.8,
+      "en": "So let's talk about the prerequisites.",
+      "zh": "先談談先備條件。"
+    },
+    {
+      "start": 10.8,
+      "end": 11.32,
+      "en": "First.",
+      "zh": "首先，"
+    },
+    {
+      "start": 11.52,
+      "end": 16.52,
+      "en": "In order to follow this course effectively, there are a few tools that you need to need.",
+      "zh": "要順利跟上課程，需要準備幾項工具。"
+    },
+    {
+      "start": 16.72,
+      "end": 18.68,
+      "en": "The first one is dotnet nine.",
+      "zh": "第一項是 .NET 9。"
+    },
+    {
+      "start": 19.04,
+      "end": 22.28,
+      "en": "We will be using some of the latest features in dotnet.",
+      "zh": "我們會使用 .NET 的一些新功能。"
+    },
+    {
+      "start": 22.44,
+      "end": 26.68,
+      "en": "So you will need to have dotnet nine or more recent version installed.",
+      "zh": "所以你需要安裝 .NET 9 或更新版本。"
+    },
+    {
+      "start": 26.96,
+      "end": 35.2,
+      "en": "We will use Microsoft Extensions AI packages in order to integrate and develop AI driven features into Our.net applications.",
+      "zh": "會使用 Microsoft.Extensions.AI 套件，在 .NET 應用程式中整合並開發 AI 功能。"
+    },
+    {
+      "start": 35.8,
+      "end": 39.68,
+      "en": "And the second prerequisite is Visual Studio 2022.",
+      "zh": "第二項先備工具是 Visual Studio 2022。"
+    },
+    {
+      "start": 40.2,
+      "end": 45.68,
+      "en": "We will use Visual Studio 2022 or later editions as our primary IDE.",
+      "zh": "我們會使用 Visual Studio 2022 或更新版本，作為主要 IDE。"
+    },
+    {
+      "start": 46.16,
+      "end": 51.76,
+      "en": "Visual studio provide an excellent development environment for building and debugging AI applications.",
+      "zh": "Visual Studio 提供良好的開發環境，方便建立與偵錯 AI 應用程式。"
+    },
+    {
+      "start": 51.96,
+      "end": 60.28,
+      "en": "You can also use Visual Studio Code if you prefer a more lightweight editor, but make sure it supports the latest The.net SDK tools.",
+      "zh": "如果偏好較輕量的編輯器，也可以使用 Visual Studio Code，但要確認支援最新的 .NET SDK 工具。"
+    },
+    {
+      "start": 60.8,
+      "end": 63.6,
+      "en": "And another prerequisite is Docker Desktop.",
+      "zh": "另一項先備工具是 Docker Desktop。"
+    },
+    {
+      "start": 63.8,
+      "end": 69.87,
+      "en": "We will be running in a container specifically for working with dilemma 3.2 model.",
+      "zh": "我們會透過容器來執行，特別是使用 Llama 3.2 模型時。"
+    },
+    {
+      "start": 70.31,
+      "end": 74.11,
+      "en": "Docker desktop simplifies container management on your local machine.",
+      "zh": "Docker Desktop 能簡化本機的容器管理。"
+    },
+    {
+      "start": 74.15,
+      "end": 77.51,
+      "en": "Make sure you have Docker installed and running before we begin.",
+      "zh": "開始之前，請確認已安裝 Docker，而且正在執行。"
+    },
+    {
+      "start": 77.83,
+      "end": 85.27,
+      "en": "Throughout the course, we will demonstrate how to pull and run the container so you can experiment with local language models.",
+      "zh": "課程會示範如何拉取並執行容器，讓你試用本機語言模型。"
+    },
+    {
+      "start": 85.63,
+      "end": 88.63,
+      "en": "And our last prerequisite is GitHub account.",
+      "zh": "最後一項先備條件是 GitHub 帳號。"
+    },
+    {
+      "start": 88.75,
+      "end": 95.63,
+      "en": "GitHub has a marketplace that includes OpenAI models, and we can use those models without charging any cost.",
+      "zh": "GitHub 的模型市集包含 OpenAI 模型，我們可以免費使用這些模型。"
+    },
+    {
+      "start": 95.87,
+      "end": 101.50999999999999,
+      "en": "This is a very great feature from GitHub for developing AI driven applications in development mode.",
+      "zh": "對開發階段的 AI 應用程式來說，這是 GitHub 很棒的一項功能。"
+    },
+    {
+      "start": 101.75,
+      "end": 106.50999999999999,
+      "en": "So we will rely on GitHub OpenAI models such as GPT five mini model.",
+      "zh": "因此會使用 GitHub 提供的 OpenAI 模型，例如 gpt-5-mini。"
+    },
+    {
+      "start": 106.75,
+      "end": 112.83,
+      "en": "We will set up the GitHub access token for accessing the OpenAI models without charging any cost.",
+      "zh": "我們會設定 GitHub 存取權杖，免費存取這些 OpenAI 模型。"
+    },
+    {
+      "start": 113.15,
+      "end": 117.83,
+      "en": "So you can use the links on the slide in order to download these prerequisites.",
+      "zh": "可以使用投影片上的連結，下載這些必要工具。"
+    },
+    {
+      "start": 118.07,
+      "end": 122.63,
+      "en": "So please install and download these prerequisites before proceeding to course.",
+      "zh": "所以，在繼續課程之前，請先下載並安裝好。"
+    },
+    {
+      "start": 122.87,
+      "end": 125.23,
+      "en": "Next we can talk about the source code.",
+      "zh": "接著談談原始碼。"
+    },
+    {
+      "start": 125.51,
+      "end": 130.23,
+      "en": "All the source code written and demonstrated in this course is available on GitHub.",
+      "zh": "這門課撰寫與示範的所有原始碼，都放在 GitHub 上。"
+    },
+    {
+      "start": 130.51,
+      "end": 134.55,
+      "en": "I have provided the repository link on the slide that you can see in here.",
+      "zh": "這裡的投影片提供了儲存庫連結。"
+    },
+    {
+      "start": 134.75,
+      "end": 137.55,
+      "en": "So please clone and download the source code.",
+      "zh": "請複製儲存庫並下載原始碼。"
+    },
+    {
+      "start": 137.59,
+      "end": 140.61,
+      "en": "And you can also explore and even contribute it.",
+      "zh": "也歡迎探索內容，甚至參與貢獻。"
+    },
+    {
+      "start": 140.65,
+      "end": 144.65,
+      "en": "This will be a valuable resource as you follow along with lectures.",
+      "zh": "跟著課程學習時，這會是很實用的資源。"
+    },
+    {
+      "start": 144.93,
+      "end": 150.21,
+      "en": "Every section code separated in different projects on this repository that you can see in here.",
+      "zh": "可以看到，儲存庫把每一節的程式碼拆成不同專案。"
+    },
+    {
+      "start": 150.25,
+      "end": 157.69,
+      "en": "We will develop all these different projects including the Rag application embeddings, function calling, image analysis and so on.",
+      "zh": "我們會開發這些不同專案，包括 RAG 應用程式、嵌入向量、函式呼叫、影像分析等等。"
+    },
+    {
+      "start": 158.45,
+      "end": 161.05,
+      "en": "So lastly we can talk about the course slides.",
+      "zh": "最後來談課程投影片。"
+    },
+    {
+      "start": 161.25,
+      "end": 166.01,
+      "en": "Each lecture comes with a detailed slide summarizing the key points and concepts.",
+      "zh": "每堂課都附有詳細投影片，整理重點與概念。"
+    },
+    {
+      "start": 166.21,
+      "end": 172.32999999999998,
+      "en": "These slides are available for download in this Lecture resource section that you can see on the slide picture.",
+      "zh": "這些投影片可從本堂課的資源區下載，投影片上的圖片"
+    },
+    {
+      "start": 172.49,
+      "end": 175.45,
+      "en": "How you can download from the lecture resources.",
+      "zh": "示範了如何從講座資源下載。"
+    },
+    {
+      "start": 175.73,
+      "end": 180.01,
+      "en": "I highly encourage you to download and review them as you progress through the course.",
+      "zh": "我很鼓勵你隨著課程進度，下載並複習這些內容。"
+    },
+    {
+      "start": 180.41,
+      "end": 191.93,
+      "en": "And finally, a very important request from my side as you go through the course, when you feel ready, if you are finding the course content valuable and it is helping you learn, please consider taking",
+      "zh": "最後有一個對我很重要的請求：如果學習過程中覺得課程內容有價值，也確實幫助了你，等你準備好時，請考慮"
+    },
+    {
+      "start": 191.97,
+      "end": 195.05,
+      "en": "a moment to leave a comment and a five star review.",
+      "zh": "花一點時間留言，並給予五星評價。"
+    },
+    {
+      "start": 195.29,
+      "end": 198.49,
+      "en": "I can't stress enough how much this means to me personally.",
+      "zh": "這對我個人的意義，再怎麼強調都不為過。"
+    },
+    {
+      "start": 198.65,
+      "end": 202.93,
+      "en": "Your positive reviews and constructive feedback are incredibly important.",
+      "zh": "正面的評價與建設性回饋都非常重要。"
+    },
+    {
+      "start": 203.17000000000002,
+      "end": 207.73,
+      "en": "They genuinely encourage me to continue creating more in-depth courses like this one.",
+      "zh": "這些回饋會鼓勵我繼續製作更多像這樣的深入課程。"
+    }
+  ]
+}

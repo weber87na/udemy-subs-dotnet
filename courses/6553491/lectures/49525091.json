@@ -1,0 +1,505 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525091",
+  "title": "Extend RAG Chat App with Your Own Documents - Ingest and Embeddings Custom Pdf",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "be789d56fc790ef78fe469243d0171be3b307b2603e25cd2d241fe478363d120",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.24,
+      "en": "In this video, we are going to extend React.js application with our own PDF documents.",
+      "zh": "這堂課會用自己的 PDF 文件擴充 RAG 聊天應用程式。"
+    },
+    {
+      "start": 6.36,
+      "end": 12.8,
+      "en": "We will ingest an embeddings custom PDF files, and we will learn how to customize an existing retrieval",
+      "zh": "我們會匯入自訂 PDF，產生嵌入向量，學習加入自己的資料，"
+    },
+    {
+      "start": 12.8,
+      "end": 18.8,
+      "en": "augmented generation application by adding our own data, specifically PDF files.",
+      "zh": "自訂既有的檢索增強生成應用程式。"
+    },
+    {
+      "start": 18.96,
+      "end": 24.64,
+      "en": "So the AI can reference the new content during the conversation and provide the citations.",
+      "zh": "讓 AI 在對話時參考新內容，並提供引用來源。"
+    },
+    {
+      "start": 25.12,
+      "end": 27.12,
+      "en": "So now let me explain why.",
+      "zh": "先說明為什麼"
+    },
+    {
+      "start": 27.16,
+      "end": 30.08,
+      "en": "Extend the Jet application with our documents.",
+      "zh": "要用自己的文件擴充聊天應用程式。"
+    },
+    {
+      "start": 30.36,
+      "end": 33.16,
+      "en": "The first reason is domain specific knowledge.",
+      "zh": "第一個原因是領域專屬知識。"
+    },
+    {
+      "start": 33.36,
+      "end": 39.44,
+      "en": "Every project has unique data, product specifications, training manuals, or company policies.",
+      "zh": "每個專案都有獨特資料，例如產品規格、訓練手冊或公司政策。"
+    },
+    {
+      "start": 39.64,
+      "end": 45.64,
+      "en": "By ingesting your own documents, the LLM can answer queries based on your actual content.",
+      "zh": "匯入自己的文件後，LLM 就能依照實際內容回答。"
+    },
+    {
+      "start": 45.84,
+      "end": 49.08,
+      "en": "The second reason is accurate and credible responses.",
+      "zh": "第二個原因是答案準確且可信。"
+    },
+    {
+      "start": 49.36,
+      "end": 60.64,
+      "en": "Instead of only relying on the models based knowledge, the application references real time details from your newly added data, improving accuracy and trustworthiness of the jet.",
+      "zh": "應用程式不只依靠模型原有知識，也能參照新增資料中的最新細節，提升聊天的準確性與可信度。"
+    },
+    {
+      "start": 60.88,
+      "end": 63.48,
+      "en": "And another reason is automatic citations.",
+      "zh": "另一個原因是自動引用來源。"
+    },
+    {
+      "start": 63.68,
+      "end": 73.27,
+      "en": "When you combine with chunk based retrieval and vector search, the LLM can cite exact portions of your PDF giving users confidence in the answers.",
+      "zh": "搭配區塊檢索與向量搜尋，LLM 能引用 PDF 的確切段落，增加使用者對答案的信任。"
+    },
+    {
+      "start": 73.67,
+      "end": 78.51,
+      "en": "So now lets me explain how document ingestion works in the workflow.",
+      "zh": "接著說明 RAG 流程如何匯入文件。"
+    },
+    {
+      "start": 78.63,
+      "end": 85.67,
+      "en": "First of all, we will upload the documents typically done via a data folder in your project's root folder.",
+      "zh": "首先上傳文件，通常是放到專案根目錄的 Data 資料夾。"
+    },
+    {
+      "start": 85.87,
+      "end": 88.78999999999999,
+      "en": "And we will add new PDF file and upload the documents.",
+      "zh": "我們會新增 PDF，將文件加入。"
+    },
+    {
+      "start": 89.07,
+      "end": 90.99,
+      "en": "And after that we will chunk.",
+      "zh": "接著切分區塊。"
+    },
+    {
+      "start": 91.19,
+      "end": 94.71000000000001,
+      "en": "And the second step is chunking the ingestion process.",
+      "zh": "第二步是匯入流程中的區塊切分，"
+    },
+    {
+      "start": 94.75,
+      "end": 102.59,
+      "en": "Split the large PDF or text files into smaller segments, which we call chunks improving retrieval and embedding performance.",
+      "zh": "把大型 PDF 或文字檔分成較小區塊，提升檢索與嵌入向量的處理效能。"
+    },
+    {
+      "start": 102.95,
+      "end": 105.63,
+      "en": "And after that we will perform embedding generation.",
+      "zh": "之後產生嵌入向量。"
+    },
+    {
+      "start": 105.87,
+      "end": 111.67,
+      "en": "Each chunk is converted into high dimensional vector using NLM or embedding model.",
+      "zh": "每個區塊透過 LLM 或嵌入模型，轉成高維向量。"
+    },
+    {
+      "start": 112.03,
+      "end": 114.35,
+      "en": "And lastly we will perform vector store.",
+      "zh": "最後是向量儲存。"
+    },
+    {
+      "start": 114.47,
+      "end": 119.31,
+      "en": "The chunks and their embeddings are inserted or updated in a vector database.",
+      "zh": "區塊與嵌入向量會新增或更新到向量資料庫。"
+    },
+    {
+      "start": 119.47,
+      "end": 126.07,
+      "en": "When you ask a question, the application searches for relevant chunks and feeds them to the LLM for context.",
+      "zh": "提問時，應用程式搜尋相關區塊，作為上下文提供給 LLM。"
+    },
+    {
+      "start": 126.43,
+      "end": 131.99,
+      "en": "So we will add example of the new solar charger PDF into our data folder.",
+      "zh": "我們會在 Data 資料夾加入新的太陽能充電器 PDF 範例。"
+    },
+    {
+      "start": 132.15,
+      "end": 138.43,
+      "en": "So now I am going to ask our application a question equation about a document that it has never seen before.",
+      "zh": "現在先問應用程式一個來自未曾看過文件的問題。"
+    },
+    {
+      "start": 138.71,
+      "end": 145.03,
+      "en": "And I have a PDF with specifications for solar charger, but it is not in the our data folder yet.",
+      "zh": "我有一份太陽能充電器規格 PDF，但尚未放進 Data 資料夾。"
+    },
+    {
+      "start": 145.23,
+      "end": 149.71,
+      "en": "So with the application running I am going to ask question about solar charger.",
+      "zh": "應用程式執行時，先詢問太陽能充電器的問題。"
+    },
+    {
+      "start": 149.71,
+      "end": 152.91,
+      "en": "And after that we will add this PDF and see the result.",
+      "zh": "接著加入 PDF，看看結果。"
+    },
+    {
+      "start": 153.11,
+      "end": 155.99,
+      "en": "So now let me open our Visual Studio.",
+      "zh": "開啟 Visual Studio。"
+    },
+    {
+      "start": 156.23,
+      "end": 161.59,
+      "en": "And now I am going to run this application with the same data folder.",
+      "zh": "先以原本的 Data 資料夾執行應用程式。"
+    },
+    {
+      "start": 162.51,
+      "end": 166.23,
+      "en": "And now I am going to ask a question about the solar charger.",
+      "zh": "現在詢問太陽能充電器。"
+    },
+    {
+      "start": 166.51,
+      "end": 172.99,
+      "en": "So here you can see that we have asked what are the specifications of solar charger and send this prompt.",
+      "zh": "這裡問：「太陽能充電器的規格是什麼？」送出提示詞。"
+    },
+    {
+      "start": 173.47,
+      "end": 179.31,
+      "en": "As you can see that LM surging from the solar charger, specifications, features and so on.",
+      "zh": "可以看到，LLM 正在搜尋太陽能充電器的規格與功能等資訊。"
+    },
+    {
+      "start": 179.55,
+      "end": 181.51,
+      "en": "But get response about the.",
+      "zh": "但得到的回答是，"
+    },
+    {
+      "start": 181.51,
+      "end": 186.67,
+      "en": "I couldn't find specific detail information about the solar charger specifications.",
+      "zh": "找不到太陽能充電器規格的具體詳細資訊。"
+    },
+    {
+      "start": 186.91,
+      "end": 194.27,
+      "en": "That means you will notice no citation in generated because the relevant content doesn't exist in the vector store.",
+      "zh": "因為向量儲存庫中沒有相關內容，所以不會產生引用來源。"
+    },
+    {
+      "start": 194.47,
+      "end": 201.79,
+      "en": "And this LM responding from general knowledge from the LM, not including any retrieval augmented process.",
+      "zh": "LLM 依據一般知識回答，而不是使用檢索增強流程。"
+    },
+    {
+      "start": 202.03,
+      "end": 207.3,
+      "en": "And this gives give a generic, unhelpful answer about the solar charge specifications.",
+      "zh": "因此得到一般性、沒有太大幫助的規格答案。"
+    },
+    {
+      "start": 207.3,
+      "end": 211.54,
+      "en": "And most importantly, notice that there is no any citations.",
+      "zh": "最重要的是，沒有任何引用來源。"
+    },
+    {
+      "start": 211.54,
+      "end": 213.26,
+      "en": "So these are before state.",
+      "zh": "這就是加入前的狀態。"
+    },
+    {
+      "start": 213.3,
+      "end": 216.3,
+      "en": "Now let's give our AI the knowledge it is missing.",
+      "zh": "現在提供 AI 缺少的知識。"
+    },
+    {
+      "start": 216.46,
+      "end": 223.38,
+      "en": "For that purpose, I am going to go back to our Visual Studio and stop the application and focus on our data folder.",
+      "zh": "回到 Visual Studio，停止應用程式，專注看 Data 資料夾。"
+    },
+    {
+      "start": 223.42000000000002,
+      "end": 226.46,
+      "en": "This folder is the source of truth for our AI.",
+      "zh": "這個資料夾就是 AI 的資料依據。"
+    },
+    {
+      "start": 226.66,
+      "end": 234.18,
+      "en": "I am going to delete one of the old sample PDF, and then drag and drop my naive Solar charger PDF file right into this folder.",
+      "zh": "我刪除其中一份舊範例 PDF，再把新的太陽能充電器 PDF 拖放進來。"
+    },
+    {
+      "start": 234.38,
+      "end": 237.78,
+      "en": "Right click open folder in the File Explorer.",
+      "zh": "按右鍵，用檔案總管開啟。"
+    },
+    {
+      "start": 238.06,
+      "end": 246.86,
+      "en": "I am going to delete for the our GPS watch PDF, and I am going to paste our new Solar charger PDF,",
+      "zh": "我刪除 GPS Watch PDF，再貼上新的 Solar Charger PDF，"
+    },
+    {
+      "start": 247.02,
+      "end": 250.5,
+      "en": "which is our new PDF for Solar Charger product manual.",
+      "zh": "也就是太陽能充電器產品手冊。"
+    },
+    {
+      "start": 250.78,
+      "end": 251.7,
+      "en": "So that's it.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 251.7,
+      "end": 253.26,
+      "en": "That's the entire process.",
+      "zh": "整個流程就是如此。"
+    },
+    {
+      "start": 253.26,
+      "end": 263.9,
+      "en": "We have just provided new source material, the ingestion services we explored earlier in design to automatically detect this change the next time when we run the application.",
+      "zh": "我們提供新來源材料；先前的匯入服務設計成下次執行時，會自動偵測變更。"
+    },
+    {
+      "start": 264.06,
+      "end": 267.26,
+      "en": "Here you can see that our data folder also updated.",
+      "zh": "這裡也能看到 Data 資料夾已更新。"
+    },
+    {
+      "start": 267.26,
+      "end": 271.86,
+      "en": "So now I am going to run this application one application start up in the program?",
+      "zh": "現在執行應用程式，啟動時在 Program.cs，"
+    },
+    {
+      "start": 271.94,
+      "end": 272.22,
+      "en": "Yes.",
+      "zh": "也就是 Program.cs 中，"
+    },
+    {
+      "start": 272.26,
+      "end": 276.58,
+      "en": "As you remember that this will be retrieve data from the data folder.",
+      "zh": "還記得會從 Data 資料夾取得資料。"
+    },
+    {
+      "start": 276.58,
+      "end": 280.82,
+      "en": "If anything changes it is going to ingest again into the vector store.",
+      "zh": "若有變更，就會再次匯入向量儲存庫。"
+    },
+    {
+      "start": 280.94,
+      "end": 282.98,
+      "en": "So let me start the application.",
+      "zh": "啟動應用程式。"
+    },
+    {
+      "start": 282.98,
+      "end": 287.46,
+      "en": "And this time pay close attention to the console window logs as we start up.",
+      "zh": "這次特別注意啟動時的主控台記錄。"
+    },
+    {
+      "start": 287.58,
+      "end": 289.22,
+      "en": "So please click the Https.",
+      "zh": "請按 HTTPS。"
+    },
+    {
+      "start": 289.58,
+      "end": 293.06,
+      "en": "And as you can see that our console logs here.",
+      "zh": "這裡可以看到主控台記錄。"
+    },
+    {
+      "start": 293.06,
+      "end": 297.58,
+      "en": "You can see that in the console log the first log is removing ingested data.",
+      "zh": "第一筆記錄是在移除已匯入資料，"
+    },
+    {
+      "start": 297.58,
+      "end": 299.78,
+      "en": "For example GPS watch PDF.",
+      "zh": "例如 GPS Watch PDF。"
+    },
+    {
+      "start": 300.02,
+      "end": 305.3,
+      "en": "And the second log is processing Solar charger PDF, which is the newly added product manual.",
+      "zh": "第二筆是處理新加入的 Solar Charger PDF，也就是產品手冊。"
+    },
+    {
+      "start": 305.62,
+      "end": 307.82,
+      "en": "That means it is automatically detected.",
+      "zh": "代表它自動偵測到"
+    },
+    {
+      "start": 307.82,
+      "end": 314.9,
+      "en": "The change cleaned out the old data and it is now chunking, embedding and storing our new document into vector store.",
+      "zh": "變更、清除舊資料，現在正切分新文件、產生嵌入向量並存進儲存庫。"
+    },
+    {
+      "start": 315.06,
+      "end": 324.42,
+      "en": "So when I say ingestion is up to date here, you can see in here we know the AI's brain has been successfully updated with a knowledge source.",
+      "zh": "看到 Ingestion is up to date，就知道 AI 已成功更新知識來源。"
+    },
+    {
+      "start": 324.5,
+      "end": 330.1,
+      "en": "So now for the moment of truth the knowledge base has been updated with our new document.",
+      "zh": "現在到了驗證結果的時刻，知識庫已加入新文件。"
+    },
+    {
+      "start": 330.14,
+      "end": 334.7,
+      "en": "Let's go back to the chat UI and ask the exact same question as we did before.",
+      "zh": "回到聊天介面，詢問與之前完全相同的問題。"
+    },
+    {
+      "start": 334.94,
+      "end": 337.14,
+      "en": "So I'm going to come here and send that.",
+      "zh": "到這裡送出，"
+    },
+    {
+      "start": 337.14,
+      "end": 337.17,
+      "en": "Unscented.",
+      "zh": "將問題送出去，"
+    },
+    {
+      "start": 337.21,
+      "end": 339.93,
+      "en": "What are the specifications of the solar charge?",
+      "zh": "「太陽能充電器的規格是什麼？」"
+    },
+    {
+      "start": 340.09000000000003,
+      "end": 343.65,
+      "en": "So send this prompt and see what's going on.",
+      "zh": "送出提示詞，看看結果。"
+    },
+    {
+      "start": 344.05,
+      "end": 350.69,
+      "en": "So basically this time we have expected to read data from the our product manuals and give the citations.",
+      "zh": "這次預期會讀取產品手冊，並提供引用來源。"
+    },
+    {
+      "start": 351.13,
+      "end": 354.65,
+      "en": "As you can see that now we see completely different answer.",
+      "zh": "可以看到，答案完全不同。"
+    },
+    {
+      "start": 354.89,
+      "end": 362.93,
+      "en": "This time it gives us precise electrical specifications including the maximum power, the voltage,",
+      "zh": "這次給出精確電氣規格，包括最大功率、電壓、"
+    },
+    {
+      "start": 363.13,
+      "end": 366.97,
+      "en": "the current, all tools directory from the PDF we just added.",
+      "zh": "電流，全都直接來自剛加入的 PDF。"
+    },
+    {
+      "start": 367.13,
+      "end": 370.77,
+      "en": "And the most importantly now we have seen the citation.",
+      "zh": "最重要的是，現在有引用來源。"
+    },
+    {
+      "start": 370.93,
+      "end": 380.73,
+      "en": "If you click the citation, it takes us right to the source document and even the highlight the exact specifications table it used to answer our question.",
+      "zh": "點選引用，會前往原始文件，甚至反白標出回答時使用的規格表。"
+    },
+    {
+      "start": 380.97,
+      "end": 386.93,
+      "en": "This is the Rag workflow in its full glory and accurate, verifiable, and grounded in your data.",
+      "zh": "這就是完整的 RAG 流程，準確、可驗證，而且以自己的資料為依據。"
+    },
+    {
+      "start": 387.45,
+      "end": 395.09000000000003,
+      "en": "As you can see that by simply adding a file into our folder, you can make this application an expert in any domain you choose.",
+      "zh": "只需把檔案放進資料夾，就能讓這個應用程式熟悉你選擇的領域。"
+    },
+    {
+      "start": 395.33,
+      "end": 399.49,
+      "en": "This is how you get accurate, credible, and domain specific responses.",
+      "zh": "如此就能取得準確、可信且符合特定領域的回應。"
+    },
+    {
+      "start": 399.53,
+      "end": 405.57,
+      "en": "Turning a generic chatbot into a truly specialized and valuable AI tool for your specific needs.",
+      "zh": "將一般聊天機器人，變成符合特定需求的專業 AI 工具。"
+    }
+  ]
+}

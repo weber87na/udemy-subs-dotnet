@@ -1,0 +1,277 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517649",
+  "title": "Test WebApp Blazor Search Page for Semantic Search",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "beb47f7eec14aabc0bf918ea60dcefc3f3cd63b2afb26bead8bd8312aed80b5c",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.08,
+      "en": "In this video we are going to test Blazor web application for the semantic search.",
+      "zh": "這堂課會測試 Blazor Web 應用程式的語意搜尋。"
+    },
+    {
+      "start": 5.28,
+      "end": 12.24,
+      "en": "So we will run our entire distributed system and perform a series of tests on our new search page.",
+      "zh": "執行整套分散式系統，對新的搜尋頁面做一系列測試。"
+    },
+    {
+      "start": 12.44,
+      "end": 23.64,
+      "en": "And we will directly compare the result of a traditional keyword search versus the our AI powered semantic search to to really appreciate the power of what you have built from the ground up.",
+      "zh": "直接比較傳統關鍵字搜尋與 AI 語意搜尋的結果，體會從零建立的功能有什麼威力。"
+    },
+    {
+      "start": 24,
+      "end": 31.32,
+      "en": "So now I'm going to open our Visual Studio solution, and we are going to right click the post and set a startup project.",
+      "zh": "開啟 Visual Studio 方案，在 AppHost 上按右鍵設為啟始專案。"
+    },
+    {
+      "start": 31.36,
+      "end": 36.92,
+      "en": "Run this application, but make sure that your Docker desktop is up and running on behind the scenes.",
+      "zh": "執行應用程式，但記得確認 Docker Desktop 已在背景啟動。"
+    },
+    {
+      "start": 37.44,
+      "end": 38,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 38.04,
+      "end": 47.16,
+      "en": "Our aspire dashboard is opened and once the aspire dashboard shows all of our resources, is running state and successfully running.",
+      "zh": "Aspire 儀表板已開啟，等所有資源都顯示 Running、成功執行後，"
+    },
+    {
+      "start": 47.32,
+      "end": 49.72,
+      "en": "Let's open our client web application.",
+      "zh": "就開啟 Web 用戶端。"
+    },
+    {
+      "start": 49.72,
+      "end": 56.36,
+      "en": "You can come here and you can go to web application and click this URL for opening our application.",
+      "zh": "進入 Web 應用程式，點選這個 URL 開啟應用程式。"
+    },
+    {
+      "start": 56.64,
+      "end": 61.48,
+      "en": "Now we are going to go to our new search interface into our product page.",
+      "zh": "接著到產品頁的新搜尋介面。"
+    },
+    {
+      "start": 61.48,
+      "end": 64.4,
+      "en": "For that purpose let's go to the Our products page.",
+      "zh": "先進入 Products 頁。"
+    },
+    {
+      "start": 64.64,
+      "end": 68.28,
+      "en": "Here you can see our newly added search item in here.",
+      "zh": "這裡有剛新增的搜尋項目。"
+    },
+    {
+      "start": 68.28,
+      "end": 71.92,
+      "en": "And we have a checkbox which is the used semantic search.",
+      "zh": "也有 Use Semantic Search 核取方塊。"
+    },
+    {
+      "start": 72.16,
+      "end": 75.91,
+      "en": "At this point we can perform traditional and or semantic search.",
+      "zh": "現在可以執行傳統或語意搜尋。"
+    },
+    {
+      "start": 76.11,
+      "end": 79.43,
+      "en": "First, let's start to test our baseline behavior.",
+      "zh": "先測試基準行為。"
+    },
+    {
+      "start": 79.47,
+      "end": 83.27,
+      "en": "Make sure that you can uncheck these use semantic search.",
+      "zh": "確認 Use Semantic Search 未勾選。"
+    },
+    {
+      "start": 83.27,
+      "end": 88.07,
+      "en": "So I'm going to come here and writing and searching for the hiking related products.",
+      "zh": "輸入 hiking，搜尋登山相關產品。"
+    },
+    {
+      "start": 88.07,
+      "end": 91.91,
+      "en": "And this will be perform keyword search and click the search button.",
+      "zh": "這會執行關鍵字搜尋，按 Search。"
+    },
+    {
+      "start": 91.95,
+      "end": 94.75,
+      "en": "Here you can see that we get a result from the hiking poles.",
+      "zh": "可以看到傳回 Hiking Poles，"
+    },
+    {
+      "start": 94.78999999999999,
+      "end": 98.35,
+      "en": "Because the word of hiking is in the product name.",
+      "zh": "因為產品名稱裡有 hiking。"
+    },
+    {
+      "start": 98.67,
+      "end": 102.67,
+      "en": "And this is fast, simple, and work perfectly for direct queries.",
+      "zh": "這種方式快速、簡單，很適合直接的查詢。"
+    },
+    {
+      "start": 102.99000000000001,
+      "end": 106.59,
+      "en": "But now let's try a more human conceptual query.",
+      "zh": "現在試試更接近人類表達的概念性查詢。"
+    },
+    {
+      "start": 106.78999999999999,
+      "end": 114.67,
+      "en": "With the switch still off, I'm going to come here and clear this place and write for the something for Rainy Day.",
+      "zh": "維持關閉開關，清空內容，輸入「適合雨天的東西」。"
+    },
+    {
+      "start": 114.91,
+      "end": 120.75,
+      "en": "So this is a conceptual query and I'm not check the use semantic search and click the search button.",
+      "zh": "這是概念查詢，不勾 Use Semantic Search，按 Search。"
+    },
+    {
+      "start": 121.15,
+      "end": 124.15,
+      "en": "And here you can see that the result is nothing.",
+      "zh": "可以看到沒有任何結果。"
+    },
+    {
+      "start": 124.35,
+      "end": 127.91,
+      "en": "The traditional keyword search has no idea what we mean.",
+      "zh": "傳統關鍵字搜尋不知道我們的意思。"
+    },
+    {
+      "start": 128.11,
+      "end": 135.19,
+      "en": "It is looking for those exact words in the product names, and since it can't find them, it returns an empty list.",
+      "zh": "它只在產品名稱尋找完全相同的字詞，找不到就傳回空清單。"
+    },
+    {
+      "start": 135.31,
+      "end": 138.03,
+      "en": "This is the limitation we set out of solve.",
+      "zh": "這正是我們原本想解決的限制。"
+    },
+    {
+      "start": 138.03,
+      "end": 140.63,
+      "en": "So now let's come to the magic.",
+      "zh": "現在看看神奇之處。"
+    },
+    {
+      "start": 140.67000000000002,
+      "end": 146.87,
+      "en": "We are going to click the use Semantic search and performing the same query and click the search button.",
+      "zh": "勾選 Use Semantic Search，使用同樣查詢，再按 Search。"
+    },
+    {
+      "start": 148.09,
+      "end": 151.65,
+      "en": "As you can see that we get the response from the our application.",
+      "zh": "可以看到應用程式傳回了回應。"
+    },
+    {
+      "start": 151.65,
+      "end": 156.65,
+      "en": "This time the application understand what we mean and returning a result for us.",
+      "zh": "這次它理解了我們的意思，找到了結果。"
+    },
+    {
+      "start": 156.85,
+      "end": 167.89,
+      "en": "So we will see how the semantic approach surface or products that might not contain the exact words like rainy days but are conceptually relevant like rain jacket.",
+      "zh": "語意方法會找出沒有 rainy days 等原字詞，卻在概念上相關的產品，例如雨衣。"
+    },
+    {
+      "start": 168.05,
+      "end": 172.49,
+      "en": "So that is the advantage of embeddings over direct substring matching.",
+      "zh": "這就是嵌入向量相較直接子字串比對的優勢。"
+    },
+    {
+      "start": 172.73,
+      "end": 177.29,
+      "en": "So for example I am going to try with different conceptual query.",
+      "zh": "再試另一個概念查詢。"
+    },
+    {
+      "start": 177.45,
+      "end": 181.21,
+      "en": "Here you can see that something for health and recover injuries.",
+      "zh": "例如「有助於健康與傷勢恢復的東西」。"
+    },
+    {
+      "start": 181.21,
+      "end": 182.41,
+      "en": "Click the search button.",
+      "zh": "按 Search。"
+    },
+    {
+      "start": 182.73,
+      "end": 185.45,
+      "en": "Again you can see that there is no keyword match.",
+      "zh": "同樣沒有直接比對關鍵字，"
+    },
+    {
+      "start": 185.49,
+      "end": 190.81,
+      "en": "Understand the meaning and perform semantic search and returning US survival kit.",
+      "zh": "而是理解意思、執行語意搜尋，傳回求生工具組。"
+    },
+    {
+      "start": 191.13,
+      "end": 197.17000000000002,
+      "en": "As you can see that we have tested both traditional and semantic search flows on the Blazor Web Application",
+      "zh": "我們已在 Blazor Web 應用程式的"
+    },
+    {
+      "start": 197.17000000000002,
+      "end": 204.53,
+      "en": "search page with a single checkbox user decide whether to rely on substring matching or advanced embeddings.",
+      "zh": "搜尋頁，測試傳統與語意搜尋流程。透過一個核取方塊，使用者就能選擇子字串比對或進階嵌入向量搜尋。"
+    },
+    {
+      "start": 204.73,
+      "end": 209.41,
+      "en": "We have now complete the entire pipeline from microservice code to front end UI.",
+      "zh": "從微服務程式碼到前端 UI，整條管線都完成了。"
+    },
+    {
+      "start": 209.65,
+      "end": 214.61,
+      "en": "So congratulations on completing this capstone project and the entire course.",
+      "zh": "恭喜完成這個總結專案，以及整門課程。"
+    },
+    {
+      "start": 214.61,
+      "end": 220.73,
+      "en": "You are now fully equipped with the skills to build the next generation of intelligent DotNet applications.",
+      "zh": "現在你已具備打造下一代智慧 .NET 應用程式的技能。"
+    }
+  ]
+}

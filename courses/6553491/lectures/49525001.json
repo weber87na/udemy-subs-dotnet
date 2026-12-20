@@ -1,0 +1,295 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525001",
+  "title": "Create .NET Solution for Developing AI Projects",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1026db79bdf770b0abf2c497d0e4e6c50d7f250b43603802c0150ee74a5de105",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7.8,
+      "en": "In this section we are going to develop chat text completions analysis and function coding with dotnet.",
+      "zh": "這個單元要使用 .NET 開發聊天、文字補全、分析與函式呼叫。"
+    },
+    {
+      "start": 8.24,
+      "end": 13.12,
+      "en": "And after that we will create dotnet solution for developing our AI projects.",
+      "zh": "接著建立 .NET 方案，用來開發 AI 專案。"
+    },
+    {
+      "start": 13.28,
+      "end": 16.16,
+      "en": "So let me start with introduction of this section.",
+      "zh": "先介紹這個單元。"
+    },
+    {
+      "start": 16.52,
+      "end": 24.96,
+      "en": "So basically we will start by developing text completion LM with GitHub models including the OpenAI GPT five mini model.",
+      "zh": "首先利用 GitHub Models 中的 OpenAI GPT-5 mini 開發 LLM 文字補全。"
+    },
+    {
+      "start": 25.48,
+      "end": 32.64,
+      "en": "And after that we will perform classification summarization, sentiment analysis using the LM, other use cases.",
+      "zh": "接著使用 LLM 進行分類、摘要、情緒分析等其他案例。"
+    },
+    {
+      "start": 33,
+      "end": 38.4,
+      "en": "And after that we will develop structured output in LM for data extraction use cases.",
+      "zh": "然後實作 LLM 的結構化輸出，用於資料擷取。"
+    },
+    {
+      "start": 38.72,
+      "end": 44.4,
+      "en": "And after that we will build AI chat application with DotNet and using the GPT five mini model.",
+      "zh": "再使用 .NET 和 GPT-5 mini 建立 AI 聊天應用程式。"
+    },
+    {
+      "start": 44.6,
+      "end": 48.72,
+      "en": "And lastly, we will perform function calling in large language models.",
+      "zh": "最後實作大型語言模型的函式呼叫。"
+    },
+    {
+      "start": 49.16,
+      "end": 54.76,
+      "en": "And we will start by exploring how to generate text with a cloud based models and GitHub models.",
+      "zh": "先來探索如何使用雲端模型產生文字。GitHub Models"
+    },
+    {
+      "start": 54.76,
+      "end": 62.2,
+      "en": "Offers a free tier for GPT three or GPT four or Mini-module, making it an excellent starting point.",
+      "zh": "為 GPT-3 或 GPT-4o mini 等模型提供免費額度，是很好的起點。"
+    },
+    {
+      "start": 62.52,
+      "end": 69.44,
+      "en": "And after that, we will see how to replicate the same logic using an on premises or local approach.",
+      "zh": "接著會用內部部署或本機方式重現相同邏輯。"
+    },
+    {
+      "start": 69.44,
+      "end": 71.23,
+      "en": "That means we will use Oulema.",
+      "zh": "也就是使用 Ollama。"
+    },
+    {
+      "start": 71.43,
+      "end": 72.91,
+      "en": "Oulema allows you to run.",
+      "zh": "Ollama 能讓你"
+    },
+    {
+      "start": 72.95,
+      "end": 79.51,
+      "en": "Lemma 3.2 models directly in Docker on your machine, providing privacy and offline capabilities.",
+      "zh": "直接在電腦的 Docker 裡執行 Llama 3.2，提供隱私與離線功能。"
+    },
+    {
+      "start": 79.87,
+      "end": 90.71000000000001,
+      "en": "So this section will give you the hands on experience to work with both cloud based and local solutions, offering flexibility in how you want to deploy your AI features.",
+      "zh": "這個單元會讓你實際操作雲端與本機方案，靈活選擇 AI 功能的部署方式。"
+    },
+    {
+      "start": 91.07,
+      "end": 96.15,
+      "en": "So now let's start by creating a new solution for our AI developments.",
+      "zh": "現在開始建立新的 AI 開發方案。"
+    },
+    {
+      "start": 96.35,
+      "end": 99.22999999999999,
+      "en": "For that purpose, I'm going to open the Visual Studio.",
+      "zh": "先開啟 Visual Studio。"
+    },
+    {
+      "start": 99.50999999999999,
+      "end": 104.63,
+      "en": "I will use Visual Studio 2022 as an IDE for our development.",
+      "zh": "開發環境使用 Visual Studio 2022。"
+    },
+    {
+      "start": 104.83,
+      "end": 108.78999999999999,
+      "en": "So after opening Visual Studio, I am going to click the Create New project.",
+      "zh": "開啟後，點選 Create New Project。"
+    },
+    {
+      "start": 109.07,
+      "end": 112.43,
+      "en": "This time we will start by creating a blank solution.",
+      "zh": "這次先建立空白方案。"
+    },
+    {
+      "start": 112.71000000000001,
+      "end": 118.03,
+      "en": "So I am going to create a blank solution to provide a root solution for our developments.",
+      "zh": "用它作為後續開發的根方案。"
+    },
+    {
+      "start": 118.19,
+      "end": 120.99,
+      "en": "So please find and click the blank solution.",
+      "zh": "找到並選取 Blank Solution。"
+    },
+    {
+      "start": 120.99,
+      "end": 125.71,
+      "en": "And after that you can give the solution name as a JNI dotnet.",
+      "zh": "將方案命名為 GenAI.NET。"
+    },
+    {
+      "start": 125.91,
+      "end": 129.23,
+      "en": "So after giving the solution name you can click the create button.",
+      "zh": "輸入名稱後，點選 Create。"
+    },
+    {
+      "start": 129.39,
+      "end": 133.99,
+      "en": "And this will create a simple blank solution into our application.",
+      "zh": "這樣就會建立簡單的空白方案。"
+    },
+    {
+      "start": 134.19,
+      "end": 137.71,
+      "en": "So this generates an empty solution folder which name JNI.",
+      "zh": "產生的空方案資料夾名稱是 GenAI.NET，"
+    },
+    {
+      "start": 138.23,
+      "end": 145.06,
+      "en": "Net and under this solution we are going to create a solution folders in order to represent our section developments.",
+      "zh": "接著會在方案內建立方案資料夾，代表各單元的開發內容。"
+    },
+    {
+      "start": 145.18,
+      "end": 150.18,
+      "en": "For that purpose, I'm going to right click the solution and add new solution folder.",
+      "zh": "在方案上按右鍵，新增方案資料夾。"
+    },
+    {
+      "start": 150.18,
+      "end": 153.66,
+      "en": "Which name is section five Dash LMS.",
+      "zh": "命名為 Section5-LLMs。"
+    },
+    {
+      "start": 154.1,
+      "end": 159.78,
+      "en": "So this will be provided to development regarding the section five and related to LMS integrations.",
+      "zh": "這裡會放第 5 單元與 LLM 整合相關的開發內容。"
+    },
+    {
+      "start": 160.1,
+      "end": 164.22,
+      "en": "And under this solution folder I am going to create a new console application.",
+      "zh": "在這個方案資料夾下建立新的主控台應用程式。"
+    },
+    {
+      "start": 164.38,
+      "end": 172.34,
+      "en": "Right click the solution folder, add new Project and we will select the console application and give the project name as a text completion.",
+      "zh": "按右鍵選 Add New Project，選擇 Console App，專案命名為 TextCompletion。"
+    },
+    {
+      "start": 172.54,
+      "end": 177.02,
+      "en": "And I'm going to click next and you can choose the latest solution.",
+      "zh": "點 Next，可以選擇最新版本。"
+    },
+    {
+      "start": 177.06,
+      "end": 182.94,
+      "en": "Now I am going to use the net nine and leaving as it is other configurations and click the create button.",
+      "zh": "這裡使用 .NET 9，其他設定保留預設，點 Create。"
+    },
+    {
+      "start": 183.42,
+      "end": 192.46,
+      "en": "This will create a new console project which name as a text completion and adds into our solution under the section five LMS solution folder.",
+      "zh": "這會建立 TextCompletion 主控台專案，加入方案的 Section5-LLMs 資料夾。"
+    },
+    {
+      "start": 192.78,
+      "end": 196.06,
+      "en": "And we will starting with the console application for simplicity.",
+      "zh": "為了簡單起見，先從主控台應用程式開始。"
+    },
+    {
+      "start": 196.3,
+      "end": 205.38,
+      "en": "It is a great way to learn the fundamentals of integrating with LMS APIs before we integrate them into larger web applications or microservices.",
+      "zh": "先學會整合 LLM API 的基礎，再整合到較大的 Web 應用程式或微服務。"
+    },
+    {
+      "start": 205.86,
+      "end": 213.06,
+      "en": "Before we start developing, Let me explain our development process when developing our AI features into our solution.",
+      "zh": "開始開發之前，先說明如何在方案中開發 AI 功能。"
+    },
+    {
+      "start": 213.46,
+      "end": 220.86,
+      "en": "First of all, we will be using GitHub models and we will initially use the GPT five mini model from GitHub models.",
+      "zh": "首先使用 GitHub Models，初期會使用其中的 GPT-5 mini。"
+    },
+    {
+      "start": 221.18,
+      "end": 228.54,
+      "en": "It is great for free tier usage and easy setup, and it is minimal overhead for authenticating and sending the prompts.",
+      "zh": "它有免費額度、設定簡單，身分驗證與傳送提示詞的額外工作也少。"
+    },
+    {
+      "start": 229.06,
+      "end": 238.78,
+      "en": "And after that we will switching to a local model which is a llama 3.2, and we will replicate the same text completion or chat logic locally.",
+      "zh": "接著切換到本機 Llama 3.2，以本機方式重現相同的文字補全或聊天邏輯。"
+    },
+    {
+      "start": 239.06,
+      "end": 249.46,
+      "en": "It is perfect if you need offline support or want to keep data on premises, and it is requires setting up the container and pulling the llama 3.2 model.",
+      "zh": "適合需要離線支援或資料留在內部的情境；需要先設定容器並下載 Llama 3.2。"
+    },
+    {
+      "start": 249.94,
+      "end": 257.06,
+      "en": "And of course, as a core package we will use Microsoft Extensions AI package and we will utilize Microsoft",
+      "zh": "核心套件則使用 Microsoft.Extensions.AI，透過"
+    },
+    {
+      "start": 257.06,
+      "end": 262.18,
+      "en": "Extensions AI NuGet package in order to handle interactions with these providers.",
+      "zh": "這個 NuGet 套件處理與各提供者的互動。"
+    },
+    {
+      "start": 262.46,
+      "end": 270.54,
+      "en": "This ensures a consistent approach regardless of the underlying AI model, and it also simplifies injecting AI services into your.",
+      "zh": "不論底層 AI 模型為何，都能採取一致的方式，也能簡化將 AI 服務注入"
+    },
+    {
+      "start": 270.74,
+      "end": 271.82,
+      "en": "Net application.",
+      "zh": ".NET 應用程式的工作。"
+    },
+    {
+      "start": 272.22,
+      "end": 277.22,
+      "en": "So these three steps give us a solid blueprint for AI development with dotnet.",
+      "zh": "這三個步驟就是 .NET AI 開發的穩固藍圖。"
+    }
+  ]
+}

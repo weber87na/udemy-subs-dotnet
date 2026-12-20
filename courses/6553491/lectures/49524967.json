@@ -1,0 +1,199 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524967",
+  "title": "Why choose .NET to build AI applications ?",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "84dc075657fa91bd96bff7204ba36369a53991735ccc03bd947b5a837b1fb059",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 8.52,
+      "en": "In this section, we are going to learn how the net simplifies AI development with using the AI development tools and libraries.",
+      "zh": "這一節會介紹如何透過 AI 開發工具與程式庫，讓 .NET 簡化 AI 開發。"
+    },
+    {
+      "start": 8.8,
+      "end": 10.36,
+      "en": "This section we will cover.",
+      "zh": "本節會涵蓋，"
+    },
+    {
+      "start": 10.4,
+      "end": 22,
+      "en": "Why choose dotnet to build the AI applications, AI frameworks and SDKs for dotnet, and we will explore Microsoft's extensions, AI packages and semantic kernel for dotnet.",
+      "zh": "為什麼選擇 .NET 建立 AI 應用程式、.NET 的 AI 框架與 SDK，以及 Microsoft.Extensions.AI 套件與 .NET 的 Semantic Kernel。"
+    },
+    {
+      "start": 22.4,
+      "end": 26.92,
+      "en": "So let me start with the introduction to AI with dotnet with using dotnet.",
+      "zh": "先從使用 .NET 開發 AI 的概念開始。"
+    },
+    {
+      "start": 26.96,
+      "end": 34.84,
+      "en": "You can integrate AI into your applications using the tools, libraries and services that you are already comfortable with.",
+      "zh": "你可以使用原本就熟悉的工具、程式庫與服務，把 AI 整合到應用程式。"
+    },
+    {
+      "start": 35.28,
+      "end": 44.6,
+      "en": "Millions of developers rely on the net to build the performant applications that run on the web, mobile devices, desktops, or in the cloud.",
+      "zh": "數百萬開發人員依靠 .NET，建立可在 Web、行動裝置、桌面或雲端執行的高效能應用程式。"
+    },
+    {
+      "start": 44.72,
+      "end": 55.2,
+      "en": "By adding AI into your dotnet workflow, you will supercharge these applications with capabilities of automation, intelligent decision making, and interactive experiences.",
+      "zh": "在 .NET 開發流程加入 AI，就能增強自動化、智慧決策與互動體驗。"
+    },
+    {
+      "start": 55.68,
+      "end": 61.4,
+      "en": "So now let's break down the primary reasons why DotNet stands out for AI development.",
+      "zh": "現在分別看看 .NET 適合 AI 開發的主要原因。"
+    },
+    {
+      "start": 61.44,
+      "end": 69.75,
+      "en": "DotNet offers a unified development environment to create web front end Rest APIs and entire applications under one umbrella.",
+      "zh": ".NET 提供統一開發環境，能以同一套技術建立 Web 前端、REST API 與完整應用程式。"
+    },
+    {
+      "start": 70.11,
+      "end": 77.35,
+      "en": "This means you can build, train, and serve AI models within the same technology stack, streamlining your development process.",
+      "zh": "這表示可以在相同技術堆疊中建立、訓練與提供 AI 模型服務，簡化開發流程。"
+    },
+    {
+      "start": 77.99,
+      "end": 86.15,
+      "en": "DotNet makes it possible to build, deploy, and run applications on all major platforms, including windows, macOS, or Linux.",
+      "zh": ".NET 能在 Windows、macOS、Linux 等主要平台建立、部署與執行應用程式。"
+    },
+    {
+      "start": 86.19,
+      "end": 89.83,
+      "en": "You can develop and host AI services anywhere that you want.",
+      "zh": "你可以在任何想要的地方開發與託管 AI 服務。"
+    },
+    {
+      "start": 90.27,
+      "end": 94.39,
+      "en": "DotNet ecosystem is open source and supported by an active community.",
+      "zh": ".NET 生態系是開放原始碼，並有活躍社群支持。"
+    },
+    {
+      "start": 94.63,
+      "end": 97.87,
+      "en": "Many great AI libraries are developed collaboratively.",
+      "zh": "許多優秀的 AI 程式庫都是協作開發的成果。"
+    },
+    {
+      "start": 98.11,
+      "end": 102.75,
+      "en": "This means constant improvements and a wealth of resources at your fingertips.",
+      "zh": "因此能持續改進，也有大量資源可用。"
+    },
+    {
+      "start": 103.39,
+      "end": 107.07,
+      "en": "And also DotNet provides the integration with popular cloud platforms.",
+      "zh": ".NET 也能整合常見的雲端平台，"
+    },
+    {
+      "start": 107.11,
+      "end": 112.91,
+      "en": "DotNet seamlessly integrate with services like Microsoft Azure, AWS and Google Cloud.",
+      "zh": "例如 Microsoft Azure、AWS 與 Google Cloud。"
+    },
+    {
+      "start": 113.15,
+      "end": 119.27000000000001,
+      "en": "When it comes to AI scenarios such as deploying large language models in containers or using the serverless",
+      "zh": "在容器中部署大型語言模型，或使用無伺服器"
+    },
+    {
+      "start": 119.27000000000001,
+      "end": 126.27,
+      "en": "functions, dotnet native integration accelerates your workflow and also provides a powerful tooling.",
+      "zh": "函式等 AI 情境下，.NET 的原生整合能加快流程，並提供強大的工具。"
+    },
+    {
+      "start": 126.31,
+      "end": 136.15,
+      "en": "Visual Studio and Visual Studio Code provide robust debugging, intellisense for AI libraries and integrated testing frameworks, and GitHub Copilot tools.",
+      "zh": "Visual Studio 與 Visual Studio Code 提供完善的偵錯、AI 程式庫 IntelliSense、整合測試框架，以及 GitHub Copilot 工具。"
+    },
+    {
+      "start": 136.51,
+      "end": 140.59,
+      "en": "So now let's understand what can we build with AI and DotNet.",
+      "zh": "接著來了解，結合 AI 與 .NET 能建立哪些應用。"
+    },
+    {
+      "start": 140.87,
+      "end": 142.99,
+      "en": "We can build language processing.",
+      "zh": "首先是語言處理。"
+    },
+    {
+      "start": 143.03,
+      "end": 149.23,
+      "en": "We can build chatbots that you can understand and respond to user queries, or create assistants that",
+      "zh": "可以建立能理解並回應使用者問題的聊天機器人，或建立助理，"
+    },
+    {
+      "start": 149.23,
+      "end": 155.31,
+      "en": "generate the new content like text and images, or generate the code snippet based on the user prompts.",
+      "zh": "產生文字與影像等新內容，甚至根據提示詞產生程式碼片段。"
+    },
+    {
+      "start": 155.67000000000002,
+      "end": 159.59,
+      "en": "Also, you can generate the computer vision related operations.",
+      "zh": "也可以實作電腦視覺相關功能。"
+    },
+    {
+      "start": 159.59,
+      "end": 163.87,
+      "en": "We can integrate the models to identify the objects in images or videos.",
+      "zh": "整合模型，辨識影像或影片中的物件。"
+    },
+    {
+      "start": 164.07,
+      "end": 169.75,
+      "en": "This is useful for surveillance and inventory management or quality control in manufacturing.",
+      "zh": "這在監控、庫存管理或製造業品質控管上都很實用。"
+    },
+    {
+      "start": 170.15,
+      "end": 172.87,
+      "en": "And we can also develop audio generation.",
+      "zh": "也能開發音訊生成功能。"
+    },
+    {
+      "start": 172.87,
+      "end": 181.87,
+      "en": "We can use synthesized voice to interact with the customers in a more natural way, creating voice based assistants or audio notifications.",
+      "zh": "利用合成語音，以更自然的方式與客戶互動，建立語音助理或音訊通知。"
+    },
+    {
+      "start": 182.11,
+      "end": 185.15,
+      "en": "And we can also do classification and prediction.",
+      "zh": "此外還能進行分類與預測。"
+    },
+    {
+      "start": 185.15,
+      "end": 190.99,
+      "en": "We can predict the severity of a customer reported issues or categorize the product information.",
+      "zh": "例如預測客戶回報問題的嚴重程度，或分類產品資訊。"
+    }
+  ]
+}

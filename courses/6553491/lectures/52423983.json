@@ -1,0 +1,319 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423983",
+  "title": "Build Image Analysis App w/ .NET and Ollama llava",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ce0026bb2917728946e81eb0d40bb1b1fb37cec61123be67235d185533deb8c9",
+  "cues": [
+    {
+      "start": 0.12,
+      "end": 7,
+      "en": "In this video we are going to develop image analysis application with dotnet and level vision model.",
+      "zh": "這堂課用 .NET 與 LLaVA 視覺模型開發影像分析應用程式。"
+    },
+    {
+      "start": 7.32,
+      "end": 17.76,
+      "en": "We will see how to leverage the level model in Eulima using Microsoft Extensions AI in dotnet application to analyze and answer questions about the images.",
+      "zh": "透過 Microsoft.Extensions.AI，在 .NET 中使用 Ollama 的 LLaVA 分析影像並回答問題。"
+    },
+    {
+      "start": 18.2,
+      "end": 28.08,
+      "en": "So now I'm going to open the Visual Studio, and I have already created a new console application which name is image analyze underscore Lima.",
+      "zh": "開啟 Visual Studio，我已建立新的主控台應用程式 ImageAnalysis_Ollama。"
+    },
+    {
+      "start": 28.4,
+      "end": 34.48,
+      "en": "So after that we need to install required packages as we always do in the previous lecture.",
+      "zh": "同樣先安裝必要套件。"
+    },
+    {
+      "start": 34.72,
+      "end": 40.32,
+      "en": "We need to install two main packages when we are connecting to container and Lima models.",
+      "zh": "連接 Ollama 容器與模型時，需要兩個主要套件。"
+    },
+    {
+      "start": 40.44,
+      "end": 45.72,
+      "en": "Here you can see that the first one is our abstraction package which is Microsoft Extensions AI.",
+      "zh": "第一個是抽象套件 Microsoft.Extensions.AI，"
+    },
+    {
+      "start": 46,
+      "end": 50.12,
+      "en": "And we use in order to connect and communicate with the Lima.",
+      "zh": "另一個用來與 Ollama 連線溝通。"
+    },
+    {
+      "start": 50.4,
+      "end": 60.56,
+      "en": "So after that you can see that I have added the images folder and cars PNG and we set the our configuration copy the output directory as a copy if newer.",
+      "zh": "接著加入 images 資料夾與 cars.png，將 Copy to Output Directory 設為 Copy If Newer。"
+    },
+    {
+      "start": 60.72,
+      "end": 67.06,
+      "en": "So after setting up this console application, we are going to develop actual logic in the program.cs.",
+      "zh": "設定好專案後，到 Program.cs 開發實際邏輯。"
+    },
+    {
+      "start": 67.34,
+      "end": 75.1,
+      "en": "So we are going to reuse exactly same application logic from our previous cloud based project, which is the image analysis.",
+      "zh": "完全重用先前雲端 ImageAnalysis 專案的應用程式邏輯。"
+    },
+    {
+      "start": 75.3,
+      "end": 83.46000000000001,
+      "en": "If you go back to image analysis and go to Program.cs, I am going to copy all the codes and paste into",
+      "zh": "回到 ImageAnalysis 的 Program.cs，複製全部程式碼，貼到"
+    },
+    {
+      "start": 83.5,
+      "end": 90.02,
+      "en": "our image Analyze Console application, and we will modify these codes in here.",
+      "zh": "這個主控台專案，再修改。"
+    },
+    {
+      "start": 90.22,
+      "end": 97.25999999999999,
+      "en": "So all the code for creating prompts, loading image into data context and building the message list will be identical.",
+      "zh": "建立提示詞、將影像載入 DataContent、建立訊息清單等程式完全相同。"
+    },
+    {
+      "start": 97.58,
+      "end": 99.02000000000001,
+      "en": "So let me develop first.",
+      "zh": "我先開發，"
+    },
+    {
+      "start": 99.02000000000001,
+      "end": 101.22,
+      "en": "And after that I will explain one by one.",
+      "zh": "再逐一說明。"
+    },
+    {
+      "start": 101.46000000000001,
+      "end": 106.42,
+      "en": "First of all, we don't need to get credentials for users when we are connecting to alma.",
+      "zh": "連線到 Ollama 不需要取得使用者認證資訊。"
+    },
+    {
+      "start": 106.78,
+      "end": 113.02000000000001,
+      "en": "And after that I am going to remove this using statement instead of creating client with OpenAI client.",
+      "zh": "接著移除這個 using，不再用 OpenAIClient 建立用戶端。"
+    },
+    {
+      "start": 113.3,
+      "end": 117.86,
+      "en": "I am going to replace for the API client for that purpose.",
+      "zh": "改用 OllamaApiClient。"
+    },
+    {
+      "start": 117.86,
+      "end": 121.98,
+      "en": "Come here and replace this code with using the API client.",
+      "zh": "在這裡替換成 OllamaApiClient。"
+    },
+    {
+      "start": 122.22,
+      "end": 129,
+      "en": "As you can see that we only change one line of code in here from our previous cloud based example, and that is it.",
+      "zh": "相較先前雲端範例，只改了一行程式，就這樣。"
+    },
+    {
+      "start": 129.24,
+      "end": 140.07999999999998,
+      "en": "That is the only change because our entire application was written against the standard I chat client interface, and all we had to do was swap out the implementation.",
+      "zh": "因為整個應用程式都是針對標準 IChatClient 介面撰寫，只需替換實作。"
+    },
+    {
+      "start": 140.28,
+      "end": 148.07999999999998,
+      "en": "We are now providing the chat client, pointing to our local server and telling it to use our vision module.",
+      "zh": "現在用戶端指向本機伺服器，指定使用視覺模型。"
+    },
+    {
+      "start": 148.12,
+      "end": 149.76,
+      "en": "Here you can see our vision module.",
+      "zh": "這裡是視覺模型，"
+    },
+    {
+      "start": 149.92000000000002,
+      "end": 152.32,
+      "en": "And this is the our localhost server.",
+      "zh": "這裡是 localhost 伺服器，"
+    },
+    {
+      "start": 152.32,
+      "end": 156.2,
+      "en": "And this is the default port number which we are running on the Docker desktop.",
+      "zh": "以及 Docker Desktop 中使用的預設連接埠。"
+    },
+    {
+      "start": 156.32,
+      "end": 158.64,
+      "en": "And the rest of our code doesn't change.",
+      "zh": "其餘程式碼不變。"
+    },
+    {
+      "start": 158.64,
+      "end": 162.16,
+      "en": "And this is the real power of the writing good abstracted code.",
+      "zh": "這就是良好抽象設計的實際力量。"
+    },
+    {
+      "start": 162.4,
+      "end": 168.24,
+      "en": "So if you look at our client object I'm going to change and rename this variable name chat client to client.",
+      "zh": "將用戶端變數名稱從 chatClient 改為 client。"
+    },
+    {
+      "start": 168.36,
+      "end": 170.96,
+      "en": "And after that we can start with the describe prompt.",
+      "zh": "接著先使用描述提示詞。"
+    },
+    {
+      "start": 170.96,
+      "end": 173.96,
+      "en": "You can set the user prompt as prompt describe.",
+      "zh": "把使用者提示詞設為 promptDescribe。"
+    },
+    {
+      "start": 174.24,
+      "end": 178.48,
+      "en": "And we are ready to run this application with only changing one line of code.",
+      "zh": "只改一行程式，就準備好執行。"
+    },
+    {
+      "start": 178.68,
+      "end": 182,
+      "en": "So right click and set a startup project for image analysis.",
+      "zh": "在 ImageAnalysis"
+    },
+    {
+      "start": 182,
+      "end": 185.35,
+      "en": "Underscore Oyama and start our application.",
+      "zh": "_Ollama 按右鍵，設為啟始專案，啟動應用程式。"
+    },
+    {
+      "start": 185.99,
+      "end": 195.83,
+      "en": "Of course, make sure that before that your Docker desktop is up and running and container and up and running and our level model is ready for our container.",
+      "zh": "當然，要先確認 Docker Desktop、容器正在執行，且 LLaVA 模型已準備好。"
+    },
+    {
+      "start": 196.19,
+      "end": 202.35,
+      "en": "So now we are expecting that this level model analyze our car's image and described this image.",
+      "zh": "預期 LLaVA 會分析並描述車輛影像。"
+    },
+    {
+      "start": 202.99,
+      "end": 205.11,
+      "en": "You can see the one application run.",
+      "zh": "應用程式執行後，"
+    },
+    {
+      "start": 205.15,
+      "end": 208.95,
+      "en": "We will like to see our computer CPU usage spike.",
+      "zh": "可能看到電腦 CPU 使用率升高。"
+    },
+    {
+      "start": 209.23,
+      "end": 211.15,
+      "en": "And this is your own hard way.",
+      "zh": "這是自己的硬體"
+    },
+    {
+      "start": 211.19,
+      "end": 223.07,
+      "en": "Doing the complex work of analyzing the image and the response may take a bit longer than a cloud service, but remember this is happening with 100% privacy and no internet connection.",
+      "zh": "正在進行複雜影像分析，回應可能比雲端慢，但記得這是在完全保有隱私且無需網路的情況下執行。"
+    },
+    {
+      "start": 223.95,
+      "end": 228.99,
+      "en": "And yes, we get a great response from the LM, which is the level model.",
+      "zh": "好了，取得 LLaVA 的回應。"
+    },
+    {
+      "start": 229.43,
+      "end": 235.91,
+      "en": "As you can see that the LM returning this is an image of busy highway filled with a variety of vehicles.",
+      "zh": "模型說，這是一張繁忙公路的影像，充滿各式車輛。"
+    },
+    {
+      "start": 236.11,
+      "end": 239.15,
+      "en": "So we get the response from the local level model.",
+      "zh": "所以已從本機 LLaVA 取得回應。"
+    },
+    {
+      "start": 239.39,
+      "end": 245.85,
+      "en": "Now let's change the our prompt and see how we can get the response from the our prompt analysis.",
+      "zh": "現在變更提示詞，看看分析問題的回應。"
+    },
+    {
+      "start": 245.85,
+      "end": 252.29,
+      "en": "So I am going to stop the application and copy the prompt, analyze and change the user prompt as prompt analyze.",
+      "zh": "停止應用程式，複製 promptAnalyze，改作使用者提示詞。"
+    },
+    {
+      "start": 252.49,
+      "end": 262.57,
+      "en": "So now let me start again this console application and see that how we can returning to this question, which is how many red cars in the picture and what other car colors.",
+      "zh": "重新執行，詢問有幾輛紅車，以及還有哪些車色。"
+    },
+    {
+      "start": 262.85,
+      "end": 271.45,
+      "en": "So again I am going to open the console and this will be spike our CPU usage and waiting for a while",
+      "zh": "再次開啟主控台，CPU 使用率會升高，稍等一會兒，"
+    },
+    {
+      "start": 271.57,
+      "end": 277.93,
+      "en": "in order to get response from 100% privacy and no internet connection with lava vision model.",
+      "zh": "就能以無需網路、保有隱私的方式取得 LLaVA 視覺模型回應。"
+    },
+    {
+      "start": 278.21,
+      "end": 282.29,
+      "en": "Okay, we get a response from the lava model about this question.",
+      "zh": "好了，LLaVA 回答了問題。"
+    },
+    {
+      "start": 282.45,
+      "end": 291.29,
+      "en": "As you can see that the response about appearing to be one part or driving with a distinctive red color and no specific count provided.",
+      "zh": "它提到有一輛外觀顯著紅色的車，但沒有提供明確數量。"
+    },
+    {
+      "start": 291.29,
+      "end": 299.93,
+      "en": "So this is not a strong response as we seen from the GPT five mini, but at least we can get a response from the lava vision model.",
+      "zh": "所以不如 GPT-5 mini 的回應有力，但至少能取得 LLaVA 視覺模型回應。"
+    },
+    {
+      "start": 300.13,
+      "end": 307.57,
+      "en": "As you can see that we have successfully develop our image analysis application with using DotNet and connected to Olama and lava model.",
+      "zh": "我們已成功以 .NET 連線到 Ollama 與 LLaVA，開發影像分析應用程式。"
+    }
+  ]
+}

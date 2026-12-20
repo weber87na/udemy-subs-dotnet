@@ -1,0 +1,169 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525031",
+  "title": "Function Calling in Large Language Models (LLMs)",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1d1995eafd35ed362e383a70f1cea81c1acb998d1c682241541597f0c2033e24",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5.04,
+      "en": "In this video we are going to learn function calling in large language models.",
+      "zh": "這堂課要認識大型語言模型的函式呼叫。"
+    },
+    {
+      "start": 5.52,
+      "end": 14.44,
+      "en": "Function calling enables an LLM to not just generate responses, but actually trigger external functions or APIs based on the prompt.",
+      "zh": "它讓 LLM 不只產生回應，也能依提示詞觸發外部函式或 API。"
+    },
+    {
+      "start": 14.88,
+      "end": 18.08,
+      "en": "In other words, the model isn't just giving you an answer.",
+      "zh": "換句話說，模型不只是回答，"
+    },
+    {
+      "start": 18.36,
+      "end": 20.72,
+      "en": "Instead of that, it is doing something for you.",
+      "zh": "而是替你執行事情。"
+    },
+    {
+      "start": 21.16,
+      "end": 27.48,
+      "en": "So this could include anything from retrieving live data, booking a meeting, or running a calculation.",
+      "zh": "例如擷取即時資料、預約會議或進行計算。"
+    },
+    {
+      "start": 27.84,
+      "end": 32.4,
+      "en": "It opens up a whole new level of interactivity and utility for the llms.",
+      "zh": "這讓 LLM 的互動性與實用性更上一層。"
+    },
+    {
+      "start": 33,
+      "end": 41.28,
+      "en": "So what is a function for large language model functions are defined as tools or APIs that can be invoked by the LLM.",
+      "zh": "大型語言模型的函式，會定義為可由 LLM 呼叫的工具或 API。"
+    },
+    {
+      "start": 41.88,
+      "end": 48.8,
+      "en": "These functions typically have a specific name and set of parameters that need to be passed to execute the function.",
+      "zh": "函式通常有特定名稱，以及執行時需要傳入的參數。"
+    },
+    {
+      "start": 49,
+      "end": 57.32,
+      "en": "For example, a function to retrieve the current weather in a given location might require parameters like the city and the unit of measurement.",
+      "zh": "例如取得某地目前天氣的函式，可能需要城市與計量單位。"
+    },
+    {
+      "start": 58,
+      "end": 59.76,
+      "en": "So how does function?",
+      "zh": "函式呼叫如何"
+    },
+    {
+      "start": 59.76,
+      "end": 63.76,
+      "en": "Calling is works when you provide a prompt to the LM.",
+      "zh": "運作？當你提供提示詞，"
+    },
+    {
+      "start": 63.96,
+      "end": 66.44,
+      "en": "The LM first recognizes the intent.",
+      "zh": "LLM 先辨識意圖。"
+    },
+    {
+      "start": 66.44,
+      "end": 72.23,
+      "en": "That means whether you are asking for information or requesting an action or something else.",
+      "zh": "判斷你是在索取資訊、要求動作，還是其他需求。"
+    },
+    {
+      "start": 72.71000000000001,
+      "end": 84.59,
+      "en": "And after that, it selects the relevant function to call invokes the functions such as an API to get weather data or function to send an email after the function is executed.",
+      "zh": "接著選取相關函式，例如呼叫天氣 API 或寄送郵件的函式。執行完成後，"
+    },
+    {
+      "start": 84.83,
+      "end": 89.11,
+      "en": "The module returns the result to you or performs the action behind the scenes.",
+      "zh": "模型將結果傳給你，或在背景完成操作。"
+    },
+    {
+      "start": 89.23,
+      "end": 92.27000000000001,
+      "en": "Now let's see examples of function calling.",
+      "zh": "看看函式呼叫的例子。"
+    },
+    {
+      "start": 92.50999999999999,
+      "end": 94.47,
+      "en": "We can say that as an example.",
+      "zh": "例如，"
+    },
+    {
+      "start": 94.47,
+      "end": 96.22999999999999,
+      "en": "Retrieving an information.",
+      "zh": "擷取資訊。"
+    },
+    {
+      "start": 96.43,
+      "end": 100.03,
+      "en": "If you ask the model what is the weather in New York City right now?",
+      "zh": "詢問模型：紐約市現在天氣如何？"
+    },
+    {
+      "start": 100.31,
+      "end": 106.87,
+      "en": "It calls an external weather API, retrieves the data and provides the current weather conditions as a response.",
+      "zh": "它會呼叫外部天氣 API，取得資料，再回覆目前天氣狀況。"
+    },
+    {
+      "start": 107.35,
+      "end": 109.91,
+      "en": "Or we can booking an appointment.",
+      "zh": "也可以預約行程。"
+    },
+    {
+      "start": 109.91,
+      "end": 118.78999999999999,
+      "en": "You could say schedule a meeting for next Monday at 2 p.m., and the model will call a calendar API to book that time slot for you.",
+      "zh": "例如說「安排下週一下午 2 點的會議」，模型便會呼叫行事曆 API 預約時段。"
+    },
+    {
+      "start": 119.27000000000001,
+      "end": 122.03,
+      "en": "Another example could be running calculations.",
+      "zh": "另一個例子是計算。"
+    },
+    {
+      "start": 122.03,
+      "end": 126.67,
+      "en": "If you ask the LM, what is the square root of 256?",
+      "zh": "如果詢問 LLM：256 的平方根是多少？"
+    },
+    {
+      "start": 126.87,
+      "end": 132.63,
+      "en": "The model calls a math function, calculates the result which is 16, and returns it to you.",
+      "zh": "模型會呼叫數學函式，算出 16，再傳回結果。"
+    },
+    {
+      "start": 132.91,
+      "end": 141.35,
+      "en": "So these examples show you function calling can move beyond simple text generation to actually perform useful real world tasks.",
+      "zh": "這些例子顯示，函式呼叫讓模型超越單純產生文字，實際完成有用的工作。"
+    }
+  ]
+}

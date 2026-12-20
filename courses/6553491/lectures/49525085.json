@@ -1,0 +1,481 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525085",
+  "title": "Build .NET Chat App w/ RAG Template",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "154a852fa8a4f7b421843f42f33cda7ba8956b784413fdc4f6fc5728e175b839",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.32,
+      "en": "In this video we are going to develop chat application with using the dotnet rake template.",
+      "zh": "這堂課會使用 .NET RAG 範本開發聊天應用程式。"
+    },
+    {
+      "start": 6.32,
+      "end": 13.2,
+      "en": "We are going to explore a powerful new tool from Microsoft, which is the dotnet AI application template.",
+      "zh": "我們要探索 Microsoft 的新工具，也就是 .NET AI 應用程式範本。"
+    },
+    {
+      "start": 13.44,
+      "end": 19.76,
+      "en": "And this template is a professional shortcut that scaffold a complete retrieval, augmented generation",
+      "zh": "這個專業捷徑能替我們建好完整的檢索增強生成"
+    },
+    {
+      "start": 19.76,
+      "end": 27.8,
+      "en": "enabled web application for us, handling all the boilerplate setup so we can focus directly on our custom logic and data.",
+      "zh": "網頁應用程式，處理所有樣板設定，讓我們專注於自訂邏輯與資料。"
+    },
+    {
+      "start": 28.2,
+      "end": 36.88,
+      "en": "By the end, we will have a web based chat application that leverages GitHub models for AI capabilities and stores its data locally.",
+      "zh": "完成後，會得到使用 GitHub Models 提供 AI 能力，並在本機儲存資料的網頁聊天應用程式。"
+    },
+    {
+      "start": 37.48,
+      "end": 39.64,
+      "en": "So let me give instruction about the.",
+      "zh": "先介紹"
+    },
+    {
+      "start": 39.64,
+      "end": 41.48,
+      "en": "Net AI application template.",
+      "zh": ".NET AI 應用程式範本。"
+    },
+    {
+      "start": 41.6,
+      "end": 48.92,
+      "en": "First of all, in this quick start, we will learn how to create a dotnet AI application to chat with custom data using the.",
+      "zh": "這份快速入門會教我們，如何利用 .NET AI 應用程式範本，建立可與自訂資料對話的"
+    },
+    {
+      "start": 49.08,
+      "end": 55,
+      "en": "Net AI application template, and the template is designed to streamline the getting started experience",
+      "zh": "應用程式。範本會處理常見設定與組態，簡化"
+    },
+    {
+      "start": 55,
+      "end": 61.96,
+      "en": "for building AI applications with dotnet by handling common setup tasks and configurations for us and",
+      "zh": "使用 .NET 建立 AI 應用程式的入門體驗。"
+    },
+    {
+      "start": 61.96,
+      "end": 68.45,
+      "en": "the purpose of the template, we can say that Microsoft.net AI application template simplifies the initial",
+      "zh": "Microsoft .NET AI 應用程式範本的目的，是簡化 AI 應用程式的初始"
+    },
+    {
+      "start": 68.45,
+      "end": 76.13,
+      "en": "setup for building AI powered applications such as configuring AI provider GitHub models, Azure, and so on.",
+      "zh": "設定，例如 GitHub Models、Azure 等 AI 提供者的組態。"
+    },
+    {
+      "start": 76.17,
+      "end": 80.93,
+      "en": "Setting up the best practices for configuration and adding the vector source support.",
+      "zh": "也會提供設定最佳實務，加入向量儲存庫支援。"
+    },
+    {
+      "start": 81.21000000000001,
+      "end": 83.69,
+      "en": "And of course, this will also support retrieval.",
+      "zh": "當然，也支援檢索"
+    },
+    {
+      "start": 83.69,
+      "end": 94.97,
+      "en": "Augmented generation workflows allows our application to grant AI responses by retrieving relevant contexts from a knowledge store before generating final answers.",
+      "zh": "增強生成流程，讓應用程式在產生最終答案前，從知識庫取得相關上下文，為 AI 回應提供依據。"
+    },
+    {
+      "start": 95.25,
+      "end": 100.81,
+      "en": "This approach often yields more accurate and focused results than pure generative queries.",
+      "zh": "這通常比純生成式查詢，更準確、更聚焦。"
+    },
+    {
+      "start": 101.41,
+      "end": 105.77000000000001,
+      "en": "So now let me explain how we can install the AI application template.",
+      "zh": "接著說明如何安裝 AI 應用程式範本。"
+    },
+    {
+      "start": 106.17,
+      "end": 109.21000000000001,
+      "en": "Before we can use the template, we need to install it.",
+      "zh": "使用之前，必須先安裝。"
+    },
+    {
+      "start": 109.45,
+      "end": 113.45,
+      "en": "This is a simple one time command that you will run into your terminal.",
+      "zh": "只需在終端機執行一次簡單命令。"
+    },
+    {
+      "start": 113.69,
+      "end": 122.57,
+      "en": "So in order to install this AI template, we are going to run the dotnet new install Microsoft Extensions AI template command.",
+      "zh": "安裝命令是 dotnet new install Microsoft.Extensions.AI.Templates。"
+    },
+    {
+      "start": 122.77,
+      "end": 127.61,
+      "en": "For that purpose, please open the terminal and write this command into your terminal.",
+      "zh": "請開啟終端機，輸入這個命令。"
+    },
+    {
+      "start": 127.81,
+      "end": 130.21,
+      "en": "So here you can see my windows terminal.",
+      "zh": "這裡是我的 Windows 終端機。"
+    },
+    {
+      "start": 130.21,
+      "end": 138.18,
+      "en": "And here you can see our command dotnet new install Microsoft Extensions AI templates and hit the enter this command.",
+      "zh": "輸入 dotnet new install Microsoft.Extensions.AI.Templates，按 Enter。這個命令"
+    },
+    {
+      "start": 138.18,
+      "end": 146.42000000000002,
+      "en": "Basically fetch the Microsoft Extensions AI template package, giving you access to new project template in our dotnet environment.",
+      "zh": "會取得 Microsoft.Extensions.AI.Templates 套件，在 .NET 環境加入新的專案範本。"
+    },
+    {
+      "start": 146.54,
+      "end": 149.74,
+      "en": "Here you can see that it is successfully installed two templates.",
+      "zh": "可以看到，成功安裝了兩個範本。"
+    },
+    {
+      "start": 149.78,
+      "end": 154.26,
+      "en": "The first one is AI chat web application that we are going to develop in this section.",
+      "zh": "第一個是 AI Chat Web App，這個單元會開發它。"
+    },
+    {
+      "start": 154.42000000000002,
+      "end": 157.86,
+      "en": "And the second one is local MCP server console application.",
+      "zh": "第二個是本機 MCP Server 主控台應用程式。"
+    },
+    {
+      "start": 158.06,
+      "end": 161.54,
+      "en": "After installing these templates we can create the project.",
+      "zh": "範本安裝後，就能建立專案。"
+    },
+    {
+      "start": 161.54,
+      "end": 165.02,
+      "en": "So please open the Visual Studio and open our solution.",
+      "zh": "開啟 Visual Studio 與方案。"
+    },
+    {
+      "start": 165.02,
+      "end": 169.18,
+      "en": "I have created a new solution folder for the section seven underscore req.",
+      "zh": "我建立了第七章的 RAG 方案資料夾。"
+    },
+    {
+      "start": 169.3,
+      "end": 173.46,
+      "en": "So under this solution folder I'm going to right click and add New Project.",
+      "zh": "在資料夾按右鍵，新增專案。"
+    },
+    {
+      "start": 173.74,
+      "end": 177.14,
+      "en": "This time we are going to search for the project templates as AI.",
+      "zh": "這次搜尋 AI 專案範本。"
+    },
+    {
+      "start": 177.18,
+      "end": 185.06,
+      "en": "If you search for the AI, you can see that this time we have a AI chat web application that comes from the R command.",
+      "zh": "搜尋 AI，就能看到剛才命令安裝的 AI Chat Web App。"
+    },
+    {
+      "start": 185.1,
+      "end": 188.26,
+      "en": "So I'm going to double click this project template.",
+      "zh": "按兩下這個範本。"
+    },
+    {
+      "start": 188.26,
+      "end": 196.78,
+      "en": "You can read that this project template for creating AI chat application, which uses retrieval augmented generation to chat with your own data.",
+      "zh": "說明指出，這是利用檢索增強生成，與自己資料對話的 AI 聊天應用程式範本。"
+    },
+    {
+      "start": 196.78,
+      "end": 201.38,
+      "en": "So please double click this project template and give the project name as a chat app.",
+      "zh": "按兩下，專案名稱設為 ChatApp_"
+    },
+    {
+      "start": 201.42000000000002,
+      "end": 206.06,
+      "en": "Underscore req and click the next button on the configuration page.",
+      "zh": "RAG，接著按 Next 到組態頁面。"
+    },
+    {
+      "start": 206.06,
+      "end": 208.62,
+      "en": "You can leave as it is for the framework which is the.",
+      "zh": "框架可以維持預設的"
+    },
+    {
+      "start": 208.78,
+      "end": 209.42000000000002,
+      "en": "Net nine.",
+      "zh": ".NET 9。"
+    },
+    {
+      "start": 209.57999999999998,
+      "end": 213.7,
+      "en": "But also you can see the AI provider which is GitHub modules on default.",
+      "zh": "AI 提供者預設為 GitHub Models。"
+    },
+    {
+      "start": 213.74,
+      "end": 219.02,
+      "en": "But but you can select for the Azure, OpenAI or OpenAI platform.",
+      "zh": "也可選擇 Azure OpenAI 或 OpenAI 平台。"
+    },
+    {
+      "start": 219.02,
+      "end": 223.82,
+      "en": "So now I am going to leave as it is and using the GitHub modules as a service provider for us.",
+      "zh": "目前維持預設，使用 GitHub Models 作為提供者。"
+    },
+    {
+      "start": 224.02,
+      "end": 227.3,
+      "en": "And after that you can see also vector store.",
+      "zh": "接著可以看到向量儲存庫。"
+    },
+    {
+      "start": 227.34,
+      "end": 233.98,
+      "en": "We will use local on disk for prototyping instead of a simple in-memory store we used before.",
+      "zh": "我們會使用本機磁碟儲存庫作為原型，不同於先前單純的記憶體內儲存庫。"
+    },
+    {
+      "start": 234.02,
+      "end": 236.86,
+      "en": "This template offers a local on disk store.",
+      "zh": "這個範本提供本機磁碟儲存。"
+    },
+    {
+      "start": 237.06,
+      "end": 244.98,
+      "en": "This is a great setup because it means our vectorized data will be saved to a file and will persist even after we close the application.",
+      "zh": "這樣很好，因為向量化資料會存成檔案，即使關閉應用程式也能保留。"
+    },
+    {
+      "start": 244.98,
+      "end": 250.06,
+      "en": "But you can also choose other vectors or options, including the Azure AI search and quadrant.",
+      "zh": "也能選擇 Azure AI Search、Qdrant 等其他向量儲存庫。"
+    },
+    {
+      "start": 250.26,
+      "end": 253.34,
+      "en": "So now I am leaving as it is for all configuration.",
+      "zh": "目前所有組態都維持原樣。"
+    },
+    {
+      "start": 253.58,
+      "end": 256.3,
+      "en": "And now I am going to click the create button.",
+      "zh": "現在按 Create。"
+    },
+    {
+      "start": 256.54,
+      "end": 266.07,
+      "en": "If you click the create button, this template scaffolds a minimal API for web project that's ready for local or cloud based vector storage.",
+      "zh": "按下後，範本會建立 Minimal API 網頁專案，可使用本機或雲端向量儲存。"
+    },
+    {
+      "start": 266.11,
+      "end": 271.99,
+      "en": "Include sample configuration for secrets and wire up a chat interface for our custom data.",
+      "zh": "包含祕密組態範例，並接上使用自訂資料的聊天介面。"
+    },
+    {
+      "start": 272.31,
+      "end": 275.39,
+      "en": "You can see the project structure in here and Readme file.",
+      "zh": "這裡可以看到專案結構與 README。"
+    },
+    {
+      "start": 275.55,
+      "end": 278.99,
+      "en": "So the template has generated a complete solution for us.",
+      "zh": "範本已替我們產生完整方案。"
+    },
+    {
+      "start": 279.03,
+      "end": 282.47,
+      "en": "Let's take a quick and high level tour for our project.",
+      "zh": "先快速了解專案的高層結構。"
+    },
+    {
+      "start": 282.55,
+      "end": 286.23,
+      "en": "So first of all I am going to read our readme file.",
+      "zh": "首先閱讀 README。"
+    },
+    {
+      "start": 286.23,
+      "end": 288.71,
+      "en": "And this is the AI chat with custom data.",
+      "zh": "這是與自訂資料對話的 AI Chat。"
+    },
+    {
+      "start": 288.71,
+      "end": 291.03,
+      "en": "And this project is AI application.",
+      "zh": "專案是一個 AI 應用程式，"
+    },
+    {
+      "start": 291.03,
+      "end": 296.35,
+      "en": "And how can you use AI language model and implementing of the retrieval augmented generation.",
+      "zh": "展示如何使用 AI 語言模型與檢索增強生成。"
+    },
+    {
+      "start": 296.47,
+      "end": 299.87,
+      "en": "Before we start we need to configure the AI model provider.",
+      "zh": "開始前，必須設定 AI 模型提供者。"
+    },
+    {
+      "start": 300.03,
+      "end": 307.59,
+      "en": "So since we use GitHub models, we have to create a GitHub personal access token with a model's read permission.",
+      "zh": "因為使用 GitHub Models，需要建立具有 Models 讀取權限的 GitHub 個人存取權杖。"
+    },
+    {
+      "start": 307.59,
+      "end": 309.19,
+      "en": "And after that we can use the.",
+      "zh": "接著使用"
+    },
+    {
+      "start": 309.19,
+      "end": 315.07,
+      "en": "Net user secrets and set the secrets JSON file as a GitHub models token and our token.",
+      "zh": ".NET User Secrets，在 secrets.json 設定 GitHub Models token 與權杖值。"
+    },
+    {
+      "start": 315.27,
+      "end": 319.79,
+      "en": "So as we always did before, right click and manage user secrets.",
+      "zh": "像之前一樣，按右鍵選 Manage User Secrets。"
+    },
+    {
+      "start": 319.95,
+      "end": 324.35,
+      "en": "So please set your secret in here as described in the Readme file.",
+      "zh": "請依 README 的說明設定祕密。"
+    },
+    {
+      "start": 324.35,
+      "end": 333.04,
+      "en": "And after that you can see our application and according to Readme file, we will basically implement a prototyping AI models using GitHub models.",
+      "zh": "接著依 README，應用程式會使用 GitHub Models 建立 AI 模型原型。"
+    },
+    {
+      "start": 333.04,
+      "end": 338.4,
+      "en": "You can see that first of all, under the root file we have a data folder.",
+      "zh": "首先，根目錄下有 Data 資料夾。"
+    },
+    {
+      "start": 338.56,
+      "end": 345.24,
+      "en": "You can see that these are the our knowledge sharing and knowledge base, including two PDF files that",
+      "zh": "這裡是知識庫，包含兩份 PDF，"
+    },
+    {
+      "start": 345.24,
+      "end": 351.76,
+      "en": "we are going to ingest and retrieve data from here when we are answering the question in the chat application.",
+      "zh": "聊天應用程式回答問題時，會從這裡匯入並檢索資料。"
+    },
+    {
+      "start": 351.76,
+      "end": 355.88,
+      "en": "So after that you can go to the components file that you can see the page.",
+      "zh": "接著到 Components 資料夾，可以看到頁面。"
+    },
+    {
+      "start": 355.88,
+      "end": 359.36,
+      "en": "This is basically chat component including the all details.",
+      "zh": "這個聊天元件包含所有細節。"
+    },
+    {
+      "start": 359.56,
+      "end": 363.16,
+      "en": "And after the components we have a services under services.",
+      "zh": "元件之外，還有 Services 資料夾。"
+    },
+    {
+      "start": 363.16,
+      "end": 365.2,
+      "en": "You can see the ingestion process.",
+      "zh": "裡面能看到資料匯入流程。"
+    },
+    {
+      "start": 365.2,
+      "end": 371.56,
+      "en": "When the application start up we basically generate embeddings and store embeddings in local in-memory.",
+      "zh": "應用程式啟動時，基本上會產生嵌入向量，並存到本機記憶體內儲存。"
+    },
+    {
+      "start": 371.76,
+      "end": 376.04,
+      "en": "And after that we will retrieve information about this query application.",
+      "zh": "接著針對這個查詢應用程式檢索資訊。"
+    },
+    {
+      "start": 376.04,
+      "end": 384.36,
+      "en": "As you can see that just a few minutes we have installed a new development tool and use it to scaffold a complete wreck enabled web application.",
+      "zh": "短短幾分鐘，我們就安裝新工具，並用它建立完整的 RAG 網頁應用程式。"
+    },
+    {
+      "start": 384.36,
+      "end": 387.32,
+      "en": "For this video, please configure your GitHub modules.",
+      "zh": "這堂課請先設定 GitHub Models。"
+    },
+    {
+      "start": 387.32,
+      "end": 388.2,
+      "en": "In the next videos.",
+      "zh": "接下來的影片，"
+    },
+    {
+      "start": 388.2,
+      "end": 391.48,
+      "en": "We are going to examine all codes for this project template.",
+      "zh": "會檢視這個專案範本的所有程式碼。"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524991",
+  "title": "Ollama – Run LLMs Locally",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bc1013440811a02a7b265d55b17f46c7e43a28a26d2c3125f4ced0fbeabe75f0",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 3.72,
+      "en": "In this video we are going to learn what is Olema.",
+      "zh": "這部影片會介紹 Ollama。"
+    },
+    {
+      "start": 4.16,
+      "end": 13.68,
+      "en": "Olema is a powerful platform designed to enable users to run large language models or small language models directly on their local machines.",
+      "zh": "Ollama 是一個強大的平台，讓使用者直接在本機執行大型或小型語言模型。"
+    },
+    {
+      "start": 14.12,
+      "end": 23.88,
+      "en": "Unlike cloud based solutions, Olema offers a way to use AI models without sending data to external servers, ensuring privacy and security.",
+      "zh": "不同於雲端方案，Ollama 能在不把資料傳到外部伺服器的情況下使用 AI 模型，以維護隱私與安全。"
+    },
+    {
+      "start": 24.44,
+      "end": 35.08,
+      "en": "This capability is especially useful for businesses and developers who want to full control over their data and lower latency, since everything runs offline.",
+      "zh": "對希望完全掌控資料、降低延遲的企業與開發人員特別有用，因為一切都離線執行。"
+    },
+    {
+      "start": 35.4,
+      "end": 43.32,
+      "en": "It is an excellent choice for those looking for AI models without depending on constant internet access or cloud services.",
+      "zh": "如果不想依賴持續的網路連線或雲端服務，這是很好的選擇。"
+    },
+    {
+      "start": 44.16,
+      "end": 54.24,
+      "en": "So Olema provides several key features, and the main feature is its ability to run llms locally and ensuring completely control over your data.",
+      "zh": "Ollama 提供多項重要功能，主要是能在本機執行 LLM，完全掌控資料。"
+    },
+    {
+      "start": 54.44,
+      "end": 61.62,
+      "en": "Local execution ensures that all processing happens on your machine, which improves response, speed and privacy.",
+      "zh": "在本機執行，代表所有處理都在你的電腦上進行，有助於回應速度與隱私。"
+    },
+    {
+      "start": 62.18,
+      "end": 70.3,
+      "en": "And also it comes with a variety of pre-built models ready for use in tasks like coding, chat support and creative work.",
+      "zh": "它也提供多種可直接使用的模型，適合程式設計、聊天支援與創意工作。"
+    },
+    {
+      "start": 70.62,
+      "end": 77.14,
+      "en": "And it comes with a privacy first and all data remains on your machine, protecting the sensitive information.",
+      "zh": "同時以隱私為優先，所有資料都留在本機，保護敏感資訊。"
+    },
+    {
+      "start": 77.46000000000001,
+      "end": 84.66,
+      "en": "Additionally, Oloma gives you the ability to customize these models through fine tuning with low latency responses.",
+      "zh": "此外，講師這裡提到 Ollama 能透過微調自訂模型，並提供低延遲回應。"
+    },
+    {
+      "start": 84.78,
+      "end": 90.18,
+      "en": "Your interaction feels faster and more reliable compared to cloud based alternatives.",
+      "zh": "相較雲端方案，互動感覺更快、更可靠。"
+    },
+    {
+      "start": 90.86,
+      "end": 93.82,
+      "en": "And here you can see available models on Uloma.",
+      "zh": "這裡可以看到 Ollama 提供的模型。"
+    },
+    {
+      "start": 94.18,
+      "end": 101.5,
+      "en": "Uloma offers a wide selection of models, including the chat models like llama, Gemma Kirwan, Phi",
+      "zh": "聊天模型包括 Llama、Gemma、Qwen、Phi、"
+    },
+    {
+      "start": 101.66,
+      "end": 108.38,
+      "en": "Mistral models, which is good at human like conversations, and there are also code generation models",
+      "zh": "Mistral 等，擅長類似人類的對話；也有程式碼生成模型，"
+    },
+    {
+      "start": 108.38,
+      "end": 116.42,
+      "en": "like Code Gemma or Code Llama that helps developers by suggesting code snippets and debugging for creative tasks.",
+      "zh": "例如 CodeGemma 或 Code Llama，透過建議程式碼片段與偵錯來協助開發人員。至於創意工作，"
+    },
+    {
+      "start": 116.46000000000001,
+      "end": 122.47,
+      "en": "Uloma provides models like lava that can generate text, image, content, poems or stories.",
+      "zh": "Ollama 提供 LLaVA 等模型；講師提到可用於產生文字、影像內容、詩歌或故事。"
+    },
+    {
+      "start": 122.87,
+      "end": 130.19,
+      "en": "Additionally, the platform offers domain specific models which are tailored to industries like healthcare and finance.",
+      "zh": "此外，平台也有針對醫療與金融等領域打造的專用模型，"
+    },
+    {
+      "start": 130.55,
+      "end": 137.39,
+      "en": "Like Mad Llama fine tuned llama two module to answer medical questions based on an open source medical dataset.",
+      "zh": "例如 MedLlama，利用開放原始碼醫療資料集微調 Llama 2，回答醫療問題。"
+    },
+    {
+      "start": 137.63,
+      "end": 141.39,
+      "en": "Running Llms with Oloma offers several benefits.",
+      "zh": "透過 Ollama 執行 LLM 有幾項好處。"
+    },
+    {
+      "start": 141.75,
+      "end": 150.27,
+      "en": "Offline capability means the model can run without an internet connection, and data privacy is guaranteed since all processing happens locally.",
+      "zh": "離線能力讓模型不連網也能執行，而且所有處理都在本機，資料隱私能獲得保障。"
+    },
+    {
+      "start": 150.67000000000002,
+      "end": 158.11,
+      "en": "Additionally, businesses can save on cloud costs and reduce latency lead to faster, more efficient interactions.",
+      "zh": "此外，企業可以節省雲端費用、降低延遲，讓互動更快速有效率。"
+    },
+    {
+      "start": 158.99,
+      "end": 165.71,
+      "en": "Oloma is versatile with applications in software development where code generation models can save developers time.",
+      "zh": "Ollama 用途廣泛，例如程式碼生成模型能替軟體開發人員節省時間。"
+    },
+    {
+      "start": 165.91,
+      "end": 172.67000000000002,
+      "en": "It also powers customer support, chatbots that run offline, educational tools for personalized learning,",
+      "zh": "也能支援離線客服聊天機器人、個人化學習工具，"
+    },
+    {
+      "start": 172.91,
+      "end": 180.23,
+      "en": "and creative work for artists and content creators who want to generate text or images without needing the cloud services.",
+      "zh": "以及藝術家與內容創作者不依賴雲端服務的文字或影像創作。"
+    }
+  ]
+}

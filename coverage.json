@@ -110,10 +110,18 @@
       "cues": 2201,
       "durationSeconds": 15667.007000000003,
       "pending": []
+    },
+    {
+      "courseId": "6553491",
+      "title": "GenAI for .NET: Build LLM Apps with OpenAI and Ollama",
+      "videos": 70,
+      "translated": 70,
+      "articles": 0,
+      "cues": 4181
     }
   ],
-  "videos": 1179,
-  "cues": 73921,
+  "videos": 1249,
+  "cues": 78102,
   "translator": "Codex",
   "translationApiUsed": false
 }

@@ -1,0 +1,271 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524959",
+  "title": "What is Token And Tokenization ?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "36661dfec9e037f798d0b1cccad425e6f03fe6c5ebca75af0c5fb4658dacee0f",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 4.84,
+      "en": "In this video we are going to learn what is token and tokenization.",
+      "zh": "這部影片會介紹詞元與詞元化。"
+    },
+    {
+      "start": 5.64,
+      "end": 9.96,
+      "en": "A token is essentially a small piece of text that the model can understand.",
+      "zh": "詞元基本上就是模型能理解的一小段文字。"
+    },
+    {
+      "start": 10.2,
+      "end": 16.44,
+      "en": "Think of a token as a building block that helps the model break down complex input into manageable parts.",
+      "zh": "可以把詞元想成積木，協助模型把複雜輸入拆成容易處理的部分。"
+    },
+    {
+      "start": 17,
+      "end": 19.92,
+      "en": "A token can represent different elements of language.",
+      "zh": "詞元可以代表語言中的不同元素，"
+    },
+    {
+      "start": 20.16,
+      "end": 24.8,
+      "en": "It can be an entire word, or a punctuation mark, or a piece of word.",
+      "zh": "例如完整單字、標點符號，或單字的一部分。"
+    },
+    {
+      "start": 25.08,
+      "end": 29.32,
+      "en": "For example, the word playing might be broken in two tokens.",
+      "zh": "例如 playing 這個字，可能拆成兩個詞元，"
+    },
+    {
+      "start": 29.32,
+      "end": 31.24,
+      "en": "These are the play and ING.",
+      "zh": "也就是 play 和 ing。"
+    },
+    {
+      "start": 32.16,
+      "end": 35.76,
+      "en": "And for example, the sentence is hello, how are you?",
+      "zh": "再例如「Hello, how are you?」這個句子，"
+    },
+    {
+      "start": 35.92,
+      "end": 41.04,
+      "en": "Might be split into tokens like hello comma, how are and you.",
+      "zh": "可能拆成 hello、逗號、how、are 與 you 等詞元。"
+    },
+    {
+      "start": 41.68,
+      "end": 45.12,
+      "en": "Even the punctuation marks like comma are considered separated.",
+      "zh": "連逗號這類標點符號，也會視為獨立的"
+    },
+    {
+      "start": 45.16,
+      "end": 50.96,
+      "en": "Tokens and tokens can be as large as whole word or as small as a single character.",
+      "zh": "詞元。詞元可以大到一整個單字，也可以小到單一字元。"
+    },
+    {
+      "start": 51.24,
+      "end": 54.36,
+      "en": "The model doesn't process the entire sentence at once.",
+      "zh": "模型不會一次把整句當成一個整體處理，"
+    },
+    {
+      "start": 54.36,
+      "end": 59.36,
+      "en": "It breaks down into tokens and then analyze those tokens to generate a response.",
+      "zh": "而是先拆成詞元，再分析它們、產生回應。"
+    },
+    {
+      "start": 59.6,
+      "end": 64.52,
+      "en": "That means llms like GPT, don't read sentences the way humans do.",
+      "zh": "也就是說，GPT 這類 LLM 不會像人類一樣閱讀句子，"
+    },
+    {
+      "start": 64.68,
+      "end": 68.24,
+      "en": "Instead, they rely on tokens to process information.",
+      "zh": "而是依靠詞元來處理資訊。"
+    },
+    {
+      "start": 68.44,
+      "end": 73.88,
+      "en": "This allows the model to handle even complex sentences by breaking them into manageable pieces.",
+      "zh": "把複雜句子拆成容易處理的小部分，模型就能處理，"
+    },
+    {
+      "start": 73.88,
+      "end": 75.16,
+      "en": "That means tokens.",
+      "zh": "這些小部分就是詞元。"
+    },
+    {
+      "start": 75.72,
+      "end": 78.81,
+      "en": "So now let's learn what is tokenization.",
+      "zh": "接著來了解什麼是詞元化。"
+    },
+    {
+      "start": 79.45,
+      "end": 85.37,
+      "en": "This is the process that converts a piece of text into series of tokens that the model can work with.",
+      "zh": "詞元化就是把一段文字，轉成模型可以使用的一連串詞元。"
+    },
+    {
+      "start": 85.73,
+      "end": 92.13,
+      "en": "Essentially, when you give an LLM a sentence or a document, it doesn't read it like a human would.",
+      "zh": "基本上，當你提供句子或文件給 LLM 時，它不會像人類那樣閱讀，"
+    },
+    {
+      "start": 92.17,
+      "end": 99.28999999999999,
+      "en": "Instead, it breaks the text down into smaller parts, which is tokens, so that it can process and understand the input.",
+      "zh": "而是先把文字拆成較小的詞元，以便處理與理解輸入。"
+    },
+    {
+      "start": 99.72999999999999,
+      "end": 104.25,
+      "en": "And tokenization happens automatically before the model processes the text.",
+      "zh": "在模型處理文字之前，詞元化就會自動完成。"
+    },
+    {
+      "start": 104.37,
+      "end": 109.97,
+      "en": "It is like chopping up a long paragraph into bite sized pieces that the model can analyze.",
+      "zh": "就像把長段落切成一小口一小口、方便模型分析的片段。"
+    },
+    {
+      "start": 110.13,
+      "end": 114.81,
+      "en": "You can see the image on the slide that represents token of a couple paragraphs.",
+      "zh": "投影片上的圖片，展示了幾段文字如何拆成詞元。"
+    },
+    {
+      "start": 115.21000000000001,
+      "end": 123.33,
+      "en": "And without tokenization, Llms wouldn't be able to handle the complex task of understanding or generating human language.",
+      "zh": "沒有詞元化，LLM 就無法處理理解或產生人類語言這類複雜工作。"
+    },
+    {
+      "start": 124.01,
+      "end": 127.41,
+      "en": "So now let's see an example of the tokenization.",
+      "zh": "現在看一個詞元化的例子。"
+    },
+    {
+      "start": 127.69,
+      "end": 138.09,
+      "en": "If we take the sentence artificial intelligence is amazing and run it through an LLM, the model would first break it down into tokens like this.",
+      "zh": "如果把「Artificial intelligence is amazing.」這個句子交給 LLM，模型會先拆成這些詞元，"
+    },
+    {
+      "start": 138.29,
+      "end": 141.49,
+      "en": "Artificial intelligence is amazing.",
+      "zh": "也就是 Artificial、intelligence、is、amazing。"
+    },
+    {
+      "start": 141.53,
+      "end": 148.85,
+      "en": "And that and you can notice that at the end of the sentence is treated as a separated token, which is the dot notation.",
+      "zh": "可以注意到，句尾的句點也被視為獨立詞元。"
+    },
+    {
+      "start": 149.29,
+      "end": 154.74,
+      "en": "And the model processes each of these tokens individually before generating a response.",
+      "zh": "模型會先處理各個詞元，再產生回應。"
+    },
+    {
+      "start": 154.74,
+      "end": 162.22,
+      "en": "And this breakdown into tokens is crucial because it allows the model to analyze the text into smaller, more manageable parts.",
+      "zh": "拆成詞元很重要，因為能讓模型以更小、更容易處理的單位分析文字。"
+    },
+    {
+      "start": 162.26,
+      "end": 165.54,
+      "en": "So now I'm going to show you OpenAI tokenizer.",
+      "zh": "現在來展示 OpenAI Tokenizer。"
+    },
+    {
+      "start": 165.74,
+      "end": 170.1,
+      "en": "OpenAI's large language models also process text using the tokens.",
+      "zh": "OpenAI 的大型語言模型同樣使用詞元處理文字。"
+    },
+    {
+      "start": 170.3,
+      "end": 178.02,
+      "en": "If you go to this address platform OpenAI and tokenizer, you can access OpenAI tokenizer website.",
+      "zh": "前往 platform.openai.com 的 Tokenizer 頁面，就能開啟 OpenAI 的詞元化工具。"
+    },
+    {
+      "start": 178.02,
+      "end": 185.26,
+      "en": "And in here we can provide our paragraph or text and separate the tokens as per the OpenAI models.",
+      "zh": "在這裡輸入段落或文字，就能依 OpenAI 模型拆成詞元。"
+    },
+    {
+      "start": 185.34,
+      "end": 189.82,
+      "en": "So I'm going to copy and paste artificial intelligence is amazing in here.",
+      "zh": "我把「Artificial intelligence is amazing.」複製貼上到這裡。"
+    },
+    {
+      "start": 190.06,
+      "end": 194.94,
+      "en": "And we will create tokens according to GPT for all and for all mini.",
+      "zh": "這裡會依 GPT-4o 與 GPT-4o mini 的方式產生詞元。"
+    },
+    {
+      "start": 195.18,
+      "end": 201.46,
+      "en": "Here you can see that after pasting this text, you can see that this will be calculated five tokens",
+      "zh": "貼上文字後，可以看到它計算出 5 個詞元，"
+    },
+    {
+      "start": 201.46,
+      "end": 208.14,
+      "en": "and 35 characters and tokens are artificial intelligence is amazing and dot notation.",
+      "zh": "以及 35 個字元。詞元分別是 Artificial、intelligence、is、amazing 與句點。"
+    },
+    {
+      "start": 208.14,
+      "end": 210.86,
+      "en": "So this is similar to what we have done in our slide.",
+      "zh": "這和剛才投影片的示範相同。"
+    },
+    {
+      "start": 210.86,
+      "end": 212.66,
+      "en": "And this is the OpenAI tokenizer.",
+      "zh": "以上就是 OpenAI Tokenizer。"
+    },
+    {
+      "start": 212.9,
+      "end": 219.38,
+      "en": "So in conclusion we can say that tokens are the building blocks that the Llms use to process and generate the text.",
+      "zh": "所以，詞元就是 LLM 用來處理與產生文字的基本積木。"
+    },
+    {
+      "start": 219.38,
+      "end": 228.74,
+      "en": "And tokenization is the automatic process that breaks down the large inputs into smaller, manageable units, enabling the model to analyze and respond effectively.",
+      "zh": "詞元化則是自動把大量輸入拆成較小、容易處理單位的過程，讓模型能有效分析與回應。"
+    }
+  ]
+}

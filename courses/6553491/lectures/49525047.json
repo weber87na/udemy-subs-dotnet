@@ -1,0 +1,469 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525047",
+  "title": "Generate Embeddings and Calculate Similarity w/ CosineSimilarity",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ff8bdfcb9b0a8eafb1fa373aa1766917a5d892b25f5e5b5e5aa4bb9e211af167",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.32,
+      "en": "In this video, we are going to develop to generate embeddings and calculate similarity with cosine similarity.",
+      "zh": "這堂課要實作產生嵌入向量，並以餘弦相似度計算相似程度。"
+    },
+    {
+      "start": 7.72,
+      "end": 13.6,
+      "en": "That means we will learn how to create dotnet console application that use Microsoft Extension's AI",
+      "zh": "我們會建立 .NET 主控台應用程式，使用 Microsoft.Extensions.AI"
+    },
+    {
+      "start": 13.64,
+      "end": 21.24,
+      "en": "packages in order to generate embeddings with a text model, then compare those embeddings using the cosine similarity.",
+      "zh": "套件，以文字模型產生嵌入向量，再用餘弦相似度比較。"
+    },
+    {
+      "start": 21.68,
+      "end": 32.68,
+      "en": "So embeddings transform the text into high dimensional vectors that capture the semantic meaning, and similar words or sentences will have embedding vectors that are closer.",
+      "zh": "嵌入向量將文字轉成能捕捉語意的高維向量；相似的詞語或句子，其向量會更接近。"
+    },
+    {
+      "start": 33.04,
+      "end": 39.28,
+      "en": "So we will use cosine similarity, which is a measure that captures how aligned two vectors are.",
+      "zh": "因此會使用餘弦相似度，衡量兩個向量的方向有多一致。"
+    },
+    {
+      "start": 39.72,
+      "end": 46.2,
+      "en": "It ranges from the minus one, which is the opposite to one which is the identical in language embeddings.",
+      "zh": "範圍從 -1，也就是方向相反，到 1，也就是方向一致。對語言嵌入向量來說，"
+    },
+    {
+      "start": 46.24,
+      "end": 52.04,
+      "en": "Typical values are between 0 and 1, with higher values meaning that more similar.",
+      "zh": "常見數值介於 0 與 1，越高表示越相似。"
+    },
+    {
+      "start": 52.4,
+      "end": 56.92,
+      "en": "So now let's start the R creating console application for embeddings.",
+      "zh": "現在開始建立嵌入向量的主控台應用程式。"
+    },
+    {
+      "start": 57.12,
+      "end": 60.56,
+      "en": "For that purpose, I'm going to open our Visual Studio solution.",
+      "zh": "先開啟 Visual Studio 方案。"
+    },
+    {
+      "start": 60.76,
+      "end": 71.62,
+      "en": "As you can see that I have created a new solution folder which is the section six underscore vectors, and under the solution folder I have created a new console application, which name is embeddings.",
+      "zh": "可以看到，我建立了 section six underscore vectors 方案資料夾，裡面新增名為 Embeddings 的主控台應用程式。"
+    },
+    {
+      "start": 71.9,
+      "end": 76.86,
+      "en": "And in this console application we are going to develop our development in the Program.cs.",
+      "zh": "這個應用程式會在 Program.cs 中開發。"
+    },
+    {
+      "start": 76.86,
+      "end": 81.22,
+      "en": "But before that, as always, we should start with installing the required packages.",
+      "zh": "不過在此之前，一樣先安裝必要套件。"
+    },
+    {
+      "start": 81.42,
+      "end": 89.78,
+      "en": "So if you look at our previous examples for example function call, we have installed these packages in order to communicate with the OpenAI models.",
+      "zh": "看看之前的 FunctionCall 範例，已安裝了這些與 OpenAI 模型通訊的套件。"
+    },
+    {
+      "start": 89.78,
+      "end": 94.7,
+      "en": "These are the Microsoft extensions, AI, OpenAI and configuration and user secrets.",
+      "zh": "包括 Microsoft.Extensions.AI、OpenAI，以及設定與 User Secrets 相關套件。"
+    },
+    {
+      "start": 94.9,
+      "end": 99.25999999999999,
+      "en": "So I have copied this item group and paste into our embeddings project file.",
+      "zh": "我複製這個 ItemGroup，貼進 Embeddings 專案檔。"
+    },
+    {
+      "start": 99.46000000000001,
+      "end": 102.42,
+      "en": "And we have installed our required packages at this way.",
+      "zh": "這樣就安裝好必要套件了。"
+    },
+    {
+      "start": 102.7,
+      "end": 113.3,
+      "en": "And after that we can right click and manage our user secrets as we did before in order to add a GitHub token into our User Secrets for console application.",
+      "zh": "接著像之前一樣，按右鍵選 Manage User Secrets，把 GitHub 權杖加入主控台應用程式的使用者祕密。"
+    },
+    {
+      "start": 113.3,
+      "end": 114.97999999999999,
+      "en": "So please open the Program.cs.",
+      "zh": "請開啟 Program.cs。"
+    },
+    {
+      "start": 115.02000000000001,
+      "end": 119.22,
+      "en": "Now we are going to start the development for generating embeddings in the program.",
+      "zh": "現在要開始在 Program.cs 中開發產生嵌入向量的功能。"
+    },
+    {
+      "start": 119.22,
+      "end": 123.7,
+      "en": "Since we are going to follow the same steps what we have done in the previous videos.",
+      "zh": "我們會遵循先前影片的步驟。"
+    },
+    {
+      "start": 123.7,
+      "end": 129.94,
+      "en": "First of all, we basically get credentials from the user secrets with these using statements, and",
+      "zh": "先利用這些 using 陳述式，從 User Secrets 取得認證資料，"
+    },
+    {
+      "start": 129.94,
+      "end": 140.39,
+      "en": "after that we create a chat client using these credentials options and get chat client from the OpenAI GPT five mini from the GitHub models as a chat client object.",
+      "zh": "再利用認證資料與選項建立用戶端，從 GitHub Models 的 OpenAI GPT-5 mini 取得聊天用戶端物件。"
+    },
+    {
+      "start": 140.55,
+      "end": 144.15,
+      "en": "But this time we need also embedding generator interface.",
+      "zh": "但這次也需要嵌入向量產生器介面。"
+    },
+    {
+      "start": 144.27,
+      "end": 154.67000000000002,
+      "en": "Just like we had chat client interface for conversation, we need embedding generator, which is the dedicated service for turning text into the vectors.",
+      "zh": "就像對話使用聊天用戶端介面一樣，我們需要專門把文字轉成向量的嵌入向量產生器服務。"
+    },
+    {
+      "start": 154.67000000000002,
+      "end": 160.31,
+      "en": "For that purpose, I'm going to create an embedding generator after the chat client object.",
+      "zh": "因此，在聊天用戶端物件後面建立嵌入向量產生器。"
+    },
+    {
+      "start": 160.35,
+      "end": 163.95,
+      "en": "Here you can see that we use embedding generator interface.",
+      "zh": "這裡可以看到使用嵌入向量產生器介面。"
+    },
+    {
+      "start": 164.11,
+      "end": 168.07,
+      "en": "And we use again new OpenAI credential and options.",
+      "zh": "同樣使用 new OpenAI、認證資料與選項。"
+    },
+    {
+      "start": 168.07,
+      "end": 174.99,
+      "en": "And this time you can notice that we use get embedding client function with passing the text embedding tree small model.",
+      "zh": "注意，這次呼叫 GetEmbeddingClient，傳入 text-embedding-3-small 模型。"
+    },
+    {
+      "start": 175.23,
+      "end": 179.75,
+      "en": "So that means we are using a specific model which is a text embedding tree small.",
+      "zh": "也就是使用特定的 text-embedding-3-small 模型。"
+    },
+    {
+      "start": 179.75,
+      "end": 185.43,
+      "en": "And this is optimized for the exact task for generating the embeddings, we have picked a text model",
+      "zh": "這個模型專門針對產生嵌入向量最佳化；我們選用文字模型，"
+    },
+    {
+      "start": 185.43,
+      "end": 195.93,
+      "en": "in order to turn strings into float vectors using the embedding generator function, in order to access the embedding generator object as embedding generator.",
+      "zh": "再透過 AsIEmbeddingGenerator 將字串轉成浮點數向量，以嵌入向量產生器介面使用該物件。"
+    },
+    {
+      "start": 196.25,
+      "end": 200.29,
+      "en": "So now let's convert our first phrase into numeric representation.",
+      "zh": "現在將第一個片語轉成數值表示。"
+    },
+    {
+      "start": 200.29,
+      "end": 204.45,
+      "en": "For that purpose I am going to come here and add a new code block.",
+      "zh": "為此，我在這裡新增一段程式碼。"
+    },
+    {
+      "start": 204.69,
+      "end": 208.09,
+      "en": "So as you can see that we are generate a single embeddings.",
+      "zh": "可以看到，我們要產生單一嵌入向量。"
+    },
+    {
+      "start": 208.09,
+      "end": 212.32999999999998,
+      "en": "For that purpose I'm going to use embedding generator that we have created in here.",
+      "zh": "使用剛才建立的嵌入向量產生器，"
+    },
+    {
+      "start": 212.53,
+      "end": 215.65,
+      "en": "And we use generate vectors async method.",
+      "zh": "呼叫 GenerateVectorAsync 方法。"
+    },
+    {
+      "start": 215.81,
+      "end": 224.09,
+      "en": "And we call this method and add a hello world text inside of this method parameter in order to get a float array as embedding.",
+      "zh": "傳入 hello world 文字作為參數，取得表示嵌入向量的浮點數陣列。"
+    },
+    {
+      "start": 224.29,
+      "end": 226.73,
+      "en": "And after that we are Console.WriteLine.",
+      "zh": "接著用 Console.WriteLine，"
+    },
+    {
+      "start": 226.77,
+      "end": 234.69,
+      "en": "Embedding dimension length in here and after that we will iterate all spans and Console.WriteLine for all values from the embeddings.",
+      "zh": "輸出嵌入向量的維度長度，再走訪所有 Span，將每個數值輸出。"
+    },
+    {
+      "start": 234.85,
+      "end": 241.21,
+      "en": "So now let me run this application and see how we can access these embeddings from the Hello World text.",
+      "zh": "現在執行應用程式，看看如何取得 Hello World 文字的嵌入向量。"
+    },
+    {
+      "start": 241.21,
+      "end": 246.73,
+      "en": "So I'm going to right click the embeddings set as Startup project and run this console application.",
+      "zh": "在 Embeddings 按右鍵，設為啟始專案，再執行這個主控台應用程式。"
+    },
+    {
+      "start": 250.57,
+      "end": 256.57,
+      "en": "So here you can see that we have a embeddings represent numerical values in here.",
+      "zh": "這裡可以看到嵌入向量所代表的數值。"
+    },
+    {
+      "start": 256.93,
+      "end": 263.63,
+      "en": "What you are seeing in here you can think this is the GPS coordinate for hello world text into the vector space.",
+      "zh": "可以把它想成 hello world 文字在向量空間中的 GPS 座標。"
+    },
+    {
+      "start": 263.67,
+      "end": 267.43,
+      "en": "It is a vector with over 1500 dimensions.",
+      "zh": "這是一個超過 1,500 維的向量。"
+    },
+    {
+      "start": 267.47,
+      "end": 274.31,
+      "en": "A long list of numbers that numerically represent the meaning of that phrase, which is the hello word in the model's mind.",
+      "zh": "這串很長的數字，在數值上代表模型眼中 hello world 這個片語的意義。"
+    },
+    {
+      "start": 274.67,
+      "end": 281.99,
+      "en": "So next we are going to measuring the meaning with cosine similarity with calculate and compare embeddings for similarity.",
+      "zh": "接著透過餘弦相似度衡量意義，計算並比較嵌入向量的相似程度。"
+    },
+    {
+      "start": 282.39,
+      "end": 285.71,
+      "en": "So now let's go to the for real world example.",
+      "zh": "來看實際例子。"
+    },
+    {
+      "start": 285.75,
+      "end": 295.15,
+      "en": "Generate embeddings for three related words, including the cat, dog, and kitten and see that if the AI can automatically understand their relationship.",
+      "zh": "替 cat、dog、kitten 這三個相關詞語產生嵌入向量，看看 AI 能否自動理解其關係。"
+    },
+    {
+      "start": 295.43,
+      "end": 301.83,
+      "en": "For that purpose, I'm going to come here at the end of this program and add a new code block.",
+      "zh": "我在程式結尾新增一段程式碼。"
+    },
+    {
+      "start": 301.99,
+      "end": 307.59,
+      "en": "So here you can see that I have added the compare multiple embeddings using the cosine similarity.",
+      "zh": "這裡加入了使用餘弦相似度比較多個嵌入向量的程式。"
+    },
+    {
+      "start": 307.83,
+      "end": 313.39,
+      "en": "But before running this code we need to import TensorFlow primitives for cosine similarity function.",
+      "zh": "但執行之前，必須匯入 TensorPrimitives，才能使用餘弦相似度函式。"
+    },
+    {
+      "start": 313.71,
+      "end": 318.15,
+      "en": "And this function comes from the system numerics tensors NuGet packages.",
+      "zh": "這個函式來自 System.Numerics.Tensors NuGet 套件。"
+    },
+    {
+      "start": 318.15,
+      "end": 326.05,
+      "en": "For that purpose I am going to right click dependencies, manage NuGet packages and browse for the system that numeric star tensors.",
+      "zh": "因此，在 Dependencies 按右鍵，選 Manage NuGet Packages，搜尋 System.Numerics.Tensors。"
+    },
+    {
+      "start": 326.25,
+      "end": 329.93,
+      "en": "So select this package and install this package under the embeddings.",
+      "zh": "選取套件並安裝到 Embeddings。"
+    },
+    {
+      "start": 330.13,
+      "end": 333.05,
+      "en": "So you can verify from the R project file.",
+      "zh": "可以從專案檔確認。"
+    },
+    {
+      "start": 333.29,
+      "end": 337.81,
+      "en": "And you can see that we have successfully installed system numerics dot tensors.",
+      "zh": "這裡已成功安裝 System.Numerics.Tensors。"
+    },
+    {
+      "start": 338.01,
+      "end": 345.61,
+      "en": "So if you go back to Program.cs you can import required using statement in here using system dot numerics dot tensors.",
+      "zh": "回到 Program.cs，匯入必要的 using System.Numerics.Tensors 陳述式。"
+    },
+    {
+      "start": 345.61,
+      "end": 349.93,
+      "en": "And after that we can compare cosine similarity using these functions.",
+      "zh": "接著就能用這些函式比較餘弦相似度。"
+    },
+    {
+      "start": 350.09000000000003,
+      "end": 356.53,
+      "en": "So basically in here we are getting a vector for each word including the cat, dog and kitten.",
+      "zh": "基本上，先取得 cat、dog 與 kitten 各自的向量。"
+    },
+    {
+      "start": 356.81,
+      "end": 367.85,
+      "en": "And then using that tensor primitives cosine similarity function from our new math library, we calculate the similarity score between each pair with a single line of code.",
+      "zh": "再利用新數學程式庫中的 TensorPrimitives.CosineSimilarity，只需一行程式碼，就能算出每一對向量的相似度分數。"
+    },
+    {
+      "start": 368.09,
+      "end": 379.37,
+      "en": "You can see that we are calculating from cat vector to dog vector, cat vector to kitten vector, dog vector to kitten vector using this function and right down into the R console.",
+      "zh": "可以看到，分別計算 cat 與 dog、cat 與 kitten、dog 與 kitten 的向量，並輸出至主控台。"
+    },
+    {
+      "start": 379.41,
+      "end": 384.85,
+      "en": "Typically, we will expect that cat and kitten share more similarity than cat and dog.",
+      "zh": "通常會預期 cat 和 kitten 比 cat 和 dog 更相似。"
+    },
+    {
+      "start": 385.05,
+      "end": 388.73,
+      "en": "We will see that in the numeric output in the console right line.",
+      "zh": "主控台的數值輸出會呈現這個結果。"
+    },
+    {
+      "start": 388.73,
+      "end": 391.78,
+      "en": "So let's run it and see the result before run.",
+      "zh": "來執行看看，不過在執行之前，"
+    },
+    {
+      "start": 391.78,
+      "end": 398.14,
+      "en": "I am going to comment the first part in order to see better for cosine similarities between these words.",
+      "zh": "我先將第一部分註解掉，方便觀察這些詞語的餘弦相似度。"
+    },
+    {
+      "start": 398.18,
+      "end": 403.74,
+      "en": "After commenting this first part, I am going to run this application with set as startup project for",
+      "zh": "註解後，將 Embeddings"
+    },
+    {
+      "start": 403.78,
+      "end": 411.18,
+      "en": "embeddings console application and run our console application and we will see cosine similarities between these words.",
+      "zh": "主控台應用程式設為啟始專案並執行，就能看到這些詞語的餘弦相似度。"
+    },
+    {
+      "start": 411.18,
+      "end": 413.65999999999997,
+      "en": "But somehow it is calculated a little bit wrong.",
+      "zh": "不過，這裡的計算似乎有點不對。"
+    },
+    {
+      "start": 413.65999999999997,
+      "end": 418.46,
+      "en": "But you can think that the cat is more similar with the kitten similarity.",
+      "zh": "但可以理解成 cat 和 kitten 的相似度較高。"
+    },
+    {
+      "start": 418.7,
+      "end": 428.5,
+      "en": "I would expect this will be a 0.92 like that, which is the highest rate and the score between the cat and dog also still high.",
+      "zh": "我原本預期大約是 0.92，應該最高；cat 和 dog 之間的分數也仍然很高。"
+    },
+    {
+      "start": 428.54,
+      "end": 433.86,
+      "en": "But if you look at the dog and kitten, this is the lower similarity as you can see in here.",
+      "zh": "再看 dog 與 kitten，這裡的相似度就比較低。"
+    },
+    {
+      "start": 434.06,
+      "end": 436.34,
+      "en": "So this is the magic of embeddings.",
+      "zh": "這就是嵌入向量的神奇之處。"
+    },
+    {
+      "start": 436.34,
+      "end": 436.86,
+      "en": "The model.",
+      "zh": "模型"
+    },
+    {
+      "start": 436.86,
+      "end": 442.86,
+      "en": "Understand mathematically that a cat is semantically closer to a kitten than it is to a dog.",
+      "zh": "以數學方式理解，cat 在語意上比 dog 更接近 kitten。"
+    },
+    {
+      "start": 443.1,
+      "end": 447.86,
+      "en": "It has captured the nuance of our language in its vector representation.",
+      "zh": "它把語言中的細微差異，捕捉在向量表示中。"
+    },
+    {
+      "start": 447.86,
+      "end": 456.14,
+      "en": "So with generating these embeddings, this is the foundation technique for building semantic search recommendation systems or even topic clustering.",
+      "zh": "因此，產生嵌入向量是建立語意搜尋、推薦系統，甚至主題分群的基礎技術。"
+    }
+  ]
+}

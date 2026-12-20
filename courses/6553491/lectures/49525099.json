@@ -1,0 +1,511 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525099",
+  "title": "Extend RAG Chat App Functionality with Function Calling Tool",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ba76c2b80db5516fe0affdc6d7fc50e7b893d89dc2f36c25395da9faab267e91",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7.56,
+      "en": "In this video, we are going to develop extending react application functionality with using the function calling tool.",
+      "zh": "這堂課要透過函式呼叫工具，擴充 RAG 應用程式功能。"
+    },
+    {
+      "start": 7.92,
+      "end": 12.32,
+      "en": "What happens when a user asks a question that isn't in the documents?",
+      "zh": "使用者問了文件中沒有的問題，會怎樣？"
+    },
+    {
+      "start": 12.52,
+      "end": 16.64,
+      "en": "For example, a real time question like what is the current temperature?",
+      "zh": "例如即時問題：「現在氣溫是多少？」"
+    },
+    {
+      "start": 16.96,
+      "end": 19.6,
+      "en": "So in this video we will solve this problem.",
+      "zh": "這堂課會解決這個問題。"
+    },
+    {
+      "start": 19.6,
+      "end": 28.8,
+      "en": "We are going to extend our application capabilities by giving our AI a brand new tool, which is a custom C function to fetch the current weather.",
+      "zh": "我們會提供全新工具，也就是自訂 C# 函式，取得目前天氣，擴充 AI 的能力。"
+    },
+    {
+      "start": 29,
+      "end": 32.48,
+      "en": "You will see how the LLM can intelligently choose between.",
+      "zh": "你會看到 LLM 如何智慧選擇，"
+    },
+    {
+      "start": 32.48,
+      "end": 40.48,
+      "en": "It is document search tool and it is new weather tool, transforming it from a simple QnA bot into a multi-talented AI assistant.",
+      "zh": "使用文件搜尋工具或新的天氣工具，從單純問答機器人變成多功能 AI 助理。"
+    },
+    {
+      "start": 40.88,
+      "end": 45,
+      "en": "So why we need to extend a react application with the function calling?",
+      "zh": "為什麼要用函式呼叫擴充 RAG 應用程式？"
+    },
+    {
+      "start": 45.28,
+      "end": 55.72,
+      "en": "The first reason is beyond the document data because traditional retrieval augmented generation solutions grant large language model answers in your own documents.",
+      "zh": "第一個原因是超出文件資料的範圍；傳統 RAG 以自己的文件，作為 LLM 回答的依據。"
+    },
+    {
+      "start": 55.92,
+      "end": 64.88,
+      "en": "However, many user questions may require external data or real time information, for example, weather stock quotes or external databases.",
+      "zh": "但許多問題需要外部或即時資訊，例如天氣、股票報價或外部資料庫。"
+    },
+    {
+      "start": 65.24,
+      "end": 68.44,
+      "en": "And the second reason is LLM as an orchestrator.",
+      "zh": "第二個原因是讓 LLM 擔任流程協調者。"
+    },
+    {
+      "start": 68.64,
+      "end": 75.16,
+      "en": "That means by setting up the function calling, the LM can decide when to call specific functions like",
+      "zh": "設定函式呼叫後，LLM 能依使用者提示詞，決定何時呼叫特定函式，"
+    },
+    {
+      "start": 75.2,
+      "end": 81.8,
+      "en": "a get temperature method based on the user prompts, enabling a more dynamic and feature rich chat experiences.",
+      "zh": "例如 GetTemperature，提供更動態、功能更豐富的聊天體驗。"
+    },
+    {
+      "start": 82.16,
+      "end": 84.76,
+      "en": "And another reason is enhanced automation.",
+      "zh": "另一個原因是提升自動化能力。"
+    },
+    {
+      "start": 84.76,
+      "end": 90,
+      "en": "This approach lets you handle tasks that exceed your document based knowledge building.",
+      "zh": "這種方式讓你處理超出文件知識範圍的工作，結合"
+    },
+    {
+      "start": 90.03999999999999,
+      "end": 94.6,
+      "en": "LM Semantic Reasoning with your custom business logic or real time APIs.",
+      "zh": "LLM 的語意推理、自訂商務邏輯與即時 API。"
+    },
+    {
+      "start": 95.03999999999999,
+      "end": 98.8,
+      "en": "So now we are going to develop an example for chat application.",
+      "zh": "現在開發聊天應用程式範例，"
+    },
+    {
+      "start": 98.84,
+      "end": 100.64,
+      "en": "Ask for the current temperature.",
+      "zh": "詢問目前氣溫。"
+    },
+    {
+      "start": 100.92,
+      "end": 103.6,
+      "en": "First of all, let's establish our baseline.",
+      "zh": "首先確立目前的基準行為。"
+    },
+    {
+      "start": 103.6,
+      "end": 108.47999999999999,
+      "en": "I'm going to run our Rec application as it is right now and ask about the weather.",
+      "zh": "照現狀執行 RAG 應用程式，詢問天氣。"
+    },
+    {
+      "start": 108.68,
+      "end": 116.16,
+      "en": "For that purpose, please open the Visual Studio and set a startup project for Jet Application Rec and start our application.",
+      "zh": "開啟 Visual Studio，將 ChatApp_RAG 設為啟始專案，啟動應用程式。"
+    },
+    {
+      "start": 116.92,
+      "end": 121.32,
+      "en": "Now I am going to ask a question for the real time question.",
+      "zh": "現在問一個即時問題。"
+    },
+    {
+      "start": 121.48,
+      "end": 124.28,
+      "en": "For example, what is the current temperature?",
+      "zh": "例如：「現在氣溫是多少？」"
+    },
+    {
+      "start": 124.48,
+      "end": 125.68,
+      "en": "And hit enter.",
+      "zh": "按 Enter。"
+    },
+    {
+      "start": 127.76,
+      "end": 129.36,
+      "en": "So wait for the response.",
+      "zh": "等待回應。"
+    },
+    {
+      "start": 129.36,
+      "end": 131.84,
+      "en": "You can see that assistant responding us.",
+      "zh": "可以看到助理回答，"
+    },
+    {
+      "start": 131.88,
+      "end": 137.41,
+      "en": "I am unable to provide the current temperature as there was no relevant information found in the search.",
+      "zh": "無法提供目前氣溫，因為搜尋沒有找到相關資訊。"
+    },
+    {
+      "start": 137.73,
+      "end": 143.53,
+      "en": "That means the AI only skills is to search the provided PDF and whether isn't in there.",
+      "zh": "也就是 AI 只會搜尋提供的 PDF，而裡面沒有天氣。"
+    },
+    {
+      "start": 143.81,
+      "end": 146.73,
+      "en": "This is a correct answer, but it is not very helpful.",
+      "zh": "這個答案正確，但不太有用。"
+    },
+    {
+      "start": 146.73,
+      "end": 150.37,
+      "en": "We need to give our AI a new skill for that purpose.",
+      "zh": "我們需要賦予 AI 新技能。"
+    },
+    {
+      "start": 150.41,
+      "end": 153.01,
+      "en": "Let's teach our AI how to check the weather.",
+      "zh": "來教 AI 如何查天氣。"
+    },
+    {
+      "start": 153.25,
+      "end": 157.89,
+      "en": "To do this, we will create a new C method that the LM can call as a tool.",
+      "zh": "建立新的 C# 方法，讓 LLM 能把它當工具呼叫。"
+    },
+    {
+      "start": 158.09,
+      "end": 161.73,
+      "en": "Let's stop the application and open our chat razor file.",
+      "zh": "停止應用程式，開啟 Chat.razor。"
+    },
+    {
+      "start": 161.85,
+      "end": 167.09,
+      "en": "I'm going to come here and sub application and open the chat dot razor file.",
+      "zh": "到這裡停止，再開啟 Chat.razor 檔案。"
+    },
+    {
+      "start": 167.29,
+      "end": 175.49,
+      "en": "So at the end of this file you can see that we have a one tool which is the search async method for providing retrieval augmented generation.",
+      "zh": "檔案結尾有 SearchAsync 工具，提供檢索增強生成。"
+    },
+    {
+      "start": 175.69,
+      "end": 178.69,
+      "en": "Now I am going to add a new function in here.",
+      "zh": "現在新增函式。"
+    },
+    {
+      "start": 179.05,
+      "end": 181.89,
+      "en": "So this will be get weather information.",
+      "zh": "用來取得天氣資訊。"
+    },
+    {
+      "start": 181.89,
+      "end": 184.57,
+      "en": "So come here and add a new function.",
+      "zh": "在這裡加入新函式，"
+    },
+    {
+      "start": 184.85,
+      "end": 186.89,
+      "en": "Which name is get temperature.",
+      "zh": "名稱是 GetTemperature。"
+    },
+    {
+      "start": 187.05,
+      "end": 189.01,
+      "en": "Let's break down this function.",
+      "zh": "逐步說明這個函式。"
+    },
+    {
+      "start": 189.29,
+      "end": 191.49,
+      "en": "The first attribute is description.",
+      "zh": "第一個是 Description 標註。"
+    },
+    {
+      "start": 191.49,
+      "end": 197.29,
+      "en": "Attribute are the most important part because the description on the method itself, which is a get",
+      "zh": "標註非常重要，方法上的描述，也就是取得"
+    },
+    {
+      "start": 197.29,
+      "end": 207.81,
+      "en": "current temperature of data, tells the LM what this tool does and the description on the location parameter tells the LM what information it needs to run the tool.",
+      "zh": "目前氣溫，會告訴 LLM 工具用途；location 參數的描述則告訴 LLM 執行工具需要哪些資訊。"
+    },
+    {
+      "start": 207.85,
+      "end": 210.57,
+      "en": "Here you can see the parameter of the description.",
+      "zh": "這裡可以看到參數描述。"
+    },
+    {
+      "start": 210.61,
+      "end": 216.29,
+      "en": "The temperature of location is required to invoke this get temperature function as a tool.",
+      "zh": "呼叫 GetTemperature 工具，需要指定地點。"
+    },
+    {
+      "start": 216.45,
+      "end": 220.45,
+      "en": "And if you look at the inside of this function, it is just a simulation.",
+      "zh": "看看函式內部，其實只是模擬。"
+    },
+    {
+      "start": 220.49,
+      "end": 229.09,
+      "en": "We are delaying for half a second to mimic an API call, and then returning a random temperature between -20 to 40 degrees.",
+      "zh": "我們延遲半秒，模擬 API 呼叫，再傳回 -20 到 40 度之間的隨機氣溫。"
+    },
+    {
+      "start": 229.53,
+      "end": 233.89,
+      "en": "With this, our new weather tool is built as a real world example.",
+      "zh": "這樣新的天氣工具就建好了；實際案例中，"
+    },
+    {
+      "start": 233.89,
+      "end": 239.69,
+      "en": "You can send an API call to the temperature website and get the current data from the real time API.",
+      "zh": "可以呼叫天氣網站 API，取得真正的即時資料。"
+    },
+    {
+      "start": 239.85,
+      "end": 244.01,
+      "en": "So now we have built the tool, but the AI doesn't know it exists yet.",
+      "zh": "工具已建立，但 AI 還不知道它存在。"
+    },
+    {
+      "start": 244.05,
+      "end": 247.21,
+      "en": "We need to register it in its list of available tools.",
+      "zh": "必須將它註冊到可用工具清單。"
+    },
+    {
+      "start": 247.33,
+      "end": 250.81,
+      "en": "Let's find an initialize method in our chat razor file.",
+      "zh": "在 Chat.razor 找初始化方法。"
+    },
+    {
+      "start": 250.85,
+      "end": 255.85,
+      "en": "And after that we will also register and add Get Temperature tool into our AI.",
+      "zh": "接著註冊並加入 GetTemperature 工具。"
+    },
+    {
+      "start": 256.05,
+      "end": 263.21,
+      "en": "If you go on top of this page and go to the code part after the system prompt, you can see that we have a on initialize method.",
+      "zh": "到頁面上方的程式碼部分，系統提示詞後面，可以看到初始化方法。"
+    },
+    {
+      "start": 263.45,
+      "end": 266.85,
+      "en": "When this page is opening, it is triggering from the Blazor.",
+      "zh": "Blazor 開啟頁面時會觸發它。"
+    },
+    {
+      "start": 267.09,
+      "end": 271.57,
+      "en": "And basically we add a system front, and after that we are setting the tools.",
+      "zh": "基本上，先加入系統提示詞，再設定工具。"
+    },
+    {
+      "start": 271.57,
+      "end": 274.49,
+      "en": "We have only one tool for now, which is the search async.",
+      "zh": "目前只有 SearchAsync 一個工具。"
+    },
+    {
+      "start": 274.65,
+      "end": 279.37,
+      "en": "Now I am going to extend this chat options with adding one more tool.",
+      "zh": "現在擴充 ChatOptions，再加入一個工具。"
+    },
+    {
+      "start": 279.61,
+      "end": 282.33,
+      "en": "Search async method and get temperature method.",
+      "zh": "也就是 SearchAsync 與 GetTemperature。"
+    },
+    {
+      "start": 282.45,
+      "end": 284.09000000000003,
+      "en": "Now you can see the tool array.",
+      "zh": "這裡可以看到 Tools 陣列。"
+    },
+    {
+      "start": 284.13,
+      "end": 286.61,
+      "en": "Now our AI has two different tools.",
+      "zh": "現在 AI 有兩個不同工具，"
+    },
+    {
+      "start": 286.61,
+      "end": 287.77,
+      "en": "It can choose from.",
+      "zh": "可以自行選擇。"
+    },
+    {
+      "start": 287.77,
+      "end": 293.49,
+      "en": "Search async for questions about our documents and get temperature for questions about the weather.",
+      "zh": "文件問題使用 SearchAsync，天氣問題則使用 GetTemperature。"
+    },
+    {
+      "start": 293.77,
+      "end": 302.25,
+      "en": "The alarm will now act as a smart orchestrator, analyzing the user prompt and deciding which tool is the right one for the job.",
+      "zh": "LLM 現在會擔任智慧協調者，分析提示詞，決定哪個工具適合工作。"
+    },
+    {
+      "start": 302.61,
+      "end": 306.29,
+      "en": "So search async for existing search functions.",
+      "zh": "SearchAsync 是既有的搜尋函式。"
+    },
+    {
+      "start": 306.33,
+      "end": 307.25,
+      "en": "Get temperature.",
+      "zh": "GetTemperature"
+    },
+    {
+      "start": 307.33,
+      "end": 308.97,
+      "en": "Newly added weather function.",
+      "zh": "則是新加入的天氣函式。"
+    },
+    {
+      "start": 309.29,
+      "end": 313.89,
+      "en": "So now I am going to run the application and see how we can get the temperature.",
+      "zh": "現在執行應用程式，看看如何取得氣溫。"
+    },
+    {
+      "start": 314.05,
+      "end": 315.89,
+      "en": "So let's run this application.",
+      "zh": "來執行看看。"
+    },
+    {
+      "start": 315.89,
+      "end": 327.29,
+      "en": "But before that you can come here and put a breakpoint in the beginning of this get temperature to verify that we call the get temperature when asking the weather related questions and run this application.",
+      "zh": "不過先在 GetTemperature 開頭設中斷點，確認詢問天氣時會呼叫它，再執行。"
+    },
+    {
+      "start": 329.05,
+      "end": 331.65,
+      "en": "Here you can see our application has started.",
+      "zh": "應用程式已啟動。"
+    },
+    {
+      "start": 331.65,
+      "end": 337.7,
+      "en": "I am going to send a prompt which is the what is the current temperature Pressure and sent this from to our LM.",
+      "zh": "我會送出「目前氣溫是多少？」這個提示詞給 LLM。"
+    },
+    {
+      "start": 338.3,
+      "end": 345.18,
+      "en": "This time you can see that instead of saying I don't know the I now responding, please provide with me a location.",
+      "zh": "這次 AI 沒說不知道，而是請我提供地點。"
+    },
+    {
+      "start": 345.42,
+      "end": 349.82,
+      "en": "So it understood that it is Newgate temperature tool need a location.",
+      "zh": "因為它知道新的 GetTemperature 工具需要地點。"
+    },
+    {
+      "start": 349.98,
+      "end": 355.06,
+      "en": "And since we didn't provide one it is intelligently asking clarifying the question.",
+      "zh": "我們沒提供，所以它會追問以釐清資訊。"
+    },
+    {
+      "start": 355.26,
+      "end": 357.98,
+      "en": "So I am going to give the location as an example.",
+      "zh": "我提供一個地點作為範例。"
+    },
+    {
+      "start": 358.34000000000003,
+      "end": 364.5,
+      "en": "And after sending this Istanbul, as you can see that our tool is triggered with debugging.",
+      "zh": "送出 Istanbul 後，可以在偵錯中看到工具被觸發。"
+    },
+    {
+      "start": 364.5,
+      "end": 375.74,
+      "en": "You can see that the get temperature function triggered from the realm and making internal operations with getting weather temperature from the API and returning the API.",
+      "zh": "GetTemperature 被 LLM 觸發，執行內部取得氣溫並傳回結果的操作。"
+    },
+    {
+      "start": 375.78,
+      "end": 377.78,
+      "en": "In here you can see the answer.",
+      "zh": "這裡可以看到答案。"
+    },
+    {
+      "start": 377.78,
+      "end": 381.18,
+      "en": "The current temperature in Istanbul is -16 degrees.",
+      "zh": "伊斯坦堡目前氣溫為 -16 度。"
+    },
+    {
+      "start": 381.34,
+      "end": 391.9,
+      "en": "So the AI successfully identified the right tool, gathered the necessary information from us over two turns, executed our function, and delivered the result.",
+      "zh": "AI 成功辨識正確工具，透過兩輪對話取得必要資訊，執行函式並提供結果。"
+    },
+    {
+      "start": 391.9,
+      "end": 397.1,
+      "en": "It has seamlessly switched from being a documentary server to a real time data fetcher.",
+      "zh": "它從文件資訊服務，切換成即時資料擷取者。"
+    },
+    {
+      "start": 397.14,
+      "end": 403.65999999999997,
+      "en": "As you can see that we can extend the functionality of our chat application with using the function call tooling feature.",
+      "zh": "可以看到，透過函式呼叫工具，就能擴充聊天應用程式功能。"
+    }
+  ]
+}

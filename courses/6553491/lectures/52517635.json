@@ -1,0 +1,265 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517635",
+  "title": "Develop Search Endpoints in ProductEndpoints.cs for Semantic Search",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3fb2bd2492766763a7601f2e9539e5506300d0f289d5545e817339c54fee7b80",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.52,
+      "en": "In this video, we are going to develop search endpoints in product endpoint class for semantic search.",
+      "zh": "這堂課會在 ProductEndpoints 開發語意搜尋端點。"
+    },
+    {
+      "start": 6.76,
+      "end": 12.6,
+      "en": "So we will expand our catalog microservices product and paint class by adding two distinct routes.",
+      "zh": "我們會擴充 Catalog 的 ProductEndpoints，加入兩條不同路由。"
+    },
+    {
+      "start": 12.72,
+      "end": 24.52,
+      "en": "The first one is a traditional search for quick keyword matching, and the second one is an AI based search that leverages the embeddings in product AI search service for more contextual results.",
+      "zh": "第一條是快速比對關鍵字的傳統搜尋；第二條則透過 ProductAIService 的嵌入向量，提供更符合上下文的 AI 搜尋。"
+    },
+    {
+      "start": 24.64,
+      "end": 31.8,
+      "en": "So these endpoints give the front end client application flexibility to choose either a simple or advanced search approach.",
+      "zh": "這些端點讓前端能彈性選擇簡單或進階的搜尋方式。"
+    },
+    {
+      "start": 32.24,
+      "end": 33.6,
+      "en": "So let's get started.",
+      "zh": "開始吧。"
+    },
+    {
+      "start": 33.6,
+      "end": 36.08,
+      "en": "First of all, I'm going to open our solution.",
+      "zh": "先開啟方案。"
+    },
+    {
+      "start": 36.32,
+      "end": 42.52,
+      "en": "As you remember that we have already written our service classes come here under the catalog microservices",
+      "zh": "記得服務類別都已寫好，進入 Catalog"
+    },
+    {
+      "start": 42.52,
+      "end": 49.28,
+      "en": "and under the services folder we have a product service class and implement search product async method",
+      "zh": "的 services，ProductService 已實作 SearchProductAsync，"
+    },
+    {
+      "start": 49.28,
+      "end": 55.2,
+      "en": "which is basically performing traditional search using the name contains from the Entity Framework core.",
+      "zh": "透過 Entity Framework Core 的 Name.Contains 執行傳統搜尋。"
+    },
+    {
+      "start": 55.48,
+      "end": 62.04,
+      "en": "And at the same signature, you can go to the product AI service class and go to the search async method.",
+      "zh": "ProductAIService 也有相同簽章的搜尋方法。"
+    },
+    {
+      "start": 62.04,
+      "end": 65.12,
+      "en": "In here you can see that search product async method.",
+      "zh": "這裡是 SearchProductAsync，"
+    },
+    {
+      "start": 65.16,
+      "end": 67.32,
+      "en": "Getting the user query as a parameter.",
+      "zh": "以使用者查詢作為參數，"
+    },
+    {
+      "start": 67.52,
+      "end": 70.48,
+      "en": "This is performing the vector based search operation.",
+      "zh": "執行向量搜尋。"
+    },
+    {
+      "start": 70.68,
+      "end": 76.48,
+      "en": "Now let's expose these two services using the minimal APIs in the product endpoint class.",
+      "zh": "現在透過 ProductEndpoints 的 Minimal API，公開這兩個服務。"
+    },
+    {
+      "start": 76.72,
+      "end": 81.49,
+      "en": "So let's open the endpoints folder and go to the product endpoint class.",
+      "zh": "開啟 endpoints 資料夾的 ProductEndpoints。"
+    },
+    {
+      "start": 81.69,
+      "end": 86.69,
+      "en": "This is where all the public facing HTTP routes for the microservices are defined.",
+      "zh": "微服務所有公開的 HTTP 路由都定義在這裡。"
+    },
+    {
+      "start": 86.89,
+      "end": 92.37,
+      "en": "Please go at the end of this endpoint class and go to the our traditional search.",
+      "zh": "到端點類別最後，找到傳統搜尋。"
+    },
+    {
+      "start": 92.41,
+      "end": 99.97,
+      "en": "As you can see in here and come here, we are going to develop a semantic search and expose endpoints as the same way.",
+      "zh": "現在以相同方式開發並公開語意搜尋端點。"
+    },
+    {
+      "start": 100.17,
+      "end": 103.05,
+      "en": "Here you can see that we added a semantic search.",
+      "zh": "這裡加入了語意搜尋。"
+    },
+    {
+      "start": 103.09,
+      "end": 105.45,
+      "en": "We basically use group Mapkit.",
+      "zh": "使用 group.MapGet。"
+    },
+    {
+      "start": 105.49000000000001,
+      "end": 110.57,
+      "en": "This time we will use AI search endpoint instead of search and search query.",
+      "zh": "這次使用 AI Search 端點，取代原本的 Search/query。"
+    },
+    {
+      "start": 110.77000000000001,
+      "end": 114.69,
+      "en": "And we will expose these endpoints from the product and class.",
+      "zh": "從 ProductEndpoints 公開這些端點。"
+    },
+    {
+      "start": 114.81,
+      "end": 117.09,
+      "en": "And the implementation is very similar.",
+      "zh": "實作非常相似。"
+    },
+    {
+      "start": 117.09,
+      "end": 119.41,
+      "en": "We get the query from the query parameters.",
+      "zh": "從查詢參數取得 query，"
+    },
+    {
+      "start": 119.41,
+      "end": 122.05,
+      "en": "And this time we inject product as services.",
+      "zh": "這次注入 ProductAIService。"
+    },
+    {
+      "start": 122.21,
+      "end": 128.13,
+      "en": "And inside of the function we are using the exactly same method which is the search product async method.",
+      "zh": "在函式內呼叫完全相同的 SearchProductAsync。"
+    },
+    {
+      "start": 128.17,
+      "end": 134.69,
+      "en": "Basically this method implementing semantic search operation and returning the result okay for the product listing.",
+      "zh": "這個方法執行語意搜尋，以 OK 回應傳回產品清單。"
+    },
+    {
+      "start": 134.93,
+      "end": 144.01,
+      "en": "So within the endpoint class we basically created two distinct routes, which is a get request to the slash products slash search and query.",
+      "zh": "因此在端點類別建立兩條路由，第一條是向 /products/search/query 傳送 GET，"
+    },
+    {
+      "start": 144.21,
+      "end": 150.77,
+      "en": "This will now trigger our traditional search and which is again HTTP get request to slash products.",
+      "zh": "它會觸發傳統搜尋；另一個同樣是 HTTP GET，原字幕此處也說 /products"
+    },
+    {
+      "start": 150.77,
+      "end": 155.15,
+      "en": "Slash search and query will trigger our new semantic search.",
+      "zh": "/search/query，但前文定義的是 AI 搜尋端點。"
+    },
+    {
+      "start": 155.35,
+      "end": 161.59,
+      "en": "So the matching dependency injection is, if you look it closely, of this parameter of each endpoint handler.",
+      "zh": "若仔細看每個端點處理函式的參數，就能看到對應的相依性注入。"
+    },
+    {
+      "start": 161.79,
+      "end": 170.39,
+      "en": "The first one is ask for the product service and the second one for the asking product service from the ASP.Net core dependency injection.",
+      "zh": "第一個取得 ProductService，第二個則從 ASP.NET Core 相依性注入取得 AI 服務（原字幕此處兩者同稱產品服務）。"
+    },
+    {
+      "start": 170.67000000000002,
+      "end": 175.03,
+      "en": "And this will automatically figure out which services, which provide which endpoint.",
+      "zh": "框架會自動判斷各個端點所需的服務，"
+    },
+    {
+      "start": 175.03,
+      "end": 177.91,
+      "en": "And this will be performing the search operations.",
+      "zh": "並執行搜尋。"
+    },
+    {
+      "start": 178.23,
+      "end": 181.71,
+      "en": "And the body of each endpoint is identical and simple.",
+      "zh": "每個端點的本文都相同且簡單。"
+    },
+    {
+      "start": 181.71,
+      "end": 190.03,
+      "en": "It just calls the search product async method on whichever service was injected and returned the list of the products as a successful okay response.",
+      "zh": "只是呼叫注入服務的 SearchProductAsync，將產品清單作為成功的 OK 回應傳回。"
+    },
+    {
+      "start": 190.27,
+      "end": 194.35,
+      "en": "So you might asking that why not just have one search endpoint?",
+      "zh": "你可能會問，為什麼不只用一個搜尋端點？"
+    },
+    {
+      "start": 194.59,
+      "end": 201.95,
+      "en": "Because providing two distinct route give us our front end developers and our application more flexibility and control.",
+      "zh": "提供兩條獨立路由，能讓前端開發人員與應用程式擁有更多彈性與控制權。"
+    },
+    {
+      "start": 202.23,
+      "end": 206.23,
+      "en": "Our UI can be built to call the simple first search endpoint.",
+      "zh": "UI 可以在使用者大概知道確切產品名稱時，呼叫簡單的快速搜尋端點，"
+    },
+    {
+      "start": 206.23,
+      "end": 217.19,
+      "en": "When a user likely looking for an exact product name, but it can call our more powerful AI search endpoint when the user types a more conceptual natural language query.",
+      "zh": "而當使用者輸入較概念性的自然語言查詢時，則呼叫功能更強的 AI 搜尋，"
+    },
+    {
+      "start": 217.31,
+      "end": 223.71,
+      "en": "Like something to keep me dry in heavy rain, where the semantic understanding is required to get the best result.",
+      "zh": "例如「能讓我在大雨中保持乾燥的東西」，需要理解語意才能找到最佳結果。"
+    },
+    {
+      "start": 224.07,
+      "end": 229.95,
+      "en": "So as you can see that we have successfully exposed two minimal API from our product endpoint class.",
+      "zh": "目前已從 ProductEndpoints 成功公開兩個 Minimal API。"
+    }
+  ]
+}

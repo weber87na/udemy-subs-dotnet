@@ -1,0 +1,331 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524985",
+  "title": "GitHub Models",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cc08babc4768001ccb74f7ffd725da060d1e45060b1655e2db3ba6ff723425c9",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 5,
+      "en": "In this video we are going to learn GitHub modules for AI module provider.",
+      "zh": "這部影片會介紹 GitHub Models 這個 AI 模型提供者。"
+    },
+    {
+      "start": 5.28,
+      "end": 12.08,
+      "en": "We will discuss how you can learn, test and experiment with different AI models directly within your GitHub environment.",
+      "zh": "我們會討論如何直接在 GitHub 環境中，學習、測試與試用不同 AI 模型。"
+    },
+    {
+      "start": 12.4,
+      "end": 13.64,
+      "en": "So let me explain.",
+      "zh": "先來說明，"
+    },
+    {
+      "start": 13.64,
+      "end": 15.4,
+      "en": "What are the GitHub modules?",
+      "zh": "什麼是 GitHub Models？"
+    },
+    {
+      "start": 15.76,
+      "end": 22.32,
+      "en": "GitHub modules is a feature that lets you interact with a variety of AI models via the GitHub platform.",
+      "zh": "GitHub Models 是 GitHub 平台上可與各種 AI 模型互動的功能。"
+    },
+    {
+      "start": 22.56,
+      "end": 31.24,
+      "en": "You can test evaluate the module responses right from your development workspace, helping you understand the performance and limitations early on.",
+      "zh": "可以直接在開發環境測試、評估模型回應，及早了解它的效能與限制。"
+    },
+    {
+      "start": 31.56,
+      "end": 33.36,
+      "en": "So why we use GitHub modules?",
+      "zh": "為什麼使用 GitHub Models？"
+    },
+    {
+      "start": 33.36,
+      "end": 41.48,
+      "en": "Because it has free tier and start at no cost, making it a great for prototyping and it has also simple interface.",
+      "zh": "因為它有免費層級，可以零成本開始，很適合製作原型，而且介面簡單。"
+    },
+    {
+      "start": 41.64,
+      "end": 47.56,
+      "en": "Easily explore the module capabilities, see how they respond to your prompts, and refine your approach.",
+      "zh": "能輕鬆探索模型能力，觀察它對提示詞的回應，並調整做法。"
+    },
+    {
+      "start": 47.8,
+      "end": 50.68,
+      "en": "And it is also hosted by GitHub and it is.",
+      "zh": "它也由 GitHub 託管，"
+    },
+    {
+      "start": 50.72,
+      "end": 58.72,
+      "en": "Enjoy reliable access and consistent performance, all within an environment many developers already know and trust to GitHub.",
+      "zh": "在許多開發人員熟悉且信任的 GitHub 環境裡，享有可靠的存取與穩定效能。"
+    },
+    {
+      "start": 59.04,
+      "end": 64.59,
+      "en": "So now I am going to navigating to GitHub modules page and visiting the GitHub marketplace.",
+      "zh": "現在前往 GitHub Models 頁面，開啟 GitHub Marketplace。"
+    },
+    {
+      "start": 64.79,
+      "end": 70.11,
+      "en": "If you go to the github.com marketplace and models, you can reach this page.",
+      "zh": "進入 github.com/marketplace/models，就能到這個頁面。"
+    },
+    {
+      "start": 70.27,
+      "end": 72.75,
+      "en": "As you can see that this is the GitHub page.",
+      "zh": "可以看到，這是 GitHub 的頁面，"
+    },
+    {
+      "start": 72.75,
+      "end": 75.78999999999999,
+      "en": "And this is the catalog and playground for AI models.",
+      "zh": "也是 AI 模型目錄與試用介面。"
+    },
+    {
+      "start": 75.91,
+      "end": 78.63,
+      "en": "You can switch the models with a single API key.",
+      "zh": "使用同一把 API 金鑰，就能切換模型。"
+    },
+    {
+      "start": 78.91,
+      "end": 80.83,
+      "en": "And this is the quick personal setup.",
+      "zh": "個人設定也很快速，"
+    },
+    {
+      "start": 80.95,
+      "end": 82.27,
+      "en": "And you can fill it to start.",
+      "zh": "可以免費開始使用，"
+    },
+    {
+      "start": 82.31,
+      "end": 84.75,
+      "en": "No charge until you hit our rate limits.",
+      "zh": "在到達速率限制之前不收費。"
+    },
+    {
+      "start": 84.99,
+      "end": 92.07,
+      "en": "So if you click the explore the Full model catalog, you can see the category filters to view different AI capabilities.",
+      "zh": "按 Explore the Full Model Catalog，就能透過分類篩選不同 AI 能力。"
+    },
+    {
+      "start": 92.07,
+      "end": 94.19,
+      "en": "In here you can filter in here.",
+      "zh": "這裡可以進行篩選，"
+    },
+    {
+      "start": 94.35,
+      "end": 100.15,
+      "en": "And here you can see the listed all the models according to this publisher capability category.",
+      "zh": "並按照發行者、能力與分類列出模型。"
+    },
+    {
+      "start": 100.15,
+      "end": 103.35,
+      "en": "And you can sort these kind of categories in here.",
+      "zh": "也能依這些類別排序。"
+    },
+    {
+      "start": 103.35,
+      "end": 108.99000000000001,
+      "en": "As you can see that there are lots of AI models that you can experiment from deep 6 to 54.",
+      "zh": "可以看到，有許多 AI 模型可以試用，例如 DeepSeek 等（原字幕部分模型名稱不清）。"
+    },
+    {
+      "start": 108.99000000000001,
+      "end": 114.59,
+      "en": "And this will be including large language models and our OpenAI models listing in here.",
+      "zh": "其中也包含大型語言模型，以及這裡列出的 OpenAI 模型。"
+    },
+    {
+      "start": 114.95,
+      "end": 120.27,
+      "en": "So for example, I am going to come here and select the publisher as a Azure OpenAI services.",
+      "zh": "例如，我在這裡把發行者選為 Azure OpenAI Services。"
+    },
+    {
+      "start": 120.39,
+      "end": 129.06,
+      "en": "Normally Azure OpenAI services are the paid services, but with using the GitHub models we can experiment these models with freely.",
+      "zh": "Azure OpenAI 原本是付費服務，但透過 GitHub Models，就能免費試用這些模型。"
+    },
+    {
+      "start": 129.3,
+      "end": 134.98,
+      "en": "Of course, there's a rate limiting I'm going to show in the upcoming lectures, but we can experiment in here.",
+      "zh": "當然有速率限制，後續講座會示範，不過現在可以直接試用。"
+    },
+    {
+      "start": 134.98,
+      "end": 143.22,
+      "en": "You can select the OpenAI GPT four mini, and if you click one of these models, you can go to the model detail page under the GitHub models.",
+      "zh": "可以選擇 OpenAI GPT-4o mini，點進模型後，就會到 GitHub Models 的模型詳細資料頁。"
+    },
+    {
+      "start": 143.22,
+      "end": 150.82,
+      "en": "And here you can see that you can directly experiment this model in here for example we can click one of the prompt in here.",
+      "zh": "可以直接在這裡試用，例如點選其中一個提示詞，"
+    },
+    {
+      "start": 150.86,
+      "end": 153.5,
+      "en": "Can you explain the basics of the machine learning.",
+      "zh": "「你能解釋機器學習的基本概念嗎？」"
+    },
+    {
+      "start": 153.5,
+      "end": 161.34,
+      "en": "And this will be hit this prompt to the Azure OpenAI GPT four mini module and getting response from this model freely.",
+      "zh": "這個提示詞會送給 Azure OpenAI GPT-4o mini，免費取得模型回應。"
+    },
+    {
+      "start": 163.62,
+      "end": 167.42000000000002,
+      "en": "And it is ideal for the trial and error experimentation.",
+      "zh": "很適合透過反覆嘗試進行實驗。"
+    },
+    {
+      "start": 167.46,
+      "end": 172.9,
+      "en": "Tweak your prompts and observe the responses, and refine your approach with using the GitHub models.",
+      "zh": "調整提示詞、觀察回應，再利用 GitHub Models 改進做法。"
+    },
+    {
+      "start": 173.14,
+      "end": 178.54,
+      "en": "At this page, you can see that under the chat window we have also code options.",
+      "zh": "這個頁面的聊天視窗下方，也有程式碼選項。"
+    },
+    {
+      "start": 178.54,
+      "end": 181.74,
+      "en": "Come here and you can select the C sharp and OpenAI SDK.",
+      "zh": "可以選 C# 與 OpenAI SDK，"
+    },
+    {
+      "start": 182.02,
+      "end": 187.02,
+      "en": "You can see how we can integrate this code using this example in here.",
+      "zh": "就能看到如何利用這份範例程式碼進行整合。"
+    },
+    {
+      "start": 187.26,
+      "end": 189.74,
+      "en": "And also you can see the details in here.",
+      "zh": "另外也能查看這裡的詳細資料，"
+    },
+    {
+      "start": 189.78,
+      "end": 195.22,
+      "en": "You can see the rate limiter and you can see the rate limit options for OpenAI, GPT for all mini.",
+      "zh": "包含速率限制，以及 OpenAI GPT-4o mini 的限制選項。"
+    },
+    {
+      "start": 195.38,
+      "end": 197.02,
+      "en": "And see the details in here.",
+      "zh": "詳細內容就在這裡。"
+    },
+    {
+      "start": 197.1,
+      "end": 204.06,
+      "en": "For example, there are lots of rate limiting options for each module from the GitHub modules that you can see in this window.",
+      "zh": "GitHub Models 的每個模型都有不同的速率限制，這個視窗會列出來。"
+    },
+    {
+      "start": 204.3,
+      "end": 209.9,
+      "en": "So if you go back you can see that we have also see the parameters at this point.",
+      "zh": "回到前面，也能看到參數設定，"
+    },
+    {
+      "start": 209.9,
+      "end": 215.7,
+      "en": "And you can also see the raw options from getting response from the AI module using the GitHub modules.",
+      "zh": "以及透過 GitHub Models 取得 AI 模型回應的原始資料選項。"
+    },
+    {
+      "start": 215.94,
+      "end": 218.14,
+      "en": "And also you can go to the prompt editor.",
+      "zh": "也可以前往提示詞編輯器。"
+    },
+    {
+      "start": 218.14,
+      "end": 220.46,
+      "en": "And there is also a button which is the.",
+      "zh": "另外還有一個按鈕，"
+    },
+    {
+      "start": 220.46,
+      "end": 221.7,
+      "en": "Use this module.",
+      "zh": "就是 Use this model。"
+    },
+    {
+      "start": 221.7,
+      "end": 224.46,
+      "en": "In order to use this module we have five steps.",
+      "zh": "要使用這個模型，有五個步驟。"
+    },
+    {
+      "start": 224.5,
+      "end": 227.38,
+      "en": "We need to create a personal access token from GitHub.",
+      "zh": "首先從 GitHub 建立個人存取權杖，"
+    },
+    {
+      "start": 227.5,
+      "end": 230.82,
+      "en": "And after that we need to install dependencies for dotnet.",
+      "zh": "接著安裝 .NET 的相依套件，"
+    },
+    {
+      "start": 230.82,
+      "end": 235.38,
+      "en": "Or you can choose any language in here and run this basic code with.",
+      "zh": "也可以選擇其他語言，再執行這份基本程式碼。"
+    },
+    {
+      "start": 235.42000000000002,
+      "end": 240.42,
+      "en": "Following this example, explore more samples and going beyond the rate limiting.",
+      "zh": "依照範例操作、探索更多範例，並了解如何超出免費速率限制所涵蓋的使用量。"
+    },
+    {
+      "start": 240.62,
+      "end": 245.54,
+      "en": "So these are the explanations how we can use GitHub modules during the course.",
+      "zh": "以上就是課程中使用 GitHub Models 的方式。"
+    },
+    {
+      "start": 245.54,
+      "end": 254.86,
+      "en": "So that means we will use Microsoft Extensions AI packages to integrate these GitHub modules from our dotnet application with following these steps.",
+      "zh": "也就是按照這些步驟，透過 Microsoft.Extensions.AI 套件，從 .NET 應用程式整合 GitHub Models。"
+    }
+  ]
+}

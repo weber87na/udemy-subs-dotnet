@@ -1,0 +1,283 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525051",
+  "title": "What is a Vector Database ?",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8098f9474fdeae48d089e30b3a6ea401a8c696ec1cc6c46639b9b9fb40357d65",
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 1.6,
+      "en": "What is vector database?",
+      "zh": "什麼是向量資料庫？"
+    },
+    {
+      "start": 1.6,
+      "end": 8.96,
+      "en": "Vector database is a specialized database designed to store, manage, and query high dimensional vectors.",
+      "zh": "向量資料庫是專為儲存、管理與查詢高維向量設計的資料庫。"
+    },
+    {
+      "start": 9.32,
+      "end": 14.56,
+      "en": "These vectors are numerical representations that capture the semantic meaning of data.",
+      "zh": "這些向量是能捕捉資料語意的數值表示。"
+    },
+    {
+      "start": 14.76,
+      "end": 19.12,
+      "en": "It can be text, image, audio, or other type of information.",
+      "zh": "資料可以是文字、影像、音訊或其他資訊。"
+    },
+    {
+      "start": 19.72,
+      "end": 26.68,
+      "en": "So a vector database indexes and stores vector embeddings for fast retrieval and similarity search.",
+      "zh": "因此，向量資料庫會索引並儲存嵌入向量，以便快速檢索與相似度搜尋。"
+    },
+    {
+      "start": 27.2,
+      "end": 33.44,
+      "en": "Imagine that we want to search for information not by exact keywords, but by concept or context.",
+      "zh": "想像我們要搜尋資訊，依據的是概念或上下文，而非完全相同的關鍵字。"
+    },
+    {
+      "start": 33.68,
+      "end": 36.88,
+      "en": "Traditional database fail to grasp this nuance.",
+      "zh": "傳統資料庫難以掌握這種細微差異。"
+    },
+    {
+      "start": 37.12,
+      "end": 39.6,
+      "en": "That's where the vector database comes in.",
+      "zh": "這就是向量資料庫派上用場的地方。"
+    },
+    {
+      "start": 39.64,
+      "end": 43.6,
+      "en": "They enable contextual search based on the meaning behind the data.",
+      "zh": "它能依據資料背後的意義，進行上下文搜尋。"
+    },
+    {
+      "start": 44.36,
+      "end": 48.76,
+      "en": "So now let's understand the evolution from traditional to vector databases.",
+      "zh": "接著了解從傳統資料庫到向量資料庫的演變。"
+    },
+    {
+      "start": 49.16,
+      "end": 54.72,
+      "en": "Traditional databases store data in structured formats like rows and columns.",
+      "zh": "傳統資料庫以資料列與欄位等結構化格式儲存資料。"
+    },
+    {
+      "start": 55.24,
+      "end": 65.28,
+      "en": "While it is effective for specific tasks, they fall short when we need to perform semantic searches and search based on the meaning of data rather than it is exact words.",
+      "zh": "這對特定工作很有效，但若要依資料意義進行語意搜尋，而非比對確切字詞，就有不足之處。"
+    },
+    {
+      "start": 65.4,
+      "end": 71.55,
+      "en": "In a traditional database, searching for laptop might retrieve only records containing the exact word",
+      "zh": "在傳統資料庫搜尋 laptop，可能只會取得明確包含"
+    },
+    {
+      "start": 71.55,
+      "end": 79.59,
+      "en": "laptop, but a vector database could understand that notebook computer has the same meaning and include those results too.",
+      "zh": "laptop 的記錄；向量資料庫則能理解 notebook computer 意義相同，也將這些結果納入。"
+    },
+    {
+      "start": 79.91,
+      "end": 91.87,
+      "en": "Instead of storing structured raw data like strings or integers, vector databases store unstructured data like documents, images, audio, video, social media posts.",
+      "zh": "向量資料庫不只處理字串或整數等結構化原始資料，也能儲存文件、影像、音訊、影片與社群貼文等非結構化資料的表示。"
+    },
+    {
+      "start": 92.03,
+      "end": 93.78999999999999,
+      "en": "You can see the image on the slide.",
+      "zh": "可以看投影片上的圖片。"
+    },
+    {
+      "start": 93.83,
+      "end": 98.31,
+      "en": "These are the unstructured data like documents, images, audio and video.",
+      "zh": "這些就是文件、影像、音訊與影片等非結構化資料。"
+    },
+    {
+      "start": 98.55,
+      "end": 105.63,
+      "en": "And these unstructured data stores in the vector databases by converting it into numerical embeddings.",
+      "zh": "將它們轉成數值嵌入向量後，就能儲存在向量資料庫。"
+    },
+    {
+      "start": 105.87,
+      "end": 111.19,
+      "en": "And these are the dense high dimensional vectors created using AI models.",
+      "zh": "這些是透過 AI 模型建立的密集高維向量。"
+    },
+    {
+      "start": 111.19,
+      "end": 117.07,
+      "en": "And these embeddings allows the database to understand the relationship between pieces of data.",
+      "zh": "嵌入向量讓資料庫能理解各筆資料之間的關係。"
+    },
+    {
+      "start": 117.59,
+      "end": 121.31,
+      "en": "So now let's understand why are the vectors important?",
+      "zh": "接著了解向量為什麼重要。"
+    },
+    {
+      "start": 121.51,
+      "end": 127.55,
+      "en": "To understand the importance of vector databases we need to understand what vectors represents.",
+      "zh": "要理解向量資料庫的重要性，必須先了解向量代表什麼。"
+    },
+    {
+      "start": 127.55,
+      "end": 131.15,
+      "en": "So basically vectors store unstructured data.",
+      "zh": "基本上，向量用來儲存非結構化資料的表示。"
+    },
+    {
+      "start": 131.47,
+      "end": 139.11,
+      "en": "80% of data on the internet is unstructured Structured data like documents, images, audio, video, social media posts.",
+      "zh": "網際網路上有 80% 的資料是非結構化資料，例如文件、影像、音訊、影片與社群貼文。"
+    },
+    {
+      "start": 139.23,
+      "end": 144.39,
+      "en": "In order to store and represent this data, we need vector embeddings and vector stores.",
+      "zh": "要儲存並表示這些資料，就需要嵌入向量與向量儲存庫。"
+    },
+    {
+      "start": 144.79,
+      "end": 147.11,
+      "en": "And this will be becoming a semantic meaning.",
+      "zh": "如此就能表達語意。"
+    },
+    {
+      "start": 147.23,
+      "end": 155.63,
+      "en": "Vectors capture the meaning behind data, not just its surface form, and by this way it can contextually understanding.",
+      "zh": "向量捕捉的是資料背後的意義，而非表面形式，因此能理解上下文。"
+    },
+    {
+      "start": 155.82999999999998,
+      "end": 163.07,
+      "en": "They enable systems to understand cinnamus paraphrases and even nuanced relationships between data points.",
+      "zh": "系統便能理解同義詞、改寫，以及資料點之間細緻的關聯。"
+    },
+    {
+      "start": 163.51,
+      "end": 174.87,
+      "en": "For example, we can say that a search for mobile phone in a vector database would also retrieve results for smartphone, even if the word smartphone wasn't explicitly mentioned in the query.",
+      "zh": "例如，在向量資料庫搜尋 mobile phone，即使查詢沒明確提到 smartphone，也能找出智慧型手機的結果。"
+    },
+    {
+      "start": 175.51,
+      "end": 183.87,
+      "en": "So this ability to understand context and meaning unlock the powerful applications like semantic search, personalized recommendation, and more.",
+      "zh": "這種理解上下文與意義的能力，能支援語意搜尋、個人化推薦等強大應用。"
+    },
+    {
+      "start": 184.43,
+      "end": 188.27,
+      "en": "So now let's understand the core features of the vector databases.",
+      "zh": "現在了解向量資料庫的核心功能。"
+    },
+    {
+      "start": 188.59,
+      "end": 195.15,
+      "en": "Vector database has several core features, and the first one is high dimensional data handling efficiently",
+      "zh": "向量資料庫有幾項核心功能，第一項是高維資料處理，能有效"
+    },
+    {
+      "start": 195.15,
+      "end": 203.98,
+      "en": "store and query data represented as vectors with hundreds or thousands of dimensions that represent object features into vectors.",
+      "zh": "儲存與查詢由數百或數千個維度組成的向量，表示物件特徵。"
+    },
+    {
+      "start": 204.22,
+      "end": 207.82,
+      "en": "For example, if you provide a cat image, it can convert it.",
+      "zh": "例如，提供一張貓的圖片，就能將它轉成"
+    },
+    {
+      "start": 207.82,
+      "end": 214.18,
+      "en": "Vector embeddings represents cat style, hair color, eye color features that you can make.",
+      "zh": "代表貓的外觀、毛色與眼睛顏色等特徵的嵌入向量，讓你進行"
+    },
+    {
+      "start": 214.18,
+      "end": 215.06,
+      "en": "Similarity search.",
+      "zh": "相似度搜尋，"
+    },
+    {
+      "start": 215.1,
+      "end": 217.14,
+      "en": "Just only giving that cat image.",
+      "zh": "只需提供那張貓的圖片。"
+    },
+    {
+      "start": 217.3,
+      "end": 220.1,
+      "en": "Also, it provides fast similarity search.",
+      "zh": "它也提供快速的相似度搜尋。"
+    },
+    {
+      "start": 220.26,
+      "end": 226.82,
+      "en": "It uses advanced algorithms like approximate nearest neighbors, which is an to quickly retrieve the",
+      "zh": "利用近似最近鄰，也就是 ANN 等進階演算法，即使面對大型資料集，也能快速找回"
+    },
+    {
+      "start": 226.82,
+      "end": 232.5,
+      "en": "most relevant vectors even from the large datasets, and it also provides scalability.",
+      "zh": "最相關的向量；同時還提供擴充能力。"
+    },
+    {
+      "start": 232.66,
+      "end": 239.14,
+      "en": "Supports millions or even billions of vectors, making them suitable for enterprise scale applications.",
+      "zh": "它能支援數百萬甚至數十億筆向量，適合企業規模的應用程式。"
+    },
+    {
+      "start": 239.5,
+      "end": 243.18,
+      "en": "And of course, this is the power of the vector databases.",
+      "zh": "當然，這就是向量資料庫的能力。"
+    },
+    {
+      "start": 243.18,
+      "end": 251.62,
+      "en": "Integration with AI models seamlessly work with embeddings model from platforms like OpenAI, Huggingface or custom trained models.",
+      "zh": "它也能與 AI 模型整合，搭配 OpenAI、Hugging Face 或自行訓練模型產生的嵌入向量。"
+    },
+    {
+      "start": 252.1,
+      "end": 260.82,
+      "en": "So we can say that vector databases are revolutionary tools that allow us to harness the power of embeddings for semantic understanding.",
+      "zh": "所以，向量資料庫讓我們能運用嵌入向量的力量，理解語意。"
+    },
+    {
+      "start": 261.14,
+      "end": 270.5,
+      "en": "They are not just databases, they are the engines driving contextual AI applications, enabling businesses to deliver smarter, more efficient systems.",
+      "zh": "它不只是資料庫，更是驅動上下文 AI 應用的引擎，協助企業提供更聰明、更有效率的系統。"
+    }
+  ]
+}

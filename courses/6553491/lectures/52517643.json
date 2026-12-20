@@ -1,0 +1,403 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517643",
+  "title": "Blazor FrontEnd Search Page Development",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fdb68db632a4cf29b875e6a797b20568907c6b8e0ea554dbf0580d1494847123",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.16,
+      "en": "In this video, we are going to develop our Blazor front end client application for the search page development.",
+      "zh": "這堂課會在 Blazor 前端用戶端開發搜尋頁面。"
+    },
+    {
+      "start": 7.32,
+      "end": 11.92,
+      "en": "So we will modify our Blazor product page to add a new search interface.",
+      "zh": "修改 Blazor 產品頁，加入新的搜尋介面。"
+    },
+    {
+      "start": 12.16,
+      "end": 13.68,
+      "en": "We will add a search bar.",
+      "zh": "會加入搜尋列，"
+    },
+    {
+      "start": 13.68,
+      "end": 23.08,
+      "en": "And most importantly we will add a toggle that allows the user to switch between a standard keyword search and our new intelligent semantic search.",
+      "zh": "更重要的是加入切換開關，讓使用者選擇標準關鍵字搜尋，或新的智慧語意搜尋。"
+    },
+    {
+      "start": 23.28,
+      "end": 24.84,
+      "en": "Let's complete this feature.",
+      "zh": "來完成這項功能。"
+    },
+    {
+      "start": 24.88,
+      "end": 30.28,
+      "en": "Please open the Visual Studio solution and go to the our front end web application.",
+      "zh": "請在 Visual Studio 開啟前端 Web 應用程式。"
+    },
+    {
+      "start": 30.64,
+      "end": 36,
+      "en": "So before we touch the UI, let's make our catalog API client a little smarter.",
+      "zh": "動 UI 之前，先讓 Catalog API 用戶端更聰明。"
+    },
+    {
+      "start": 36.24,
+      "end": 40.64,
+      "en": "So for that purpose, go to the API clients and open the catalog API client.",
+      "zh": "進入 API clients，開啟 Catalog API 用戶端。"
+    },
+    {
+      "start": 40.88,
+      "end": 52.48,
+      "en": "We want a single clean method that our UI can call, which will then intelligently decide whether to hit search or a search endpoint based on the user's choice.",
+      "zh": "希望 UI 只呼叫一個簡潔的方法，再依使用者選擇，決定存取 Search 或 AI Search。"
+    },
+    {
+      "start": 52.6,
+      "end": 55.68,
+      "en": "For that purpose, go to the Our search operation.",
+      "zh": "因此到搜尋操作的位置。"
+    },
+    {
+      "start": 55.88,
+      "end": 59.84,
+      "en": "So at this point let me develop first and after that I will explain.",
+      "zh": "先開發，再說明。"
+    },
+    {
+      "start": 60,
+      "end": 65.64,
+      "en": "So I'm going to replace this method with adding a new Boolean AI search operation.",
+      "zh": "我會替換這個方法，加入新的 aiSearch 布林參數。"
+    },
+    {
+      "start": 65.96,
+      "end": 74.39,
+      "en": "As you can see that we have developed our search product and it is received a user text message and also boolean AI search.",
+      "zh": "這裡的 SearchProduct 接收使用者文字訊息，以及 aiSearch 布林值。"
+    },
+    {
+      "start": 74.63,
+      "end": 84.47,
+      "en": "If the search is true, we call the or slash products slash AI search, hitting the AI based end point in the catalog microservices.",
+      "zh": "若 aiSearch 為 true，就呼叫 /products/aisearch，存取 Catalog 的 AI 端點。"
+    },
+    {
+      "start": 84.78999999999999,
+      "end": 92.75,
+      "en": "But if the AI search is false, we basically send http get request to the slash products, slash search and query.",
+      "zh": "若 aiSearch 為 false，就向 /products/search/query 傳送 HTTP GET。"
+    },
+    {
+      "start": 92.99000000000001,
+      "end": 97.07,
+      "en": "And this is our standard traditional keyword search to performing.",
+      "zh": "執行標準的傳統關鍵字搜尋。"
+    },
+    {
+      "start": 97.11,
+      "end": 108.39,
+      "en": "If the search is false, what is returning a list of products so we can perform and combine these two HTTP get operations inside of the one search products method.",
+      "zh": "false 分支也傳回產品清單，所以可把兩個 HTTP GET 整合到一個 SearchProducts 方法。"
+    },
+    {
+      "start": 108.39,
+      "end": 113.47,
+      "en": "So after developing this method, we can go to the our building Search UI operations.",
+      "zh": "完成這個方法後，繼續建立搜尋 UI。"
+    },
+    {
+      "start": 113.67,
+      "end": 119.22999999999999,
+      "en": "For that purpose, please go to the components under the front end web application and go to the pages.",
+      "zh": "進入前端 Web 應用程式的 components，再到 pages。"
+    },
+    {
+      "start": 119.39,
+      "end": 124.71,
+      "en": "Here you can see that these are pages representing under our client application.",
+      "zh": "這些都是用戶端應用程式的頁面。"
+    },
+    {
+      "start": 124.71,
+      "end": 129.39,
+      "en": "I am going to open the product Dot razor page and you can locate this page.",
+      "zh": "找到並開啟 Products.razor。"
+    },
+    {
+      "start": 129.39,
+      "end": 134.43,
+      "en": "And we are going to add search text box and check box before listing the products.",
+      "zh": "在產品清單之前，加入搜尋文字框與核取方塊。"
+    },
+    {
+      "start": 134.55,
+      "end": 139.11,
+      "en": "Here you can see that we are listing the to products in here and here you can see our code part.",
+      "zh": "這裡列出產品，下方是程式碼區段。"
+    },
+    {
+      "start": 139.19,
+      "end": 144.87,
+      "en": "First of all, I'm going to focus on our HTML part where we are listing the products.",
+      "zh": "先聚焦列出產品的 HTML。"
+    },
+    {
+      "start": 144.99,
+      "end": 149.95,
+      "en": "So we will put search text box above the table of listing our products.",
+      "zh": "搜尋文字框放在產品清單表格上方。"
+    },
+    {
+      "start": 150.15,
+      "end": 156.11,
+      "en": "We can come here after writing the products caption and before show notification.",
+      "zh": "到 Products 標題之後、顯示通知之前，"
+    },
+    {
+      "start": 156.35,
+      "end": 162.39,
+      "en": "I'm going to come here and add a new div which is basically indicating our search text box.",
+      "zh": "新增一個 div，放入搜尋文字框。"
+    },
+    {
+      "start": 162.63,
+      "end": 165.11,
+      "en": "For now it is getting exception due to.",
+      "zh": "目前有錯誤，因為"
+    },
+    {
+      "start": 165.15,
+      "end": 172.11,
+      "en": "We didn't define search term property under the code section, but let's focus on the Blazor features now.",
+      "zh": "尚未在 code 區段定義 searchTerm。但先看看 Blazor 功能。"
+    },
+    {
+      "start": 172.35,
+      "end": 175.43,
+      "en": "So we basically use add bind search term.",
+      "zh": "這裡使用 @bind 綁定 searchTerm，"
+    },
+    {
+      "start": 175.43,
+      "end": 178.55,
+      "en": "And we are using the Blazers two way data binding.",
+      "zh": "也就是 Blazor 的雙向資料繫結。"
+    },
+    {
+      "start": 178.79,
+      "end": 183.79,
+      "en": "And this links the text in the input box directly to a C string variable.",
+      "zh": "它把輸入框中的文字，直接連到 C# 字串變數，"
+    },
+    {
+      "start": 183.79,
+      "end": 188.51,
+      "en": "In our code, which called as a search term, we are going to define this property.",
+      "zh": "名稱是 searchTerm，稍後會定義。"
+    },
+    {
+      "start": 188.91,
+      "end": 193.75,
+      "en": "And after that is the same way we have a bind value AI search.",
+      "zh": "同樣地，這裡有綁定值 aiSearch。"
+    },
+    {
+      "start": 193.79,
+      "end": 199.15,
+      "en": "Similarly, this bind the on or off state of our semantic search.",
+      "zh": "將語意搜尋開關的開啟或關閉狀態，"
+    },
+    {
+      "start": 199.19,
+      "end": 201.67000000000002,
+      "en": "Switch to a C sharp boolean variable.",
+      "zh": "綁定到 C# 布林變數，"
+    },
+    {
+      "start": 201.67000000000002,
+      "end": 203.59,
+      "en": "Which name will be AI search.",
+      "zh": "名稱是 aiSearch。"
+    },
+    {
+      "start": 203.63,
+      "end": 206.22,
+      "en": "And here you can see we have a button.",
+      "zh": "這裡也有按鈕，"
+    },
+    {
+      "start": 206.22,
+      "end": 207.98,
+      "en": "This is our search button.",
+      "zh": "就是搜尋按鈕。"
+    },
+    {
+      "start": 207.98,
+      "end": 213.46,
+      "en": "When the user clicks the search button, blazer will execute a C sharp method in our code block.",
+      "zh": "使用者點選時，Blazor 會執行 code 區塊中的 C# 方法，"
+    },
+    {
+      "start": 213.46,
+      "end": 215.26,
+      "en": "Which name as a do search.",
+      "zh": "名稱是 DoSearch。"
+    },
+    {
+      "start": 215.54,
+      "end": 221.5,
+      "en": "So after understanding this d block in here, we can go to the and implement the UI logic.",
+      "zh": "了解這個 div 區塊後，接著實作 UI 邏輯。"
+    },
+    {
+      "start": 221.54,
+      "end": 222.98,
+      "en": "We will build the controls.",
+      "zh": "控制項已建立，"
+    },
+    {
+      "start": 223.02,
+      "end": 224.5,
+      "en": "Now let's wire up.",
+      "zh": "現在將它們接起來。"
+    },
+    {
+      "start": 224.62,
+      "end": 227.26,
+      "en": "Let's scroll down and go to the code block.",
+      "zh": "往下捲到 code 區塊。"
+    },
+    {
+      "start": 227.38,
+      "end": 230.22,
+      "en": "I'm going to scroll down and go to the code block.",
+      "zh": "進入 code 區塊。"
+    },
+    {
+      "start": 230.26,
+      "end": 234.98,
+      "en": "First of all we need to add the C sharp fields that our UI is bound to.",
+      "zh": "首先新增 UI 繫結的 C# 欄位。"
+    },
+    {
+      "start": 235.02,
+      "end": 241.66,
+      "en": "So come here and add it to private property, which is the private string search term and private bool.",
+      "zh": "在這裡新增 private string searchTerm，以及 private bool"
+    },
+    {
+      "start": 241.7,
+      "end": 246.98,
+      "en": "I search after searching this razor page, you can see that we don't have an exception.",
+      "zh": "aiSearch。儲存 Razor 頁面後，可以看到其他錯誤消失了。"
+    },
+    {
+      "start": 246.98,
+      "end": 249.22,
+      "en": "We have only exception for the do search.",
+      "zh": "目前只剩 DoSearch 的錯誤。"
+    },
+    {
+      "start": 249.38,
+      "end": 256.78,
+      "en": "So come to the code part and after the on initialize async method I'm going to develop the do search method.",
+      "zh": "到 code 區段，在 OnInitializedAsync 後實作 DoSearch。"
+    },
+    {
+      "start": 256.78,
+      "end": 259.42,
+      "en": "Come here and develop the do search method.",
+      "zh": "在這裡開發 DoSearch。"
+    },
+    {
+      "start": 259.74,
+      "end": 263.54,
+      "en": "As you can see that we have developed the do search method in here.",
+      "zh": "可以看到 DoSearch 已完成。"
+    },
+    {
+      "start": 263.82,
+      "end": 271.5,
+      "en": "If you look at the method body of the do search, we basically check the if statement and check the search term is empty or not.",
+      "zh": "方法內先以 if 檢查 searchTerm 是否為空。"
+    },
+    {
+      "start": 271.78,
+      "end": 280.7,
+      "en": "If it is empty, we simply reload the full product list from our database and return the products to our product page razor page.",
+      "zh": "若為空，直接從資料庫重新載入完整產品清單，傳回產品 Razor 頁面。"
+    },
+    {
+      "start": 280.98,
+      "end": 289.06,
+      "en": "But if it is not empty and if we have any search term, we basically call our newly unified catalog",
+      "zh": "若不為空、有搜尋文字，就呼叫整合後的 Catalog"
+    },
+    {
+      "start": 289.06,
+      "end": 294.42,
+      "en": "API client search product method and passing the current search term.",
+      "zh": "API 用戶端 SearchProduct，帶入目前的 searchTerm。"
+    },
+    {
+      "start": 294.42,
+      "end": 298.7,
+      "en": "And also we will passing the search boolean from our switch.",
+      "zh": "也傳入開關的 aiSearch 布林值。"
+    },
+    {
+      "start": 298.9,
+      "end": 306.5,
+      "en": "By this way, we can go to the search products and perform the search query operation according to AI",
+      "zh": "如此便能依 aiSearch"
+    },
+    {
+      "start": 306.54,
+      "end": 310.98,
+      "en": "search boolean with performing traditional search or semantic search.",
+      "zh": "布林值，執行傳統或語意搜尋。"
+    },
+    {
+      "start": 311.18,
+      "end": 317.86,
+      "en": "So if you go back to our search, this combined method return a list of products is then assigned back",
+      "zh": "這個整合後的方法傳回產品清單，指定回"
+    },
+    {
+      "start": 317.9,
+      "end": 324.7,
+      "en": "to our product field, and then blazer automatically takes care of rerendering the page to show the new results.",
+      "zh": "products 欄位，Blazor 就會自動重新呈現頁面，顯示新結果。"
+    },
+    {
+      "start": 324.94,
+      "end": 325.82,
+      "en": "So that's it.",
+      "zh": "這樣就完成了。"
+    },
+    {
+      "start": 325.86,
+      "end": 332.18,
+      "en": "We have completed our UI development with adding two variables in here, and we have changed and add",
+      "zh": "加入兩個變數、"
+    },
+    {
+      "start": 332.18,
+      "end": 340.26,
+      "en": "a new div according to our search term and performing the search term according to user preference into our this input checkbox.",
+      "zh": "新的 div，再依 searchTerm 與核取方塊中的使用者偏好，執行對應搜尋，就完成 UI 開發。"
+    }
+  ]
+}

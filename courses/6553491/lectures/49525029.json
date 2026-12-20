@@ -1,0 +1,619 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525029",
+  "title": "Run LLM Use Cases with Local Ollama llama3.2 Model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "17055cf7033e82384cd50fdafa91cb123ce685cb4727f1d34d3bc1b8030bb35a",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.48,
+      "en": "In this video, we are going to develop and run LM use cases with local Ulama and lemma 3.2 model.",
+      "zh": "這堂課要使用本機 Ollama 與 Llama 3.2，開發並執行 LLM 案例。"
+    },
+    {
+      "start": 7.88,
+      "end": 15,
+      "en": "We will port our existing code for basic completion, sentiment analysis and more to our local models.",
+      "zh": "將基本補全、情緒分析等既有程式移植到本機模型。"
+    },
+    {
+      "start": 15.16,
+      "end": 23.88,
+      "en": "Most importantly, we are going to observe the real world differences in performance and resource usage between GitHub models and ulema.",
+      "zh": "更重要的是，觀察 GitHub Models 與 Ollama 在效能與資源使用上的實際差異。"
+    },
+    {
+      "start": 24.12,
+      "end": 25.8,
+      "en": "Let's begin the experiment.",
+      "zh": "開始實驗。"
+    },
+    {
+      "start": 25.92,
+      "end": 32.28,
+      "en": "For that purpose, I'm going to open the Our Visual Studio and go to the text Completion Ulama.",
+      "zh": "開啟 Visual Studio，前往 TextCompletion_Ollama。"
+    },
+    {
+      "start": 32.6,
+      "end": 37.8,
+      "en": "And at this point we will start with the copy and paste the code from the text completion.",
+      "zh": "先從 TextCompletion 複製程式碼。"
+    },
+    {
+      "start": 38,
+      "end": 47.8,
+      "en": "So if you go to the text completion and Program.cs, I want you to go back to our original text completion project and copy the prompt for the the basic completion region.",
+      "zh": "回到原本 TextCompletion 的 Program.cs，複製 Basic Completion 區塊的提示詞。"
+    },
+    {
+      "start": 48.12,
+      "end": 56.96,
+      "en": "And now we will copy this region and paste from our text completion Underscore Ulema project and come here and paste at this point.",
+      "zh": "將這個區塊貼到 TextCompletion_Ollama 專案。"
+    },
+    {
+      "start": 57.2,
+      "end": 62.68,
+      "en": "So of course we are going to uncomment all these codes inside of the region.",
+      "zh": "當然，要取消區塊內程式碼的註解。"
+    },
+    {
+      "start": 63.8,
+      "end": 73.08,
+      "en": "And now we are going to try to exact the same basic completion use cases with following and connecting the provider and lemma modules.",
+      "zh": "接著使用 Ollama 與 Llama 模型，嘗試完全相同的基本補全案例。"
+    },
+    {
+      "start": 73.16,
+      "end": 76.2,
+      "en": "So now before you run this, do one more thing.",
+      "zh": "執行之前，還要做一件事。"
+    },
+    {
+      "start": 76.36,
+      "end": 83.2,
+      "en": "Open your task manager on Windows or Activity monitor on a mac and keep an eye on your CPU usage.",
+      "zh": "開啟 Windows 工作管理員或 Mac 活動監視器，觀察 CPU 使用率。"
+    },
+    {
+      "start": 83.56,
+      "end": 88.12,
+      "en": "This is where you are going to see and feel the difference of running a model locally.",
+      "zh": "這能讓你實際感受本機執行模型的差異。"
+    },
+    {
+      "start": 88.4,
+      "end": 97.88,
+      "en": "So after opening our CPU window under the Task Manager, I am going to right click the Text Completion project and set a startup project.",
+      "zh": "開啟工作管理員的 CPU 畫面後，在 TextCompletion 專案按右鍵，設為啟始專案。"
+    },
+    {
+      "start": 98.03999999999999,
+      "end": 101.75999999999999,
+      "en": "And I am going to run this console application from the Ulama.",
+      "zh": "執行使用 Ollama 的主控台應用程式。"
+    },
+    {
+      "start": 102,
+      "end": 107.36,
+      "en": "Of course, make sure that your Docker desktop is up and running and your model is ready.",
+      "zh": "當然，要確認 Docker Desktop 已啟動，模型也就緒。"
+    },
+    {
+      "start": 107.6,
+      "end": 113.36,
+      "en": "And now I am going to run this console application with looking for our task manager.",
+      "zh": "現在執行應用程式，同時觀察工作管理員。"
+    },
+    {
+      "start": 113.47999999999999,
+      "end": 115.96000000000001,
+      "en": "So I have started the console application.",
+      "zh": "主控台應用程式已啟動。"
+    },
+    {
+      "start": 116,
+      "end": 118.32,
+      "en": "Here you can see the CPU usage.",
+      "zh": "這裡可以看到 CPU 使用率。"
+    },
+    {
+      "start": 118.6,
+      "end": 122.2,
+      "en": "And as you can see that we have a console application.",
+      "zh": "主控台應用程式中，"
+    },
+    {
+      "start": 123.96,
+      "end": 126.12,
+      "en": "And we are sending standing to what is an AI?",
+      "zh": "傳送「什麼是 AI？」"
+    },
+    {
+      "start": 126.16,
+      "end": 131,
+      "en": "As a user prompt and assisted responding from the alarm response with lemon model.",
+      "zh": "作為使用者提示詞，再從 Ollama 的 Llama 模型取得助理回應。"
+    },
+    {
+      "start": 131.04,
+      "end": 134.4,
+      "en": "As you can see that we have get the response from the model.",
+      "zh": "可以看到已取得模型回應。"
+    },
+    {
+      "start": 134.56,
+      "end": 142.76,
+      "en": "And also you probably see a big spike in your CPU usage and maybe even hear your computer's fans spin up.",
+      "zh": "CPU 使用率可能明顯上升，甚至聽到電腦風扇加速。"
+    },
+    {
+      "start": 142.96,
+      "end": 147.96,
+      "en": "And notice that the first response might take a few seconds longer than you expect.",
+      "zh": "第一個回應可能比預期多等幾秒。"
+    },
+    {
+      "start": 148.16,
+      "end": 154.88,
+      "en": "That is the sound of alma loading the entire Multi-gigabyte lemma 3.2 model into your computer's memory.",
+      "zh": "這是 Ollama 將數 GB 的 Llama 3.2 載入電腦記憶體的過程。"
+    },
+    {
+      "start": 155.16,
+      "end": 156.4,
+      "en": "But look at the result.",
+      "zh": "看看結果。"
+    },
+    {
+      "start": 156.4,
+      "end": 165.07999999999998,
+      "en": "We get a perfect response from the lemma models, and our prompt works flawlessly on a completely different model and provider locally.",
+      "zh": "Llama 模型傳回了很好的回應，同一個提示詞在完全不同的本機模型與提供者上也能運作。"
+    },
+    {
+      "start": 165.28,
+      "end": 167.04,
+      "en": "So this was a simple test.",
+      "zh": "這只是簡單測試。"
+    },
+    {
+      "start": 167.04,
+      "end": 169.12,
+      "en": "Let's try something more complex.",
+      "zh": "再試複雜一點的。"
+    },
+    {
+      "start": 169.16,
+      "end": 176.8,
+      "en": "Go ahead and comment the basic completion in your code and close this basic completion region.",
+      "zh": "註解 Basic Completion 程式碼，收合這個區塊。"
+    },
+    {
+      "start": 177,
+      "end": 180.72,
+      "en": "And now we go back to our text completion and Program.cs.",
+      "zh": "回到 TextCompletion 的 Program.cs。"
+    },
+    {
+      "start": 181.08,
+      "end": 185.76,
+      "en": "And this time we are going to copy and paste for the sentiment analyzing.",
+      "zh": "這次複製情緒分析程式。"
+    },
+    {
+      "start": 185.8,
+      "end": 190,
+      "en": "Come here and copy this region and go back to Oyama.",
+      "zh": "複製這個區塊，再回到 Ollama 專案。"
+    },
+    {
+      "start": 190.28,
+      "end": 194.32,
+      "en": "And after basic completion, paste your sentiment analysis.",
+      "zh": "貼到 Basic Completion 後面。"
+    },
+    {
+      "start": 194.32,
+      "end": 196.4,
+      "en": "And of course uncomment these codes.",
+      "zh": "當然，要取消註解。"
+    },
+    {
+      "start": 198,
+      "end": 202,
+      "en": "So as you can see that this prompt is more much demanding.",
+      "zh": "可以看到，這個提示詞要求更高。"
+    },
+    {
+      "start": 202.16,
+      "end": 211.04,
+      "en": "We provide multiple product reviews in a multi-line string and ask the model to categorize each reviews sentiment and give overall summary.",
+      "zh": "以多行字串提供數則產品評論，要求分類每則情緒並給出整體摘要。"
+    },
+    {
+      "start": 211.36,
+      "end": 213.6,
+      "en": "So now we are going to run it again.",
+      "zh": "現在再次執行。"
+    },
+    {
+      "start": 213.6,
+      "end": 218.24,
+      "en": "And of course we are going to watch our CPU from the task manager.",
+      "zh": "同時觀察工作管理員的 CPU。"
+    },
+    {
+      "start": 218.4,
+      "end": 226.24,
+      "en": "So I'm going to right click Text Completion and start this console application for making sentiment analysis with this prompt.",
+      "zh": "在 TextCompletion 按右鍵，啟動主控台，以這個提示詞進行情緒分析。"
+    },
+    {
+      "start": 226.24,
+      "end": 230.76,
+      "en": "So run this application and watch our CPU usage.",
+      "zh": "執行並觀察 CPU 使用率。"
+    },
+    {
+      "start": 231.24,
+      "end": 237.16,
+      "en": "As you can see that our CPU is running our models and waiting the response for a while.",
+      "zh": "可以看到 CPU 正在執行模型，回應要等一會兒。"
+    },
+    {
+      "start": 237.36,
+      "end": 241.36,
+      "en": "So we use our local computer CPU when working with Oyama.",
+      "zh": "使用 Ollama 時，使用的是本機 CPU。"
+    },
+    {
+      "start": 241.36,
+      "end": 247.52,
+      "en": "For that reason, GitHub models are great for developing Llms in development phase, and you may notice",
+      "zh": "所以 GitHub Models 很適合開發階段。你可能會注意到"
+    },
+    {
+      "start": 247.52,
+      "end": 257,
+      "en": "the CPU usage spike Because lemma 3.2 is running locally, and the first query often takes longer since it needs to load the model into memory.",
+      "zh": "本機 Llama 3.2 讓 CPU 使用率升高，第一次查詢常更慢，因為要先載入模型到記憶體。"
+    },
+    {
+      "start": 257.44,
+      "end": 259.36,
+      "en": "So let's examine the output.",
+      "zh": "看看輸出。"
+    },
+    {
+      "start": 259.36,
+      "end": 268.88,
+      "en": "As you can see that the assistant message in here, we basically get each sentiment analysis for each line of the description at this point.",
+      "zh": "這裡的助理訊息逐行給出情緒分析。"
+    },
+    {
+      "start": 268.88,
+      "end": 272.52,
+      "en": "And these are the positive negative neutral and negative.",
+      "zh": "分別是正面、負面、中立與負面。"
+    },
+    {
+      "start": 272.84000000000003,
+      "end": 279.2,
+      "en": "And at the end of this assistant message including the overall summary of this sentiment analysis.",
+      "zh": "助理訊息最後也包含整體情緒摘要。"
+    },
+    {
+      "start": 279.6,
+      "end": 282.24,
+      "en": "So we have finished sentiment analysis.",
+      "zh": "情緒分析就完成了。"
+    },
+    {
+      "start": 282.24,
+      "end": 291.68,
+      "en": "And I'm going to continue for the rest of the use cases into our text completion that we have developed in the previous videos for GitHub models.",
+      "zh": "接著繼續先前為 GitHub Models 開發的其他 TextCompletion 案例。"
+    },
+    {
+      "start": 291.84000000000003,
+      "end": 298.84000000000003,
+      "en": "For example, I am going to come here and add a structured output classification or other use cases.",
+      "zh": "例如結構化輸出、分類等。"
+    },
+    {
+      "start": 298.96,
+      "end": 305.96,
+      "en": "For example, let me do for the classification if you copy the classification and go back to Program.cs.",
+      "zh": "以分類為例，複製 Classification，再回到 Program.cs。"
+    },
+    {
+      "start": 306.2,
+      "end": 314.84,
+      "en": "Of course you can copy and command this sentiment analysis region and paste for the classification and",
+      "zh": "可以先將 Sentiment Analysis 註解，再貼上 Classification，"
+    },
+    {
+      "start": 314.84,
+      "end": 320.56,
+      "en": "uncomment these classification code in the console application.",
+      "zh": "取消分類程式碼的註解。"
+    },
+    {
+      "start": 320.64,
+      "end": 327.12,
+      "en": "Here you can see our prompt including a different examples, and try to classification these lines.",
+      "zh": "這裡的提示詞包含不同例子，要求分類這些文字。"
+    },
+    {
+      "start": 327.12,
+      "end": 335.32,
+      "en": "So I am going to run a console application and see how we can implement this classification using the models.",
+      "zh": "執行主控台，看看如何透過模型分類。"
+    },
+    {
+      "start": 335.52,
+      "end": 347.32,
+      "en": "As you can see that again our CPU make a spike and after that get response from our local llama model and make the classification as we expected at this point.",
+      "zh": "CPU 再次升高，接著本機 Llama 傳回回應，依預期完成分類。"
+    },
+    {
+      "start": 347.32,
+      "end": 354,
+      "en": "So as you can see that we have followed the similar use cases implementing from GitHub modules to Oloma as we expected.",
+      "zh": "可見我們依照相同案例，將 GitHub Models 移植到 Ollama，符合預期。"
+    },
+    {
+      "start": 354.24,
+      "end": 358.04,
+      "en": "I am going to comment this classification and close the region.",
+      "zh": "註解 Classification 並收合區塊。"
+    },
+    {
+      "start": 358.04,
+      "end": 367.24,
+      "en": "And if you go back to our actual text computation, you can copy paste some of the other use cases and see the same result with using the local ulema provider.",
+      "zh": "再回原本的 TextCompletion，可以複製其他案例，用本機 Ollama 觀察相同結果。"
+    },
+    {
+      "start": 367.36,
+      "end": 377.76,
+      "en": "For example, I am going to copy for the structured output and come back to our text completion Population and paste at this point, and I am going to uncomment these lines.",
+      "zh": "例如複製 Structured Output，回到 TextCompletion_Ollama 貼上，並取消註解。"
+    },
+    {
+      "start": 377.88,
+      "end": 383.64,
+      "en": "I'm going to uncomment structured output, save this file and run this application as a text completion.",
+      "zh": "取消結構化輸出的註解，儲存檔案，再執行 TextCompletion。"
+    },
+    {
+      "start": 384.28,
+      "end": 386.64,
+      "en": "And here you can see that we got exception.",
+      "zh": "這裡出現例外。"
+    },
+    {
+      "start": 386.64,
+      "end": 392.72,
+      "en": "If you go back to exceptions you can see that we didn't add the using statement for JSON string.",
+      "zh": "查看例外可知，漏加了 JSON 字串相關的 using。"
+    },
+    {
+      "start": 392.72,
+      "end": 401.28,
+      "en": "I am going to add using text JSON serialization in order to involve this JSON converter for the structured output for the car details.",
+      "zh": "加入 System.Text.Json.Serialization，讓 CarDetails 的結構化輸出能使用 JSON 轉換器。"
+    },
+    {
+      "start": 401.52,
+      "end": 406.4,
+      "en": "After adding this using statement, save this program and run this application again.",
+      "zh": "加入 using 後儲存，再執行一次。"
+    },
+    {
+      "start": 407.2,
+      "end": 415.08,
+      "en": "So we have expected the similar response assistant message as a structured output JSON format from the local ulema.",
+      "zh": "我們預期本機 Ollama 也會以結構化 JSON 傳回類似的助理回應。"
+    },
+    {
+      "start": 415.24,
+      "end": 422.88,
+      "en": "You can see that again our CPU make the spike, and here you can see a JSON response for each item one by one.",
+      "zh": "CPU 再度升高，這裡逐項出現 JSON 回應。"
+    },
+    {
+      "start": 422.88,
+      "end": 428.08,
+      "en": "For the condition, use Toyota Camry year and features and ten word summary.",
+      "zh": "包括 Condition、二手 Toyota Camry、年份、Features 與 TenWordSummary。"
+    },
+    {
+      "start": 428.28,
+      "end": 431.76,
+      "en": "The second JSON and continue with the five JSON files.",
+      "zh": "接著第二份 JSON，持續到五份 JSON 都完成。"
+    },
+    {
+      "start": 431.88,
+      "end": 436.92,
+      "en": "Extracting value or raw text takes message into our prompt.",
+      "zh": "從提示詞的原始文字訊息中擷取值。"
+    },
+    {
+      "start": 437.4,
+      "end": 446.32,
+      "en": "And also I have here my fund is starting because this is going to make so much hard to CPU usage regularly.",
+      "zh": "也聽到風扇開始轉動，因為 CPU 持續承受較高負載。"
+    },
+    {
+      "start": 446.32,
+      "end": 453.76,
+      "en": "And you can see that after making all extraction, the CPU usage is down to normal levels.",
+      "zh": "所有擷取完成後，CPU 使用率回到正常。"
+    },
+    {
+      "start": 453.96,
+      "end": 460.04,
+      "en": "Okay, lastly, I am going to go back and comment out these structured output.",
+      "zh": "最後回去註解 Structured Output。"
+    },
+    {
+      "start": 460.04,
+      "end": 464.76,
+      "en": "And after that we have only one more example and use case left.",
+      "zh": "現在只剩一個案例。"
+    },
+    {
+      "start": 464.76,
+      "end": 467.15999999999997,
+      "en": "Close this structured output example.",
+      "zh": "收合結構化輸出範例。"
+    },
+    {
+      "start": 467.2,
+      "end": 475.24,
+      "en": "Go back to actual text completion and copy the chat application from here and paste into the console application.",
+      "zh": "回到原本 TextCompletion，複製 Chat Application，貼到主控台應用程式。"
+    },
+    {
+      "start": 475.72,
+      "end": 483.24,
+      "en": "And as you can see that we basically creating a chat history and performing back and forth chat using the while true infinite loop.",
+      "zh": "基本上建立聊天歷程，透過 while (true) 無限迴圈進行往返對話。"
+    },
+    {
+      "start": 483.44,
+      "end": 487.28,
+      "en": "So I am going to run this application with using the Oyama.",
+      "zh": "以 Ollama 執行應用程式。"
+    },
+    {
+      "start": 487.52,
+      "end": 495.32,
+      "en": "So again you can see that uh, we will start with the prompt offer me outer activity.",
+      "zh": "同樣先輸入「推薦一項戶外活動」。"
+    },
+    {
+      "start": 497.64,
+      "end": 505.28,
+      "en": "And I try to respond to us with asking to our location and the level of this hiking option.",
+      "zh": "AI 回應並詢問地點與健行強度。"
+    },
+    {
+      "start": 505.44,
+      "end": 511.16,
+      "en": "Here you can see that it is asking where would you hike and what is your preferred hiking intensity?",
+      "zh": "這裡詢問想去哪裡健行，以及偏好的強度。"
+    },
+    {
+      "start": 511.44,
+      "end": 516.88,
+      "en": "I'm going to say Istanbul and Moderate.",
+      "zh": "我回覆伊斯坦堡、中等強度。"
+    },
+    {
+      "start": 517.92,
+      "end": 526.36,
+      "en": "So now AI is responding to us according to our preferences, and this will be generating our outdoor activities in Istanbul.",
+      "zh": "AI 依照偏好回應，產生伊斯坦堡的戶外活動建議。"
+    },
+    {
+      "start": 526.52,
+      "end": 528.24,
+      "en": "I think it is not understand yet.",
+      "zh": "我想它還沒理解。"
+    },
+    {
+      "start": 528.24,
+      "end": 531.4,
+      "en": "So I am going to add again Istanbul and moderate.",
+      "zh": "所以再次輸入伊斯坦堡、中等強度。"
+    },
+    {
+      "start": 534.24,
+      "end": 534.72,
+      "en": "Yes.",
+      "zh": "好了。"
+    },
+    {
+      "start": 534.72,
+      "end": 544.28,
+      "en": "This time, as you can see that it is returning an Istanbul and moderate level hiking places in here, Büyükada Hill and Forest trail and so on.",
+      "zh": "這次傳回伊斯坦堡中等強度的健行地點，例如 Büyükada Hill 與 Forest Trail 等。"
+    },
+    {
+      "start": 545.96,
+      "end": 553.04,
+      "en": "As you can see that we have proven that our prompts are portable, but the experience of running them is very different.",
+      "zh": "可以看到提示詞能移植，但執行體驗差很多。"
+    },
+    {
+      "start": 553.08,
+      "end": 558.56,
+      "en": "This brings us to a critical trade off in AI development with local provider.",
+      "zh": "這帶出使用本機提供者時，一項重要的 AI 開發取捨。"
+    },
+    {
+      "start": 558.76,
+      "end": 561,
+      "en": "So let me explain these differences.",
+      "zh": "說明一下這些差異。"
+    },
+    {
+      "start": 561.24,
+      "end": 568.36,
+      "en": "So on the one hand, running models locally with Oyama gives us total data privacy and offline capability",
+      "zh": "一方面，Ollama 本機模型提供完整資料隱私與離線能力，"
+    },
+    {
+      "start": 568.68,
+      "end": 576.48,
+      "en": "and also zero API cost, which is amazing for experimentation, but it uses our own computer's resources.",
+      "zh": "也沒有 API 費用，非常適合實驗，但會使用自己電腦的資源。"
+    },
+    {
+      "start": 576.52,
+      "end": 582.04,
+      "en": "Performance is limited by our hardware and our responsible for managing the models.",
+      "zh": "效能受硬體限制，也要自行管理模型。"
+    },
+    {
+      "start": 582.28,
+      "end": 594.16,
+      "en": "On the other hand, using the cloud models like GitHub models or Azure, OpenAI gives us incredible speed and access to the most powerful hardware and also zero local resource usage.",
+      "zh": "另一方面，GitHub Models 或 Azure OpenAI 等雲端模型速度很快，能使用強大硬體，也不耗用本機模型運算資源。"
+    },
+    {
+      "start": 594.2,
+      "end": 605.04,
+      "en": "This is great for rapid development, especially on a laptop, but it requires an internet connection, has potential cost, and means sending your data to the third party service.",
+      "zh": "適合快速開發，尤其是在筆電上；但需要網路、可能有費用，也會將資料送到第三方服務。"
+    },
+    {
+      "start": 605.36,
+      "end": 611.52,
+      "en": "So there is no single best answer when to choose and which one to choose when we are working our AI development.",
+      "zh": "所以 AI 開發時，沒有唯一最佳的選擇。"
+    },
+    {
+      "start": 611.76,
+      "end": 613.92,
+      "en": "The right choice depends on your project.",
+      "zh": "要依專案需求決定。"
+    },
+    {
+      "start": 614.12,
+      "end": 622.32,
+      "en": "A common professional workflow is to use local models for development and testing, and then switching to scalable cloud models for production.",
+      "zh": "常見專業流程是用本機模型開發與測試，再於正式環境切換到可擴充的雲端模型。"
+    }
+  ]
+}

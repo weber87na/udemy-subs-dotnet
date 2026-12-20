@@ -1,0 +1,301 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525059",
+  "title": "Develop Vector Data Entity and Populate Data",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3b5b52987427cd41452566d4010ec4f3f7b59697b7a2bc184ab30fa2cf849589",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.28,
+      "en": "In this video we are going to develop vector data entity and populate the data.",
+      "zh": "這堂課會開發向量資料實體，並填入資料。"
+    },
+    {
+      "start": 5.6,
+      "end": 14.56,
+      "en": "So we are going to define our movie data model for vector storage and create an in-memory vector store and populate it with the sample movie data.",
+      "zh": "我們會定義用於向量儲存的電影資料模型，建立記憶體內向量儲存庫，並填入範例電影資料。"
+    },
+    {
+      "start": 14.96,
+      "end": 17.56,
+      "en": "So let's start by creating our data model.",
+      "zh": "先建立資料模型。"
+    },
+    {
+      "start": 17.72,
+      "end": 20.12,
+      "en": "In our project we will create a new class.",
+      "zh": "在專案中新增類別，"
+    },
+    {
+      "start": 20.12,
+      "end": 21.44,
+      "en": "Which name is movie?",
+      "zh": "名稱是 Movie。"
+    },
+    {
+      "start": 22.52,
+      "end": 28,
+      "en": "For that purpose, I'm going to right click the Vector Search Console application and a new item.",
+      "zh": "為此，在 VectorSearch 主控台應用程式按右鍵，新增項目。"
+    },
+    {
+      "start": 28.16,
+      "end": 32.24,
+      "en": "And I am going to add a movie class to define our movie class.",
+      "zh": "加入 Movie 類別，定義電影資料。"
+    },
+    {
+      "start": 32.92,
+      "end": 36.64,
+      "en": "So in this class we will define our movie class members.",
+      "zh": "在這個類別中定義成員。"
+    },
+    {
+      "start": 36.64,
+      "end": 39.6,
+      "en": "But this won't be just a plain C sharp object.",
+      "zh": "但它不只是普通的 C# 物件。"
+    },
+    {
+      "start": 39.76,
+      "end": 46.68,
+      "en": "We will decorate it with attributes from the Microsoft Extensions vector data library to tell it how to behave.",
+      "zh": "我們會用 Microsoft.Extensions.VectorData 程式庫的屬性標註，告訴程式庫如何處理。"
+    },
+    {
+      "start": 46.88,
+      "end": 49.56,
+      "en": "So let me develop first and after that I will explain.",
+      "zh": "先寫好，再來說明。"
+    },
+    {
+      "start": 49.84,
+      "end": 54.72,
+      "en": "Here you can see our movie class and I am going to remove unnecessary using statement.",
+      "zh": "這是 Movie 類別，先移除不需要的 using 陳述式。"
+    },
+    {
+      "start": 54.92,
+      "end": 61.72,
+      "en": "As you can see that I have defined movie class including the key title, description and the vector properties.",
+      "zh": "可以看到，Movie 類別定義了 Key、Title、Description 與 Vector 屬性。"
+    },
+    {
+      "start": 62.04,
+      "end": 70.28,
+      "en": "And also by using these vectors key vector store data and vector storm vector attributes, we can annotate",
+      "zh": "藉由 VectorStoreKey、VectorStoreData 與 VectorStoreVector 標註，"
+    },
+    {
+      "start": 70.28,
+      "end": 78.16,
+      "en": "our data model to make it easier for vector store implementation to map these entity objects or their underlying data models.",
+      "zh": "可以標記資料模型，讓向量儲存庫實作更容易將實體物件對應到底層資料模型。"
+    },
+    {
+      "start": 78.44,
+      "end": 82.03999999999999,
+      "en": "So let's break down these attributes and explain one by one.",
+      "zh": "逐一說明這些標註。"
+    },
+    {
+      "start": 82.2,
+      "end": 84.36,
+      "en": "The first one is vector store key.",
+      "zh": "第一個是 VectorStoreKey。"
+    },
+    {
+      "start": 84.68,
+      "end": 90.44,
+      "en": "It marks the property as a unique identifier for this record in the vector store databases.",
+      "zh": "它把這個屬性標記為向量資料庫中記錄的唯一識別碼。"
+    },
+    {
+      "start": 90.6,
+      "end": 96.75999999999999,
+      "en": "In this case we are using the integer data, but you could also use string or grid if you preferred.",
+      "zh": "這裡使用整數，但也可以依需要使用字串或 Guid。"
+    },
+    {
+      "start": 97.16,
+      "end": 100.4,
+      "en": "And another attribute is vector store data.",
+      "zh": "另一個是 VectorStoreData。"
+    },
+    {
+      "start": 100.68,
+      "end": 108.03999999999999,
+      "en": "It applied to title and description indicating these fields are part of the records data Non-vector fields.",
+      "zh": "套用到 Title 與 Description，表示它們是記錄中的非向量資料欄位。"
+    },
+    {
+      "start": 108.28,
+      "end": 114.84,
+      "en": "And this could include metadata, textual content, or anything you want to store alongside with the vector.",
+      "zh": "可以是中繼資料、文字內容，或任何想與向量一併儲存的資訊。"
+    },
+    {
+      "start": 115.32,
+      "end": 118.96000000000001,
+      "en": "And the last attribute is vector store vector.",
+      "zh": "最後是 VectorStoreVector 標註。"
+    },
+    {
+      "start": 119.24000000000001,
+      "end": 120.88,
+      "en": "This is the most important one.",
+      "zh": "這是最重要的一個。"
+    },
+    {
+      "start": 121,
+      "end": 126.32,
+      "en": "It tells the library that our vector property is where the embedding will be stored.",
+      "zh": "它告訴程式庫，Vector 屬性就是儲存嵌入向量的位置。"
+    },
+    {
+      "start": 126.32,
+      "end": 129.2,
+      "en": "That numerical representation of our movies.",
+      "zh": "也就是電影"
+    },
+    {
+      "start": 129.24,
+      "end": 129.92,
+      "en": "Meaning.",
+      "zh": "意義的數值表示。"
+    },
+    {
+      "start": 130.16,
+      "end": 140.82999999999998,
+      "en": "That means we will store all these movie entity meaning under the vector attribute with indicating the vector stored attribute, and this attribute also takes two crucial parameters.",
+      "zh": "我們會將電影實體的意義，存進具有 VectorStoreVector 標註的 Vector 屬性；這個標註也接收兩個重要參數。"
+    },
+    {
+      "start": 140.99,
+      "end": 145.15,
+      "en": "The first one is dimensions, which is the 384.",
+      "zh": "第一個是維度，這裡是 384。"
+    },
+    {
+      "start": 145.31,
+      "end": 151.15,
+      "en": "When we define vectors or vector, we have to define and tell the store how long our vector will be,",
+      "zh": "定義 VectorStoreVector 時，必須告訴儲存庫向量長度，"
+    },
+    {
+      "start": 151.39,
+      "end": 161.47,
+      "en": "and I have chosen 384 because this is the dimension size produced by the popular all mini LM embedding module, which we plan to use with Olma later.",
+      "zh": "我選 384，因為稍後會在 Ollama 使用的常見 all-minilm 嵌入模型，輸出就是這個維度。"
+    },
+    {
+      "start": 161.67000000000002,
+      "end": 167.03,
+      "en": "It is absolutely critical that this number match the output size of our embedding model.",
+      "zh": "這個數字必須符合嵌入模型的輸出大小，這一點非常重要。"
+    },
+    {
+      "start": 167.43,
+      "end": 171.99,
+      "en": "And another parameter is the distance function and distance function.",
+      "zh": "另一個參數是距離函式。"
+    },
+    {
+      "start": 171.99,
+      "end": 174.79,
+      "en": "We give this function that cosine similarity.",
+      "zh": "這裡指定餘弦相似度。"
+    },
+    {
+      "start": 175.11,
+      "end": 178.59,
+      "en": "This tells the database how it should measure the closeness.",
+      "zh": "它告訴資料庫如何衡量接近程度。"
+    },
+    {
+      "start": 178.82999999999998,
+      "end": 184.71,
+      "en": "As we learned, cosine similarity is the perfect choice for measuring the semantic similarity of the text.",
+      "zh": "如同先前所學，餘弦相似度很適合衡量文字"
+    },
+    {
+      "start": 184.71,
+      "end": 190.87,
+      "en": "Embeddings with creating movie class and giving these attributes from the Microsoft Extensions vector",
+      "zh": "嵌入向量的語意相似程度。透過 Movie 類別與 Microsoft.Extensions.VectorData"
+    },
+    {
+      "start": 190.87,
+      "end": 196.82999999999998,
+      "en": "data library, we prepare our entity to do mapping to vector data objects.",
+      "zh": "程式庫的標註，就能準備好實體，對應到向量資料物件。"
+    },
+    {
+      "start": 197.03,
+      "end": 203.79,
+      "en": "So the next step is we are going to populating this movie data and we will create a vector store and movie collection.",
+      "zh": "下一步要填入電影資料，建立向量儲存庫與電影集合。"
+    },
+    {
+      "start": 203.79,
+      "end": 211.19,
+      "en": "Inside this file, we will create a simple static class to hold our hard coded list of movies for that purpose.",
+      "zh": "在這個檔案中，建立簡單的靜態類別，存放寫死的電影清單。"
+    },
+    {
+      "start": 211.23,
+      "end": 217.15,
+      "en": "Come to this point, after the class definition, I am going to add a static class which name is movie",
+      "zh": "到類別定義後面，我要新增一個靜態類別，名稱是 MovieData，"
+    },
+    {
+      "start": 217.19,
+      "end": 226.63,
+      "en": "data and add a static member, which is the list movie, which name is movies collection, and add the hard coded movies under this collection.",
+      "zh": "加入 List<Movie> 型別的靜態成員 Movies，並把寫死的電影資料放進這個集合。"
+    },
+    {
+      "start": 226.91,
+      "end": 232.59,
+      "en": "And we are using a static class here to provide simple in-memory collection of our movie data.",
+      "zh": "這裡利用靜態類別，提供簡單的記憶體內電影資料集合。"
+    },
+    {
+      "start": 232.82999999999998,
+      "end": 239.51,
+      "en": "And this is perfect for starting demo because we don't have to worry about connecting to an external vector database.",
+      "zh": "這很適合初步示範，因為不用擔心連接外部向量資料庫。"
+    },
+    {
+      "start": 239.75,
+      "end": 245.79,
+      "en": "And notice that for our economy, we are only setting the key title and description.",
+      "zh": "注意，電影資料目前只設定 Key、Title 與 Description。"
+    },
+    {
+      "start": 245.99,
+      "end": 250.31,
+      "en": "We are not set the vector in here because it is our job.",
+      "zh": "這裡不設定 Vector，因為我們接下來的工作，"
+    },
+    {
+      "start": 250.31,
+      "end": 257.03,
+      "en": "In the next step, to generate the embeddings from the description and populate that property into vector property.",
+      "zh": "就是從 Description 產生嵌入向量，再填入 Vector 屬性。"
+    },
+    {
+      "start": 257.39,
+      "end": 268.95,
+      "en": "So our next task is then to convert our knowledge store, which is the movie data object into embeddings, and then store them into the in-memory vector store using the vector attribute and column.",
+      "zh": "下一個任務是將 MovieData 物件中的知識資料轉成嵌入向量，再透過 Vector 屬性，存進記憶體內向量儲存庫。"
+    }
+  ]
+}

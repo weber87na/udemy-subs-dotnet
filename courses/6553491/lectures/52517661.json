@@ -1,0 +1,79 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517661",
+  "title": "Thanks",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3729df16cd4c3619ba066a0d83ff9eb7298ea8c11c3dcaa80712d00767f45b23",
+  "cues": [
+    {
+      "start": 0.12,
+      "end": 3.16,
+      "en": "Thank you so much for being with me on this journey.",
+      "zh": "非常感謝你陪我走完這段旅程。"
+    },
+    {
+      "start": 3.2,
+      "end": 7.04,
+      "en": "I am so glad you two followed me the course for all through with the end.",
+      "zh": "很高興你一路跟著我，完成整門課。"
+    },
+    {
+      "start": 7.28,
+      "end": 16,
+      "en": "And now I believe that you will use your skills on your next challenging project and jobs, so I hope this course will grow your career for all aspects.",
+      "zh": "相信你會在下一個有挑戰性的專案或工作運用這些技能，也希望本課能在各方面幫助職涯發展。"
+    },
+    {
+      "start": 16.28,
+      "end": 20.08,
+      "en": "Before closing the course, I would like to request one last thing.",
+      "zh": "結束課程前，最後還有一個請求。"
+    },
+    {
+      "start": 20.24,
+      "end": 31.48,
+      "en": "If you can provide reviews and feedbacks of this course, this will help me a lot for further courses, reviews and feedbacks is really encouraged me to for pushing forward to create new courses like this.",
+      "zh": "若願意留下評價與回饋，對未來課程會有很大幫助，也會鼓勵我繼續製作這類課程。"
+    },
+    {
+      "start": 31.64,
+      "end": 37.24,
+      "en": "And also your reviews and feedbacks help to choose the right course for other students all over the world.",
+      "zh": "你的評價與回饋，也能幫助世界各地其他學生選擇適合的課程。"
+    },
+    {
+      "start": 37.24,
+      "end": 42.52,
+      "en": "So if you have some time to put your review and rating of this course, I would be very appreciated.",
+      "zh": "所以若有時間留下評論與評分，我會非常感激。"
+    },
+    {
+      "start": 42.52,
+      "end": 46.16,
+      "en": "You can follow my activities from the GitHub, Twitter and medium.",
+      "zh": "可以透過 GitHub、Twitter 與 Medium 關注我的動態。"
+    },
+    {
+      "start": 46.16,
+      "end": 48.36,
+      "en": "Thank you for everything and your support.",
+      "zh": "感謝你的一切支持。"
+    },
+    {
+      "start": 48.4,
+      "end": 49.72,
+      "en": "Really important for me.",
+      "zh": "這對我真的很重要。"
+    },
+    {
+      "start": 49.76,
+      "end": 51.08,
+      "en": "See you next courses.",
+      "zh": "下一門課見。"
+    }
+  ]
+}

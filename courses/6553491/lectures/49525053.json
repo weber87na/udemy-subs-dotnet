@@ -1,0 +1,247 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525053",
+  "title": ".NET AI Vector Search w/ Extensions.VectorData.Abstractions",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "099cdffe8f06605200dd396b2c677e8c05db65e64e7feda7889c27e0e546a049",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7,
+      "en": "In this video we are going to learn dotnet AI search with extensions vector data abstraction package.",
+      "zh": "這堂課要介紹使用 Extensions.VectorData.Abstractions 套件的 .NET AI 搜尋。"
+    },
+    {
+      "start": 7.36,
+      "end": 17.12,
+      "en": "That means we will explore how to integrate vector databases into Our.net application using the extensions Vector Data Abstraction library.",
+      "zh": "我們會探索如何透過這個程式庫，將向量資料庫整合到 .NET 應用程式。"
+    },
+    {
+      "start": 17.52,
+      "end": 28.52,
+      "en": "And this library performs vector based queries like semantic search or RAC with minimal code changes, ensuring our solutions are both powerful and maintainable.",
+      "zh": "它讓向量式查詢，例如語意搜尋或 RAG，只需少量程式碼變更，讓方案強大又容易維護。"
+    },
+    {
+      "start": 29.32,
+      "end": 36.04,
+      "en": "So let me explain how to connect various vector databases from our application and the problems the",
+      "zh": "先說明從應用程式連接不同向量資料庫的方式與問題。"
+    },
+    {
+      "start": 36.04,
+      "end": 45.44,
+      "en": "AI ecosystem is exploding with options for vector databases, including the chroma quadrant, pine cone, V8, and the list goes on.",
+      "zh": "AI 生態系的向量資料庫選項愈來愈多，包括 Chroma、Qdrant、Pinecone、Weaviate 等等。"
+    },
+    {
+      "start": 45.72,
+      "end": 53.4,
+      "en": "They are excellent, but they each have their own unique SDK, their own specific methods, and their own way to do things.",
+      "zh": "它們都很優秀，但各有自己的 SDK、特定方法與操作方式。"
+    },
+    {
+      "start": 53.76,
+      "end": 56.72,
+      "en": "So this creates a classical developer problem.",
+      "zh": "這就形成典型的開發問題。"
+    },
+    {
+      "start": 56.72,
+      "end": 63.53,
+      "en": "If you write all your application code directly against, let's say, the chroma SDK, You are now logged in.",
+      "zh": "如果直接針對 Chroma SDK 撰寫所有應用程式碼，就會被它綁定。"
+    },
+    {
+      "start": 63.93,
+      "end": 72.09,
+      "en": "If you later decide to switch to quadrant for better performance, you are facing a significant rewrite of your data access layer.",
+      "zh": "日後若為了更好效能改用 Qdrant，就得大幅重寫資料存取層。"
+    },
+    {
+      "start": 72.33,
+      "end": 74.49,
+      "en": "This is risky and time consuming.",
+      "zh": "這既有風險又耗時。"
+    },
+    {
+      "start": 74.53,
+      "end": 81.73,
+      "en": "For that purpose, this is the exact problem that Microsoft Extensions vector data abstraction is designed to solve.",
+      "zh": "Microsoft.Extensions.VectorData.Abstractions 正是為了解決這個問題。"
+    },
+    {
+      "start": 82.05,
+      "end": 87.65,
+      "en": "Think of this library as a universal translator or an adapter for vector databases.",
+      "zh": "可以把這個程式庫想成向量資料庫的通用翻譯器或轉接器。"
+    },
+    {
+      "start": 87.85,
+      "end": 98.28999999999999,
+      "en": "It provides a standard set of the C interfaces that sit between your application and the specific database implementation, and this approach gives us several benefits.",
+      "zh": "它在應用程式與特定資料庫實作之間，提供一組標準 C# 介面，帶來幾個好處。"
+    },
+    {
+      "start": 98.33,
+      "end": 101.21000000000001,
+      "en": "The first one is providing common interfaces.",
+      "zh": "首先是共通介面。"
+    },
+    {
+      "start": 101.49000000000001,
+      "end": 108.49000000000001,
+      "en": "It abstract operations like create, read, update and delete on vector data and gives you a standardized",
+      "zh": "它將向量資料的新增、讀取、更新與刪除等操作抽象化，讓你透過標準化"
+    },
+    {
+      "start": 108.49000000000001,
+      "end": 115.41,
+      "en": "way to connect to different vector databases, including Croma, pinecone, or Specialized Solutions.",
+      "zh": "方式，連接 Chroma、Pinecone 或其他專用向量資料庫。"
+    },
+    {
+      "start": 115.77000000000001,
+      "end": 118.37,
+      "en": "And it also supports vector and text search.",
+      "zh": "也支援向量與文字搜尋。"
+    },
+    {
+      "start": 118.41,
+      "end": 123.26,
+      "en": "Unified methods for inserting embeddings, including this abstraction package.",
+      "zh": "這個抽象套件包含統一的嵌入向量插入方法。"
+    },
+    {
+      "start": 123.54,
+      "end": 130.02,
+      "en": "Also, high level search functions that let you specify vector queries or text queries, and it also",
+      "zh": "還有高階搜尋函式，可指定向量或文字查詢；此外，"
+    },
+    {
+      "start": 130.02,
+      "end": 138.86,
+      "en": "provides decouple your application from the vendor SDKs by targeting the vector data abstractions, your application code remains flexible.",
+      "zh": "藉由針對向量資料抽象層開發，也能讓應用程式與廠商 SDK 解耦，保持彈性。"
+    },
+    {
+      "start": 139.06,
+      "end": 145.54,
+      "en": "You can easily swap underlying vector store implementation local or cloud based with minimal changes.",
+      "zh": "只需少量變更，就能替換底層本機或雲端的向量儲存庫實作。"
+    },
+    {
+      "start": 145.54,
+      "end": 150.57999999999998,
+      "en": "So now let me explain the core concept and the APIs of vector data abstraction.",
+      "zh": "接著說明向量資料抽象層的核心概念與 API。"
+    },
+    {
+      "start": 150.9,
+      "end": 157.26,
+      "en": "The library is built around a few simple, powerful concepts that should feel very familiar to dotnet developers.",
+      "zh": "這個程式庫由幾個簡單而強大的概念構成，.NET 開發人員應該很熟悉。"
+    },
+    {
+      "start": 157.57999999999998,
+      "end": 160.98,
+      "en": "First, in order to use it, you will add a NuGet package.",
+      "zh": "首先，要使用它，就得加入 NuGet 套件。"
+    },
+    {
+      "start": 160.98,
+      "end": 167.78,
+      "en": "These are the Microsoft Extensions, vector Data abstractions and our regular extensions API packages.",
+      "zh": "包括 Microsoft.Extensions.VectorData.Abstractions，以及平常使用的 Extensions AI 套件。"
+    },
+    {
+      "start": 168.22,
+      "end": 171.18,
+      "en": "And after that we need a vector data stores.",
+      "zh": "接著需要向量資料儲存庫。"
+    },
+    {
+      "start": 171.26,
+      "end": 177.94,
+      "en": "We can create or configure a vector data store in our application with using the abstraction package.",
+      "zh": "可透過抽象套件，在應用程式中建立或設定向量資料儲存庫。"
+    },
+    {
+      "start": 177.98,
+      "end": 187.78,
+      "en": "Basically, it provides interfaces that we can add, update, delete and search vector records in vector databases, and we can perform Crud operations.",
+      "zh": "基本上，它提供介面，在向量資料庫中新增、更新、刪除與搜尋向量記錄，執行 CRUD 操作。"
+    },
+    {
+      "start": 187.78,
+      "end": 193.26,
+      "en": "For example, we can perform create inserting any embeddings or text vector mappings.",
+      "zh": "例如，新增時可插入嵌入向量，或文字與向量的對應。"
+    },
+    {
+      "start": 193.46,
+      "end": 199.02,
+      "en": "We can perform reading in order to fetch stored vectors by ID or other metadata.",
+      "zh": "讀取時，可依 ID 或其他中繼資料擷取已儲存的向量。"
+    },
+    {
+      "start": 199.22,
+      "end": 206.26,
+      "en": "And also we can perform, update and delete modifying existing record or embedding update text into vector stores.",
+      "zh": "也能更新或刪除既有記錄，變更嵌入向量，或更新向量儲存庫中的文字。"
+    },
+    {
+      "start": 206.78,
+      "end": 212.26,
+      "en": "And finally, when it comes to searching, the extraction gives us two convenient ways to do it.",
+      "zh": "最後，搜尋方面，抽象層提供兩種方便的方式。"
+    },
+    {
+      "start": 212.26,
+      "end": 213.98,
+      "en": "The first one is the vector search.",
+      "zh": "第一種是向量搜尋。"
+    },
+    {
+      "start": 214.22,
+      "end": 220.62,
+      "en": "This is where you already have an embedding, and you want to find the most similar vectors in the vector databases.",
+      "zh": "也就是已經有嵌入向量，想在向量資料庫找出最相似的向量。"
+    },
+    {
+      "start": 221.02,
+      "end": 223.14,
+      "en": "And also we can perform text search.",
+      "zh": "也能執行文字搜尋。"
+    },
+    {
+      "start": 223.3,
+      "end": 225.1,
+      "en": "This is a high level shortcut.",
+      "zh": "這是一種高階捷徑。"
+    },
+    {
+      "start": 225.14,
+      "end": 233.9,
+      "en": "You provide a plain text query, and the library automatically handle creating an embedding from your text and then performing the vector search for you.",
+      "zh": "你提供純文字查詢，程式庫會自動替文字產生嵌入向量，再執行向量搜尋。"
+    },
+    {
+      "start": 233.9,
+      "end": 238.82,
+      "en": "So by integrating Microsoft Extensions vector data abstraction into our.",
+      "zh": "因此，在 .NET"
+    },
+    {
+      "start": 238.98,
+      "end": 244.5,
+      "en": "Net project, we can gain clean flexible interface for vector database operations.",
+      "zh": "專案整合 Microsoft.Extensions.VectorData.Abstractions，就能取得乾淨又有彈性的向量資料庫操作介面。"
+    }
+  ]
+}

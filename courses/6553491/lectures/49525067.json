@@ -1,0 +1,343 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525067",
+  "title": "Create Query Embedding and Perform Vector Search",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "21b9d92f270d9f0dff5bcdd193008fbe3d5c79da6ce8ceb65d6b7a0664840bab",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 4.96,
+      "en": "In this video we are going to create query embedding and perform the vector search.",
+      "zh": "這堂課要建立查詢嵌入向量，執行向量搜尋。"
+    },
+    {
+      "start": 5.24,
+      "end": 12.56,
+      "en": "In previous sessions, we learned how to generate embeddings for our data and store them in a in-memory vector store.",
+      "zh": "之前已學會替資料產生嵌入向量，並存進記憶體內向量儲存庫。"
+    },
+    {
+      "start": 13,
+      "end": 20.44,
+      "en": "And now we will see how to query that store by embedding the user's prompt and finding the most relevant result.",
+      "zh": "現在看看如何把使用者提示詞轉成嵌入向量，查詢儲存庫並找出最相關結果。"
+    },
+    {
+      "start": 20.84,
+      "end": 26.8,
+      "en": "So before writing the code, let's quickly recap this three step process for semantic search.",
+      "zh": "寫程式之前，先快速回顧語意搜尋的三個步驟。"
+    },
+    {
+      "start": 27.12,
+      "end": 30.92,
+      "en": "The first step is we basically embed the user's query.",
+      "zh": "第一步，將使用者查詢轉成嵌入向量。"
+    },
+    {
+      "start": 30.96,
+      "end": 34.8,
+      "en": "That means we convert the user prompt into a numeric vector.",
+      "zh": "也就是把提示詞轉成數值向量。"
+    },
+    {
+      "start": 35.04,
+      "end": 39.48,
+      "en": "For example, the user prompt could be I want to see a family friendly movie.",
+      "zh": "例如，提示詞可以是「我想看適合全家觀賞的電影」。"
+    },
+    {
+      "start": 40,
+      "end": 42.72,
+      "en": "And the second step is vectorized search.",
+      "zh": "第二步，向量化搜尋。"
+    },
+    {
+      "start": 42.96,
+      "end": 52.44,
+      "en": "The application compares that query vector to the stored vectors, like our moving embeddings using the cosine similarity or another distance function.",
+      "zh": "應用程式使用餘弦相似度或其他距離函式，比較查詢向量與已儲存的電影嵌入向量。"
+    },
+    {
+      "start": 52.96,
+      "end": 55.64,
+      "en": "And the last step is return the result.",
+      "zh": "最後一步，傳回結果。"
+    },
+    {
+      "start": 55.64,
+      "end": 59.72,
+      "en": "We will return the records movie records that best match the queries.",
+      "zh": "我們會傳回最符合查詢"
+    },
+    {
+      "start": 59.76,
+      "end": 60.96,
+      "en": "Semantic meaning.",
+      "zh": "語意的電影記錄。"
+    },
+    {
+      "start": 61.36,
+      "end": 63.84,
+      "en": "So now let's start the development.",
+      "zh": "現在開始開發，"
+    },
+    {
+      "start": 63.84,
+      "end": 65.36,
+      "en": "Creating a query embedding.",
+      "zh": "建立查詢嵌入向量。"
+    },
+    {
+      "start": 65.76,
+      "end": 74.12,
+      "en": "And our query prompt could be for example I can define a word query and could be I want to see a family friendly movie.",
+      "zh": "例如定義 query 變數，內容是「我想看適合全家觀賞的電影」。"
+    },
+    {
+      "start": 74.36,
+      "end": 78.8,
+      "en": "Or we can say that this will be I want to see a fiction movie.",
+      "zh": "也可以說「我想看科幻電影」。"
+    },
+    {
+      "start": 78.8,
+      "end": 80.52,
+      "en": "So let's select the first one.",
+      "zh": "先選第一個。"
+    },
+    {
+      "start": 80.52,
+      "end": 89.76,
+      "en": "And after that, just like we did our movie description, we need to convert this query into the vector using the our generator object.",
+      "zh": "接著，就像電影描述一樣，使用 generator 物件將查詢轉成向量。"
+    },
+    {
+      "start": 89.96000000000001,
+      "end": 92.24000000000001,
+      "en": "So let me update this code.",
+      "zh": "來更新程式碼。"
+    },
+    {
+      "start": 92.32,
+      "end": 97.4,
+      "en": "Here you can see that we basically generate the embedding vector for the user prompt.",
+      "zh": "這裡會替使用者提示詞產生嵌入向量。"
+    },
+    {
+      "start": 97.64,
+      "end": 103.52000000000001,
+      "en": "And we have a query object which is a simple string representation what the user is looking for.",
+      "zh": "query 物件是簡單字串，表示使用者正在找什麼。"
+    },
+    {
+      "start": 103.75999999999999,
+      "end": 109.24000000000001,
+      "en": "And we can replace this with the user input from the console prompt or something like the web request.",
+      "zh": "可以替換成主控台輸入，或網頁請求等來源。"
+    },
+    {
+      "start": 109.52000000000001,
+      "end": 121.16,
+      "en": "And after that we use generator dot generate vector async method and uses the text embedding theory small model in order to create a numeric vector for this user query.",
+      "zh": "再呼叫 generator.GenerateVectorAsync，使用 text-embedding-3-small 模型，為查詢建立數值向量。"
+    },
+    {
+      "start": 121.44,
+      "end": 128.01,
+      "en": "And this vector will be compared against our data stored vectors into our movie store.",
+      "zh": "這個向量會與電影儲存庫中的資料向量比較。"
+    },
+    {
+      "start": 128.29,
+      "end": 136.13,
+      "en": "So after that, let me start our search operation and we will perform the the vector search within this line of code.",
+      "zh": "接著開始搜尋，透過這行程式碼執行向量搜尋。"
+    },
+    {
+      "start": 136.32999999999998,
+      "end": 138.65,
+      "en": "And now this is the our main event.",
+      "zh": "這就是核心操作。"
+    },
+    {
+      "start": 138.69,
+      "end": 144.13,
+      "en": "We call the movie store dot search async method on our movie store.",
+      "zh": "在 movieStore 上呼叫 SearchAsync。"
+    },
+    {
+      "start": 144.29,
+      "end": 149.97,
+      "en": "And we paste in our new query embeddings, which is the user query embeddings into this method.",
+      "zh": "傳入剛建立的查詢嵌入向量，也就是使用者查詢的嵌入向量。"
+    },
+    {
+      "start": 149.97,
+      "end": 155.45,
+      "en": "And also we specify that we only want the top two most relevant results.",
+      "zh": "並指定只要最相關的前兩筆結果。"
+    },
+    {
+      "start": 155.73,
+      "end": 162.69,
+      "en": "Next, we take the query embedding and ask our in-memory vector store to find the most relevant movies.",
+      "zh": "以查詢嵌入向量，要求記憶體內向量儲存庫找出最相關電影。"
+    },
+    {
+      "start": 162.89,
+      "end": 168.13,
+      "en": "So with using the search async method and specifying these parameters, this will be.",
+      "zh": "透過 SearchAsync 與這些參數，會"
+    },
+    {
+      "start": 168.17000000000002,
+      "end": 179.09,
+      "en": "Calculate similarity between query embeddings and each movie vector in the store, and returns an async stream of the result in a descending order of similarity.",
+      "zh": "計算查詢嵌入向量與儲存庫中各電影向量的相似度，再依相似度遞減，傳回結果的非同步串流。"
+    },
+    {
+      "start": 179.37,
+      "end": 183.13,
+      "en": "And after that, the last step is displaying these search results.",
+      "zh": "最後一步，顯示搜尋結果。"
+    },
+    {
+      "start": 183.37,
+      "end": 189.37,
+      "en": "We are going to iterate over the search results and display them on the console application.",
+      "zh": "走訪搜尋結果，輸出到主控台應用程式。"
+    },
+    {
+      "start": 189.57,
+      "end": 198.45,
+      "en": "So as you can see that each result including the record object, and we can access the movie object members with title description.",
+      "zh": "每個結果包含 Record 物件，可以存取電影的 Title 與 Description。"
+    },
+    {
+      "start": 198.49,
+      "end": 203.01,
+      "en": "And also we get the score information which is the cosine similarity score.",
+      "zh": "也能取得 Score，也就是餘弦相似度分數。"
+    },
+    {
+      "start": 203.13,
+      "end": 205.69,
+      "en": "So now our code part is completed.",
+      "zh": "程式碼已完成。"
+    },
+    {
+      "start": 205.73,
+      "end": 212.45,
+      "en": "Now we are going to run this application and see what our semantic search finds for family friendly movies.",
+      "zh": "現在執行應用程式，看看語意搜尋會找到哪些適合全家觀賞的電影。"
+    },
+    {
+      "start": 212.65,
+      "end": 218.37,
+      "en": "So I'm going to right click and set Starter Project for vector search and run this application.",
+      "zh": "在 VectorSearch 按右鍵，設為啟始專案並執行。"
+    },
+    {
+      "start": 219.97,
+      "end": 225.73,
+      "en": "So this application is going to generate the embeddings for our in-memory database.",
+      "zh": "應用程式會替記憶體內資料庫產生嵌入向量。"
+    },
+    {
+      "start": 225.93,
+      "end": 234.29,
+      "en": "And after that this will be generate embeddings for our query and perform the vector search operation for cosine similarity.",
+      "zh": "再為查詢產生嵌入向量，透過餘弦相似度執行向量搜尋。"
+    },
+    {
+      "start": 234.45,
+      "end": 240.97,
+      "en": "As you can see that it is correctly identified The Lion King and Shrek as the most relevant result.",
+      "zh": "可以看到，正確找出 The Lion King 與 Shrek 作為最相關結果。"
+    },
+    {
+      "start": 241.17,
+      "end": 249.58,
+      "en": "And notice that the word of the family doesn't even appear in the Shrek description and frankly, isn't in either of them.",
+      "zh": "注意，Shrek 的描述裡甚至沒有 family，而 friendly 在兩者的描述中都沒有。"
+    },
+    {
+      "start": 249.86,
+      "end": 254.9,
+      "en": "Our application isn't matching the keywords, it is matching the concept and the meaning.",
+      "zh": "應用程式比對的不是關鍵字，而是概念與意義。"
+    },
+    {
+      "start": 255.14,
+      "end": 257.98,
+      "en": "This is the incredible power of the semantic search.",
+      "zh": "這就是語意搜尋的強大之處。"
+    },
+    {
+      "start": 258.34,
+      "end": 264.14,
+      "en": "So the true test of semantic search is its ability to understand different concepts.",
+      "zh": "真正考驗語意搜尋的，是理解不同概念的能力。"
+    },
+    {
+      "start": 264.18,
+      "end": 267.5,
+      "en": "Let's change the query to something completely different.",
+      "zh": "把查詢改成完全不同的內容。"
+    },
+    {
+      "start": 267.66,
+      "end": 269.38,
+      "en": "So I'm going to come here.",
+      "zh": "我到這裡，"
+    },
+    {
+      "start": 269.38,
+      "end": 279.5,
+      "en": "Scroll down and modify the query command this one and add a new query, which is a science fiction movie about space travel.",
+      "zh": "往下捲動，將這個查詢註解，加入新查詢：「關於太空旅行的科幻電影」。"
+    },
+    {
+      "start": 279.5,
+      "end": 281.14,
+      "en": "And run the application again.",
+      "zh": "再次執行應用程式。"
+    },
+    {
+      "start": 284.26,
+      "end": 288.22,
+      "en": "It takes some time to generate embeddings and see the result.",
+      "zh": "產生嵌入向量需要一些時間，再看看結果。"
+    },
+    {
+      "start": 288.22,
+      "end": 290.38,
+      "en": "Or it could be a rate limiting.",
+      "zh": "也可能是遇到速率限制。"
+    },
+    {
+      "start": 290.38,
+      "end": 295.5,
+      "en": "So you can wait for a while and run this application after five minutes later, and so on.",
+      "zh": "可以等一下，例如五分鐘後再執行。"
+    },
+    {
+      "start": 295.78,
+      "end": 303.54,
+      "en": "So as you can see that just like the previous example, it completed the changed result, which are the interstellar and the matrix.",
+      "zh": "可以看到，和先前範例一樣，結果隨查詢改變，這次是 Interstellar 與 The Matrix。"
+    },
+    {
+      "start": 303.7,
+      "end": 306.7,
+      "en": "And it understood our new intent perfectly.",
+      "zh": "它完全理解了新的意圖。"
+    }
+  ]
+}

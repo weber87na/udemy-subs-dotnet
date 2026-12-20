@@ -1,0 +1,637 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525005",
+  "title": "Text Completion LLM with GitHub Models OpenAI gpt-5-mini model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f1d9cc0e4739a006fcdffebd1290137addc2df9d9a3f54c530580f38dc2f9a1d",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 7.04,
+      "en": "In this video we are going to develop text compilation album with GitHub modules using the OpenAI GPT",
+      "zh": "這堂課會透過 GitHub Models 的 OpenAI GPT-5 mini"
+    },
+    {
+      "start": 7.08,
+      "end": 13.24,
+      "en": "five mini model, and we will perform these use cases to set up our dotnet console application.",
+      "zh": "開發 LLM 文字補全，並設定 .NET 主控台應用程式來實作這些案例。"
+    },
+    {
+      "start": 13.52,
+      "end": 20.4,
+      "en": "That means we will develop our dotnet console application and configure necessary NuGet packages and",
+      "zh": "也就是開發 .NET 主控台應用程式、設定必要的 NuGet 套件，"
+    },
+    {
+      "start": 20.4,
+      "end": 29.92,
+      "en": "connect to GitHub, GPT five mini or GPT four mini model using the Microsoft Extensions API library to perform the text completion.",
+      "zh": "透過 Microsoft.Extensions.AI 連接 GitHub 的 GPT-5 mini 或 GPT-4 mini，進行文字補全。"
+    },
+    {
+      "start": 30.24,
+      "end": 37.44,
+      "en": "We will after that, continue other examples, including the classification, summarization, and sentiment analysis.",
+      "zh": "接著再進行分類、摘要與情緒分析等例子。"
+    },
+    {
+      "start": 37.92,
+      "end": 44.92,
+      "en": "So let's understand how we can connect and communicate with GPT five mini model using the GitHub models.",
+      "zh": "先了解如何透過 GitHub Models 連線並與 GPT-5 mini 溝通。"
+    },
+    {
+      "start": 45.08,
+      "end": 55.96,
+      "en": "For that purpose, please open the this URL, which is the github.com marketplace models and Azure OpenAI GPT five mini model under the GitHub models.",
+      "zh": "開啟這個 URL，也就是 GitHub Marketplace 的 Models 裡，Azure OpenAI GPT-5 mini 頁面。"
+    },
+    {
+      "start": 55.96,
+      "end": 57.84,
+      "en": "You can see the details in here.",
+      "zh": "這裡可以看到詳細資訊。"
+    },
+    {
+      "start": 58.04,
+      "end": 64.99,
+      "en": "So basically we will use this model to integrate GPT five mini module from Our.net application.",
+      "zh": "我們會從 .NET 應用程式整合這個 GPT-5 mini 模型。"
+    },
+    {
+      "start": 65.35,
+      "end": 71.23,
+      "en": "GitHub modules offers a free tier and making it ideal for development and experimentation.",
+      "zh": "GitHub Models 提供免費額度，很適合開發與實驗。"
+    },
+    {
+      "start": 71.63,
+      "end": 74.27,
+      "en": "So we can see the codes from this button.",
+      "zh": "從這個按鈕可以查看程式碼。"
+    },
+    {
+      "start": 74.27,
+      "end": 79.78999999999999,
+      "en": "If you click the Use this model, you can see the steps how we can integrate these modules.",
+      "zh": "點選 Use This Model，就能看到整合步驟。"
+    },
+    {
+      "start": 79.78999999999999,
+      "end": 83.11,
+      "en": "So basically I'm going to choose language as a C sharp.",
+      "zh": "我將語言選為 C#。"
+    },
+    {
+      "start": 83.11,
+      "end": 85.83,
+      "en": "So after that we can follow these steps.",
+      "zh": "接著依照這些步驟操作。"
+    },
+    {
+      "start": 85.83,
+      "end": 94.87,
+      "en": "The first step is we have already do we have created personal access token from GitHub in order to use an authenticate these GitHub modules.",
+      "zh": "第一步已經完成：在 GitHub 建立個人存取權杖，用於驗證並使用 GitHub Models。"
+    },
+    {
+      "start": 95.11,
+      "end": 102.15,
+      "en": "And after that you can scroll down and you can set this token into environment variables or application secrets.",
+      "zh": "往下捲，可以將權杖設為環境變數或應用程式祕密。"
+    },
+    {
+      "start": 102.35,
+      "end": 106.07,
+      "en": "And if you scroll down you can see that we need to install dependencies.",
+      "zh": "再往下可以看到需要安裝的相依套件。"
+    },
+    {
+      "start": 106.27000000000001,
+      "end": 111.07,
+      "en": "And here you can see the basic code samples to integrate GPT five mini module.",
+      "zh": "這裡是整合 GPT-5 mini 的基本程式碼範例。"
+    },
+    {
+      "start": 111.27000000000001,
+      "end": 113.91,
+      "en": "The important part in here configurations.",
+      "zh": "重要的是這裡的組態。"
+    },
+    {
+      "start": 113.91,
+      "end": 116.07,
+      "en": "So we have endpoint configuration.",
+      "zh": "我們有端點設定。"
+    },
+    {
+      "start": 116.11,
+      "end": 119.59,
+      "en": "Here you can see the inference endpoint for GitHub modules.",
+      "zh": "這裡是 GitHub Models 的推論端點。"
+    },
+    {
+      "start": 119.75,
+      "end": 124.35,
+      "en": "And also you can see the module name as a OpenAI GPT five mini.",
+      "zh": "也能看到模型名稱 OpenAI GPT-5 mini。"
+    },
+    {
+      "start": 124.63,
+      "end": 130.98,
+      "en": "So with following these configurations we are going to create chat completion and perform the text completion.",
+      "zh": "按照這些設定，就能建立聊天補全並進行文字補全。"
+    },
+    {
+      "start": 130.98,
+      "end": 133.9,
+      "en": "But in here these are using the other packages.",
+      "zh": "不過這裡使用其他套件。"
+    },
+    {
+      "start": 133.9,
+      "end": 140.78,
+      "en": "But instead of that, we are going to use Microsoft Extension AI to providing the our abstraction from",
+      "zh": "我們改用 Microsoft.Extensions.AI，提供抽象層，"
+    },
+    {
+      "start": 140.78,
+      "end": 151.78,
+      "en": "switching the different AI models and providers, because it allows us to write code using the high level abstractions instead of the dealing with the provider specific SDKs.",
+      "zh": "方便切換 AI 模型與提供者。它能以高階抽象撰寫程式，而不必直接處理各提供者專屬的 SDK。"
+    },
+    {
+      "start": 151.98,
+      "end": 160.1,
+      "en": "And it is also provide easy switching between different AI providers, including the GitHub models Azure, OpenAI or llama, and so on.",
+      "zh": "也方便切換 GitHub Models、Azure OpenAI、Ollama 等不同 AI 提供者。"
+    },
+    {
+      "start": 160.54,
+      "end": 164.34,
+      "en": "So here you can see the required packages, including the our application.",
+      "zh": "這裡列出應用程式需要的套件。"
+    },
+    {
+      "start": 164.5,
+      "end": 169.7,
+      "en": "These are the Microsoft extension, AI, OpenAI configuration, and User secrets.",
+      "zh": "包括 Microsoft.Extensions.AI、OpenAI 整合、Configuration 與 User Secrets，"
+    },
+    {
+      "start": 169.74,
+      "end": 174.74,
+      "en": "In order to store our GitHub access token into our application secrets.",
+      "zh": "用來將 GitHub 存取權杖存到應用程式祕密中。"
+    },
+    {
+      "start": 174.94,
+      "end": 176.34,
+      "en": "So let's get started.",
+      "zh": "開始動手吧。"
+    },
+    {
+      "start": 176.5,
+      "end": 184.9,
+      "en": "If you open the Visual Studio to our solution and go to the text completion, the first step is we are going to install the required NuGet packages.",
+      "zh": "在 Visual Studio 開啟方案，前往 TextCompletion，第一步是安裝必要的 NuGet 套件。"
+    },
+    {
+      "start": 185.1,
+      "end": 193.18,
+      "en": "And if you right click dependencies and manage NuGet packages, the first main package is our Microsoft Extension API.",
+      "zh": "在 Dependencies 按右鍵，選 Manage NuGet Packages；第一個主要套件是 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 193.66,
+      "end": 197.94,
+      "en": "So come to browse and search for the Microsoft Extensions API packages.",
+      "zh": "到 Browse 搜尋 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 197.94,
+      "end": 200.82,
+      "en": "You can see the package listing in the first place.",
+      "zh": "清單最上方就能看到。"
+    },
+    {
+      "start": 200.82,
+      "end": 203.54,
+      "en": "And this is the R Core Abstraction library.",
+      "zh": "這是核心抽象程式庫。"
+    },
+    {
+      "start": 203.57999999999998,
+      "end": 208.06,
+      "en": "Please install these packages under the R Text Completion Console application.",
+      "zh": "將它安裝到 TextCompletion 主控台應用程式。"
+    },
+    {
+      "start": 208.5,
+      "end": 215.38,
+      "en": "So after that I am going to browse for Microsoft Extensions AI, OpenAI, but this package are preview.",
+      "zh": "接著搜尋 Microsoft.Extensions.AI.OpenAI，不過這個套件仍是預覽版。"
+    },
+    {
+      "start": 215.42000000000002,
+      "end": 219.78,
+      "en": "For that reason I am going to check these include pre-release versions.",
+      "zh": "因此勾選 Include Prerelease。"
+    },
+    {
+      "start": 219.78,
+      "end": 225.02,
+      "en": "And here you can see our preview Microsoft Extension AI OpenAI packages.",
+      "zh": "就能看到預覽版的 Microsoft.Extensions.AI.OpenAI，"
+    },
+    {
+      "start": 225.18,
+      "end": 232.54,
+      "en": "In order to communicate with the specific OpenAI GitHub models, GPT five mini module or GPT four or mini model.",
+      "zh": "用來與 GitHub Models 的 OpenAI GPT-5 mini 或 GPT-4o mini 溝通。"
+    },
+    {
+      "start": 232.82,
+      "end": 236.38,
+      "en": "And after that, I'm going to install our configuration packages.",
+      "zh": "接著安裝組態套件。"
+    },
+    {
+      "start": 236.38,
+      "end": 243.66,
+      "en": "For that purpose, I am going to uncheck this pre-release package and browse for the Microsoft Extensions configuration.",
+      "zh": "取消勾選預先發行版，搜尋 Microsoft.Extensions.Configuration。"
+    },
+    {
+      "start": 244.42,
+      "end": 250.3,
+      "en": "And after that I need to install Microsoft Extensions configuration user secrets.",
+      "zh": "還需要安裝 Microsoft.Extensions.Configuration.UserSecrets。"
+    },
+    {
+      "start": 250.62,
+      "end": 257.97,
+      "en": "By this way we can include the application secrets for our GitHub models access token using the user secrets.",
+      "zh": "就能用 User Secrets 保存 GitHub Models 的存取權杖。"
+    },
+    {
+      "start": 258.13,
+      "end": 264.73,
+      "en": "So if you double click the Add Text Completion C-sharp project, you can see that we have installed these packages.",
+      "zh": "按兩下 TextCompletion 的 C# 專案檔，就能看到已安裝的套件。"
+    },
+    {
+      "start": 264.89,
+      "end": 267.69,
+      "en": "Please save this solution and project file.",
+      "zh": "儲存方案與專案檔。"
+    },
+    {
+      "start": 267.81,
+      "end": 273.05,
+      "en": "And after that the next step is I'm going to right click the this text completion project file.",
+      "zh": "下一步是在 TextCompletion 專案檔按右鍵，"
+    },
+    {
+      "start": 273.05,
+      "end": 276.97,
+      "en": "And after that I'm going to click the Manage User Secrets.",
+      "zh": "選擇 Manage User Secrets。"
+    },
+    {
+      "start": 277.13,
+      "end": 281.65,
+      "en": "By this way we can set the user secrets for our text completion application.",
+      "zh": "這樣就能設定 TextCompletion 的使用者祕密。"
+    },
+    {
+      "start": 281.81,
+      "end": 287.85,
+      "en": "In here I'm going to come here and create a new configuration for the GitHub modules token.",
+      "zh": "在這裡建立 GitHub Models 權杖的新組態。"
+    },
+    {
+      "start": 288.01,
+      "end": 290.61,
+      "en": "And you can copy and paste your token in here.",
+      "zh": "將你的權杖複製貼上。"
+    },
+    {
+      "start": 290.93,
+      "end": 299.09000000000003,
+      "en": "As you remember that when we are creating our tokens from the GitHub model, we have generated the token from the GitHub developer settings.",
+      "zh": "還記得先前在 GitHub 開發人員設定中產生了權杖。"
+    },
+    {
+      "start": 299.25,
+      "end": 306.05,
+      "en": "And please copy your token and paste into your GitHub modules token into our secrets JSON file.",
+      "zh": "將它複製，貼到 secrets.json 的 GitHub Models 權杖設定中。"
+    },
+    {
+      "start": 306.45,
+      "end": 316.37,
+      "en": "Alternatively, you can run the dotnet user secrets in it and set the secret with using the GitHub modules colon and token and paste your token in here.",
+      "zh": "也可以執行 dotnet user-secrets init，再設定 GitHubModels:Token，貼上權杖。"
+    },
+    {
+      "start": 316.6,
+      "end": 322.4,
+      "en": "I'm going to use Visual Studio, and I'm going to copy and paste my token as an example in here.",
+      "zh": "我使用 Visual Studio，在這裡貼上權杖作為示範。"
+    },
+    {
+      "start": 322.6,
+      "end": 323.96,
+      "en": "This is an example token.",
+      "zh": "這是一個範例權杖。"
+    },
+    {
+      "start": 323.96,
+      "end": 327.84,
+      "en": "You can come here and paste your token in here and save these files.",
+      "zh": "你可以貼上自己的權杖，然後儲存。"
+    },
+    {
+      "start": 328.08,
+      "end": 331.68,
+      "en": "And after that we can go to the Program.cs and start the development.",
+      "zh": "接著到 Program.cs 開始開發。"
+    },
+    {
+      "start": 331.72,
+      "end": 332.15999999999997,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 332.2,
+      "end": 333.56,
+      "en": "It is time to write code.",
+      "zh": "開始撰寫程式。"
+    },
+    {
+      "start": 333.6,
+      "end": 335.24,
+      "en": "Let's open the Program.cs.",
+      "zh": "開啟 Program.cs。"
+    },
+    {
+      "start": 335.44,
+      "end": 339,
+      "en": "In this program, yes, we will build this project in three parts.",
+      "zh": "這個專案在 Program.cs 中分三部分建立。"
+    },
+    {
+      "start": 339.04,
+      "end": 342.4,
+      "en": "The first one is we are going to setting up our credentials.",
+      "zh": "第一部分是設定認證資訊。"
+    },
+    {
+      "start": 342.4,
+      "end": 348.04,
+      "en": "And after that we will create the client object which is the client, and then sending the prompt to LM.",
+      "zh": "接著建立聊天用戶端物件，然後將提示詞傳給 LLM。"
+    },
+    {
+      "start": 348.32,
+      "end": 349.92,
+      "en": "So let me start one by one.",
+      "zh": "逐一來看。"
+    },
+    {
+      "start": 350.12,
+      "end": 354.56,
+      "en": "And the first one is we are going to get credentials from the user secrets.",
+      "zh": "首先從 User Secrets 取得認證資訊。"
+    },
+    {
+      "start": 354.72,
+      "end": 365.32,
+      "en": "Here you can see that we basically get the credentials from the user secrets using the Microsoft Extensions, configuration packages and Configuration Builder.",
+      "zh": "這裡透過 Microsoft.Extensions.Configuration 與 ConfigurationBuilder，從 User Secrets 取得認證資訊。"
+    },
+    {
+      "start": 365.52,
+      "end": 377.52,
+      "en": "After getting the config, we are going to access our GitHub modules tokens with this way and create credentials and create a options in here, which is the OpenAI client options, including the endpoint",
+      "zh": "取得組態後，用這個方式讀取 GitHub Models 權杖，建立認證資訊與 OpenAIClientOptions，其中包含"
+    },
+    {
+      "start": 377.56,
+      "end": 382.11,
+      "en": "configuration which comes from our inference endpoint from the GitHub models.",
+      "zh": "GitHub Models 推論端點的設定。"
+    },
+    {
+      "start": 382.35,
+      "end": 387.51,
+      "en": "You can remember that we get this inference configuration from the GitHub models.",
+      "zh": "還記得這個推論端點組態來自 GitHub Models。"
+    },
+    {
+      "start": 387.51,
+      "end": 391.47,
+      "en": "And we will use model OpenAI GPT five model.",
+      "zh": "我們會使用 OpenAI GPT-5 模型。"
+    },
+    {
+      "start": 391.75,
+      "end": 393.39,
+      "en": "So the first step is done.",
+      "zh": "第一步就完成了。"
+    },
+    {
+      "start": 393.55,
+      "end": 401.55,
+      "en": "And if you go to the second step we basically create the chat client object with using these credentials and options.",
+      "zh": "第二步是用這些認證資訊與選項建立聊天用戶端物件。"
+    },
+    {
+      "start": 401.55,
+      "end": 409.35,
+      "en": "Here you can see that we basically create a chat client object which is the chat client object from the Microsoft Extensions AI packages.",
+      "zh": "這裡使用 Microsoft.Extensions.AI 的聊天用戶端物件。"
+    },
+    {
+      "start": 409.59000000000003,
+      "end": 416.63,
+      "en": "And we will create new OpenAI client, including the credentials and options that we have configured in this place.",
+      "zh": "以剛才設定的認證資訊與選項建立新的 OpenAIClient。"
+    },
+    {
+      "start": 416.63,
+      "end": 422.51,
+      "en": "And we basically get chat client, which is a specific chat client for our specific model.",
+      "zh": "再取得特定模型的 ChatClient。"
+    },
+    {
+      "start": 422.55,
+      "end": 432.91,
+      "en": "The model name is OpenAI GPT five mini model that comes from the R configuration from GPT, GitHub models that you can see the model name in here.",
+      "zh": "模型名稱是 OpenAI GPT-5 mini，來自剛才的 GitHub Models 組態，這裡能看到名稱。"
+    },
+    {
+      "start": 433.23,
+      "end": 436.79,
+      "en": "So basically we get the model name and chat client.",
+      "zh": "所以我們取得了模型名稱與聊天用戶端。"
+    },
+    {
+      "start": 436.79,
+      "end": 446.15,
+      "en": "And lastly we will use as chat client interface in order to use these chat Each client as an abstraction into our actual business logic.",
+      "zh": "最後透過 AsIChatClient，將用戶端轉為抽象介面，供實際商務邏輯使用。"
+    },
+    {
+      "start": 446.39,
+      "end": 449.71,
+      "en": "And the last step is we will send, probe and get the response.",
+      "zh": "最後一步是傳送提示詞並取得回應。"
+    },
+    {
+      "start": 449.87,
+      "end": 452.83,
+      "en": "So finally we will define the prompt.",
+      "zh": "先定義提示詞。"
+    },
+    {
+      "start": 452.83,
+      "end": 463.35,
+      "en": "In here you can see that I have defined the prompt in the parameters of the client that get response async method and return back the response into our response object.",
+      "zh": "這裡把提示詞放在用戶端 GetResponseAsync 方法的參數中，再將結果存入回應物件。"
+    },
+    {
+      "start": 463.35,
+      "end": 468.31,
+      "en": "And lastly, we will write line to the console the response of this response.",
+      "zh": "最後用 Console.WriteLine 將回應印到主控台。"
+    },
+    {
+      "start": 468.55,
+      "end": 476.63,
+      "en": "This is typical and very basic integration from our dotnet console application to the GitHub OpenAI models.",
+      "zh": "這是 .NET 主控台應用程式與 GitHub OpenAI 模型最基本的整合。"
+    },
+    {
+      "start": 476.67,
+      "end": 482.67,
+      "en": "Let me run this application and see how to integrate the LMS from our application.",
+      "zh": "執行看看如何從應用程式整合 LLM。"
+    },
+    {
+      "start": 482.83,
+      "end": 488.11,
+      "en": "We basically asking what is an AI and explain max 20 words.",
+      "zh": "我們詢問「什麼是 AI？最多用 20 個單字說明」。"
+    },
+    {
+      "start": 488.23,
+      "end": 492.99,
+      "en": "And here you can see the response comes from the LLM from our console application.",
+      "zh": "這裡能看到 LLM 傳回主控台應用程式的回應，"
+    },
+    {
+      "start": 492.99,
+      "end": 494.39,
+      "en": "And write to the console.",
+      "zh": "並印到主控台。"
+    },
+    {
+      "start": 494.51,
+      "end": 499.03,
+      "en": "Here you can see an example of the integration that we are asking what is an AI.",
+      "zh": "這就是詢問「什麼是 AI」的整合範例。"
+    },
+    {
+      "start": 499.43,
+      "end": 504.07,
+      "en": "So the next step is I'm going to refactor this console application with beautifying.",
+      "zh": "接著重構並整理這個主控台應用程式，"
+    },
+    {
+      "start": 504.11,
+      "end": 507.02,
+      "en": "And this prompt send operation in here.",
+      "zh": "調整這裡傳送提示詞的操作。"
+    },
+    {
+      "start": 507.02,
+      "end": 511.42,
+      "en": "I am going to make some changes when sending the prompt and get a response.",
+      "zh": "我會修改傳送提示詞與取得回應的方式。"
+    },
+    {
+      "start": 511.7,
+      "end": 520.46,
+      "en": "Instead of we are writing from in here, I'm going to refactor with getting the prompt in here and we will say that Console.WriteLine.",
+      "zh": "不直接把提示詞寫在這裡，改成先取得提示詞，再用 Console.WriteLine"
+    },
+    {
+      "start": 520.46,
+      "end": 524.78,
+      "en": "This is the user prompt and get response from the lm and we are.",
+      "zh": "顯示使用者提示詞，從 LLM 取得回應，然後"
+    },
+    {
+      "start": 524.78,
+      "end": 526.22,
+      "en": "Write down the response in here.",
+      "zh": "將回應印在這裡。"
+    },
+    {
+      "start": 526.22,
+      "end": 531.38,
+      "en": "And also we can use input token and output token into our console application.",
+      "zh": "也可以在主控台顯示輸入詞元與輸出詞元。"
+    },
+    {
+      "start": 531.62,
+      "end": 538.26,
+      "en": "So let me run this application and see what is input and output token of our application.",
+      "zh": "執行應用程式，看看輸入與輸出詞元。"
+    },
+    {
+      "start": 538.3,
+      "end": 540.9,
+      "en": "Here you can see the example response.",
+      "zh": "這裡是範例回應。"
+    },
+    {
+      "start": 540.94,
+      "end": 543.58,
+      "en": "The user sent the prompt as what is an AI.",
+      "zh": "使用者傳送的提示詞是「什麼是 AI」。"
+    },
+    {
+      "start": 543.82,
+      "end": 550.82,
+      "en": "And the LM which is a GPT five mini module responding R console application explaining what is an AI.",
+      "zh": "LLM，也就是 GPT-5 mini，在主控台應用程式中說明什麼是 AI。"
+    },
+    {
+      "start": 551.02,
+      "end": 557.18,
+      "en": "And here you can see the token used for input and output 289.",
+      "zh": "這裡顯示輸入與輸出使用的詞元數，原字幕連寫為 289。"
+    },
+    {
+      "start": 557.18,
+      "end": 562.94,
+      "en": "So as you can see that we have completed the development of the dotnet console application that integrate",
+      "zh": "可以看到，我們完成了 .NET 主控台應用程式的開發，"
+    },
+    {
+      "start": 562.98,
+      "end": 569.9,
+      "en": "GitHub OpenAI modules, including GPT five mini module using the Microsoft extension AI NuGet packages.",
+      "zh": "使用 Microsoft.Extensions.AI NuGet 套件整合 GitHub OpenAI 模型，包括 GPT-5 mini。"
+    }
+  ]
+}

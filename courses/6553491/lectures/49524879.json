@@ -1,0 +1,397 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524879",
+  "title": "Introduction",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "20690e104f532858ec8d22d42eafec78a3db0f93c8e14e82f48eec6b8273c331",
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.84,
+      "en": "Hi, my name is Mohamed Özkaya and welcome to my course generative AI for.",
+      "zh": "大家好，我是 Mehmet Ozkaya，歡迎來到我的課程：生成式 AI 與"
+    },
+    {
+      "start": 5.04,
+      "end": 8.84,
+      "en": "Net Building Applications with OpenAI and Ohyama.",
+      "zh": ".NET，使用 OpenAI 和 Ollama 建立應用程式。"
+    },
+    {
+      "start": 9.24,
+      "end": 16.64,
+      "en": "I am a software architect currently focused on designing generative AI architectures and implementation on dotnet ecosystem.",
+      "zh": "我是一名軟體架構師，目前專注於在 .NET 生態系中設計與實作生成式 AI 架構。"
+    },
+    {
+      "start": 17.04,
+      "end": 24.12,
+      "en": "In this course, we will integrate with various models and develop jet vector search vector DB rack",
+      "zh": "這門課會整合各種模型，使用 Ollama、OpenAI 與 Microsoft.Extensions.AI 套件，開發聊天、向量搜尋、向量資料庫及 RAG"
+    },
+    {
+      "start": 24.12,
+      "end": 29.2,
+      "en": "applications using Ohyama, OpenAI and Microsoft Extensions AI packages.",
+      "zh": "應用程式。"
+    },
+    {
+      "start": 29.56,
+      "end": 32.6,
+      "en": "Here you can find our course final application.",
+      "zh": "這裡可以看到課程的最終應用程式。"
+    },
+    {
+      "start": 32.6,
+      "end": 35.92,
+      "en": "We will build each of vector search application with using the.",
+      "zh": "我們會建立 eShop 向量搜尋應用程式，使用"
+    },
+    {
+      "start": 36.12,
+      "end": 44.48,
+      "en": "Net sphere, GPT five mini and Quadrant vector database that is AI powered distributed architectures for enterprise applications.",
+      "zh": ".NET Aspire、gpt-5-mini 與 Qdrant 向量資料庫，打造企業應用程式所需的 AI 分散式架構。"
+    },
+    {
+      "start": 44.72,
+      "end": 48.12,
+      "en": "So let's take a high level look at the journey throughout the course.",
+      "zh": "先從高層次看看整門課的學習路線。"
+    },
+    {
+      "start": 48.36,
+      "end": 50.6,
+      "en": "First of all, we will start by the.",
+      "zh": "首先從"
+    },
+    {
+      "start": 50.6,
+      "end": 52.36,
+      "en": "Net plus AI ecosystem.",
+      "zh": ".NET 與 AI 生態系開始。"
+    },
+    {
+      "start": 52.72,
+      "end": 56.88,
+      "en": "We will begin by exploring the AI development landscape within DotNet.",
+      "zh": "我們會先探索 .NET 中的 AI 開發環境。"
+    },
+    {
+      "start": 57.12,
+      "end": 67.52,
+      "en": "You will learn about Microsoft's new abstraction libraries like Microsoft Extensions AI packages, which makes it super easy to integrate and switch different LLM providers.",
+      "zh": "你會認識 Microsoft.Extensions.AI 等微軟新推出的抽象層程式庫，輕鬆整合與切換不同的 LLM 提供者。"
+    },
+    {
+      "start": 67.96,
+      "end": 76.36,
+      "en": "And after that, we will configure the LLM providers for our application, such as the GitHub modules OpenAI Ohyama and Azure AI foundry.",
+      "zh": "接著設定應用程式使用的 LLM 提供者，例如 GitHub Models、OpenAI、Ollama 與 Azure AI Foundry。"
+    },
+    {
+      "start": 76.4,
+      "end": 79,
+      "en": "So you can choose the best fit for your use case.",
+      "zh": "讓你依照使用情境選擇合適的方案。"
+    },
+    {
+      "start": 79.48,
+      "end": 82.36,
+      "en": "Then we will dive into building real applications.",
+      "zh": "然後開始建立實際應用程式。"
+    },
+    {
+      "start": 82.52,
+      "end": 88.84,
+      "en": "You will learn how to use DotNet to build intelligent text completions, chat experiences, analyze",
+      "zh": "你會學習使用 .NET 進行智慧文字補全、建立聊天體驗、分析"
+    },
+    {
+      "start": 88.84,
+      "end": 96.52000000000001,
+      "en": "user input, and even call backend functions based on the natural language queries using the function calling features in Llms.",
+      "zh": "使用者輸入，甚至透過 LLM 的函式呼叫功能，根據自然語言查詢呼叫後端函式。"
+    },
+    {
+      "start": 97,
+      "end": 104.88,
+      "en": "We will also cover vector search, which is a powerful feature that allows semantic search based on meaning, not the keywords.",
+      "zh": "我們也會介紹向量搜尋，這項強大的功能能依照語意，而不只是關鍵字進行搜尋。"
+    },
+    {
+      "start": 105.12,
+      "end": 110.68,
+      "en": "After that, we will also develop a full retrieval augmented generation application in the net.",
+      "zh": "之後還會在 .NET 中開發完整的檢索增強生成應用程式。"
+    },
+    {
+      "start": 110.88,
+      "end": 116.64,
+      "en": "We will learn how to combine vector search results within the LLM response, retrieve the relevant data",
+      "zh": "我們會學習結合向量搜尋結果與 LLM 回應，從自己的資源中擷取相關資料，"
+    },
+    {
+      "start": 116.64,
+      "end": 123.61,
+      "en": "from your own resources, feed it into a prompt dynamically, and get accurate context specific answers",
+      "zh": "動態放入提示詞，藉此利用內部資料取得準確、符合特定上下文的答案。"
+    },
+    {
+      "start": 123.65,
+      "end": 130.49,
+      "en": "using your internal data, and we will also cover image recognition and analysis showing how to send",
+      "zh": "此外，也會介紹影像辨識與分析，示範如何將"
+    },
+    {
+      "start": 130.53,
+      "end": 139.21,
+      "en": "images to AI models, receive text captions or visual summaries, and integrate those capabilities directly into your applications.",
+      "zh": "影像傳給 AI 模型、取得文字描述或視覺摘要，再把這些能力直接整合到應用程式中。"
+    },
+    {
+      "start": 139.65,
+      "end": 144.45,
+      "en": "Finally, you build a complete AI powered application step by step.",
+      "zh": "最後，你會逐步建立完整的 AI 應用程式。"
+    },
+    {
+      "start": 144.61,
+      "end": 150.13,
+      "en": "This project brings everything you learn in this course into a single, full stack, real world application.",
+      "zh": "這個專案會把整門課所學整合成一個全端、貼近實際使用情境的應用程式。"
+    },
+    {
+      "start": 150.45,
+      "end": 154.57,
+      "en": "Now let's see our hands on project that we will develop during the course.",
+      "zh": "現在來看看課程中會開發的實作專案。"
+    },
+    {
+      "start": 154.73,
+      "end": 161.09,
+      "en": "First of all, we will start to generate text with OpenAI models in order to perform different use cases.",
+      "zh": "首先，使用 OpenAI 模型產生文字，實作不同的使用案例。"
+    },
+    {
+      "start": 161.29,
+      "end": 167.61,
+      "en": "As you can see that we will develop our application to integrate GPT five mini from the GitHub modules",
+      "zh": "可以看到，我們會開發應用程式，整合 GitHub Models 提供的 gpt-5-mini，"
+    },
+    {
+      "start": 167.61,
+      "end": 175.93,
+      "en": "to implement these use cases, including classification, summarization, data extraction, anomaly detection, translation, and sentiment analysis.",
+      "zh": "實作分類、摘要、資料擷取、異常偵測、翻譯與情感分析等"
+    },
+    {
+      "start": 175.93,
+      "end": 176.53,
+      "en": "Features.",
+      "zh": "功能。"
+    },
+    {
+      "start": 177.05,
+      "end": 184.09,
+      "en": "After that, for every project, we will change our LLM provider from OpenAI to In order to show how",
+      "zh": "接著，每個專案都會把 LLM 提供者從 OpenAI 換成 Ollama，示範如何"
+    },
+    {
+      "start": 184.09,
+      "end": 192.21,
+      "en": "to integrate with local models from dotnet application and perform these text completion use cases with using the local models.",
+      "zh": "從 .NET 應用程式整合本機模型，並利用它們實作這些文字補全使用案例。"
+    },
+    {
+      "start": 192.61,
+      "end": 198.09,
+      "en": "And after that, we will develop a chat application with DotNet and GPT five mini model.",
+      "zh": "之後會使用 .NET 與 gpt-5-mini 開發聊天應用程式。"
+    },
+    {
+      "start": 198.21,
+      "end": 206.49,
+      "en": "This will be back and forth conversation based messaging with LM and user, where the AI maintains context across multiple user turns.",
+      "zh": "讓使用者與 LLM 來回對話，AI 會在多輪互動中保留上下文。"
+    },
+    {
+      "start": 206.69,
+      "end": 211.05,
+      "en": "And we will use chat streaming features when developing AI chat application.",
+      "zh": "開發 AI 聊天應用程式時，也會使用聊天串流功能。"
+    },
+    {
+      "start": 211.37,
+      "end": 216.41,
+      "en": "After that, we will develop function calling feature in LMS from Our.net application.",
+      "zh": "接著，從 .NET 應用程式實作 LLM 的函式呼叫功能。"
+    },
+    {
+      "start": 216.45,
+      "end": 221.69,
+      "en": "That means we developed a function that will trigger from OpenAI GPT five mini.",
+      "zh": "也就是開發一個函式，由 OpenAI gpt-5-mini 觸發呼叫。"
+    },
+    {
+      "start": 222.01,
+      "end": 226.01,
+      "en": "The model return a structured JSON specifying response, which the.",
+      "zh": "模型會傳回結構化 JSON，指明"
+    },
+    {
+      "start": 226.01,
+      "end": 228.89,
+      "en": "Net function to invoke along with the arguments.",
+      "zh": "要呼叫哪個 .NET 函式，以及傳入哪些引數。"
+    },
+    {
+      "start": 229.29,
+      "end": 233.97,
+      "en": "And after that we will develop vector search using the vector embeddings and vector store.",
+      "zh": "之後會利用嵌入向量與向量儲存庫，開發向量搜尋功能。"
+    },
+    {
+      "start": 234.09,
+      "end": 237.89,
+      "en": "That means we generate the embeddings with using the embedding model.",
+      "zh": "也就是使用嵌入模型產生嵌入向量，"
+    },
+    {
+      "start": 237.93,
+      "end": 240.25,
+      "en": "Store these embeddings into vector store.",
+      "zh": "再將這些向量存入向量儲存庫。"
+    },
+    {
+      "start": 240.41,
+      "end": 249.05,
+      "en": "Query the vector store with user embeddings to find the top matches by similarity and retrieve the relevant data based on the similarity search.",
+      "zh": "利用使用者輸入的嵌入向量查詢儲存庫，依相似度找出最符合的項目，並擷取相關資料。"
+    },
+    {
+      "start": 249.49,
+      "end": 255.25,
+      "en": "And of course, we will develop same use case with local models as LLM provider.",
+      "zh": "當然，也會改用本機模型作為 LLM 提供者，實作相同的使用案例。"
+    },
+    {
+      "start": 255.65,
+      "end": 260.97,
+      "en": "So after that we will learn and develop retrieval augmented generation application with darknet.",
+      "zh": "接著會學習並開發 .NET 的檢索增強生成應用程式。"
+    },
+    {
+      "start": 261.13,
+      "end": 266.37,
+      "en": "Rag is an exciting technique that boosts LLM capabilities with real time data.",
+      "zh": "RAG 是一項利用即時資料增強 LLM 能力的技術。"
+    },
+    {
+      "start": 266.53,
+      "end": 271.93,
+      "en": "We will show you how to build Rag pipelines that retrieve the context from a vector store.",
+      "zh": "我們會示範建立 RAG 管線，從向量儲存庫擷取上下文。"
+    },
+    {
+      "start": 272.21,
+      "end": 277.97,
+      "en": "So basically we will break the documents into chunks and embed them and store in the vector db.",
+      "zh": "基本上，先把文件切成文字區塊，產生嵌入向量，再存入向量資料庫。"
+    },
+    {
+      "start": 278.25,
+      "end": 288.09000000000003,
+      "en": "And at query time we embed the question and retrieve the relevant chunks, pass them along with the user's query to the LLM for a more context aware answers.",
+      "zh": "查詢時也會將問題轉成嵌入向量，找出相關區塊，連同使用者查詢一起傳給 LLM，取得更符合上下文的答案。"
+    },
+    {
+      "start": 288.37,
+      "end": 294.61,
+      "en": "After that, we will explore how to integrate image based AI features into our applications.",
+      "zh": "之後會探索如何在應用程式中整合影像 AI 功能。"
+    },
+    {
+      "start": 294.93,
+      "end": 301.09,
+      "en": "We will gain familiarity with visual models for object recognition, classification or captioning.",
+      "zh": "你會認識用於物件辨識、分類或影像描述的視覺模型。"
+    },
+    {
+      "start": 301.21,
+      "end": 307.98,
+      "en": "Combining text and image processing to build more powerful, multi-modal applications for traffic analysis.",
+      "zh": "結合文字與影像處理，建立更強大的多模態應用程式，進行交通分析"
+    },
+    {
+      "start": 308.02,
+      "end": 308.82,
+      "en": "Operations.",
+      "zh": "作業。"
+    },
+    {
+      "start": 309.14,
+      "end": 314.5,
+      "en": "We will also develop image analysis with local ulama and vision based models.",
+      "zh": "我們也會使用本機 Ollama 與視覺模型來開發影像分析功能。"
+    },
+    {
+      "start": 315.02,
+      "end": 317.42,
+      "en": "And here you can see our final project.",
+      "zh": "這裡可以看到最終專案。"
+    },
+    {
+      "start": 317.46,
+      "end": 321.54,
+      "en": "We will develop final project which is the Icap vector Search application.",
+      "zh": "最終要開發的是 eShop 向量搜尋應用程式，"
+    },
+    {
+      "start": 321.54,
+      "end": 323.22,
+      "en": "To bring everything together.",
+      "zh": "把所有內容整合起來。"
+    },
+    {
+      "start": 323.38,
+      "end": 327.34,
+      "en": "We will build a full stack Icap vector search application using the.",
+      "zh": "我們會建立全端 eShop 向量搜尋應用程式，使用"
+    },
+    {
+      "start": 327.5,
+      "end": 336.14,
+      "en": "Net for our application infrastructure, GPT five mini for Chat and reasoning and Quadrant vector database for semantic search.",
+      "zh": ".NET Aspire 作為應用程式基礎架構、gpt-5-mini 處理聊天與推理，以及 Qdrant 向量資料庫進行語意搜尋。"
+    },
+    {
+      "start": 336.42,
+      "end": 348.42,
+      "en": "In this project, we will generate the product embeddings with OpenAI text embedding model or Ulama or mini LM embedding model, store them into quadrant vector database for fast similarity search, and",
+      "zh": "在這個專案中，會使用 OpenAI 文字嵌入模型或 Ollama 的 all-minilm 嵌入模型，產生產品嵌入向量，再存入 Qdrant 向量資料庫以快速搜尋相似項目，並"
+    },
+    {
+      "start": 348.42,
+      "end": 353.18,
+      "en": "implement a workflow that provides semantic search over our product.",
+      "zh": "實作一個流程，為產品"
+    },
+    {
+      "start": 353.18,
+      "end": 354.22,
+      "en": "Microservices.",
+      "zh": "微服務提供語意搜尋。"
+    },
+    {
+      "start": 354.46,
+      "end": 365.02,
+      "en": "By the end, we will have a fully functioning application that showcases how to combine text embeddings, vector databases, and generative models in a real world scenario.",
+      "zh": "最後會得到功能完整的應用程式，展示如何在實際情境中結合文字嵌入、向量資料庫與生成模型。"
+    }
+  ]
+}

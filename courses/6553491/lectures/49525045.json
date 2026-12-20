@@ -1,0 +1,289 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525045",
+  "title": "What are Vectors and Vector Embeddings ?",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b5864d776e799aac882b71fa8956198906e6997c46074defe26c0d0c796bf0d4",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 3.08,
+      "en": "In this section we are going to learn the.",
+      "zh": "這個單元要學習"
+    },
+    {
+      "start": 3.08,
+      "end": 7,
+      "en": "Net AI vector search using the vector embeddings and vector store.",
+      "zh": ".NET AI 向量搜尋，使用嵌入向量與向量儲存庫。"
+    },
+    {
+      "start": 7.4,
+      "end": 9.48,
+      "en": "This will include what are the vectors?",
+      "zh": "內容包括什麼是向量、"
+    },
+    {
+      "start": 9.48,
+      "end": 11.76,
+      "en": "Vector embeddings and vector databases.",
+      "zh": "嵌入向量與向量資料庫。"
+    },
+    {
+      "start": 11.96,
+      "end": 21.6,
+      "en": "Generate embeddings and calculate similarity with cosine similarity and we will include The.net AI vector search with extensions, vector data abstractions.",
+      "zh": "產生嵌入向量並以餘弦相似度計算相似程度，也會介紹使用 Extensions.VectorData.Abstractions 的 .NET AI 向量搜尋。"
+    },
+    {
+      "start": 21.6,
+      "end": 25.04,
+      "en": "And we will create query embeddings and perform vector search.",
+      "zh": "接著建立查詢嵌入向量，執行向量搜尋。"
+    },
+    {
+      "start": 25.2,
+      "end": 27.8,
+      "en": "What is vectors and vector embeddings?",
+      "zh": "什麼是向量與嵌入向量？"
+    },
+    {
+      "start": 28.04,
+      "end": 32.92,
+      "en": "A vector is a mathematical object that has both magnitude and direction.",
+      "zh": "向量是同時具有大小與方向的數學物件。"
+    },
+    {
+      "start": 33.2,
+      "end": 41.2,
+      "en": "It is typically represented as a list of numbers like this way 1.2, 3.4, and -0.8.",
+      "zh": "通常以數字清單表示，例如 1.2、3.4 和 -0.8。"
+    },
+    {
+      "start": 41.4,
+      "end": 43.68,
+      "en": "Why are the vectors important in AI?",
+      "zh": "向量為什麼對 AI 很重要？"
+    },
+    {
+      "start": 43.96,
+      "end": 51.28,
+      "en": "Vectors are used to represent complex data like text, images, or audio in a way that AI models can process.",
+      "zh": "向量能以 AI 模型可處理的方式，表示文字、影像或音訊等複雜資料。"
+    },
+    {
+      "start": 51.56,
+      "end": 55.56,
+      "en": "Think of vectors as compact numerical summaries of information.",
+      "zh": "可以把向量想成資訊的精簡數值摘要。"
+    },
+    {
+      "start": 56.16,
+      "end": 61.48,
+      "en": "In 2D spaces, a vector might look like an arrow pointing in a certain direction.",
+      "zh": "在二維空間中，向量看起來可能像指向某個方向的箭頭。"
+    },
+    {
+      "start": 61.72,
+      "end": 70.12,
+      "en": "In AI, vectors often exist in high dimensional space, which is harder to visualize but incredibly powerful for computations.",
+      "zh": "在 AI 裡，向量往往存在於高維空間，雖然難以視覺化，卻非常適合運算。"
+    },
+    {
+      "start": 70.64,
+      "end": 76.2,
+      "en": "Imagine you are describing a fruit instead of saying it is round, orange and sweet.",
+      "zh": "假設要描述一種水果，不直接說它是圓形、橘色而且甜，"
+    },
+    {
+      "start": 76.32,
+      "end": 79.56,
+      "en": "You encode these features numerically in a vector.",
+      "zh": "而是用向量將這些特徵編碼成數值。"
+    },
+    {
+      "start": 79.72,
+      "end": 83.36,
+      "en": "You can see the roundness, color and sweetness features.",
+      "zh": "這裡可以看到圓度、顏色與甜度等特徵。"
+    },
+    {
+      "start": 84.28,
+      "end": 86.36,
+      "en": "So what are the vector embeddings?",
+      "zh": "那麼，什麼是嵌入向量？"
+    },
+    {
+      "start": 86.52,
+      "end": 90.28,
+      "en": "Vector embeddings are dense numerical representation of data.",
+      "zh": "嵌入向量是資料的密集數值表示。"
+    },
+    {
+      "start": 90.56,
+      "end": 95.52000000000001,
+      "en": "They capture the semantic meaning of text, images, audio, or other data types.",
+      "zh": "它們能捕捉文字、影像、音訊或其他資料類型的語意。"
+    },
+    {
+      "start": 95.72,
+      "end": 99.08,
+      "en": "So now let's understand how our embeddings are created.",
+      "zh": "接著了解嵌入向量如何產生。"
+    },
+    {
+      "start": 99.2,
+      "end": 101.68,
+      "en": "First step we will add the input data.",
+      "zh": "第一步，加入輸入資料。"
+    },
+    {
+      "start": 101.84,
+      "end": 106.24000000000001,
+      "en": "Start with raw data like a sentence, an image or a sound file.",
+      "zh": "從句子、影像或聲音檔案等原始資料開始。"
+    },
+    {
+      "start": 106.68,
+      "end": 109.75999999999999,
+      "en": "And second step we use an AI embeddings model.",
+      "zh": "第二步，使用 AI 嵌入模型。"
+    },
+    {
+      "start": 109.88,
+      "end": 113.44,
+      "en": "Pass the data through an AI model like a transformer model.",
+      "zh": "將資料送入 AI 模型，例如 Transformer 模型。"
+    },
+    {
+      "start": 113.96000000000001,
+      "end": 116.2,
+      "en": "And step three is output embedding.",
+      "zh": "第三步，輸出嵌入向量。"
+    },
+    {
+      "start": 116.4,
+      "end": 124.24,
+      "en": "The embedding model transforms the input into a vector embedding a list of numbers representing the data's features and meanings.",
+      "zh": "嵌入模型把輸入轉成嵌入向量，也就是表示資料特徵與意義的數字清單。"
+    },
+    {
+      "start": 124.6,
+      "end": 128.24,
+      "en": "So, for example, at this stage we can use OpenAI tokenizer.",
+      "zh": "例如，這裡可以使用 OpenAI Tokenizer。"
+    },
+    {
+      "start": 128.4,
+      "end": 135.04,
+      "en": "If you go to tokenizer and write for the artificial intelligence, you can see that we can split the tokens.",
+      "zh": "到 Tokenizer 輸入 artificial intelligence，就能看到切分後的詞元。"
+    },
+    {
+      "start": 135.04,
+      "end": 137.72,
+      "en": "But in here we can also see token IDs.",
+      "zh": "這裡也能看到詞元 ID。"
+    },
+    {
+      "start": 137.76,
+      "end": 142.44,
+      "en": "That is numerical representation of these artificial intelligence Intelligent sentence.",
+      "zh": "也就是這段 artificial intelligence 文字的數值表示。"
+    },
+    {
+      "start": 142.44,
+      "end": 146.2,
+      "en": "You can see that we have three numbers in the numerical representation.",
+      "zh": "可以看到，數值表示中共有三個數字。"
+    },
+    {
+      "start": 146.48,
+      "end": 148.8,
+      "en": "And what if I change the intelligence in here?",
+      "zh": "如果我在這裡改動 intelligence 呢？"
+    },
+    {
+      "start": 148.8,
+      "end": 156.88,
+      "en": "You can see that only changing the last token and the first two token and number is keep similar, which is a artificial.",
+      "zh": "可以看到只有最後的詞元改變，前兩個詞元及數字保持相近，對應的是 artificial。"
+    },
+    {
+      "start": 157.12,
+      "end": 161.76,
+      "en": "This is a good example to representing sentences in a numerical structure.",
+      "zh": "這是以數值結構表示句子的例子。"
+    },
+    {
+      "start": 162.04,
+      "end": 168.44,
+      "en": "So if two sentences have similar meaning their embeddings will be close in a high dimensional space.",
+      "zh": "因此，兩個句子的意義相似時，其嵌入向量在高維空間中就會接近。"
+    },
+    {
+      "start": 168.92000000000002,
+      "end": 170.92000000000002,
+      "en": "So now let's continue our slide.",
+      "zh": "繼續看投影片。"
+    },
+    {
+      "start": 171,
+      "end": 173.44,
+      "en": "Why are the embeddings are important?",
+      "zh": "嵌入向量為什麼重要？"
+    },
+    {
+      "start": 173.44,
+      "end": 181.8,
+      "en": "Because embeddings allow AI systems to compare and analyze data based on the semantic meaning, rather than the surface level features.",
+      "zh": "因為它讓 AI 系統依據語意比較與分析資料，而不只看表面特徵。"
+    },
+    {
+      "start": 182.16,
+      "end": 188.56,
+      "en": "Embeddings encode complex relationships between data points in hundreds or even thousands of dimensions.",
+      "zh": "嵌入向量能在數百甚至數千個維度中，編碼資料點之間的複雜關係。"
+    },
+    {
+      "start": 188.76,
+      "end": 195.96,
+      "en": "Embeddings go beyond exact matches, enabling AI to understand relationships and contextual meanings.",
+      "zh": "它超越完全相符的比對，讓 AI 理解關聯與上下文意義。"
+    },
+    {
+      "start": 196.24,
+      "end": 198,
+      "en": "It can find similar vectors.",
+      "zh": "它能找出相似的向量。"
+    },
+    {
+      "start": 198.2,
+      "end": 202.12,
+      "en": "If two sentences have a similar meaning, their embeddings will be close.",
+      "zh": "兩個句子的意義相似時，其嵌入向量會相互接近，"
+    },
+    {
+      "start": 202.12,
+      "end": 203.8,
+      "en": "In high dimensional space.",
+      "zh": "位於高維空間中相近的位置。"
+    },
+    {
+      "start": 204,
+      "end": 205.72,
+      "en": "You can see the image on the slide.",
+      "zh": "可以看投影片上的圖片。"
+    },
+    {
+      "start": 205.84,
+      "end": 212.96,
+      "en": "Cat and kitten have similar meanings and they stored closer location, but dog has distance between them.",
+      "zh": "cat 與 kitten 意義相近，因此位置較近；dog 則與它們有一段距離。"
+    }
+  ]
+}

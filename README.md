@@ -17,6 +17,7 @@
 | [Master ASP.NET Core 3.1 Razor Pages](courses/2158174/) | 151 | 5895 | [字幕包](https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-2158174-v1.0.0/course-2158174-zh-Hant-v1.0.0.zip) |
 | [Master ASP.NET Core Identity in .NET10: Auth & Authorization](courses/3998348/) | 51 | 5370 | [字幕包](https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-3998348-v1.0.0/course-3998348-zh-Hant-v1.0.0.zip) |
 | [AI Code Review & Legacy Modernization with GitHub Copilot](courses/7213755/) | 63 | 2201 | [字幕包](https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-7213755-v1.0.0/course-7213755-zh-Hant-v1.0.0.zip) |
+| [GenAI for .NET: Build LLM Apps with OpenAI and Ollama](courses/6553491/) | 70 | 4181 | [字幕包](https://github.com/weber87na/udemy-subs-dotnet/releases/download/course-6553491-v1.0.0/course-6553491-zh-Hant-v1.0.0.zip) |
 
 來源JSON位於courses/<courseId>/lectures，course.json記錄各檔SHA256與全課完整性。ZIP是Releases資產，不納入Git。
 

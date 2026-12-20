@@ -1,0 +1,217 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524963",
+  "title": "What is Prompt and Prompt Engineering ?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "12e5d5d9ed50fa5bb479ad6893ac2af851573ecc6c5ff817210a55e83477b832",
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 1.2,
+      "en": "What is a prompt?",
+      "zh": "什麼是提示詞？"
+    },
+    {
+      "start": 1.64,
+      "end": 7.8,
+      "en": "A prompt is simply the input or instruction you give to an LLM to guide its response.",
+      "zh": "提示詞就是提供給 LLM 的輸入或指示，用來引導它的回應。"
+    },
+    {
+      "start": 8.32,
+      "end": 12.28,
+      "en": "It could be a question, a command, or even just a phrase.",
+      "zh": "可以是一個問題、一項命令，甚至只是一句話。"
+    },
+    {
+      "start": 12.48,
+      "end": 17.08,
+      "en": "And the way you phrase your prompt plays a huge role in how the model responds.",
+      "zh": "提示詞的表達方式，會大幅影響模型如何回應。"
+    },
+    {
+      "start": 17.6,
+      "end": 21.2,
+      "en": "A prompt is like a set of directions that you give to the LLM.",
+      "zh": "提示詞就像一組提供給 LLM 的指引，"
+    },
+    {
+      "start": 21.72,
+      "end": 24.56,
+      "en": "Think of it as having a conversation with the model.",
+      "zh": "可以把它想成與模型對話。"
+    },
+    {
+      "start": 24.56,
+      "end": 34.44,
+      "en": "Your prompt tells the model what you want to do, whether that's an answering a question, summarizing a text, generating a story, or even providing code snippets.",
+      "zh": "提示詞告訴模型你希望它做什麼，例如回答問題、摘要文字、產生故事，甚至提供程式碼片段。"
+    },
+    {
+      "start": 35.16,
+      "end": 37.04,
+      "en": "So let's understand the prompt.",
+      "zh": "進一步來了解提示詞。"
+    },
+    {
+      "start": 37.08,
+      "end": 43.72,
+      "en": "We can think prompts as programs for large language models, just like how traditional program gives",
+      "zh": "可以把提示詞視為大型語言模型的程式，就像傳統程式會"
+    },
+    {
+      "start": 43.72,
+      "end": 52.84,
+      "en": "instructions to the computer in order to perform a specific task, a prompt tells the large language model how to respond based on your input.",
+      "zh": "指示電腦執行特定工作，提示詞則告訴大型語言模型應如何根據輸入回應。"
+    },
+    {
+      "start": 53.2,
+      "end": 60.04,
+      "en": "In this way, prompts are designed to get the model to produce responses that meet your specific requirements.",
+      "zh": "因此，我們設計提示詞，是為了讓模型產生符合特定需求的回應。"
+    },
+    {
+      "start": 60.68,
+      "end": 65.28,
+      "en": "Here is the key the better your prompt, the better the model's responses.",
+      "zh": "關鍵是：提示詞越好，模型的回應就越好。"
+    },
+    {
+      "start": 65.64,
+      "end": 69.67,
+      "en": "The prompt can be as simple as what is the capital of France?",
+      "zh": "提示詞可以很簡單，例如「法國的首都是哪裡？」"
+    },
+    {
+      "start": 69.67,
+      "end": 71.15,
+      "en": "Or as complex as.",
+      "zh": "也可以很複雜，例如："
+    },
+    {
+      "start": 71.35,
+      "end": 75.95,
+      "en": "Generate a detailed summary of the latest scientific paper on climate change.",
+      "zh": "「為最新一篇氣候變遷科學論文產生詳細摘要。」"
+    },
+    {
+      "start": 76.39,
+      "end": 81.87,
+      "en": "In short, a prompt is the foundation of the interaction with the large language models, and it is.",
+      "zh": "總之，提示詞是與大型語言模型互動的基礎，它的"
+    },
+    {
+      "start": 81.87,
+      "end": 86.11,
+      "en": "Structure and clarity directly influence the quality of the response.",
+      "zh": "結構與清晰度，會直接影響回應品質。"
+    },
+    {
+      "start": 86.43,
+      "end": 88.19,
+      "en": "What is prompt engineering?",
+      "zh": "那麼，什麼是提示詞工程？"
+    },
+    {
+      "start": 88.51,
+      "end": 96.71000000000001,
+      "en": "Prompt engineering is about crafting and refining the prompts that you give to the model, in order to improve the quality of its output.",
+      "zh": "提示詞工程就是設計並改進提供給模型的提示詞，以提升輸出品質。"
+    },
+    {
+      "start": 97.27000000000001,
+      "end": 105.15,
+      "en": "It is not just about typing in a question, it is about thinking strategically in order to guide the model in the right direction.",
+      "zh": "它不只是輸入問題，還要有策略地思考，將模型引導到正確方向。"
+    },
+    {
+      "start": 105.87,
+      "end": 114.75,
+      "en": "Effective prompt engineering involves experimenting with different wording, structure, and styles of prompts in order to see what works best.",
+      "zh": "有效的提示詞工程，會嘗試不同措辭、結構與風格，找出最有效的方式。"
+    },
+    {
+      "start": 115.35,
+      "end": 123.87,
+      "en": "Often, the first prompt you use won't give you the best result, so you refine it through iteration to optimize the response.",
+      "zh": "第一次使用的提示詞往往無法得到最佳結果，因此需要反覆調整，讓回應更理想。"
+    },
+    {
+      "start": 124.43,
+      "end": 130.47,
+      "en": "The goal is to maximize the performance of the model and get answers that meet your specific needs.",
+      "zh": "目標是盡可能發揮模型效能，取得符合特定需求的答案。"
+    },
+    {
+      "start": 130.63,
+      "end": 134.5,
+      "en": "So now let's see an example of prompt engineering in action.",
+      "zh": "現在看一個實際的提示詞工程例子。"
+    },
+    {
+      "start": 134.74,
+      "end": 141.26,
+      "en": "So here you can see the initial prompt that we can provide which is tell me about space exploration.",
+      "zh": "這裡的初始提示詞是：「告訴我關於太空探索的事。」"
+    },
+    {
+      "start": 141.54,
+      "end": 143.22,
+      "en": "And this is a broad prompt.",
+      "zh": "這個提示詞範圍很廣。"
+    },
+    {
+      "start": 143.22,
+      "end": 150.3,
+      "en": "And when the module generates a response it could be too general or cover topics that you are not interested in.",
+      "zh": "模型產生的回應可能太籠統，或涵蓋你不感興趣的主題。"
+    },
+    {
+      "start": 150.7,
+      "end": 156.74,
+      "en": "So instead of sending this broader prompt we can improve the prompt like summarize the history of the",
+      "zh": "所以可以改進提示詞，不再使用這麼寬泛的問法，例如：「摘要"
+    },
+    {
+      "start": 156.74,
+      "end": 164.26,
+      "en": "space exploration, focusing on the key milestones from the 1960s to today in 100 words.",
+      "zh": "太空探索的歷史，聚焦從 1960 年代至今的重要里程碑，限 100 個詞。」"
+    },
+    {
+      "start": 164.74,
+      "end": 169.62,
+      "en": "As you can see that this is the input prompt, and we have done several things in here.",
+      "zh": "這就是改進後的輸入提示詞，裡面做了幾項調整。"
+    },
+    {
+      "start": 169.66,
+      "end": 176.02,
+      "en": "The first thing, we have narrowed the focus to key milestones, which makes the response more relevant.",
+      "zh": "首先，聚焦在重要里程碑，讓回應更切題。"
+    },
+    {
+      "start": 176.3,
+      "end": 185.82,
+      "en": "And after that, we have added a time frame from the 1960s to today, guiding the module to include only information within that period.",
+      "zh": "接著加入從 1960 年代至今的時間範圍，引導模型只涵蓋這段期間的資訊。"
+    },
+    {
+      "start": 186.3,
+      "end": 192.86,
+      "en": "And lastly, we have given a word limit, which is 100 words and help to control the length of the response.",
+      "zh": "最後設定 100 個詞的長度限制，幫助控制回應篇幅。"
+    },
+    {
+      "start": 193.06,
+      "end": 201.3,
+      "en": "By making these adjustments, the model now has clearer instructions and we are likely to get a more useful and concise answer.",
+      "zh": "經過這些調整，模型有了更清楚的指示，更可能產生實用而精簡的答案。"
+    }
+  ]
+}

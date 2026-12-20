@@ -1,0 +1,541 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525023",
+  "title": "Build AI Chat App with .NET and gpt-5-mini model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9bd8f1f15fe9cb10bc9d8c7a43ea7c0f97df907ffa8baa0418d1d47e300fd50d",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 7.28,
+      "en": "In this video we are going to develop AI chat application with GitHub models OpenAI GPT five mini model.",
+      "zh": "這堂課透過 GitHub Models 的 OpenAI GPT-5 mini 開發 AI 聊天應用程式。"
+    },
+    {
+      "start": 7.8,
+      "end": 13.28,
+      "en": "We will build a true AI chat application that remembers the context of the conversation.",
+      "zh": "建立能記住對話上下文的真正 AI 聊天應用程式。"
+    },
+    {
+      "start": 13.6,
+      "end": 17.32,
+      "en": "This is the key to creating engaging and intelligent chatbots.",
+      "zh": "這是打造有吸引力且智慧化聊天機器人的關鍵。"
+    },
+    {
+      "start": 17.6,
+      "end": 25.6,
+      "en": "We will learn how to manage the chat history using three distinct roles, including the system, user, and assistant roles.",
+      "zh": "學習用 system、user、assistant 三種角色管理聊天歷程，"
+    },
+    {
+      "start": 25.68,
+      "end": 31.76,
+      "en": "In order to build a stateful, context aware AI that feels like you are having a real conversation.",
+      "zh": "打造保有狀態、理解上下文的 AI，感覺就像真實對話。"
+    },
+    {
+      "start": 31.8,
+      "end": 38.8,
+      "en": "So before we write any code, we need to understand that a conversation is more than just the user's latest message.",
+      "zh": "撰寫程式前，先了解對話不只是使用者最新一則訊息。"
+    },
+    {
+      "start": 39,
+      "end": 40.68,
+      "en": "It has three key roles.",
+      "zh": "它有三種重要角色。"
+    },
+    {
+      "start": 40.84,
+      "end": 42.92,
+      "en": "The first one is system message.",
+      "zh": "第一種是系統訊息。"
+    },
+    {
+      "start": 43.12,
+      "end": 46.68,
+      "en": "You can think this is a director of AI's job description.",
+      "zh": "可以把它想成 AI 的工作說明或導演。"
+    },
+    {
+      "start": 46.88,
+      "end": 50.64,
+      "en": "It is an invisible instruction that sets the AI personality.",
+      "zh": "這是設定 AI 個性的隱藏指示，"
+    },
+    {
+      "start": 50.88,
+      "end": 52.88,
+      "en": "It is rules and it is purpose.",
+      "zh": "規範它的規則與目的。"
+    },
+    {
+      "start": 53.08,
+      "end": 55.72,
+      "en": "It is how we tell the AI how to behave.",
+      "zh": "也就是告訴 AI 應如何行動。"
+    },
+    {
+      "start": 56.08,
+      "end": 57.92,
+      "en": "The next one is the user message.",
+      "zh": "下一種是使用者訊息。"
+    },
+    {
+      "start": 58.16,
+      "end": 59.36,
+      "en": "This one's easy.",
+      "zh": "這很容易理解。"
+    },
+    {
+      "start": 59.6,
+      "end": 63.52,
+      "en": "It is whatever the human user types into the console or the prompt.",
+      "zh": "就是人類使用者在主控台輸入的內容或提示詞。"
+    },
+    {
+      "start": 63.64,
+      "end": 66.35,
+      "en": "And finally there is the assistant message.",
+      "zh": "最後是助理訊息。"
+    },
+    {
+      "start": 66.35,
+      "end": 73.55,
+      "en": "This is the AI reply and the model replies, which incorporate the context from both the system and user messages.",
+      "zh": "也就是 AI 的回覆，模型會結合系統與使用者訊息的上下文。"
+    },
+    {
+      "start": 73.75,
+      "end": 81.15,
+      "en": "The most important concept is this with every single turn of the conversation, we sent the entire list of these messages.",
+      "zh": "最重要的概念是，每一輪對話都要傳送整份訊息清單，"
+    },
+    {
+      "start": 81.19,
+      "end": 83.87,
+      "en": "The complete chat history and back to the model.",
+      "zh": "將完整聊天歷程送回模型。"
+    },
+    {
+      "start": 84.11,
+      "end": 88.67,
+      "en": "This is how the AI maintains context and remembers what was said before.",
+      "zh": "AI 就是這樣維持上下文，記住先前說過的內容。"
+    },
+    {
+      "start": 89.11,
+      "end": 96.47,
+      "en": "So now let's open the R Visual Studio and comment out the latest development, which is the structured output.",
+      "zh": "開啟 Visual Studio，註解最新開發的 Structured Output。"
+    },
+    {
+      "start": 96.63,
+      "end": 100.55,
+      "en": "And I am going to create a new region which is the chat application.",
+      "zh": "再建立 Chat Application 區塊。"
+    },
+    {
+      "start": 101.31,
+      "end": 106.11,
+      "en": "So as you remember that we are continuing our developing text completion.",
+      "zh": "還記得，我們持續在 TextCompletion 中開發。"
+    },
+    {
+      "start": 106.11,
+      "end": 114.91,
+      "en": "And when we started this console application, we have installed these NuGet packages in order to integrate OpenAI model and our configure the secrets.",
+      "zh": "一開始就安裝了 NuGet 套件，用來整合 OpenAI 並設定祕密。"
+    },
+    {
+      "start": 115.22999999999999,
+      "end": 123.83,
+      "en": "So after install these packages, we right click and manage our user secrets and put our user secret which is the GitHub models.",
+      "zh": "安裝後，按右鍵選 Manage User Secrets，填入 GitHub Models 的祕密。"
+    },
+    {
+      "start": 123.95,
+      "end": 130.67,
+      "en": "And if you go to the program says when we are starting our codes, first of all we are going to get",
+      "zh": "在 Program.cs 的開頭，首先從使用者祕密取得"
+    },
+    {
+      "start": 130.67,
+      "end": 136.35,
+      "en": "credentials from the user secrets, including the GitHub module tokens and endpoint information.",
+      "zh": "認證資訊，包括 GitHub Models 權杖與端點資訊。"
+    },
+    {
+      "start": 136.55,
+      "end": 139.31,
+      "en": "And after that, we paste these credentials and options.",
+      "zh": "接著傳入這些認證資訊與選項，"
+    },
+    {
+      "start": 139.31,
+      "end": 144.71,
+      "en": "When creating a new client object using the new OpenAI chat client.",
+      "zh": "建立新的 OpenAI 聊天用戶端物件。"
+    },
+    {
+      "start": 144.87,
+      "end": 154.47,
+      "en": "And get our OpenAI model from GitHub modules, which is the GPT five mini module, and using this chat client in here to following all these use cases.",
+      "zh": "取得 GitHub Models 的 GPT-5 mini，再使用這個聊天用戶端執行各種案例。"
+    },
+    {
+      "start": 154.63,
+      "end": 159.39,
+      "en": "Now it is time to develop a chat application using the chat client interface.",
+      "zh": "現在利用聊天用戶端介面開發聊天應用程式。"
+    },
+    {
+      "start": 159.51,
+      "end": 163.95,
+      "en": "So now let's develop the chat application in the chat app region fields.",
+      "zh": "在 Chat App 區塊開始實作。"
+    },
+    {
+      "start": 164.11,
+      "end": 169.11,
+      "en": "The first thing we are going to do is the place to store our conversations memory.",
+      "zh": "首先需要一個地方儲存對話記憶。"
+    },
+    {
+      "start": 169.35,
+      "end": 176.35,
+      "en": "For that reason, we will create a list of chat message objects that comes from the Microsoft's Extensions AI packages.",
+      "zh": "因此建立 Microsoft.Extensions.AI 的 ChatMessage 物件清單。"
+    },
+    {
+      "start": 176.63,
+      "end": 180.47,
+      "en": "So let me develop first and after that I will explain one by one.",
+      "zh": "我先寫程式，再逐一說明。"
+    },
+    {
+      "start": 180.83,
+      "end": 187.63,
+      "en": "The first one is we are going to start the conversation with the context AR modules using the chat message.",
+      "zh": "首先利用 ChatMessage 設定對話的初始上下文。"
+    },
+    {
+      "start": 188.11,
+      "end": 194.7,
+      "en": "And as you can see that we got exception because we have two chat messages under our namespaces.",
+      "zh": "可以看到出現錯誤，因為命名空間中有兩個 ChatMessage。"
+    },
+    {
+      "start": 194.94,
+      "end": 202.34,
+      "en": "If you click this link, you can see that we can use Microsoft Extensions, AI Chat message or open AI chat message.",
+      "zh": "點開連結，就能看到 Microsoft.Extensions.AI.ChatMessage 與 OpenAI.Chat 的聊天訊息。"
+    },
+    {
+      "start": 202.57999999999998,
+      "end": 208.18,
+      "en": "So we should follow the Microsoft Extension AI packages in order to use abstraction packages.",
+      "zh": "應使用 Microsoft.Extensions.AI，以維持抽象層。"
+    },
+    {
+      "start": 208.18,
+      "end": 209.78,
+      "en": "Why we got this exception?",
+      "zh": "為什麼會有這個錯誤？"
+    },
+    {
+      "start": 209.94,
+      "end": 220.98,
+      "en": "Since we have developed lots of use cases in one program.cs, we should always check to our using statement according to which region or which use case we are going to test.",
+      "zh": "因為同一個 Program.cs 開發了許多案例，所以必須依目前測試的區塊檢查 using 陳述式。"
+    },
+    {
+      "start": 220.98,
+      "end": 225.98,
+      "en": "So for example, now I am going to check and develop chat application for that purpose.",
+      "zh": "例如現在要開發與測試聊天應用程式，"
+    },
+    {
+      "start": 225.98,
+      "end": 234.18,
+      "en": "I'm going to calm this using statement and comment this OpenAI chat in order to use Microsoft extension, AI library and chat messages.",
+      "zh": "就註解這個 using，尤其是 OpenAI.Chat，以使用 Microsoft.Extensions.AI 的 ChatMessage。"
+    },
+    {
+      "start": 234.46,
+      "end": 240.98,
+      "en": "After commenting these OpenAI chat using statement here you can see that the exception is disappearing.",
+      "zh": "註解 OpenAI.Chat 的 using 後，錯誤就消失了。"
+    },
+    {
+      "start": 241.26,
+      "end": 248.1,
+      "en": "So after developing our chat history, I am going to develop chat implementation using the infinite loop.",
+      "zh": "定義聊天歷程後，使用無限迴圈實作聊天。"
+    },
+    {
+      "start": 248.1,
+      "end": 257.42,
+      "en": "Here you can see that we have created while true loop, which is the infinite loop for keeping conversation endless with using the OpenAI models.",
+      "zh": "這裡建立 while (true) 無限迴圈，讓對話能持續與 OpenAI 模型進行。"
+    },
+    {
+      "start": 257.42,
+      "end": 257.5,
+      "en": "Does.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 257.74,
+      "end": 260.02,
+      "en": "So let me explain from the scratch.",
+      "zh": "從頭說明一下。"
+    },
+    {
+      "start": 260.06,
+      "end": 263.58,
+      "en": "Here you can see that we have started with the chat history.",
+      "zh": "這裡先從聊天歷程開始。"
+    },
+    {
+      "start": 263.86,
+      "end": 266.62,
+      "en": "This is the most important part of our setup.",
+      "zh": "這是設定中最重要的部分。"
+    },
+    {
+      "start": 266.82,
+      "end": 269.9,
+      "en": "We initialize our history within the system message.",
+      "zh": "用系統訊息初始化聊天歷程。"
+    },
+    {
+      "start": 270.06,
+      "end": 279.26,
+      "en": "And if you look at the detail of this system message here, you can see that we will starting from the new chat message and starting from the system message.",
+      "zh": "這裡建立新的 ChatMessage，並指定 system 角色。"
+    },
+    {
+      "start": 279.5,
+      "end": 290.26,
+      "en": "And if you look at the this prompt for the system message, we are giving the AI a clear persona, which is a friendly hiking enthusiast and very specific rules to follow.",
+      "zh": "系統提示詞設定清楚的人物形象：友善的健行愛好者，並提供明確規則。"
+    },
+    {
+      "start": 290.58,
+      "end": 292.98,
+      "en": "This is a masterclass in prompt engineering.",
+      "zh": "這是提示詞工程的示範。"
+    },
+    {
+      "start": 293.18,
+      "end": 302.06,
+      "en": "If you look at this prompt, you can see that we say that you are a friendly hiking enthusiast who helped the people discover fun hikes in their area.",
+      "zh": "提示詞寫著：你是一位友善的健行愛好者，協助人們發現所在地區有趣的健行路線。"
+    },
+    {
+      "start": 302.3,
+      "end": 312.66,
+      "en": "So in this prompt, we basically asking the system requiring these two items, which is the location where they would like to hike and what hiking intensity they are looking for.",
+      "zh": "要求系統先取得兩項資訊：想去哪裡健行，以及希望的健行強度。"
+    },
+    {
+      "start": 312.86,
+      "end": 323.3,
+      "en": "So after getting this information, the LLM will offer more accurate and more distinct areas and more distinct hiking places for our user.",
+      "zh": "取得資訊後，LLM 就能提供更精準、更具體的地區與健行地點。"
+    },
+    {
+      "start": 323.3,
+      "end": 334.1,
+      "en": "After starting with the system message, we are going to continue our chat implementation and to make this ongoing conversation, we will wrap our main logic in a while.",
+      "zh": "設定系統訊息後，繼續實作聊天。為了持續對話，將主要邏輯放進"
+    },
+    {
+      "start": 334.14,
+      "end": 334.82,
+      "en": "True loop.",
+      "zh": "while (true) 迴圈。"
+    },
+    {
+      "start": 335.06,
+      "end": 336.86,
+      "en": "And let's walk through this loop.",
+      "zh": "來看這個迴圈。"
+    },
+    {
+      "start": 336.98,
+      "end": 340.58,
+      "en": "It is a simple but powerful three step inside of this loop.",
+      "zh": "裡面有簡單但有力的三個步驟。"
+    },
+    {
+      "start": 340.62,
+      "end": 343.22,
+      "en": "Basically, we have a chat rules.",
+      "zh": "基本上依照聊天規則，"
+    },
+    {
+      "start": 343.22,
+      "end": 349.22,
+      "en": "We get the user's input from the console and add it to our chat history with the user role.",
+      "zh": "從主控台讀取使用者輸入，以 user 角色加入聊天歷程。"
+    },
+    {
+      "start": 349.22,
+      "end": 353.78,
+      "en": "So user provide the prompt and asking some of the locations to LM.",
+      "zh": "使用者提供提示詞，向 LLM 詢問地點。"
+    },
+    {
+      "start": 353.78,
+      "end": 360.74,
+      "en": "And after that we send the entire chat history to the model using the get streaming response async method.",
+      "zh": "接著透過 GetStreamingResponseAsync，將完整聊天歷程送給模型。"
+    },
+    {
+      "start": 360.98,
+      "end": 369.74,
+      "en": "So that means we print each chunk to the console for that nice streaming effect, and also build up the complete response string from the AI.",
+      "zh": "每個文字區塊都印到主控台，呈現串流效果，同時組合 AI 完整回應字串。"
+    },
+    {
+      "start": 370.02,
+      "end": 378.42,
+      "en": "So by this way, we send this user prompt to LMH and LMDh, get response to us, and we will collect this response under the response object.",
+      "zh": "這樣將使用者提示詞送給 LLM，再將傳回結果收集到 response 物件。"
+    },
+    {
+      "start": 378.62,
+      "end": 384.22,
+      "en": "And the final step is we add the AI's complete response back into the chat history.",
+      "zh": "最後，把 AI 的完整回應加入聊天歷程。"
+    },
+    {
+      "start": 384.26,
+      "end": 393.93,
+      "en": "With the assistant role, we can see that we basically add the response from the LM response as an assistant role under the R chat message history.",
+      "zh": "以 assistant 角色加入 ChatMessage 歷程。"
+    },
+    {
+      "start": 394.13,
+      "end": 400.45,
+      "en": "So this chat history including the system message, user prompt and also assistant respond.",
+      "zh": "所以歷程包含系統訊息、使用者提示詞與助理回應。"
+    },
+    {
+      "start": 400.49,
+      "end": 409.69,
+      "en": "So by adding the AI's own reply back to the Its memory, we ensure that it will remember what it just said in the next turn of the conversation.",
+      "zh": "將 AI 自己的回覆加入記憶，就能確保下一輪還記得剛才說過什麼。"
+    },
+    {
+      "start": 409.89,
+      "end": 411.21,
+      "en": "This closes the loop.",
+      "zh": "這樣就形成完整循環。"
+    },
+    {
+      "start": 411.40999999999997,
+      "end": 417.57,
+      "en": "So now I am going to run this chat application with following this system role and instruction.",
+      "zh": "現在依照這些系統角色與指示執行聊天應用程式。"
+    },
+    {
+      "start": 417.77,
+      "end": 426.65,
+      "en": "Our system message instructor model to behave as a friend, a hiking enthusiast asking for location and intensity before giving the suggestions.",
+      "zh": "系統訊息要求模型扮演友善的健行愛好者，在建議前先詢問地點與強度。"
+    },
+    {
+      "start": 426.93,
+      "end": 431.01,
+      "en": "So let's run the application and see what happened.",
+      "zh": "執行看看。"
+    },
+    {
+      "start": 431.61,
+      "end": 437.33,
+      "en": "It is going to start our console application and asking for our prompt.",
+      "zh": "主控台應用程式啟動，要求輸入提示詞。"
+    },
+    {
+      "start": 437.41,
+      "end": 444.33,
+      "en": "And at this point I am going to say that offer me author activity and hit the enter.",
+      "zh": "我輸入「推薦一項戶外活動」，按 Enter。"
+    },
+    {
+      "start": 444.77,
+      "end": 447.65,
+      "en": "So after that I try to respond.",
+      "zh": "接著 AI 會嘗試回應，"
+    },
+    {
+      "start": 447.65,
+      "end": 450.17,
+      "en": "Connected with GPT five mini model.",
+      "zh": "連線到 GPT-5 mini。"
+    },
+    {
+      "start": 450.37,
+      "end": 455.68,
+      "en": "And here you can see that it said that I am Alex, your friendly hiking enthusiast.",
+      "zh": "它說：我是 Alex，你友善的健行愛好者。"
+    },
+    {
+      "start": 455.88,
+      "end": 459.44,
+      "en": "And before make suggestion I need to information.",
+      "zh": "建議之前，需要兩項資訊。"
+    },
+    {
+      "start": 459.44,
+      "end": 464.36,
+      "en": "This is the way I would like to hike and what hiking intensity are you looking for?",
+      "zh": "你想去哪裡健行？希望什麼程度的健行強度？"
+    },
+    {
+      "start": 464.68,
+      "end": 475.56,
+      "en": "So as a response of this AI assistant message, I am going to say that I would like to hiking in Istanbul and as a moderate level and hit the enter.",
+      "zh": "我回覆這則助理訊息：想在伊斯坦堡進行中等強度健行，然後按 Enter。"
+    },
+    {
+      "start": 475.8,
+      "end": 483.72,
+      "en": "So now GPT five min model decide to create a list of the hiking places according to my preferences.",
+      "zh": "GPT-5 mini 就依偏好產生健行地點清單。"
+    },
+    {
+      "start": 485.64,
+      "end": 494.64,
+      "en": "Yes, it is perfect, as you can see that it remembered our request for moderate hikes in Istanbul and gave us three relevant suggestions.",
+      "zh": "很好，它記住了伊斯坦堡與中等強度的需求，給出三項相關建議。"
+    },
+    {
+      "start": 494.84,
+      "end": 498.72,
+      "en": "Along with that interesting fact we asked for in the system prompt.",
+      "zh": "也附上系統提示詞要求的有趣知識。"
+    },
+    {
+      "start": 498.96,
+      "end": 506.24,
+      "en": "This is a true context aware conversation, and the assistant replies with hike suggestions and interesting facts.",
+      "zh": "這是真正理解上下文的對話，助理會提供健行建議與有趣知識。"
+    },
+    {
+      "start": 506.48,
+      "end": 515.8,
+      "en": "As you can see that we have successfully developed a chat application defining the system, user and assistant roles in order to create a context rich conversation.",
+      "zh": "我們成功透過 system、user、assistant 角色建立了上下文豐富的聊天應用程式。"
+    }
+  ]
+}

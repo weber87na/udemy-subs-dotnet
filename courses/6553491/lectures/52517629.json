@@ -1,0 +1,541 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52517629",
+  "title": "Develop ProductAIService.cs for Semantic Search Implementation",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c4dd7ba03eea199b8929ebfdb3c705c004ac2e9d7a494b75590247153a06ac9f",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.08,
+      "en": "In this video, we are going to develop product AI service class for semantic search implementation.",
+      "zh": "這堂課會在 ProductAIService 實作語意搜尋。"
+    },
+    {
+      "start": 6.32,
+      "end": 12.4,
+      "en": "So we will dive deep into our product AI service and write the core logic for our semantic search.",
+      "zh": "我們會深入這個服務，撰寫語意搜尋的核心邏輯。"
+    },
+    {
+      "start": 12.68,
+      "end": 19.32,
+      "en": "So we will build two key methods one to populate our database with all product embeddings.",
+      "zh": "主要建立兩個方法，第一個將所有產品嵌入向量填入資料庫，"
+    },
+    {
+      "start": 19.6,
+      "end": 24.76,
+      "en": "And the second is more exciting method to perform actual semantic search operation.",
+      "zh": "第二個則執行實際的語意搜尋。"
+    },
+    {
+      "start": 25.12,
+      "end": 26.52,
+      "en": "So let's get started.",
+      "zh": "開始吧。"
+    },
+    {
+      "start": 26.64,
+      "end": 35.76,
+      "en": "For that purpose, please open the Visual Studio and go to the product AI services under the catalog Micro Services and locate the search product async method.",
+      "zh": "請在 Visual Studio 開啟 Catalog 的 ProductAIService，找到 SearchProductAsync。"
+    },
+    {
+      "start": 35.96,
+      "end": 39.68,
+      "en": "Here you can see our steps that we are going to develop one by one.",
+      "zh": "這裡列出了即將逐一實作的步驟。"
+    },
+    {
+      "start": 39.96,
+      "end": 46.36,
+      "en": "So the key steps in semantic search with product AI service we can say that if the embeddings don't",
+      "zh": "語意搜尋的關鍵步驟是：若嵌入向量尚未"
+    },
+    {
+      "start": 46.36,
+      "end": 54.64,
+      "en": "exist yet, read all the products, convert them to embeddings and store them in the vector store, which is our quadrant vector database.",
+      "zh": "存在，就讀取所有產品，轉成嵌入向量，存入 Qdrant 向量儲存庫。"
+    },
+    {
+      "start": 54.76,
+      "end": 61.24,
+      "en": "And after embeddings are finished and stored in the vector database at search time, we basically generate",
+      "zh": "完成並儲存後，在搜尋時產生"
+    },
+    {
+      "start": 61.24,
+      "end": 69.25,
+      "en": "an embedding for the user's query and run the vectorized search operation on the vector database and return the top matches.",
+      "zh": "使用者查詢的嵌入向量，在向量資料庫執行向量搜尋，傳回最相似的結果。"
+    },
+    {
+      "start": 69.53,
+      "end": 72.01,
+      "en": "So let's get start this implementation.",
+      "zh": "現在開始實作。"
+    },
+    {
+      "start": 72.13,
+      "end": 75.81,
+      "en": "So basically we will start from the our product AI services.",
+      "zh": "先從 ProductAIService 開始。"
+    },
+    {
+      "start": 76.01,
+      "end": 81.41,
+      "en": "The first thing we need to do is give our service all the tools it needs to do its job.",
+      "zh": "第一步給服務提供工作所需的所有工具。"
+    },
+    {
+      "start": 81.61,
+      "end": 88.41,
+      "en": "So we will do this by injecting all the services that we registered in Program.cs directly into constructor.",
+      "zh": "方法是將 Program.cs 註冊的服務，直接注入建構子。"
+    },
+    {
+      "start": 88.65,
+      "end": 93.97,
+      "en": "As you remember that in the catalog Program.cs we have registered three items.",
+      "zh": "記得 Catalog 的 Program.cs 註冊了三類項目，"
+    },
+    {
+      "start": 94.00999999999999,
+      "end": 99.81,
+      "en": "These are the chat client embedding generator and also our vector database operations.",
+      "zh": "包括聊天用戶端、嵌入向量產生器與向量資料庫操作。"
+    },
+    {
+      "start": 99.81,
+      "end": 108.72999999999999,
+      "en": "For that purpose, please go back to Services Product Services and come to the point where we are creating our class and primary constructors.",
+      "zh": "回到 services 的產品 AI 服務，找到類別與主要建構子的位置。"
+    },
+    {
+      "start": 108.81,
+      "end": 113.85,
+      "en": "So I am going to come here and add and inject all these services in here.",
+      "zh": "在這裡加入並注入這些服務。"
+    },
+    {
+      "start": 114.09,
+      "end": 117.00999999999999,
+      "en": "Here you can see that we have inject properly.",
+      "zh": "可以看到都已正確注入。"
+    },
+    {
+      "start": 117.28999999999999,
+      "end": 126.49,
+      "en": "You can see that we use extensions I and vector data and inject chat client embedding generator product vector collection and Dbcontext object.",
+      "zh": "使用 Extensions.AI 與 VectorData，注入聊天用戶端、嵌入向量產生器、ProductVector 集合與 DbContext。"
+    },
+    {
+      "start": 126.65,
+      "end": 129.95,
+      "en": "So after that we can continue our implementation.",
+      "zh": "接著繼續實作。"
+    },
+    {
+      "start": 129.95,
+      "end": 133.27,
+      "en": "Let me develop first and after that I will explain one by one.",
+      "zh": "先完成程式碼，再逐一說明。"
+    },
+    {
+      "start": 133.43,
+      "end": 140.99,
+      "en": "First of all I'm going to define init embedding async method before we implementing search async method.",
+      "zh": "實作搜尋之前，先定義 InitEmbeddingAsync。"
+    },
+    {
+      "start": 140.99,
+      "end": 143.75,
+      "en": "Here you can see init embedding async method.",
+      "zh": "這裡就是 InitEmbeddingAsync。"
+    },
+    {
+      "start": 143.99,
+      "end": 150.11,
+      "en": "And after that in this actual search product async method I'm going to implement the search operation.",
+      "zh": "接著在實際的 SearchProductAsync 中實作搜尋。"
+    },
+    {
+      "start": 151.11,
+      "end": 156.19,
+      "en": "Here you can see that this is the implementation of the search product async method.",
+      "zh": "這裡就是 SearchProductAsync 的實作。"
+    },
+    {
+      "start": 156.47,
+      "end": 158.47,
+      "en": "Okay, the development is done.",
+      "zh": "開發完成。"
+    },
+    {
+      "start": 158.47,
+      "end": 159.23,
+      "en": "Let me explain.",
+      "zh": "現在來說明。"
+    },
+    {
+      "start": 159.23,
+      "end": 167.82999999999998,
+      "en": "From the scratch, we have injected four services into primary constructor of the product AI services and each dependent plays a distinct role.",
+      "zh": "從頭開始，ProductAIService 的主要建構子注入了四個服務，各有不同職責。"
+    },
+    {
+      "start": 167.82999999999998,
+      "end": 172.82999999999998,
+      "en": "So basically Dbcontext ensures we can read product data from the database.",
+      "zh": "DbContext 負責從資料庫讀取產品。"
+    },
+    {
+      "start": 173.15,
+      "end": 179.47,
+      "en": "And we have a chat client might be used for advanced chat based logic or prompts if desired in the future.",
+      "zh": "ChatClient 則可供未來更進階的聊天邏輯或提示詞使用。"
+    },
+    {
+      "start": 179.71,
+      "end": 186.19,
+      "en": "So after that we have a embedding generator that transform text into numerical vectors.",
+      "zh": "嵌入向量產生器將文字轉為數值向量。"
+    },
+    {
+      "start": 186.39,
+      "end": 194.72,
+      "en": "And finally we have a vector store collection with including Ulong and product vector types and name as a product vector collection.",
+      "zh": "最後是以 ulong 與 ProductVector 為型別參數的向量儲存庫集合，名稱是 productVectorCollection。"
+    },
+    {
+      "start": 195.08,
+      "end": 202.8,
+      "en": "So this product vector collection is the external vector store that indexes these vectors, enabling vector searches.",
+      "zh": "它代表外部向量儲存庫，為這些向量建立索引，支援向量搜尋。"
+    },
+    {
+      "start": 203,
+      "end": 208.76,
+      "en": "So we will communicate and retrieve from the R quadrant database with using this collection.",
+      "zh": "我們會透過集合，與 Qdrant 通訊並取得資料。"
+    },
+    {
+      "start": 209,
+      "end": 218.04,
+      "en": "So when we registering our program says, you can see that when we register a quadrant collection extension method as a product vectors into program says.",
+      "zh": "在 Program.cs 透過 Qdrant 集合擴充方法，註冊 products-vectors 後，"
+    },
+    {
+      "start": 218.28,
+      "end": 223.72,
+      "en": "This will allow us to inject this collection, which is the vector store collection.",
+      "zh": "就能注入這個 VectorStoreCollection。"
+    },
+    {
+      "start": 223.72,
+      "end": 233.76,
+      "en": "By this way, we can access the quadrant database in order to perform operations on quadrant vector database for observing items vector items from the quadrant database.",
+      "zh": "因此可以存取 Qdrant，執行向量資料庫操作，例如新增或更新向量項目。"
+    },
+    {
+      "start": 233.92000000000002,
+      "end": 239.6,
+      "en": "Okay, after injecting all these services, we can go to the next method that we have developed.",
+      "zh": "注入服務後，接著看已開發的方法。"
+    },
+    {
+      "start": 239.76,
+      "end": 242.4,
+      "en": "This is the init embedding async method.",
+      "zh": "也就是 InitEmbeddingAsync。"
+    },
+    {
+      "start": 242.6,
+      "end": 247.88,
+      "en": "This method provide to populate the database when we are performing the search product async.",
+      "zh": "執行 SearchProductAsync 時，它會負責填入資料庫。"
+    },
+    {
+      "start": 247.92,
+      "end": 253.84,
+      "en": "If you come here, first of all we check the our vector database collection exists or not.",
+      "zh": "首先檢查向量資料庫中的集合是否存在。"
+    },
+    {
+      "start": 253.88,
+      "end": 256.26,
+      "en": "If not, we basically call Called init.",
+      "zh": "若不存在，就呼叫 InitEmbeddingAsync，"
+    },
+    {
+      "start": 256.3,
+      "end": 260.7,
+      "en": "Embedding async method in order to populate the database with the vectors.",
+      "zh": "將向量填入資料庫。"
+    },
+    {
+      "start": 260.9,
+      "end": 270.34,
+      "en": "So in this method we basically ensures that first of all, we will ensure that the product vectors collection actually exists in quadrant vector database.",
+      "zh": "這個方法首先確保 Qdrant 中確實存在產品向量集合。"
+    },
+    {
+      "start": 270.62,
+      "end": 275.94,
+      "en": "So as you remember that in the program stage we have registered product vectors collection.",
+      "zh": "記得 Program.cs 已註冊產品向量集合。"
+    },
+    {
+      "start": 275.94,
+      "end": 279.3,
+      "en": "So first of all we are ensure collection exists or not.",
+      "zh": "因此先確認集合是否存在。"
+    },
+    {
+      "start": 279.5,
+      "end": 286.9,
+      "en": "And if not exists we basically create a collection in quadrant database with using the ensure collection exist async method.",
+      "zh": "若不存在，呼叫 EnsureCollectionExistsAsync，在 Qdrant 建立集合。"
+    },
+    {
+      "start": 287.18,
+      "end": 293.14,
+      "en": "And after that we basically get and retrieve all the products from our main PostgreSQL database.",
+      "zh": "接著從主要 PostgreSQL 資料庫讀取所有產品。"
+    },
+    {
+      "start": 293.46,
+      "end": 299.58,
+      "en": "Then we are iterating all these products in our for each loop and inside of the for each loop.",
+      "zh": "再以 foreach 逐一走訪產品。"
+    },
+    {
+      "start": 299.58,
+      "end": 303.5,
+      "en": "For each product, we create a rich product information.",
+      "zh": "每個產品都會建立內容豐富的產品資訊。"
+    },
+    {
+      "start": 303.5,
+      "end": 310.14,
+      "en": "As you can see in here, we create a rich product information string that gives the embedding module great context.",
+      "zh": "這個產品資訊字串能提供嵌入模型充分的上下文。"
+    },
+    {
+      "start": 310.14,
+      "end": 316.94,
+      "en": "And this product information, including the product name price in a well-defined description and this text.",
+      "zh": "其中包含產品名稱、價格與明確的說明。"
+    },
+    {
+      "start": 317.1,
+      "end": 321.63,
+      "en": "And after that we will paste this product info Under the vector variable.",
+      "zh": "之後會將產品資訊用在 vector 變數。"
+    },
+    {
+      "start": 321.83,
+      "end": 325.83,
+      "en": "So the idea is that we give a well-defined information to LM.",
+      "zh": "重點是提供模型定義清楚的資訊，"
+    },
+    {
+      "start": 325.95,
+      "end": 331.87,
+      "en": "And we will basically transform this product info a numerical representation in the vector column.",
+      "zh": "再將產品資訊轉成 Vector 欄位中的數值表示。"
+    },
+    {
+      "start": 332.15,
+      "end": 339.35,
+      "en": "Then after that, we basically map the R product to the product vector object with the id as a ulong name.",
+      "zh": "接著將 Product 對應成 ProductVector，ID 轉為 ulong，包含名稱、"
+    },
+    {
+      "start": 339.35,
+      "end": 343.99,
+      "en": "Description price will be double image URL and this is important.",
+      "zh": "說明、轉為 double 的價格與影像 URL。這裡很重要，"
+    },
+    {
+      "start": 344.03,
+      "end": 350.90999999999997,
+      "en": "We basically set our vector column and before setting our vector column, we basically use embedding",
+      "zh": "在設定 Vector 欄位之前，使用嵌入向量"
+    },
+    {
+      "start": 350.90999999999997,
+      "end": 359.71,
+      "en": "generator to turn this product info string into our vector representation using the generate vector async method.",
+      "zh": "產生器的 GenerateVectorAsync，將產品資訊字串轉為向量表示。"
+    },
+    {
+      "start": 359.87,
+      "end": 369.87,
+      "en": "By this way, we will convert this product info string into vector, and we will also represent our product vector into the quadrant specific entity.",
+      "zh": "如此便將產品資訊轉成向量，也以 Qdrant 專用實體表達 ProductVector。"
+    },
+    {
+      "start": 370.11,
+      "end": 374.71,
+      "en": "As you remember that we convert to Ulong and also convert to price as a double.",
+      "zh": "記得 ID 轉為 ulong，價格也轉為 double。"
+    },
+    {
+      "start": 374.87,
+      "end": 379.59,
+      "en": "These are the meat requirements from the quadrant database saving operation.",
+      "zh": "這是為了符合 Qdrant 儲存操作的要求。"
+    },
+    {
+      "start": 379.63,
+      "end": 382.43,
+      "en": "After prepared our product vector entity.",
+      "zh": "準備好 ProductVector 實體後，"
+    },
+    {
+      "start": 382.55,
+      "end": 389.12,
+      "en": "Finally we call the product vector collection of short async method with passing to our product vector.",
+      "zh": "最後呼叫 productVectorCollection.UpsertAsync，傳入 ProductVector，"
+    },
+    {
+      "start": 389.24,
+      "end": 393.64,
+      "en": "In order to save the complete product vector object into our quadrant collection.",
+      "zh": "將完整的物件存入 Qdrant 集合。"
+    },
+    {
+      "start": 393.96,
+      "end": 396.6,
+      "en": "So this is the init embedding async method.",
+      "zh": "以上就是 InitEmbeddingAsync。"
+    },
+    {
+      "start": 396.68,
+      "end": 402.68,
+      "en": "So now we will go to the implementing the actual search operation under the search product async method.",
+      "zh": "接著實作 SearchProductAsync 中實際的搜尋操作。"
+    },
+    {
+      "start": 402.84000000000003,
+      "end": 407.72,
+      "en": "This method is our core functionality for our use case for semantic search.",
+      "zh": "這是語意搜尋使用案例的核心功能。"
+    },
+    {
+      "start": 407.88,
+      "end": 411.08,
+      "en": "So first of all we basically have a if statement.",
+      "zh": "首先有一個 if 陳述式，"
+    },
+    {
+      "start": 411.2,
+      "end": 413,
+      "en": "It performs a crucial check.",
+      "zh": "執行重要的檢查："
+    },
+    {
+      "start": 413.2,
+      "end": 415.6,
+      "en": "Thus our vector collection exists or not.",
+      "zh": "向量集合是否存在？"
+    },
+    {
+      "start": 415.72,
+      "end": 420.52,
+      "en": "If not, it calls our init embedding async method to populate it on the fly.",
+      "zh": "若不存在，就呼叫 InitEmbeddingAsync，即時填入資料。"
+    },
+    {
+      "start": 420.68,
+      "end": 422.84,
+      "en": "This is a great pattern for development.",
+      "zh": "這是開發時很實用的模式。"
+    },
+    {
+      "start": 423,
+      "end": 426.44,
+      "en": "So after generating the embeddings we can go to the next step.",
+      "zh": "產生嵌入向量後，繼續下一步。"
+    },
+    {
+      "start": 426.6,
+      "end": 432.84,
+      "en": "Next, it takes the user text query and use the embedding generator to turn it to a query vector.",
+      "zh": "取得使用者的文字查詢，透過嵌入向量產生器轉為查詢向量。"
+    },
+    {
+      "start": 433,
+      "end": 440.32,
+      "en": "Here you can see that we get the user query, and we generate the vectors from the user query and get the query embeddings in here.",
+      "zh": "這裡取得 query，產生向量，得到查詢的嵌入向量。"
+    },
+    {
+      "start": 440.48,
+      "end": 443.56,
+      "en": "After that, we perform actual semantic search operation.",
+      "zh": "接著執行實際的語意搜尋。"
+    },
+    {
+      "start": 443.56,
+      "end": 455.46,
+      "en": "Within this line we call product vector collection to search async and passing to query embeddings, and these one number representing top one product that we are going to returning for the search operation.",
+      "zh": "這行呼叫 productVectorCollection.SearchAsync，傳入查詢向量；數字 1 代表搜尋只傳回最相似的一項產品。"
+    },
+    {
+      "start": 455.7,
+      "end": 466.38,
+      "en": "So we call search async on our quadrant collection and passing in the query vector and asking for the top one most similar result and adding to our result into result object.",
+      "zh": "也就是對 Qdrant 集合呼叫 SearchAsync，帶入查詢向量，取得最相似的一筆結果，存到 result。"
+    },
+    {
+      "start": 466.58,
+      "end": 473.38,
+      "en": "And finally we basically iterate and loop these results, and it loops through the result and uses the",
+      "zh": "最後走訪搜尋結果，使用其中的"
+    },
+    {
+      "start": 473.38,
+      "end": 479.98,
+      "en": "product IDs in order to fetch the full product detail from our main PostgreSQL database and return a",
+      "zh": "產品 ID，從主要 PostgreSQL 資料庫讀取完整產品資訊，傳回"
+    },
+    {
+      "start": 479.98,
+      "end": 485.86,
+      "en": "list of product objects, we are returning to products to our representing the client application.",
+      "zh": "產品物件清單，供用戶端呈現。"
+    },
+    {
+      "start": 486.06,
+      "end": 489.98,
+      "en": "So we have complete development of the search product async operation.",
+      "zh": "SearchProductAsync 的開發就完成了。"
+    },
+    {
+      "start": 489.98,
+      "end": 496.42,
+      "en": "But it is very important to understand that the performance of this method is following the lazy loading approach.",
+      "zh": "但一定要了解，這個方法採用延遲載入方式。"
+    },
+    {
+      "start": 496.66,
+      "end": 503.5,
+      "en": "The very first time anyone performs a search or indeed embeddings async method will run, and this involves",
+      "zh": "第一次有人搜尋時，InitEmbeddingAsync 會執行，"
+    },
+    {
+      "start": 503.5,
+      "end": 511.78,
+      "en": "making API call to the embedding model for every single product in our database, which can take a significant amount of time and might even cause.",
+      "zh": "針對資料庫中的每個產品分別呼叫嵌入模型 API，可能花上相當長的時間，甚至造成……（來源字幕至此中斷）。"
+    }
+  ]
+}

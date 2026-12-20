@@ -1,0 +1,205 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525073",
+  "title": "What is Retrieval-Augmented Generation (RAG) ?",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "18d3747027d7cef4c485ecba1236dcdb062ddaf9f1ae9fccad379ea3de60890a",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.68,
+      "en": "In this section we are going to develop retrieval augmented generation which is Rec application using the.",
+      "zh": "這個單元要使用 .NET AI"
+    },
+    {
+      "start": 6.84,
+      "end": 7.48,
+      "en": "Net API.",
+      "zh": "開發檢索增強生成，也就是 RAG 應用程式。"
+    },
+    {
+      "start": 7.84,
+      "end": 15.56,
+      "en": "This section will include what is the Rec and how Rec works and build and explore the net jet application with Rec template.",
+      "zh": "會介紹什麼是 RAG、如何運作，再透過 RAG 範本建立並探索 .NET 聊天應用程式。"
+    },
+    {
+      "start": 15.72,
+      "end": 22.76,
+      "en": "And we will extend rec chat application with our own documents, including the Ingest and embedding custom PDF files.",
+      "zh": "也會加入自己的文件，包括匯入自訂 PDF 並產生嵌入向量，擴充 RAG 聊天應用程式。"
+    },
+    {
+      "start": 22.96,
+      "end": 28.24,
+      "en": "And we will also extend React.js application functionality with our function calling tool.",
+      "zh": "還會透過函式呼叫工具，擴充聊天應用程式功能。"
+    },
+    {
+      "start": 28.44,
+      "end": 31.16,
+      "en": "What is retrieval augmented generation.",
+      "zh": "什麼是檢索增強生成？"
+    },
+    {
+      "start": 31.4,
+      "end": 41,
+      "en": "Basically, Rec method enhances the model's ability to generate more accurate and relevant information by integrating external knowledge into the response.",
+      "zh": "基本上，RAG 將外部知識整合到回應中，提升模型產生準確且相關資訊的能力。"
+    },
+    {
+      "start": 41.6,
+      "end": 50.84,
+      "en": "Essentially, Rec bridges the gap between a model's pre-trained knowledge and the real time dynamic information that might not be part of its training data.",
+      "zh": "RAG 把模型預先訓練的知識，與訓練資料未包含的即時動態資訊連接起來。"
+    },
+    {
+      "start": 51.44,
+      "end": 58.04,
+      "en": "This means that instead of relying only on the data the model was trained on, it can pull in information",
+      "zh": "也就是不只依賴訓練資料，而能從"
+    },
+    {
+      "start": 58.04,
+      "end": 65.76,
+      "en": "from real time or external knowledge sources, making its responses more accurate and relevant to the specific queries.",
+      "zh": "即時或外部知識來源取得資訊，讓回應更準確，也更符合特定查詢。"
+    },
+    {
+      "start": 66.28,
+      "end": 69.64,
+      "en": "So what exactly is retrieval augmented generation?",
+      "zh": "那麼，檢索增強生成究竟是什麼？"
+    },
+    {
+      "start": 69.68,
+      "end": 80.15,
+      "en": "The basic idea of track is to connect the generative capabilities of an often left with a retrieval system, and we can say that Rec consists of three main components.",
+      "zh": "核心概念是把 LLM 的生成能力與檢索系統連接，可分成三個主要部分。"
+    },
+    {
+      "start": 80.35,
+      "end": 83.11,
+      "en": "These are the retrieval augmented generation.",
+      "zh": "也就是檢索、增強與生成。"
+    },
+    {
+      "start": 83.47,
+      "end": 94.83,
+      "en": "So the first one is retrieval which is the process of searching for and retrieving relevant information from external sources like documents, database or knowledge repositories.",
+      "zh": "第一個是檢索，從文件、資料庫或知識儲存庫等外部來源，搜尋並擷取相關資訊。"
+    },
+    {
+      "start": 95.39,
+      "end": 105.19,
+      "en": "And the second one is augmented which is created a well-structured prompt combining user query and retrieved relevant text from the knowledge base.",
+      "zh": "第二個是增強，將使用者查詢與知識庫檢索到的相關文字，組成結構清楚的提示詞。"
+    },
+    {
+      "start": 105.19,
+      "end": 113.87,
+      "en": "That means before sending prompt to the LLM, it is basically creating the prompt, including the user query and the relevant text from the knowledge base.",
+      "zh": "也就是在把提示詞送給 LLM 之前，先結合使用者查詢與知識庫中的相關文字。"
+    },
+    {
+      "start": 113.87,
+      "end": 120.75,
+      "en": "By this way, it knows perfectly what its purpose is and what the context is and how it should respond.",
+      "zh": "如此就能清楚知道目的、上下文，以及應如何回應。"
+    },
+    {
+      "start": 121.47,
+      "end": 130.67,
+      "en": "And the last component is generation with generation process, which is the process of creating a coherent response based on a query.",
+      "zh": "最後是生成，根據查詢產生連貫回應。"
+    },
+    {
+      "start": 130.91,
+      "end": 138.27,
+      "en": "That means the retrieved information is then used by the LLM in order to generate context rich and accurate responses.",
+      "zh": "LLM 使用檢索到的資訊，產生上下文豐富而準確的回應。"
+    },
+    {
+      "start": 138.27,
+      "end": 145.07,
+      "en": "So we can say that indirect flow, instead of guessing an answer or relying solely on its training data",
+      "zh": "因此，在 RAG 流程中，LLM 不必猜答案，也不只依賴訓練資料，"
+    },
+    {
+      "start": 145.07,
+      "end": 150.81,
+      "en": "from the LLM, it can lookup the relevant information in real time before giving the response.",
+      "zh": "而能在回答前即時查找相關資訊。"
+    },
+    {
+      "start": 151.17000000000002,
+      "end": 157.77,
+      "en": "This allows the model to provide fact based and up to date information, and answer questions that might",
+      "zh": "這讓模型提供有事實依據的最新資訊，也能回答"
+    },
+    {
+      "start": 157.77,
+      "end": 167.37,
+      "en": "require specific knowledge it doesn't already know, and we can use external documents in order to deliver responses with higher accuracy and relevance.",
+      "zh": "需要模型原本不知道的特定知識的問題，利用外部文件，提升回應的準確性與相關性。"
+    },
+    {
+      "start": 168.09,
+      "end": 171.85,
+      "en": "So now let me give an example to understand reg easier.",
+      "zh": "舉個例子，讓 RAG 更容易理解。"
+    },
+    {
+      "start": 172.17000000000002,
+      "end": 175.29,
+      "en": "Imagine that you are taking an open book exam.",
+      "zh": "想像你正在參加開書考試。"
+    },
+    {
+      "start": 175.53,
+      "end": 183.37,
+      "en": "In this type of exam, you can use textbooks, notes and other materials in order to find the answer to questions.",
+      "zh": "這種考試可以使用教科書、筆記與其他材料，尋找問題的答案。"
+    },
+    {
+      "start": 183.57,
+      "end": 189.57,
+      "en": "Here you can see that you are taking open book exam and you can retrieving information from the open books.",
+      "zh": "這裡可以看到，開書考試中能從書本檢索資訊。"
+    },
+    {
+      "start": 189.77,
+      "end": 194.25,
+      "en": "So we can say that the workflow is similar with the open book exam.",
+      "zh": "因此，RAG 流程就像開書考試。"
+    },
+    {
+      "start": 194.45,
+      "end": 201.13,
+      "en": "That means instead of the model solely relying on what it has memorized, like a student in a closed",
+      "zh": "模型不再只依靠背過的內容，像參加閉書考試的學生，"
+    },
+    {
+      "start": 201.13,
+      "end": 208.41,
+      "en": "book exam, it can look up the relevant information in real time, just like how you would prefer to your textbook.",
+      "zh": "而能即時查找相關資訊，就像考試時翻閱教科書。"
+    },
+    {
+      "start": 208.45,
+      "end": 214.89,
+      "en": "During the open book exam and this retrieval information makes the AI answer much more reliable and",
+      "zh": "在開書考試中查得的資訊，能讓 AI 的答案更可靠、"
+    },
+    {
+      "start": 214.89,
+      "end": 221.97,
+      "en": "accurate, as it is not just guessing, but actually pulling in the most relevant and up to date information.",
+      "zh": "更準確，因為它不只是在猜測，而是實際取得最相關的最新資訊。"
+    }
+  ]
+}

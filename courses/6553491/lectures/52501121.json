@@ -1,0 +1,277 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52501121",
+  "title": "Register EmbeddingGenerator services in Catalog/Program.cs",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e0408c0e3b7caa589e5ab1ad3ef956b54efe5ad7cc65c5ac752e7ae9250deb67",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.88,
+      "en": "In this video we are going to register Embedding Generator Service in our catalog microservices Program.cs.",
+      "zh": "這堂課會在 Catalog 的 Program.cs 註冊嵌入向量產生器服務。"
+    },
+    {
+      "start": 7.32,
+      "end": 14.76,
+      "en": "As you remember that when we are explaining retrieval augmented generation, we use an embedding module from the GitHub modules and OpenAI.",
+      "zh": "先前說明 RAG 時，我們使用 GitHub Models 與 OpenAI 的嵌入模型。"
+    },
+    {
+      "start": 15.08,
+      "end": 20.08,
+      "en": "So this time we will also use text embedding trees from the GitHub models.",
+      "zh": "這次也使用 GitHub Models 的 text-embedding-3 模型。"
+    },
+    {
+      "start": 20.08,
+      "end": 24.6,
+      "en": "And this ensures high quality embeddings for typical e-commerce text data.",
+      "zh": "它能為一般電子商務文字資料產生高品質的嵌入向量。"
+    },
+    {
+      "start": 25.08,
+      "end": 27.32,
+      "en": "So why we are using embedding generator.",
+      "zh": "為什麼要使用嵌入向量產生器？"
+    },
+    {
+      "start": 27.52,
+      "end": 38.52,
+      "en": "By registering an embedding generator interface into program.cs of the catalog microservices, we can inject it anywhere in the microservices like in a catalog AI service.",
+      "zh": "在 Catalog 的 Program.cs 註冊介面後，就能在微服務任何位置注入，例如 Catalog AI 服務，"
+    },
+    {
+      "start": 38.64,
+      "end": 40.96,
+      "en": "In order to generate embeddings on demand.",
+      "zh": "以便按需要產生嵌入向量。"
+    },
+    {
+      "start": 41.32,
+      "end": 46.4,
+      "en": "So this time we will inject and generate embedding generator into catalog microservices.",
+      "zh": "這次也會在 Catalog 注入並使用嵌入向量產生器。"
+    },
+    {
+      "start": 46.64,
+      "end": 53.64,
+      "en": "For that purpose, please open the our application and go to the Catalog Microservices and open the Program.cs.",
+      "zh": "請開啟應用程式，進入 Catalog 的 Program.cs。"
+    },
+    {
+      "start": 54.08,
+      "end": 65.01,
+      "en": "As you can see that in this place we already add and register chat client from our OpenAI GPT five mini and using the OpenAI client and add the chat client into our programs.",
+      "zh": "這裡已透過 OpenAIClient，為 GPT-5 mini 加入並註冊聊天用戶端。"
+    },
+    {
+      "start": 65.01,
+      "end": 72.81,
+      "en": "Yes, but to be efficient, instead of creating multiple clients from scratch, we will create a single base OpenAI client object.",
+      "zh": "不過為了效率，不要每次從頭建立多個用戶端，而是建立單一基礎 OpenAIClient 物件。"
+    },
+    {
+      "start": 72.97,
+      "end": 78.33,
+      "en": "In here, you can see that that can serve as a foundation for both our AI services.",
+      "zh": "它可以作為這兩種 AI 服務的基礎。"
+    },
+    {
+      "start": 78.33,
+      "end": 87.45,
+      "en": "For that purpose, instead of using any OpenAI client, I am going to come here and create a new OpenAI client for a single OpenAI client.",
+      "zh": "因此改成先建立一個共用的 OpenAIClient，"
+    },
+    {
+      "start": 87.45,
+      "end": 92.13,
+      "en": "And after that, I am going to change this line from naive to OpenAI client.",
+      "zh": "再把這一行由建立新物件，改為使用 OpenAIClient 變數。"
+    },
+    {
+      "start": 92.37,
+      "end": 98.25,
+      "en": "So as you can see that we use existing OpenAI client when creating a client interface.",
+      "zh": "可以看到，建立 IChatClient 時會使用現有的 OpenAIClient。"
+    },
+    {
+      "start": 98.45,
+      "end": 105.72999999999999,
+      "en": "And at the same way, after creating a client, I am going to create embedding generator using the OpenAI",
+      "zh": "同樣地，建立聊天用戶端之後，再利用 OpenAI"
+    },
+    {
+      "start": 105.77000000000001,
+      "end": 115.00999999999999,
+      "en": "client and using the get embedding client method for passing the OpenAI slice text embedding tree small model as embedding generator.",
+      "zh": "Client 的 GetEmbeddingClient，傳入 OpenAI 的 text-embedding-3-small，轉為嵌入向量產生器。"
+    },
+    {
+      "start": 115.28999999999999,
+      "end": 120.13,
+      "en": "After creating embedding generator, it's the same way I am going to register in here.",
+      "zh": "建立之後，也以相同方式註冊。"
+    },
+    {
+      "start": 120.33,
+      "end": 128.94,
+      "en": "As you can see that we register chat client and just after that I'm going to register embedding generator using the ad embedding generator extension method.",
+      "zh": "這裡先註冊聊天用戶端，緊接著用 AddEmbeddingGenerator 註冊嵌入向量產生器。"
+    },
+    {
+      "start": 129.22,
+      "end": 130.22,
+      "en": "So that's it.",
+      "zh": "這樣就完成了。"
+    },
+    {
+      "start": 130.22,
+      "end": 132.06,
+      "en": "Let me explain from the scratch.",
+      "zh": "再從頭說明一次。"
+    },
+    {
+      "start": 132.1,
+      "end": 135.7,
+      "en": "Basically we are creating OpenAI client object.",
+      "zh": "首先建立 OpenAIClient 物件，"
+    },
+    {
+      "start": 135.7,
+      "end": 139.9,
+      "en": "And this object is the base for generating chat or embedding services.",
+      "zh": "它是聊天與嵌入向量服務的共用基礎。"
+    },
+    {
+      "start": 140.14,
+      "end": 146.82,
+      "en": "And after that we create chat client interface using the get chat client and chat client methods to",
+      "zh": "接著透過 GetChatClient 與 AsChatClient，建立聊天用戶端介面。"
+    },
+    {
+      "start": 146.86,
+      "end": 157.82,
+      "en": "make it similar for embedding generator I am going to make this variable and after that we have created chat client using these methods and interface for the GPT interactions.",
+      "zh": "為了與嵌入向量產生器一致，先把它存成變數；這些方法建立了與 GPT 互動的介面。"
+    },
+    {
+      "start": 157.82,
+      "end": 159.62,
+      "en": "This is for the chat operations.",
+      "zh": "這部分負責聊天操作。"
+    },
+    {
+      "start": 159.78,
+      "end": 161.9,
+      "en": "And here you can see embedding generator.",
+      "zh": "這裡則是嵌入向量產生器。"
+    },
+    {
+      "start": 161.9,
+      "end": 171.86,
+      "en": "We have created embedding generator with using Get embedding client and embedding generator methods and these for embedding interface for text based embeddings.",
+      "zh": "透過 GetEmbeddingClient 與 AsEmbeddingGenerator，建立文字嵌入向量的介面。"
+    },
+    {
+      "start": 172.06,
+      "end": 179.02,
+      "en": "So after that we basically register these chat and embedding generator with using special extension method.",
+      "zh": "接著用專用擴充方法註冊聊天用戶端與嵌入向量產生器。"
+    },
+    {
+      "start": 179.02,
+      "end": 185.94,
+      "en": "So that means these two extension methods add the respective client objects into the dependency injection container.",
+      "zh": "這兩個方法會將對應用戶端物件加入相依性注入容器。"
+    },
+    {
+      "start": 186.18,
+      "end": 193.63,
+      "en": "By this way we can inject embedding generator or I chat client interface in any service in the catalog microservices.",
+      "zh": "如此便能在 Catalog 的任何服務，注入嵌入向量產生器或 IChatClient。"
+    },
+    {
+      "start": 193.99,
+      "end": 197.63,
+      "en": "And lastly, as you remember that we have quadrant operation.",
+      "zh": "最後，記得還有 Qdrant 操作。"
+    },
+    {
+      "start": 197.63,
+      "end": 201.35,
+      "en": "And these lines are for referencing the quadrant as the vector database.",
+      "zh": "這些程式碼會參照 Qdrant 作為向量資料庫。"
+    },
+    {
+      "start": 201.55,
+      "end": 205.99,
+      "en": "And this pairs perfectly with the generate embeddings for a semantic search pipeline.",
+      "zh": "它與嵌入向量產生器搭配，就能形成語意搜尋管線。"
+    },
+    {
+      "start": 206.31,
+      "end": 209.67000000000002,
+      "en": "So as a summary we can say that we have three parts.",
+      "zh": "總結來說，這裡有三部分。"
+    },
+    {
+      "start": 209.79,
+      "end": 213.79,
+      "en": "The first part is we basically create our client interface.",
+      "zh": "第一部分建立聊天用戶端介面，"
+    },
+    {
+      "start": 213.79,
+      "end": 221.19,
+      "en": "We can call this as a communicator, which we can use for other intelligent features and other that we have a embeddings.",
+      "zh": "可以稱為溝通者，用來實作其他智慧功能；接著還有嵌入向量。"
+    },
+    {
+      "start": 221.19,
+      "end": 225.99,
+      "en": "The second part is our embedding generator that we can call converter.",
+      "zh": "第二部分是嵌入向量產生器，可稱為轉換器。"
+    },
+    {
+      "start": 226.19,
+      "end": 230.82999999999998,
+      "en": "It is responsible for turning our product into the meaningful vectors.",
+      "zh": "它負責將產品轉成有意義的向量。"
+    },
+    {
+      "start": 231.07,
+      "end": 235.19,
+      "en": "And the last part is quadrant vector database or quadrant collection.",
+      "zh": "最後是 Qdrant 向量資料庫或集合。"
+    },
+    {
+      "start": 235.43,
+      "end": 236.91,
+      "en": "This is our database.",
+      "zh": "它就是資料庫，"
+    },
+    {
+      "start": 236.91,
+      "end": 241.91,
+      "en": "It will take those vectors from the generator and store them for the fast retrieval.",
+      "zh": "接收產生器輸出的向量，儲存後供快速擷取。"
+    },
+    {
+      "start": 242.23,
+      "end": 248.75,
+      "en": "All of these three services can be now injected in the product, AI services or any other class in our catalog.",
+      "zh": "現在這三項服務都能注入 ProductAIService，或 Catalog 中的其他類別，"
+    },
+    {
+      "start": 248.75,
+      "end": 253.79,
+      "en": "Microservices giving us all the tools that we need to complete our AI features.",
+      "zh": "讓我們備齊完成 AI 功能的所有工具。"
+    }
+  ]
+}

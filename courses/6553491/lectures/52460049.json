@@ -1,0 +1,361 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52460049",
+  "title": "Develop ProductEndpoints Support Query Endpoint for Chat Q&A",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9ea6c2cc973056d6961264d24fabea134baac2b13059acf92381d9170dc2aa53",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 8.12,
+      "en": "In this video, we are going to create a support endpoint from our catalog microservices into our product endpoint class.",
+      "zh": "這堂課會在 Catalog 微服務的 ProductEndpoints 類別建立客服端點。"
+    },
+    {
+      "start": 8.32,
+      "end": 18.6,
+      "en": "And this endpoint injects the product AI search service, which handles the AI chat logic, to return relevant answers to the user questions about campaign products.",
+      "zh": "這個端點注入處理 AI 聊天邏輯的產品 AI 服務，回答使用者的露營用品問題。"
+    },
+    {
+      "start": 18.72,
+      "end": 27.28,
+      "en": "For that purpose, please open the Visual Studio solution and go to the Catalog Microservices and focus on our endpoints folder.",
+      "zh": "請開啟 Visual Studio 方案，進入 Catalog 微服務的 endpoints 資料夾。"
+    },
+    {
+      "start": 27.44,
+      "end": 36.44,
+      "en": "If you look at the Product Endpoints class, you can see that most of our existing product endpoints resolve around Crud operations for product data.",
+      "zh": "ProductEndpoints 目前大多是產品資料的 CRUD 操作。"
+    },
+    {
+      "start": 36.68,
+      "end": 44.4,
+      "en": "Now we are going to add a new Map.get operation to root that handle support queries via the product AI services.",
+      "zh": "現在加入新的 MapGet 路由，透過 ProductAIService 處理客服查詢。"
+    },
+    {
+      "start": 44.6,
+      "end": 52.88,
+      "en": "So this is a simple gate based approach for demonstration through in real scenarios we might use post or add body parameters.",
+      "zh": "示範使用簡單的 GET；實際情境可能會採用 POST，或加入本文參數。"
+    },
+    {
+      "start": 52.88,
+      "end": 58.72,
+      "en": "So now I am going to go at the end of this method which is our basically defining map.",
+      "zh": "到目前這個定義 Map"
+    },
+    {
+      "start": 58.72,
+      "end": 60.44,
+      "en": "Product endpoints come here.",
+      "zh": "Product Endpoints 的方法最後。"
+    },
+    {
+      "start": 60.72,
+      "end": 68.71000000000001,
+      "en": "And at this point I am going to develop a support chat endpoint with defining Minimal API endpoints.",
+      "zh": "接著以 Minimal API 定義客服聊天端點。"
+    },
+    {
+      "start": 68.71000000000001,
+      "end": 73.43,
+      "en": "Here you can see that I have added the support chat with using the grouped map.",
+      "zh": "這裡透過群組的 Map"
+    },
+    {
+      "start": 73.43,
+      "end": 79.95,
+      "en": "Get operation to exposing HTTP get operation for this endpoint, which is the slash support slash query.",
+      "zh": "Get 公開 HTTP GET，端點是 /support/{query}。"
+    },
+    {
+      "start": 80.27,
+      "end": 82.91,
+      "en": "And after that you can see an implementation method.",
+      "zh": "接著可以看到實作方法。"
+    },
+    {
+      "start": 82.91,
+      "end": 85.63,
+      "en": "In here we basically have two parameters.",
+      "zh": "這裡基本上有兩個參數。"
+    },
+    {
+      "start": 85.63,
+      "end": 89.63,
+      "en": "The first parameter is query which comes from the user query.",
+      "zh": "第一個 query 來自使用者查詢。"
+    },
+    {
+      "start": 89.91,
+      "end": 97.43,
+      "en": "And the second parameter is product AI services that we inject automatically with using the built in dependency injection.",
+      "zh": "第二個是透過內建相依性注入，自動注入的 ProductAIService。"
+    },
+    {
+      "start": 97.43,
+      "end": 108.71000000000001,
+      "en": "And after that we use these services in order to invoke support async method with passing the query to get response from the LM and returning the response to the our end user.",
+      "zh": "接著將 query 傳給服務的 SupportAsync，取得 LLM 回應，再傳回給使用者。"
+    },
+    {
+      "start": 108.95,
+      "end": 115.63,
+      "en": "And of course give the name as a support and produce 200 okay response for this endpoint and map get operations.",
+      "zh": "同時將端點名稱設為 Support，宣告產生 200 OK 回應。"
+    },
+    {
+      "start": 115.99000000000001,
+      "end": 124.31,
+      "en": "So we call our service start support async method with a query parameter and return the AI generated string as a okay response.",
+      "zh": "也就是呼叫服務的 SupportAsync，傳入 query，再將 AI 產生的字串作為 OK 回應。"
+    },
+    {
+      "start": 124.55,
+      "end": 130.75,
+      "en": "If you go to the support async, you can remember the user query with combining the system prompt and",
+      "zh": "回到 SupportAsync，可以看到使用者查詢結合系統提示詞，"
+    },
+    {
+      "start": 130.75,
+      "end": 139.86,
+      "en": "creating a chat history and sending the LM in order to get response as a chat window, and the AI's reply returned to the client application.",
+      "zh": "建立聊天歷程並傳給 LLM，將 AI 回答傳回用戶端。"
+    },
+    {
+      "start": 140.06,
+      "end": 150.82,
+      "en": "So if you remember our system prompt, if the question is off topic from the campaign, the system prompt instruct the AI to respond with I only answer outdoor camping product questions.",
+      "zh": "記得系統提示詞規定，若問題與露營無關，就回答「我只回答戶外露營用品的問題」。"
+    },
+    {
+      "start": 151.18,
+      "end": 162.57999999999998,
+      "en": "So after exposing our support endpoint into our products endpoint class, the next thing is I'm going to add a catalog http for replicating http get operation.",
+      "zh": "將客服端點加入 ProductEndpoints 後，接著在 Catalog HTTP 檔模擬 HTTP GET。"
+    },
+    {
+      "start": 162.82,
+      "end": 169.74,
+      "en": "So now I'm going to come to our catalog HTTP that you can see that we call all http Crud operations",
+      "zh": "開啟 Catalog HTTP，可以看到所有 HTTP CRUD 操作"
+    },
+    {
+      "start": 169.74,
+      "end": 175.02,
+      "en": "from HTTP file in order to simulate HTTP request operations.",
+      "zh": "都能在 HTTP 檔中模擬請求。"
+    },
+    {
+      "start": 175.1,
+      "end": 180.66,
+      "en": "So come at the end of this file and I am going to come here and write support AI.",
+      "zh": "到檔案最後，加入 Support AI。"
+    },
+    {
+      "start": 180.98,
+      "end": 183.14,
+      "en": "And we are going to expose HTTP.",
+      "zh": "這裡要送出 HTTP"
+    },
+    {
+      "start": 183.18,
+      "end": 185.02,
+      "en": "Get to catalog host address.",
+      "zh": "GET 到 Catalog 主機位址。"
+    },
+    {
+      "start": 185.14,
+      "end": 188.3,
+      "en": "And this will be continue products slash support.",
+      "zh": "後面接上 products/support。"
+    },
+    {
+      "start": 188.3,
+      "end": 190.22,
+      "en": "And this is our user query.",
+      "zh": "這裡則是使用者查詢，"
+    },
+    {
+      "start": 190.26,
+      "end": 192.14,
+      "en": "Offer me one outdoor activity.",
+      "zh": "「推薦一個戶外活動給我」。"
+    },
+    {
+      "start": 192.66,
+      "end": 197.82,
+      "en": "The next thing is we are going to run the application and test our HTTP get operation.",
+      "zh": "接著執行應用程式，測試 HTTP GET。"
+    },
+    {
+      "start": 197.86,
+      "end": 204.98,
+      "en": "Okay now let's run our dotnet aspire application, right click the post and set a startup project and run this application.",
+      "zh": "在 AppHost 上按右鍵，設為啟始專案，執行 .NET Aspire 應用程式。"
+    },
+    {
+      "start": 205.18,
+      "end": 209.54,
+      "en": "And make sure that before running application, your Docker desktop is up and running.",
+      "zh": "執行前請確認 Docker Desktop 已啟動。"
+    },
+    {
+      "start": 210.02,
+      "end": 213.98,
+      "en": "So after that, we can access our dotnet aspire dashboard.",
+      "zh": "接著能開啟 .NET Aspire 儀表板。"
+    },
+    {
+      "start": 214.02,
+      "end": 222.3,
+      "en": "Here you can see our dashboard is opening and this will be activating backing services microservices and our client application.",
+      "zh": "儀表板會啟動支援服務、微服務與用戶端。"
+    },
+    {
+      "start": 222.62,
+      "end": 222.94,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 222.98,
+      "end": 226.78,
+      "en": "Now our application and our all services is running successfully.",
+      "zh": "目前應用程式與所有服務都已順利執行。"
+    },
+    {
+      "start": 226.94,
+      "end": 233.02,
+      "en": "So at this point I am going to open go back our solution which is our microservices.",
+      "zh": "回到微服務方案，"
+    },
+    {
+      "start": 233.06,
+      "end": 234.54,
+      "en": "Go to catalog microservices.",
+      "zh": "開啟 Catalog 微服務，"
+    },
+    {
+      "start": 234.54,
+      "end": 236.42000000000002,
+      "en": "Go to the catalog HTTP file.",
+      "zh": "再開啟 Catalog HTTP 檔。"
+    },
+    {
+      "start": 236.62,
+      "end": 241.94,
+      "en": "So in this window I'm going to send HTTP get request by clicking this button.",
+      "zh": "在這個視窗按下按鈕，傳送 HTTP GET。"
+    },
+    {
+      "start": 242.22,
+      "end": 250.5,
+      "en": "So this will be send request to our support async method with integrating LM and expecting a meaningful",
+      "zh": "請求會送到 SupportAsync，與 LLM 整合，期待取得"
+    },
+    {
+      "start": 250.5,
+      "end": 255.54,
+      "en": "response from the LM about our product recommendations.",
+      "zh": "有意義的產品推薦回應。"
+    },
+    {
+      "start": 255.54,
+      "end": 259.42,
+      "en": "As you can see that we get response from the LM quick campaign idea.",
+      "zh": "可以看到 LLM 回覆了一個簡短的露營點子。"
+    },
+    {
+      "start": 259.46,
+      "end": 264.86,
+      "en": "We can 3D and you can see flash promoting essentials campers.",
+      "zh": "我們可以閱讀內容，這裡提到露營必需品（原字幕部分內容不清）。"
+    },
+    {
+      "start": 264.9,
+      "end": 267.41,
+      "en": "You can see more detailed answer.",
+      "zh": "可以看到更詳細的"
+    },
+    {
+      "start": 267.45,
+      "end": 268.85,
+      "en": "Reply from the LM.",
+      "zh": "LLM 回答。"
+    },
+    {
+      "start": 269.09,
+      "end": 273.40999999999997,
+      "en": "And we get successfully trigger our LM from the support async method.",
+      "zh": "透過 SupportAsync 成功觸發了 LLM。"
+    },
+    {
+      "start": 273.57,
+      "end": 280.01,
+      "en": "So as you can see that at the end of the message, the LM offering are one of the product, which is the campaign tent.",
+      "zh": "在訊息最後，LLM 推薦了其中一項產品，也就是露營帳篷。"
+    },
+    {
+      "start": 280.21,
+      "end": 288.09000000000003,
+      "en": "So now I am going to go back to our dashboard and go to the traces in order to show end to end request.",
+      "zh": "接著回到儀表板的 Traces，查看端到端請求。"
+    },
+    {
+      "start": 288.13,
+      "end": 300.13,
+      "en": "As you can see that we are hit the http get request to this endpoint from the catalog microservices and catalog microservices will be interact with the database and this will be sending request to the",
+      "zh": "這裡先以 HTTP GET 存取 Catalog 微服務的端點；Catalog 會與資料庫互動，再向"
+    },
+    {
+      "start": 300.17,
+      "end": 301.17,
+      "en": "GitHub models.",
+      "zh": "GitHub Models 傳送請求。"
+    },
+    {
+      "start": 301.17,
+      "end": 306.57,
+      "en": "This time we will send the request to the GPT five mini that you can see the details in here.",
+      "zh": "這次呼叫的是 GPT-5 mini，這裡能看到詳細資訊。"
+    },
+    {
+      "start": 306.61,
+      "end": 309.61,
+      "en": "Request method, server address and URL full.",
+      "zh": "包括請求方法、伺服器位址與完整 URL。"
+    },
+    {
+      "start": 309.85,
+      "end": 312.81,
+      "en": "And this is the implementation of the support async method.",
+      "zh": "這就是 SupportAsync 的實作。"
+    },
+    {
+      "start": 312.97,
+      "end": 323.77,
+      "en": "And also you can go back to our code and you can put a breakpoint product endpoint and also product AI services to step by step see how we can perform the support async method in here.",
+      "zh": "也能回到程式碼，在 ProductEndpoints 與 ProductAIService 設定中斷點，逐步查看 SupportAsync 如何執行。"
+    },
+    {
+      "start": 323.97,
+      "end": 329.57,
+      "en": "For now we have successfully integrated OpenAI GPT models from our application.",
+      "zh": "目前已成功從應用程式整合 OpenAI GPT 模型。"
+    },
+    {
+      "start": 329.61,
+      "end": 334.29,
+      "en": "Next, we are going to develop our UI operations with developing the chat component.",
+      "zh": "接下來開發聊天元件，完成 UI 操作。"
+    }
+  ]
+}

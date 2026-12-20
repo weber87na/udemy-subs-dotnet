@@ -1,0 +1,361 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52501129",
+  "title": "Develop ProductVector Domain Entity for Storing Vector Data",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ceb9cd5f7838e9b35e9150f10522b24f6068e469bc891a1fbb90b967ee8c9379",
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 6.68,
+      "en": "In this video we are going to develop product vector domain entity for storing vector data.",
+      "zh": "這堂課會開發 ProductVector 領域實體，儲存向量資料。"
+    },
+    {
+      "start": 7,
+      "end": 10.88,
+      "en": "So we will create a product vector class in our catalog microservices.",
+      "zh": "在 Catalog 微服務建立 ProductVector 類別。"
+    },
+    {
+      "start": 11.12,
+      "end": 17.72,
+      "en": "And the goal is to store embedding data for each product, enabling advanced semantic or vector based search.",
+      "zh": "目標是儲存每個產品的嵌入向量，支援進階的語意或向量搜尋。"
+    },
+    {
+      "start": 17.96,
+      "end": 26.36,
+      "en": "Before we jump into the code for this class, let's quickly look at our overall plan for building the entire semantic search operation.",
+      "zh": "動手寫類別前，先快速看看整個語意搜尋的實作計畫。"
+    },
+    {
+      "start": 26.6,
+      "end": 30.12,
+      "en": "We will be working our way through the layers of the application.",
+      "zh": "我們會依應用程式各層逐步完成。"
+    },
+    {
+      "start": 30.28,
+      "end": 36.08,
+      "en": "That means we follow an layer architecture for each microservices and in the catalog microservices.",
+      "zh": "每個微服務採用分層架構，在 Catalog 中，"
+    },
+    {
+      "start": 36.12,
+      "end": 38.52,
+      "en": "We always start from the models layer.",
+      "zh": "一律從模型層開始。"
+    },
+    {
+      "start": 38.76,
+      "end": 46.48,
+      "en": "So this layer stores our domain entities, and the newly created product vector class should be under the models folder.",
+      "zh": "這層保存領域實體，新的 ProductVector 類別也要放在 models 資料夾，"
+    },
+    {
+      "start": 46.64,
+      "end": 48.8,
+      "en": "In order to store vector embeddings.",
+      "zh": "用來儲存嵌入向量。"
+    },
+    {
+      "start": 49.12,
+      "end": 53.24,
+      "en": "And after that we have a business services layer under the services folder.",
+      "zh": "接著是 services 資料夾中的商務服務層。"
+    },
+    {
+      "start": 53.48,
+      "end": 57.56,
+      "en": "This will handle the actual searching keyword or semantic search.",
+      "zh": "它負責實際的關鍵字或語意搜尋。"
+    },
+    {
+      "start": 57.76,
+      "end": 64.92,
+      "en": "We will write the logic to generate embedding and search under the services folder and mostly using the product AI services.",
+      "zh": "我們會在 services，主要是 ProductAIService，撰寫產生嵌入向量與搜尋的邏輯。"
+    },
+    {
+      "start": 65.16,
+      "end": 71.64,
+      "en": "And after the business service layer, we have a presentation layer representing in the endpoints folder.",
+      "zh": "商務服務層之後，是 endpoints 所代表的呈現層。"
+    },
+    {
+      "start": 71.84,
+      "end": 81.2,
+      "en": "If you expand endpoint folder, you can see that we will expose that logic as a minimal API routes in the product endpoint class for catalog microservices.",
+      "zh": "展開資料夾，就會在 ProductEndpoints 中透過 Minimal API 路由，公開 Catalog 的邏輯。"
+    },
+    {
+      "start": 81.52,
+      "end": 84.92,
+      "en": "And lastly, we have a client application under the front end.",
+      "zh": "最後是前端用戶端。"
+    },
+    {
+      "start": 85.08,
+      "end": 92.6,
+      "en": "In this front end client web application, we will develop a Blazor page with a checkbox toggling AI or normal search.",
+      "zh": "在這個 Web 用戶端會建立 Blazor 頁面，用核取方塊切換 AI 與一般搜尋。"
+    },
+    {
+      "start": 92.84,
+      "end": 97.16,
+      "en": "Now let's focus on our models layer which is our domain layer.",
+      "zh": "現在聚焦模型層，也就是領域層。"
+    },
+    {
+      "start": 97.32,
+      "end": 100.84,
+      "en": "And we will create product vector class under the models folder.",
+      "zh": "在 models 建立 ProductVector。"
+    },
+    {
+      "start": 101.08,
+      "end": 105.64,
+      "en": "So for that purpose please come to the models folder and add new item.",
+      "zh": "因此進入 models，新增項目，"
+    },
+    {
+      "start": 105.64,
+      "end": 107.6,
+      "en": "Which name is product vector.",
+      "zh": "命名為 ProductVector。"
+    },
+    {
+      "start": 108.08,
+      "end": 111.96000000000001,
+      "en": "So after that I am going to develop this domain entity class.",
+      "zh": "接著實作這個領域實體類別，"
+    },
+    {
+      "start": 111.96000000000001,
+      "end": 114.52000000000001,
+      "en": "And after that I will explain one by one.",
+      "zh": "再逐項說明。"
+    },
+    {
+      "start": 114.68,
+      "end": 115.96000000000001,
+      "en": "Let me develop first.",
+      "zh": "先完成實作。"
+    },
+    {
+      "start": 116.68,
+      "end": 117.4,
+      "en": "Come here.",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 117.4,
+      "end": 123.92,
+      "en": "First of all, as you can see that you have familiar attributes from the Microsoft Extensions vector data library.",
+      "zh": "首先，這些是熟悉的 Microsoft.Extensions.VectorData 屬性標註。"
+    },
+    {
+      "start": 124.16,
+      "end": 131.41,
+      "en": "These are the vectors for key vector store data and vector store vector attributes, and these tell",
+      "zh": "包括 VectorStoreKey、VectorStoreData 與 VectorStoreVector，告訴"
+    },
+    {
+      "start": 131.41,
+      "end": 136.65,
+      "en": "the library how to map our C sharp object to a record type in the vector database.",
+      "zh": "程式庫如何將 C# 物件對應到向量資料庫的記錄型別。"
+    },
+    {
+      "start": 137.01,
+      "end": 138.85,
+      "en": "So let me explain one by one.",
+      "zh": "逐一說明。"
+    },
+    {
+      "start": 138.89,
+      "end": 141.29,
+      "en": "The first one is our vector store key.",
+      "zh": "第一個是 VectorStoreKey。"
+    },
+    {
+      "start": 141.49,
+      "end": 146.45,
+      "en": "This vector store key attribute indicates the primary key for the vector records.",
+      "zh": "它標示向量記錄的主索引鍵。"
+    },
+    {
+      "start": 146.73,
+      "end": 154.69,
+      "en": "And the second one is vector store data marks properties for storage in the vector record, but not the vector field.",
+      "zh": "第二個 VectorStoreData 標示儲存在記錄中的一般資料屬性，不是向量欄位。"
+    },
+    {
+      "start": 154.97,
+      "end": 161.17000000000002,
+      "en": "And after that we have a vector store vector attribute that you can see in the last property.",
+      "zh": "最後一個屬性上有 VectorStoreVector，"
+    },
+    {
+      "start": 161.49,
+      "end": 163.37,
+      "en": "And this attribute signals.",
+      "zh": "這個標註表示"
+    },
+    {
+      "start": 163.37,
+      "end": 166.73,
+      "en": "This property holds the actual embedding array.",
+      "zh": "該屬性保存實際的嵌入陣列。"
+    },
+    {
+      "start": 167.01,
+      "end": 170.89,
+      "en": "And you can see the size as a 5436.",
+      "zh": "這裡的大小原字幕作 5436（後文明確說明為 1536）。"
+    },
+    {
+      "start": 171.13,
+      "end": 176.73,
+      "en": "And it is using the cosine similarity for surging our vector operations.",
+      "zh": "並使用餘弦相似度進行向量搜尋。"
+    },
+    {
+      "start": 176.97,
+      "end": 182.29,
+      "en": "So this is our important property that we have mapped for the vector store vector.",
+      "zh": "這就是對應 VectorStoreVector 的重要屬性。"
+    },
+    {
+      "start": 182.73,
+      "end": 190.45,
+      "en": "So now let me explain some of the critical implementation detail you must get right for this to work with the quadrant and OpenAI.",
+      "zh": "接著說明幾項搭配 Qdrant 與 OpenAI 時，必須正確處理的實作細節。"
+    },
+    {
+      "start": 190.81,
+      "end": 192.45,
+      "en": "The first one is the key type.",
+      "zh": "首先是索引鍵型別。"
+    },
+    {
+      "start": 192.65,
+      "end": 195.61,
+      "en": "You can see that we use oolong as a key type.",
+      "zh": "這裡使用 ulong。"
+    },
+    {
+      "start": 195.85,
+      "end": 205.17000000000002,
+      "en": "Quadrant requires it is unique record identifier to be either a grid or an unsigned 64 bit integer, which is a ulong in C sharp.",
+      "zh": "Qdrant 的唯一記錄識別碼必須是 GUID 或無號 64 位元整數，也就是 C# 的 ulong。"
+    },
+    {
+      "start": 205.37,
+      "end": 216.77,
+      "en": "We can't use a regular integer, so we have defined our ID as oolong in order to match these requirements with the quadrant, and the second important case is vector dimensions.",
+      "zh": "不能使用一般 int，所以 ID 定義為 ulong，以符合 Qdrant 要求。第二個重點是向量維度。"
+    },
+    {
+      "start": 216.81,
+      "end": 228.25,
+      "en": "As you can see that we use vector store vector attributes under the vector property and dimensions is 1536 and the OpenAI embedding model we are using text.",
+      "zh": "在 Vector 屬性上使用 VectorStoreVector，維度設為 1536，因為所用的 OpenAI"
+    },
+    {
+      "start": 228.29,
+      "end": 234.41,
+      "en": "Embedding three small produces vectors with exactly 1536 dimensions.",
+      "zh": "嵌入模型 text-embedding-3-small，正好會產生 1536 維向量。"
+    },
+    {
+      "start": 234.61,
+      "end": 241.69,
+      "en": "This number must match perfectly in our attribute, otherwise we will get an exception about these dimensions.",
+      "zh": "標註中的數字必須完全一致，否則會出現維度相關例外。"
+    },
+    {
+      "start": 242.25,
+      "end": 245.49,
+      "en": "And another important consideration is price type.",
+      "zh": "另一個重要考量是價格型別。"
+    },
+    {
+      "start": 245.53,
+      "end": 250.58,
+      "en": "We use public table price or original product entity in the eShop database.",
+      "zh": "這裡使用 public double Price；原本 EShop 資料庫中的 Product 實體，"
+    },
+    {
+      "start": 250.58,
+      "end": 254.5,
+      "en": "Use a decimal for price, which is best for financial accuracy.",
+      "zh": "Price 是 decimal，較適合金融精確度。"
+    },
+    {
+      "start": 254.7,
+      "end": 261.02,
+      "en": "However, many vector databases, including the quadrant, are optimized for standard floating point numbers.",
+      "zh": "然而包括 Qdrant 在內的許多向量資料庫，都針對標準浮點數最佳化。"
+    },
+    {
+      "start": 261.22,
+      "end": 264.46,
+      "en": "So in our product vector model we are using a double.",
+      "zh": "因此 ProductVector 使用 double。"
+    },
+    {
+      "start": 264.62,
+      "end": 270.58,
+      "en": "We will simplify handle the conversion from decimal to double when we create these objects later.",
+      "zh": "稍後建立物件時，會把 decimal 轉為 double。"
+    },
+    {
+      "start": 270.58,
+      "end": 274.26,
+      "en": "So please use double for the price related conversations.",
+      "zh": "所以價格相關的轉換請使用 double。"
+    },
+    {
+      "start": 274.46,
+      "end": 278.98,
+      "en": "So as you can see that we have developed our product vector class under the models.",
+      "zh": "現在已在 models 完成 ProductVector。"
+    },
+    {
+      "start": 278.98,
+      "end": 283.74,
+      "en": "So the key architectural question is why we are creating a new product vector class.",
+      "zh": "架構上的關鍵問題是，為什麼要建立新的 ProductVector，"
+    },
+    {
+      "start": 283.74,
+      "end": 288.42,
+      "en": "Instead of using just adding the vector attributes under the product entity.",
+      "zh": "而不直接在 Product 實體加入向量標註？"
+    },
+    {
+      "start": 288.74,
+      "end": 299.46,
+      "en": "So the answer is loosely coupling our product entity is shared with other microservices like basket microservices, which don't need to know anything about AI or embeddings.",
+      "zh": "答案是降低耦合。Product 會與 Basket 等其他微服務共用，而它們不需要了解 AI 或嵌入向量。"
+    },
+    {
+      "start": 299.62,
+      "end": 306.98,
+      "en": "By creating a separate and dedicated product vector class, we keep all of our AI concerns cleanly isolated",
+      "zh": "建立獨立專用的 ProductVector，就能把所有 AI 相關事項"
+    },
+    {
+      "start": 306.98,
+      "end": 311.9,
+      "en": "within the catalog microservices and making our entire system easier to maintain.",
+      "zh": "隔離在 Catalog 微服務中，讓整個系統更容易維護。"
+    }
+  ]
+}

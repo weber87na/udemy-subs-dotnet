@@ -1,0 +1,517 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52501111",
+  "title": "Add Qdrant Vector Database into .NET Aspire Distributed Environment (Hosting)",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c2485211982b123c87f793c27830e4baba58f8b0a6d97b02be6a472f1acdaefc",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 4.16,
+      "en": "In this video we are going to start semantic search operations.",
+      "zh": "這堂課開始實作語意搜尋。"
+    },
+    {
+      "start": 4.52,
+      "end": 9.48,
+      "en": "We will add quadrant vector database into dotnet sphere distributed environment.",
+      "zh": "我們會在 .NET Aspire 分散式環境加入 Qdrant 向量資料庫。"
+    },
+    {
+      "start": 9.76,
+      "end": 15.16,
+      "en": "We are going to upgrade our application by integrating the quadrant vector database.",
+      "zh": "透過整合 Qdrant，升級應用程式。"
+    },
+    {
+      "start": 15.48,
+      "end": 22.32,
+      "en": "You will learn how to use The.net sphere hosting libraries to add a quadrant container into our distributed",
+      "zh": "你會學到使用 .NET Aspire 裝載程式庫，把 Qdrant 容器加入分散式"
+    },
+    {
+      "start": 22.32,
+      "end": 34.08,
+      "en": "environment, configure it for data persistence and connect it to our catalog microservices all with just a few lines of declarative code in our ethos for dotnet aspired projects.",
+      "zh": "環境，設定資料持續保存，再連接到 Catalog 微服務；只需在 AppHost 寫幾行宣告式程式碼。"
+    },
+    {
+      "start": 34.36,
+      "end": 37.52,
+      "en": "So let me start with the why we are using quadrant.",
+      "zh": "先說明為什麼使用 Qdrant。"
+    },
+    {
+      "start": 37.76,
+      "end": 45.28,
+      "en": "So quadrant is a vector search engine perfect for storing embedding from text, images or other high dimensional data.",
+      "zh": "Qdrant 是向量搜尋引擎，適合儲存文字、影像或其他高維資料的嵌入向量。"
+    },
+    {
+      "start": 45.64,
+      "end": 53.12,
+      "en": "It enables semantic searches, and it is straightforward to set up in dotnet sphere with the SP hosting quadrant package.",
+      "zh": "它支援語意搜尋，透過 Aspire.Hosting.Qdrant，也很容易在 .NET Aspire 設定。"
+    },
+    {
+      "start": 53.64,
+      "end": 60.88,
+      "en": "So as you remember, that dotnet sphere is a framework that simplifies how you host and manage microservices,",
+      "zh": "記得 .NET Aspire 能簡化微服務的裝載與管理，"
+    },
+    {
+      "start": 60.88,
+      "end": 66.71,
+      "en": "particularly around environment variables, connection strings, and container orchestration.",
+      "zh": "尤其是環境變數、連接字串與容器協調。"
+    },
+    {
+      "start": 66.91,
+      "end": 76.75,
+      "en": "By referencing the quadrant in spire, we can share environment variables and ensure the vector database is fully up before a dependent microservice starts.",
+      "zh": "在 Aspire 參照 Qdrant，就能分享環境變數，並確保向量資料庫準備好後才啟動相依微服務。"
+    },
+    {
+      "start": 77.15,
+      "end": 81.78999999999999,
+      "en": "So let me start with installing the dotnet spire hosting quadrant package.",
+      "zh": "先安裝 Aspire.Hosting.Qdrant 套件。"
+    },
+    {
+      "start": 81.95,
+      "end": 88.03,
+      "en": "So the first step is to teach Our.net spire efforts how to speak with the Quadrant vector database.",
+      "zh": "第一步讓 .NET Aspire AppHost 知道如何使用 Qdrant。"
+    },
+    {
+      "start": 88.23,
+      "end": 95.27000000000001,
+      "en": "For that purpose, if you click the link on the slide, go to the integrations for dotnet spire and go to the quadrant integration.",
+      "zh": "點選投影片連結，前往 .NET Aspire 整合文件，再進入 Qdrant 整合。"
+    },
+    {
+      "start": 95.27000000000001,
+      "end": 102.71000000000001,
+      "en": "You can access the how to install hosting and client integration to integrate spire with the Quadrant Vector database.",
+      "zh": "這裡說明如何安裝裝載與用戶端整合，讓 Aspire 整合 Qdrant。"
+    },
+    {
+      "start": 102.91,
+      "end": 111.87,
+      "en": "If you scroll down, you can go to the Hosting Integrations and Quadrant Hosting Integration requiring this package, which is the Spire Hosting quadrant.",
+      "zh": "往下到 Hosting Integrations，Qdrant 裝載整合需要 Aspire.Hosting.Qdrant 套件。"
+    },
+    {
+      "start": 111.91,
+      "end": 122.83,
+      "en": "This package contains all the logic that tells spire how to pull the correct quadrant Docker image, how to start it with the right configuration, and how to generate the necessary connection strings",
+      "zh": "這個套件提供邏輯，告訴 Aspire 如何下載正確的 Qdrant Docker 映像、用正確設定啟動，並產生其他服務所需的連接字串。"
+    },
+    {
+      "start": 122.83,
+      "end": 130.55,
+      "en": "for our other services after installing these packages, we can go to how we can add quadrant resource into our project.",
+      "zh": "安裝後，就能看看如何加入 Qdrant 資源。"
+    },
+    {
+      "start": 130.59,
+      "end": 134.83,
+      "en": "You can see that we will use quadrant extension method and give the name.",
+      "zh": "這裡使用 AddQdrant 擴充方法，指定名稱。"
+    },
+    {
+      "start": 135.07,
+      "end": 138.11,
+      "en": "And after that we can specify with lifetime and so on.",
+      "zh": "之後也能指定生命週期等設定，"
+    },
+    {
+      "start": 138.15,
+      "end": 142.59,
+      "en": "In order to create quadrant resource into our dotnet aspire environment.",
+      "zh": "在 .NET Aspire 環境建立 Qdrant 資源。"
+    },
+    {
+      "start": 142.59,
+      "end": 149.59,
+      "en": "And after that we will add a reference into our microservices to communicate with microservice and quadrant vector databases.",
+      "zh": "再於微服務加入參照，讓微服務與 Qdrant 向量資料庫通訊。"
+    },
+    {
+      "start": 149.95,
+      "end": 156.95,
+      "en": "So please open our microservice solution and go to the Epos project under the aspire folder and go to dependencies.",
+      "zh": "開啟微服務方案，進入 Aspire 資料夾下的 AppHost，再到 Dependencies。"
+    },
+    {
+      "start": 156.95,
+      "end": 159.03,
+      "en": "Right click manage NuGet packages.",
+      "zh": "按右鍵，選 Manage NuGet Packages。"
+    },
+    {
+      "start": 159.23,
+      "end": 163.39,
+      "en": "We are going to install packages for our CI and hosting integration.",
+      "zh": "現在安裝 Qdrant 的裝載整合套件。"
+    },
+    {
+      "start": 163.59,
+      "end": 169.35,
+      "en": "If you write Aspire Hosting Quadrant, select this package and install under the host project.",
+      "zh": "搜尋 Aspire.Hosting.Qdrant，選取套件並安裝到 AppHost。"
+    },
+    {
+      "start": 173.39,
+      "end": 176.35,
+      "en": "After that, you can confirm from the Epos project file.",
+      "zh": "之後可查看 AppHost 專案檔確認。"
+    },
+    {
+      "start": 176.35,
+      "end": 180.39,
+      "en": "Come here and see that we have installed these backing services.",
+      "zh": "這裡列出已安裝的支援服務套件，"
+    },
+    {
+      "start": 180.39,
+      "end": 183.19,
+      "en": "And we have just installed quadrant hosting package.",
+      "zh": "也包含剛安裝的 Qdrant 裝載套件。"
+    },
+    {
+      "start": 183.31,
+      "end": 191.1,
+      "en": "And this library streamlines Hooking Quadrant into our distributed microservices after installing quadrant hosting packages.",
+      "zh": "這個程式庫能簡化 Qdrant 與分散式微服務的整合。"
+    },
+    {
+      "start": 191.14,
+      "end": 202.57999999999998,
+      "en": "The next step is we will go to the Program.cs and we will say the how to download and get the quadrant vector database as a backing services under our Distributed Application Architecture.",
+      "zh": "接著到 Program.cs，指定如何下載 Qdrant，將它作為分散式架構中的支援服務。"
+    },
+    {
+      "start": 202.86,
+      "end": 206.66,
+      "en": "For that purpose, open the Program.cs and go to the backing services.",
+      "zh": "開啟 Program.cs，找到支援服務區段。"
+    },
+    {
+      "start": 206.94,
+      "end": 210.82,
+      "en": "At the end of the backing services, I am going to add a new backing services.",
+      "zh": "在支援服務最後加入新的服務。"
+    },
+    {
+      "start": 210.82,
+      "end": 218.02,
+      "en": "In this case, this will be our vector database and we use at Quadrant Vector Database extension method.",
+      "zh": "這次是向量資料庫，使用加入 Qdrant 向量資料庫的擴充方法。"
+    },
+    {
+      "start": 218.26,
+      "end": 224.02,
+      "en": "And after that under the projects you can come here and see projects representing our microservices.",
+      "zh": "接著下方的 projects 代表各微服務。"
+    },
+    {
+      "start": 224.02,
+      "end": 227.1,
+      "en": "So we would like to interact with the catalog microservices.",
+      "zh": "我們希望與 Catalog 微服務互動。"
+    },
+    {
+      "start": 227.1,
+      "end": 234.26,
+      "en": "For that purpose I am going to add with reference and wait for for the vector database under the catalog microservices.",
+      "zh": "因此在 Catalog 加入向量資料庫的 WithReference 與 WaitFor。"
+    },
+    {
+      "start": 234.57999999999998,
+      "end": 236.57999999999998,
+      "en": "So let me explain from the start.",
+      "zh": "從頭說明一次。"
+    },
+    {
+      "start": 236.78,
+      "end": 240.86,
+      "en": "As you can see that we have two parts backing services and projects.",
+      "zh": "這裡分為支援服務與專案兩部分。"
+    },
+    {
+      "start": 241.02,
+      "end": 246.42,
+      "en": "Under the backing services we use builder dot add quadrant extension method.",
+      "zh": "在支援服務中呼叫 builder.AddQdrant。"
+    },
+    {
+      "start": 246.74,
+      "end": 252.74,
+      "en": "And this one line test aspired to find, download and run the official code run Docker container.",
+      "zh": "這一行會告訴 Aspire 尋找、下載並執行官方 Qdrant Docker 容器。"
+    },
+    {
+      "start": 252.9,
+      "end": 256.9,
+      "en": "We are giving it the friendly name, which is the vector db and tells the.",
+      "zh": "我們指定友善名稱 vectordb，告訴"
+    },
+    {
+      "start": 257.02,
+      "end": 267.38,
+      "en": "Net aspire to launch a quadrant container and also set up the environment variables like connectionstring, vector, db, and after that we use with data volume extension method.",
+      "zh": ".NET Aspire 啟動 Qdrant，並設定連接字串等環境變數，接著呼叫 WithDataVolume。"
+    },
+    {
+      "start": 267.58,
+      "end": 269.1,
+      "en": "This is crucial edition.",
+      "zh": "這項設定很重要。"
+    },
+    {
+      "start": 269.26,
+      "end": 273.58,
+      "en": "It tells the aspire to create a persistent data volume for our container.",
+      "zh": "它會告訴 Aspire 替容器建立持續保存資料的磁碟區。"
+    },
+    {
+      "start": 273.82,
+      "end": 281.3,
+      "en": "This means if we stop and restart our application, all of our vectorized product data in quadrant will still be there.",
+      "zh": "因此停止並重新啟動應用程式後，Qdrant 中向量化的產品資料仍然存在。"
+    },
+    {
+      "start": 281.46,
+      "end": 287.06,
+      "en": "After that, we basically reference the quadrant vector database for catalog microservices.",
+      "zh": "接著讓 Catalog 微服務參照 Qdrant。"
+    },
+    {
+      "start": 287.38,
+      "end": 290.3,
+      "en": "So our catalog microservice depend on quadrant.",
+      "zh": "Catalog 相依於 Qdrant，"
+    },
+    {
+      "start": 290.3,
+      "end": 294.98,
+      "en": "So we reference it by adding this reference to our catalog microservices.",
+      "zh": "所以加入這個參照。"
+    },
+    {
+      "start": 295.02,
+      "end": 303.54,
+      "en": "We are telling the aspire to automatically inject the connection string for our quadrant database directly into catalog microservice environment variables.",
+      "zh": "這會告訴 Aspire，將 Qdrant 連接字串自動注入 Catalog 的環境變數。"
+    },
+    {
+      "start": 303.74,
+      "end": 307.14,
+      "en": "All the complex configuration is handled for dotnet aspire.",
+      "zh": "複雜的設定都交由 .NET Aspire 處理。"
+    },
+    {
+      "start": 307.3,
+      "end": 312.97,
+      "en": "For example, we can say that with adding reference vector DB into under the R catalog.",
+      "zh": "例如在 Catalog 下加入 vectordb 的參照，"
+    },
+    {
+      "start": 312.97,
+      "end": 313.97,
+      "en": "Microservices.",
+      "zh": "也就是這個微服務，"
+    },
+    {
+      "start": 314.17,
+      "end": 320.21,
+      "en": "This will basically inject and set the environment variable like Connectionstring underscore vector db.",
+      "zh": "就會注入並設定 ConnectionStrings 與 vectordb 對應的環境變數。"
+    },
+    {
+      "start": 320.25,
+      "end": 328.57,
+      "en": "Here you can see that this kind of environment variable automatically inject and set for catalog microservices with this value.",
+      "zh": "這裡能看到環境變數自動注入 Catalog，並設定了這個值。"
+    },
+    {
+      "start": 328.73,
+      "end": 333.01,
+      "en": "You can see that this will be indicating the endpoint of the quadrant vector database.",
+      "zh": "其中包含 Qdrant 的端點。"
+    },
+    {
+      "start": 333.05,
+      "end": 338.17,
+      "en": "This is the API key or authentication key to connect to vector database from our catalog.",
+      "zh": "這是 Catalog 連接向量資料庫時使用的 API 金鑰或驗證金鑰。"
+    },
+    {
+      "start": 338.17,
+      "end": 339.09000000000003,
+      "en": "Microservices.",
+      "zh": "供微服務使用。"
+    },
+    {
+      "start": 339.33,
+      "end": 345.49,
+      "en": "And after adding these connection settings with v2 reference, we basically develop our catalog microservices",
+      "zh": "透過 WithReference 加入連線設定後，就能在 Catalog 中"
+    },
+    {
+      "start": 345.49,
+      "end": 351.65,
+      "en": "to retrieve this configuration and pass the quadrant endpoint, port and API key, and then use Quadrant",
+      "zh": "取得設定，將 Qdrant 端點、連接埠與 API 金鑰傳給 Qdrant"
+    },
+    {
+      "start": 351.65,
+      "end": 360.85,
+      "en": "Client Library or direct HTTP call to create collections, store vectors, and run the services under the R vector database from catalog microservices.",
+      "zh": "用戶端程式庫，或直接以 HTTP 呼叫建立集合、儲存向量，並操作向量資料庫。"
+    },
+    {
+      "start": 360.97,
+      "end": 366.05,
+      "en": "So after understanding these connection setting and reference, the last extension method is.",
+      "zh": "了解連線設定與參照後，最後一個擴充方法是"
+    },
+    {
+      "start": 366.09,
+      "end": 366.77,
+      "en": "Wait for.",
+      "zh": "WaitFor。"
+    },
+    {
+      "start": 366.97,
+      "end": 372.17,
+      "en": "This ensures the vector database resource is fully up before the catalog microservice starts.",
+      "zh": "它會確保向量資料庫資源準備好後，才啟動 Catalog 微服務。"
+    },
+    {
+      "start": 372.45,
+      "end": 378.17,
+      "en": "So we have finished our development with adding one line of code in here and two lines of code in here.",
+      "zh": "這裡一行、那裡兩行，開發就完成了。"
+    },
+    {
+      "start": 378.37,
+      "end": 382.37,
+      "en": "So after that it is time to run our application for that purpose.",
+      "zh": "接著執行應用程式。"
+    },
+    {
+      "start": 382.37,
+      "end": 390.77,
+      "en": "Please right click the project and set a startup project and run our dotnet Aspire Distributed Environment application by clicking this button.",
+      "zh": "在專案按右鍵設為啟始專案，按下按鈕，執行 .NET Aspire 分散式應用程式。"
+    },
+    {
+      "start": 391.25,
+      "end": 395.33,
+      "en": "So this is going to download our quadrant container.",
+      "zh": "它會下載 Qdrant 容器。"
+    },
+    {
+      "start": 395.40999999999997,
+      "end": 399.97,
+      "en": "Make sure that your Docker desktop is up and running before running the application.",
+      "zh": "執行前請確認 Docker Desktop 已啟動。"
+    },
+    {
+      "start": 400.21,
+      "end": 405.40999999999997,
+      "en": "And here you can see our dotnet dashboard when you first open and run this application.",
+      "zh": "第一次開啟並執行時，會看到 .NET 儀表板。"
+    },
+    {
+      "start": 405.40999999999997,
+      "end": 409.37,
+      "en": "This will take some time to download and run Quadrant Vector database.",
+      "zh": "下載並啟動 Qdrant 需要一些時間。"
+    },
+    {
+      "start": 409.53,
+      "end": 413.13,
+      "en": "But now I have already downloaded before running this application.",
+      "zh": "不過我在執行之前就已下載過。"
+    },
+    {
+      "start": 413.17,
+      "end": 418.89,
+      "en": "Here you can see our vector database listed our baking services under the dotnet aspire dashboard.",
+      "zh": "這裡的 Aspire 儀表板，在支援服務中列出了向量資料庫。"
+    },
+    {
+      "start": 418.89,
+      "end": 427.41,
+      "en": "If you can see that the vector database is running successfully and we have two links in here, this is the quadrant HTTP and quadrant dashboard.",
+      "zh": "可以看到資料庫已成功執行，這裡有 Qdrant HTTP 與 Qdrant Dashboard 兩個連結。"
+    },
+    {
+      "start": 427.45,
+      "end": 435.09,
+      "en": "If you click the quadrant HTTP, you can verify that our quadrant vector database is working fine under our distributed environment.",
+      "zh": "點選 Qdrant HTTP，可以確認它在分散式環境中正常運作。"
+    },
+    {
+      "start": 435.29,
+      "end": 444.73,
+      "en": "If you click the R quadrant dashboard, we can see that we can connect the vector database, but it is required a API key where we can find this API key.",
+      "zh": "點選 Qdrant Dashboard 能連線資料庫，但需要 API 金鑰，要去哪裡找？"
+    },
+    {
+      "start": 445.05,
+      "end": 450.01,
+      "en": "As we provide it, you can go back to our dashboard and click the vector database.",
+      "zh": "回到 Aspire 儀表板，點選向量資料庫。"
+    },
+    {
+      "start": 450.21,
+      "end": 454.45,
+      "en": "And as always you can scroll down and go to the environment variables.",
+      "zh": "如同先前，往下捲到環境變數。"
+    },
+    {
+      "start": 454.45,
+      "end": 457.33,
+      "en": "Here you can see quadrant service API key.",
+      "zh": "這裡有 Qdrant Service API Key。"
+    },
+    {
+      "start": 457.53,
+      "end": 466.57,
+      "en": "If you click this link you can copy the service API key and go back to our quadrant dashboard and paste in here and click the apply button.",
+      "zh": "點選連結複製服務 API 金鑰，回到 Qdrant 儀表板貼上，再按 Apply。"
+    },
+    {
+      "start": 466.57,
+      "end": 474.53,
+      "en": "Here you can see that we have successfully connect Quadrant Dashboard in order to see browse collections and vectorize items in here.",
+      "zh": "現在就成功連上 Qdrant 儀表板，可以瀏覽集合及向量化項目。"
+    },
+    {
+      "start": 474.77,
+      "end": 481.65,
+      "en": "So for example, if you navigate the collections tab you will see it is empty for now because we haven't",
+      "zh": "例如進入 Collections 分頁，目前仍是空的，因為還沒"
+    },
+    {
+      "start": 481.65,
+      "end": 489.93,
+      "en": "written the code to store any data yet, but we have successfully proven that our entire infrastructure is up and running and connected.",
+      "zh": "寫入任何資料，但已證明整套基礎設施正常啟動並互相連線。"
+    },
+    {
+      "start": 490.17,
+      "end": 498.21,
+      "en": "So the next step is we are going to learn client integration to connect these quadrant vector database from our catalog microservices.",
+      "zh": "下一步學習用戶端整合，從 Catalog 連接這個 Qdrant 資料庫。"
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525019",
+  "title": "Structured Output in LLM for Data Extraction Use Case",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5f039a1bc70a12ba4666fab8c0845640346c11fad02e4cac64e03505be80ee54",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 6.84,
+      "en": "In this video we are going to develop structured output in LM for data extraction use cases.",
+      "zh": "這堂課要開發 LLM 的結構化輸出，用於資料擷取。"
+    },
+    {
+      "start": 7.28,
+      "end": 14.8,
+      "en": "We will instruct the LM to give us a structured JSON response that we can directly map to our C sharp classes.",
+      "zh": "指示 LLM 回傳結構化 JSON，直接對應到 C# 類別。"
+    },
+    {
+      "start": 15.24,
+      "end": 19.08,
+      "en": "This is the key to unlocking true automation for business logic.",
+      "zh": "這是讓商務邏輯真正自動化的關鍵。"
+    },
+    {
+      "start": 19.68,
+      "end": 28.52,
+      "en": "So that means when building an AI driven application, returning arbitrary text is often insufficient for automating business logic.",
+      "zh": "建立 AI 應用程式時，任意文字通常不足以讓商務邏輯自動化。"
+    },
+    {
+      "start": 28.84,
+      "end": 36.68,
+      "en": "Instead, we need the model to respond with the well-defined format and objects like JSON, XML, or key value pair.",
+      "zh": "需要模型以明確格式與物件回應，例如 JSON、XML 或鍵值配對，"
+    },
+    {
+      "start": 36.84,
+      "end": 41.36,
+      "en": "So our code can parse, store, or further process that data.",
+      "zh": "程式才能剖析、儲存或進一步處理資料。"
+    },
+    {
+      "start": 41.96,
+      "end": 47.28,
+      "en": "That means it is a difference between writing a paragraph and filling out a form.",
+      "zh": "就像寫一段文章與填寫表單的差別。"
+    },
+    {
+      "start": 47.68,
+      "end": 50.2,
+      "en": "So why do we need to structured output?",
+      "zh": "為什麼需要結構化輸出？"
+    },
+    {
+      "start": 50.24,
+      "end": 53.84,
+      "en": "Because llms are stochastic and vary their output.",
+      "zh": "因為 LLM 帶有隨機性，輸出會變動。"
+    },
+    {
+      "start": 53.88,
+      "end": 57.16,
+      "en": "We need to ensure predictability and consistency.",
+      "zh": "我們需要確保可預期性與一致性。"
+    },
+    {
+      "start": 57.6,
+      "end": 64.52,
+      "en": "And as an example of when structured output are useful it could be API calls and function responses,",
+      "zh": "適用例子包括 API 呼叫與函式回應、"
+    },
+    {
+      "start": 64.52,
+      "end": 69.92,
+      "en": "automating workflow with predictable outputs, and data extraction and storage in databases.",
+      "zh": "具有可預期輸出的工作流程自動化，以及擷取資料並存入資料庫。"
+    },
+    {
+      "start": 70.44,
+      "end": 72.96000000000001,
+      "en": "So how does structured output works?",
+      "zh": "結構化輸出如何運作？"
+    },
+    {
+      "start": 73,
+      "end": 79.32,
+      "en": "Basically, we will explicitly define the prompt including the structured data format and example.",
+      "zh": "基本做法是在提示詞明確定義結構化資料格式與例子。"
+    },
+    {
+      "start": 79.48,
+      "end": 86.4,
+      "en": "For example, you can see that we write please provide the weather information for New York City in the following JSON format.",
+      "zh": "例如這裡要求依以下 JSON 格式，提供紐約市的天氣資訊。"
+    },
+    {
+      "start": 86.4,
+      "end": 93.08,
+      "en": "And we specify the format including the city temperature and conditions key and also giving the volume information.",
+      "zh": "指定 city、temperature、conditions 等鍵，也提供值的範例。"
+    },
+    {
+      "start": 93.28,
+      "end": 96.6,
+      "en": "So this is the example of the structured output work.",
+      "zh": "這就是結構化輸出的例子。"
+    },
+    {
+      "start": 96.8,
+      "end": 103.47999999999999,
+      "en": "We will show you how to generate data structured data from the LLM response using a card listing scenario.",
+      "zh": "接著用汽車刊登資訊的情境，示範如何從 LLM 回應產生結構化資料。"
+    },
+    {
+      "start": 103.8,
+      "end": 106.64,
+      "en": "So our example will be car listing case.",
+      "zh": "例子是汽車刊登資訊。"
+    },
+    {
+      "start": 106.84,
+      "end": 116.4,
+      "en": "And we want to process human written car listings as they might appear on a classified website and convert them into strongly typed Net objects.",
+      "zh": "處理分類廣告網站上人工撰寫的汽車廣告，轉換成強型別 .NET 物件。"
+    },
+    {
+      "start": 116.56,
+      "end": 127.91,
+      "en": "This allows us to do tasks like comparing the car prices, filtering by make, model or conditions, and also alerting the potential buyers or matching them to the relevant listings.",
+      "zh": "這樣便能比較車價、依廠牌車型或車況篩選，也能提醒潛在買家，或媒合相關廣告。"
+    },
+    {
+      "start": 128.27,
+      "end": 130.67,
+      "en": "So now let's start our example.",
+      "zh": "開始範例。"
+    },
+    {
+      "start": 130.71,
+      "end": 137.63,
+      "en": "Here you can see our example sample card listing data, which is a human writing card listing reviews.",
+      "zh": "這裡是人工撰寫的汽車刊登資料。"
+    },
+    {
+      "start": 137.75,
+      "end": 144.23,
+      "en": "You can think that we have a bunch of raw text describing used or new cars for sale or lease.",
+      "zh": "可以想像是一批描述二手車或新車出售、出租的原始文字。"
+    },
+    {
+      "start": 144.47,
+      "end": 150.31,
+      "en": "So that means you can imagine we have a list of car advertisements scraped from a website.",
+      "zh": "也就是從網站擷取的汽車廣告清單。"
+    },
+    {
+      "start": 150.43,
+      "end": 157.03,
+      "en": "If you look at a couple of this one, for example, the first one says that check out this stylish 2019",
+      "zh": "例如第一筆寫著：看看這輛時尚的 2019 年"
+    },
+    {
+      "start": 157.07,
+      "end": 163.91,
+      "en": "Toyota Camry and also minimum offer price starting to $18,000, including this text.",
+      "zh": "Toyota Camry，最低出價從 18,000 美元起。"
+    },
+    {
+      "start": 164.11,
+      "end": 171.87,
+      "en": "And if you look at the second row, you can see that this is saying that lease this sporty 2021 Honda Civic.",
+      "zh": "第二筆則寫：租用這輛運動風格的 2021 年 Honda Civic。"
+    },
+    {
+      "start": 172.03,
+      "end": 175.47,
+      "en": "And these models start at $2,050.",
+      "zh": "這些車型從 2,050 美元起。"
+    },
+    {
+      "start": 175.79,
+      "end": 184.71,
+      "en": "So as you can see that how we write these rows and scrape data, they use different phrasing and the details are in different order.",
+      "zh": "可見這些資料的措辭與細節順序各不相同。"
+    },
+    {
+      "start": 184.95,
+      "end": 188.39,
+      "en": "And one of is for sale, while the other is for lease.",
+      "zh": "而且一筆是出售，另一筆是出租。"
+    },
+    {
+      "start": 188.55,
+      "end": 198.15,
+      "en": "Trying to pass these with regular expression would be a nightmare, but an LLM is perfectly suited to understand the meaning and context within this text.",
+      "zh": "用正規表示式剖析會很棘手，LLM 卻很適合理解文字的意義與上下文。"
+    },
+    {
+      "start": 198.19,
+      "end": 205.75,
+      "en": "So now let's extract the data in a structured response using the Llms with integrating our dotnet console application.",
+      "zh": "現在從 .NET 主控台應用程式整合 LLM，擷取結構化資料。"
+    },
+    {
+      "start": 205.91,
+      "end": 211.87,
+      "en": "For that purpose, please open the Visual Studio and go at the end of our text completion project.",
+      "zh": "開啟 Visual Studio，前往 TextCompletion 專案結尾，"
+    },
+    {
+      "start": 211.87,
+      "end": 213.91,
+      "en": "And at the end of the program CS file.",
+      "zh": "也就是 Program.cs 檔案底部。"
+    },
+    {
+      "start": 214.15,
+      "end": 217.43,
+      "en": "And I am going to comment this sentiment analysis.",
+      "zh": "先將情緒分析註解掉。"
+    },
+    {
+      "start": 218.47,
+      "end": 225.35,
+      "en": "And after that close this region and I am going to create our new region, which is the structured output.",
+      "zh": "收合區塊，再建立 Structured Output 區塊。"
+    },
+    {
+      "start": 225.39,
+      "end": 233.07,
+      "en": "First of all, I am going to define our car listing string array, including the raw text describing",
+      "zh": "首先定義 carListings 字串陣列，包含描述"
+    },
+    {
+      "start": 233.11,
+      "end": 238.51,
+      "en": "our used and new cars for sale that is scraped from the different websites.",
+      "zh": "從不同網站擷取的新車與二手車出售資訊。"
+    },
+    {
+      "start": 238.63,
+      "end": 246.51,
+      "en": "And this data is very in style, making them a good test of Llms ability to parse details in a structured response.",
+      "zh": "資料風格各異，很適合測試 LLM 將細節剖析成結構化回應的能力。"
+    },
+    {
+      "start": 246.63,
+      "end": 253.63,
+      "en": "You can see that we have five items in the car listing string array that include different details in",
+      "zh": "可以看到 carListings 字串陣列有五個項目，各自包含不同細節的"
+    },
+    {
+      "start": 253.67,
+      "end": 258.95,
+      "en": "a row, text formatting that we are going to extract the value in a structured response.",
+      "zh": "原始文字，我們將從中擷取結構化值。"
+    },
+    {
+      "start": 259.15,
+      "end": 262.75,
+      "en": "For that purpose, we need to define a type object model.",
+      "zh": "因此需要先定義型別化物件模型。"
+    },
+    {
+      "start": 262.75,
+      "end": 270.27,
+      "en": "That means before we ask for structured data from the LM, we first need to define what data structure looks like.",
+      "zh": "在要求 LLM 回傳結構化資料前，要先定義資料結構。"
+    },
+    {
+      "start": 270.27,
+      "end": 277.79,
+      "en": "In our C code, we will create a simple card details class in order to hold the information we want to extract.",
+      "zh": "在 C# 中建立簡單的 CarDetails 類別，保存要擷取的資訊。"
+    },
+    {
+      "start": 277.79,
+      "end": 285.67,
+      "en": "For that purpose, I am going to define card details class and capturing the relevant fields from the listing of this array.",
+      "zh": "定義 CarDetails，擷取陣列中刊登資訊的相關欄位。"
+    },
+    {
+      "start": 285.95,
+      "end": 291.47,
+      "en": "So I'm going to come here at the end of this and region and add a new class.",
+      "zh": "到 #endregion 後面新增類別。"
+    },
+    {
+      "start": 291.71,
+      "end": 303.03,
+      "en": "And this class will be card details including the condition, make, model, year listing type, price feature and standard summary properties.",
+      "zh": "這個 CarDetails 包括 Condition、Make、Model、Year、ListingType、Price、Features 與 TenWordSummary 屬性。"
+    },
+    {
+      "start": 303.31,
+      "end": 307.15,
+      "en": "So after that we need also car listing enum type.",
+      "zh": "還需要汽車刊登類型的列舉。"
+    },
+    {
+      "start": 307.15,
+      "end": 312.58,
+      "en": "For that purpose I'm going to come here and define the R enum type as a car listing type.",
+      "zh": "在這裡定義 CarListingType 列舉。"
+    },
+    {
+      "start": 312.78,
+      "end": 314.9,
+      "en": "These could be sale or lease.",
+      "zh": "可以是 Sale 或 Lease。"
+    },
+    {
+      "start": 314.94,
+      "end": 320.26,
+      "en": "And of course I'm going to put JSON converter as a JSON string enum converter.",
+      "zh": "再加上 JsonStringEnumConverter 作為 JSON 轉換器。"
+    },
+    {
+      "start": 320.26,
+      "end": 323.66,
+      "en": "So these car details class represent our schema.",
+      "zh": "CarDetails 類別就代表我們的結構描述。"
+    },
+    {
+      "start": 323.94,
+      "end": 327.82,
+      "en": "We have defined the fields for the make, model, year and so on.",
+      "zh": "已定義廠牌、車型、年份等欄位。"
+    },
+    {
+      "start": 328.06,
+      "end": 333.38,
+      "en": "We even have enum for the listing type to make it clear whether it is a sale or lease.",
+      "zh": "也用列舉表示刊登類型，明確區分出售或出租。"
+    },
+    {
+      "start": 333.62,
+      "end": 336.38,
+      "en": "And notice that this last property is ten.",
+      "zh": "注意最後一個屬性是 TenWordSummary，"
+    },
+    {
+      "start": 336.38,
+      "end": 337.14,
+      "en": "Word summary.",
+      "zh": "也就是十個單字的摘要。"
+    },
+    {
+      "start": 337.34000000000003,
+      "end": 342.06,
+      "en": "We are going to instruct the LLM to create a summary that is exactly ten words long.",
+      "zh": "我們會要求 LLM 產生恰好十個單字的摘要。"
+    },
+    {
+      "start": 342.18,
+      "end": 347.26,
+      "en": "So now we can go to the most important part which is the extraction prompt and the code.",
+      "zh": "接著進入最重要的擷取提示詞與程式碼。"
+    },
+    {
+      "start": 347.26,
+      "end": 351.7,
+      "en": "So how do we get the LLM to give us a JSON that fits this class.",
+      "zh": "如何讓 LLM 回傳符合這個類別的 JSON？"
+    },
+    {
+      "start": 352.06,
+      "end": 359.74,
+      "en": "This is where the Microsoft Extensions AI library has a fantastic feature, which is the generic Getresponse async method.",
+      "zh": "Microsoft.Extensions.AI 提供很棒的功能：泛型 GetResponseAsync 方法。"
+    },
+    {
+      "start": 359.9,
+      "end": 365.06,
+      "en": "So after listing the Cod, I am going to come here and develop our codes.",
+      "zh": "列出程式碼後，我會在這裡進行開發，"
+    },
+    {
+      "start": 365.18,
+      "end": 367.02,
+      "en": "And after that I will explain.",
+      "zh": "再加以說明。"
+    },
+    {
+      "start": 367.02,
+      "end": 370.9,
+      "en": "Basically we will iterate this car listing string array.",
+      "zh": "基本上是迭代 carListings 字串陣列，"
+    },
+    {
+      "start": 371.18,
+      "end": 376.82,
+      "en": "And after that I am going to send the client object, which is the our chat client.",
+      "zh": "接著呼叫用戶端物件，也就是聊天用戶端。"
+    },
+    {
+      "start": 377.02,
+      "end": 380.42,
+      "en": "And this will be using the get response async.",
+      "zh": "使用 GetResponseAsync，"
+    },
+    {
+      "start": 380.46,
+      "end": 386.66,
+      "en": "But this time generic type will accept the card details and we rely on the get response.",
+      "zh": "不過這次泛型型別指定 CarDetails。我們依賴"
+    },
+    {
+      "start": 386.7,
+      "end": 393.58,
+      "en": "Async generic method that instructs the LM to return JSON fitting or card details schema.",
+      "zh": "泛型 GetResponseAsync 指示 LLM 回傳符合 CarDetails 結構描述的 JSON。"
+    },
+    {
+      "start": 393.78,
+      "end": 401.38,
+      "en": "So these generic type of the get response async provide the extract data in a card details structured JSON format.",
+      "zh": "這個泛型方法讓擷取結果以 CarDetails 的結構化 JSON 格式提供。"
+    },
+    {
+      "start": 401.65999999999997,
+      "end": 404.9,
+      "en": "And if you look at the prompt you can see the details in here.",
+      "zh": "提示詞細節可以在這裡看到。"
+    },
+    {
+      "start": 405.1,
+      "end": 406.3,
+      "en": "It is not a question.",
+      "zh": "它不是問題，"
+    },
+    {
+      "start": 406.3,
+      "end": 408.62,
+      "en": "It is a detailed set of instructions.",
+      "zh": "而是一組詳細指示。"
+    },
+    {
+      "start": 408.82,
+      "end": 416.98,
+      "en": "We are providing the LM with the exact schema we want it to follow, describing each field and its expected type or format.",
+      "zh": "提供要遵循的確切結構描述，說明各欄位及預期型別或格式。"
+    },
+    {
+      "start": 417.02,
+      "end": 422.22,
+      "en": "We explicitly instruct the LM to produce JSON adhering to our fields.",
+      "zh": "明確要求 LLM 產生符合欄位的 JSON。"
+    },
+    {
+      "start": 422.22,
+      "end": 425.38,
+      "en": "For example, we specify the type of each property.",
+      "zh": "例如指定每個屬性的型別。"
+    },
+    {
+      "start": 425.54,
+      "end": 428.5,
+      "en": "You can see the condition could be naive or used.",
+      "zh": "Condition 可以是 New 或 Used。"
+    },
+    {
+      "start": 428.66,
+      "end": 430.86,
+      "en": "And we also mentioned ten word summary.",
+      "zh": "也提到 TenWordSummary，"
+    },
+    {
+      "start": 430.86,
+      "end": 433.18,
+      "en": "And we will exactly Waiting ten words.",
+      "zh": "而且必須恰好十個單字，"
+    },
+    {
+      "start": 433.18,
+      "end": 434.74,
+      "en": "Summarize this listing.",
+      "zh": "用來摘要這筆刊登資訊。"
+    },
+    {
+      "start": 435.14,
+      "end": 441.06,
+      "en": "So after that, when we call the get response async method including the car details generics.",
+      "zh": "呼叫以 CarDetails 為泛型型別的 GetResponseAsync 時，"
+    },
+    {
+      "start": 441.3,
+      "end": 442.98,
+      "en": "The library does two things.",
+      "zh": "程式庫會做兩件事。"
+    },
+    {
+      "start": 443.18,
+      "end": 451.38,
+      "en": "It tells the LLM to return valid JSON, and then it automatically tries to deserialize that JSON into our car details object.",
+      "zh": "要求 LLM 回傳有效 JSON，再自動嘗試將 JSON 還原序列化成 CarDetails 物件。"
+    },
+    {
+      "start": 451.62,
+      "end": 458.38,
+      "en": "So the library internally modifies our prompt to instruct the LLM to return valid JSON if successfully.",
+      "zh": "程式庫會在內部修改提示詞，指示 LLM 回傳有效 JSON。若成功，"
+    },
+    {
+      "start": 458.42,
+      "end": 465.14,
+      "en": "We basically use response dot Tri-gate result object and add a result into the info variable.",
+      "zh": "使用 response.TryGetResult，將結果放入 info 變數。"
+    },
+    {
+      "start": 465.18,
+      "end": 472.86,
+      "en": "And after that, if it works, we simply print the populated object as a nicely formatted JSON string to the console.",
+      "zh": "成功後，就將填好的物件格式化成 JSON 字串，印到主控台。"
+    },
+    {
+      "start": 473.22,
+      "end": 480.5,
+      "en": "If the model fails to produce valid JSON or misses any required fields, we handle it gracefully by printing.",
+      "zh": "如果模型未產生有效 JSON，或缺少必要欄位，就妥善處理並顯示："
+    },
+    {
+      "start": 480.62,
+      "end": 483.18,
+      "en": "Response was not in the expected format.",
+      "zh": "回應不是預期格式。"
+    },
+    {
+      "start": 483.54,
+      "end": 487.7,
+      "en": "So we have completed our development for the structured output.",
+      "zh": "結構化輸出的開發就完成了。"
+    },
+    {
+      "start": 487.74,
+      "end": 490.94,
+      "en": "Now it is time to run and test our application.",
+      "zh": "現在執行並測試應用程式。"
+    },
+    {
+      "start": 491.1,
+      "end": 495.33,
+      "en": "So I'm going to come here and start running these text completion.",
+      "zh": "在這裡啟動 TextCompletion。"
+    },
+    {
+      "start": 495.73,
+      "end": 501.65,
+      "en": "And this will restart our console application and try to extract this information as a JSON format.",
+      "zh": "主控台應用程式會重新啟動，嘗試擷取 JSON 格式資訊。"
+    },
+    {
+      "start": 501.65,
+      "end": 504.09,
+      "en": "And after that this will be print our console.",
+      "zh": "再將它印到主控台。"
+    },
+    {
+      "start": 504.41,
+      "end": 511.61,
+      "en": "Here you can see that it is try to connect our GPT five LLM in order to perform structured output.",
+      "zh": "這裡正連線到 GPT-5 LLM，進行結構化輸出。"
+    },
+    {
+      "start": 511.77,
+      "end": 516.13,
+      "en": "And here you can see that we have get the first object in JSON format.",
+      "zh": "可以看到第一個 JSON 物件已取得。"
+    },
+    {
+      "start": 516.33,
+      "end": 517.81,
+      "en": "This is used condition.",
+      "zh": "Condition 是 Used。"
+    },
+    {
+      "start": 517.85,
+      "end": 521.65,
+      "en": "And the Toyota Camry here is 2019.",
+      "zh": "這輛 Toyota Camry 是 2019 年款。"
+    },
+    {
+      "start": 521.65,
+      "end": 524.53,
+      "en": "And you can see the all features and ten word summary.",
+      "zh": "能看到所有配備，以及十個單字的摘要。"
+    },
+    {
+      "start": 524.77,
+      "end": 530.69,
+      "en": "And after that the second object comes in JSON format successfully which is also used car.",
+      "zh": "第二個物件也成功以 JSON 格式傳回，同樣是二手車。"
+    },
+    {
+      "start": 530.69,
+      "end": 532.05,
+      "en": "And this is the Honda Civic.",
+      "zh": "這是 Honda Civic。"
+    },
+    {
+      "start": 532.21,
+      "end": 534.45,
+      "en": "And you can see the features and Tamworth.",
+      "zh": "也能看到配備與十個單字的"
+    },
+    {
+      "start": 534.45,
+      "end": 535.57,
+      "en": "Summary okay.",
+      "zh": "摘要。好。"
+    },
+    {
+      "start": 535.61,
+      "end": 542.69,
+      "en": "After waiting for a while, the model correctly identified the make, model year and prices and it pulled",
+      "zh": "等待一會兒後，模型正確辨識廠牌、車型、年份和價格，並將"
+    },
+    {
+      "start": 542.69,
+      "end": 550.37,
+      "en": "out the key features into an array and it even followed the our rules and created a ten word summary for each item.",
+      "zh": "主要配備放入陣列，甚至遵循規則，為每個項目產生十個單字的摘要。"
+    },
+    {
+      "start": 550.61,
+      "end": 556.25,
+      "en": "It has successfully transformed messy, unstructured text into a clean and usable data.",
+      "zh": "它成功將混亂的非結構化文字，轉成乾淨、可用的資料。"
+    }
+  ]
+}

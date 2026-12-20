@@ -1,0 +1,211 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423971",
+  "title": "Image Recognition with .NET and MEAI",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2c7aa638bd87c5fb28316ac2bca250217195181f8c2851c55c679e5671f941f8",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.64,
+      "en": "In this section we are going to develop image analysis application with dot net AI.",
+      "zh": "這個單元要使用 .NET AI 開發影像分析應用程式。"
+    },
+    {
+      "start": 6.12,
+      "end": 13.92,
+      "en": "So we will learn how modern language models can understand, interpret and answer detailed questions about images.",
+      "zh": "學習現代語言模型如何理解、解讀影像，並回答詳細問題。"
+    },
+    {
+      "start": 14.44,
+      "end": 18.08,
+      "en": "Specifically in this section we will learn image recognition with.",
+      "zh": "具體會學習利用"
+    },
+    {
+      "start": 18.24,
+      "end": 21.32,
+      "en": "Net and Microsoft Extensions AI NuGet packages.",
+      "zh": ".NET 與 Microsoft.Extensions.AI NuGet 套件進行影像辨識。"
+    },
+    {
+      "start": 21.44,
+      "end": 25.64,
+      "en": "And we will build image analyze application With.net and GitHub modules.",
+      "zh": "建立整合 .NET 與 GitHub Models 的影像分析應用程式。"
+    },
+    {
+      "start": 25.76,
+      "end": 29.48,
+      "en": "And we will analyze traffic cams with structured output.",
+      "zh": "再透過結構化輸出分析交通攝影機影像。"
+    },
+    {
+      "start": 29.48,
+      "end": 32.52,
+      "en": "And we will download Level vision module for Oyama.",
+      "zh": "下載 Ollama 的 LLaVA 視覺模型。"
+    },
+    {
+      "start": 32.76,
+      "end": 37.52,
+      "en": "And we will build image analyze application dotnet and Aoyama level vision model.",
+      "zh": "並使用 .NET、Ollama 與 LLaVA 建立影像分析應用程式。"
+    },
+    {
+      "start": 37.68,
+      "end": 40.16,
+      "en": "So why the image recognition methods?",
+      "zh": "為什麼影像辨識很重要？"
+    },
+    {
+      "start": 40.32,
+      "end": 45.12,
+      "en": "The models we are using today, like OpenAI's GPT five are multi-modal.",
+      "zh": "目前使用的模型，例如 OpenAI GPT-5，具有多模態能力。"
+    },
+    {
+      "start": 45.32,
+      "end": 46.72,
+      "en": "And this is the key term.",
+      "zh": "這是重要術語。"
+    },
+    {
+      "start": 46.84,
+      "end": 51.12,
+      "en": "It means they aren't limited to a single mode of communication like text.",
+      "zh": "代表不只限於文字等單一溝通方式。"
+    },
+    {
+      "start": 51.28,
+      "end": 59.44,
+      "en": "They can understand and process a variety of input text, images, audio, and even video, all within a single conversation.",
+      "zh": "能在同一段對話中理解並處理文字、影像、音訊，甚至影片等多種輸入。"
+    },
+    {
+      "start": 59.64,
+      "end": 63.2,
+      "en": "This is a massive leap beyond traditional computer vision.",
+      "zh": "這比傳統電腦視覺前進了一大步。"
+    },
+    {
+      "start": 63.32,
+      "end": 71.4,
+      "en": "We are moving from simple object detection, just identifying that there is a car in the picture to the true scene understanding.",
+      "zh": "從單純辨識圖片裡有車的物件偵測，邁向真正理解場景。"
+    },
+    {
+      "start": 71.68,
+      "end": 77.84,
+      "en": "We can now ask complex natural language questions and get back nuanced, insightful answers.",
+      "zh": "現在能用複雜的自然語言提問，取得細緻且有洞見的答案。"
+    },
+    {
+      "start": 78.08,
+      "end": 82.15,
+      "en": "For example, you can show the AI a picture of meal and ask.",
+      "zh": "例如給 AI 看餐點照片，要求"
+    },
+    {
+      "start": 82.19,
+      "end": 92.39,
+      "en": "Estimate the number of calories in this dish, or you can show it the picture of your refrigerator and ask that, what can I make for dinner with these ingredients?",
+      "zh": "估算熱量；或拍攝冰箱內容，詢問這些食材能做什麼晚餐。"
+    },
+    {
+      "start": 92.63,
+      "end": 99.95,
+      "en": "This opens incredible possibilities for applications in retail, healthcare, accessibility, and so much more.",
+      "zh": "這為零售、醫療、無障礙等應用帶來許多可能。"
+    },
+    {
+      "start": 100.39,
+      "end": 104.22999999999999,
+      "en": "So now let me explain the basic flow for image recognition.",
+      "zh": "先說明影像辨識的基本流程。"
+    },
+    {
+      "start": 104.47,
+      "end": 106.59,
+      "en": "The first step is to obtain an image.",
+      "zh": "第一步，取得影像。"
+    },
+    {
+      "start": 106.71000000000001,
+      "end": 109.43,
+      "en": "First your application needs to get an image.",
+      "zh": "應用程式首先需要一張影像。"
+    },
+    {
+      "start": 109.43,
+      "end": 117.39,
+      "en": "And this can come from anywhere a user uploading a file on a website, a picture captured from a device, camera or an image.",
+      "zh": "來源可以是網站使用者上傳檔案、裝置相機拍照，或"
+    },
+    {
+      "start": 117.39,
+      "end": 118.95,
+      "en": "Your download from URL.",
+      "zh": "從 URL 下載的影像。"
+    },
+    {
+      "start": 119.27000000000001,
+      "end": 123.03,
+      "en": "And after that, step two is send the image to the model.",
+      "zh": "第二步，將影像送給模型。"
+    },
+    {
+      "start": 123.19,
+      "end": 127.71,
+      "en": "Next, we send this image data to the AI model through an API call.",
+      "zh": "透過 API 呼叫傳送影像資料。"
+    },
+    {
+      "start": 127.75,
+      "end": 135.47,
+      "en": "Typically, the image is encoded into a text based format like base64 and included as part of our prompt.",
+      "zh": "通常會以 Base64 等文字格式編碼，納入提示詞。"
+    },
+    {
+      "start": 135.83,
+      "end": 138.19,
+      "en": "And the last step is ask our question.",
+      "zh": "最後一步，提出問題。"
+    },
+    {
+      "start": 138.31,
+      "end": 143.91,
+      "en": "Finally, you simply ask your question in a plain English, just like a regular chat message.",
+      "zh": "就像一般聊天訊息，以簡單英文提問。"
+    },
+    {
+      "start": 144.03,
+      "end": 148.87,
+      "en": "You combine the image with a text prompt like describe this scene in detail.",
+      "zh": "將影像與文字提示詞結合，例如詳細描述這個場景，"
+    },
+    {
+      "start": 148.87,
+      "end": 152.27,
+      "en": "Or are there any potential safety risks in this picture?",
+      "zh": "或詢問圖片中是否有潛在安全風險。"
+    },
+    {
+      "start": 152.55,
+      "end": 158.03,
+      "en": "The AI will then analyze the image and generate a text based response based on what it sees.",
+      "zh": "AI 便會分析影像，依所見內容產生文字回應。"
+    },
+    {
+      "start": 158.19,
+      "end": 159.82999999999998,
+      "en": "So let's start development.",
+      "zh": "開始開發。"
+    }
+  ]
+}

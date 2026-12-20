@@ -1,0 +1,643 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524899",
+  "title": "Course Projects: Chat, Text Analysis, Vector Search, RAG, EShop Vector Search",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1e508e2e7dba043a4c76d7a73cdf568c55040fa3e3781eb67201bf53e330a4f5",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 3.64,
+      "en": "In this video we are going to explore course projects.",
+      "zh": "這部影片會探索課程中的各個專案。"
+    },
+    {
+      "start": 3.8,
+      "end": 9.88,
+      "en": "So before that, let me open our GitHub repository that you can download the source code from the Jennifer.",
+      "zh": "首先開啟 GitHub 儲存庫，你可以從我的帳號下的 genai-for-dotnet"
+    },
+    {
+      "start": 10.08,
+      "end": 11.44,
+      "en": "Net under my account.",
+      "zh": "儲存庫下載原始碼。"
+    },
+    {
+      "start": 11.64,
+      "end": 15.4,
+      "en": "And after clone and download this repository you have two folders.",
+      "zh": "複製並下載儲存庫後，會看到兩個資料夾，"
+    },
+    {
+      "start": 15.56,
+      "end": 16.08,
+      "en": "Jen AI.",
+      "zh": "也就是 genai-dotnet"
+    },
+    {
+      "start": 16.28,
+      "end": 17.84,
+      "en": "Net and final project.",
+      "zh": "以及 final-project。"
+    },
+    {
+      "start": 17.96,
+      "end": 24,
+      "en": "If you open the Jennifer net, you can see all the examples that we are going to develop during the course.",
+      "zh": "開啟 genai-dotnet，就能看到課程中將要開發的所有範例。"
+    },
+    {
+      "start": 24.2,
+      "end": 30.8,
+      "en": "And you can open this folder and please open this solution that we will test one of these examples in this video.",
+      "zh": "請開啟這個資料夾中的方案；這部影片會測試其中幾個範例。"
+    },
+    {
+      "start": 31.08,
+      "end": 42.76,
+      "en": "So after starting this solution into your Visual Studio you can access this kind of window including the section five to section eight and different use cases and different implementations.",
+      "zh": "在 Visual Studio 啟動方案後，就會看到這樣的畫面，包含第 5 到第 8 節，以及不同的使用案例與實作。"
+    },
+    {
+      "start": 43,
+      "end": 54.28,
+      "en": "If you expand all these folders one by one, you can see that in the section five, we will make our first API calls to a large language models to perform a variety of tasks.",
+      "zh": "逐一展開這些資料夾，就能看到第 5 節會第一次呼叫大型語言模型 API，執行各種工作。"
+    },
+    {
+      "start": 54.32,
+      "end": 56.96,
+      "en": "You can open for example, text completion.",
+      "zh": "例如，可以開啟 Text Completion。"
+    },
+    {
+      "start": 56.96,
+      "end": 64.25,
+      "en": "By the way, I am going to run one example for each section, and I'm going to select Text Completion and open the Program.cs.",
+      "zh": "順帶一提，我會從每一節挑一個範例執行。這裡選 Text Completion，再開啟 Program.cs。"
+    },
+    {
+      "start": 64.45,
+      "end": 68.61,
+      "en": "So as you can see in here we will interaction with the GPT five mini.",
+      "zh": "可以看到，我們會與 gpt-5-mini 互動。"
+    },
+    {
+      "start": 68.85,
+      "end": 75.41,
+      "en": "And we will ask the complete text, summarize articles, classify user feedback, and even analyze the sentiment.",
+      "zh": "要求它補全文字、摘要文章、分類使用者回饋，甚至分析情感。"
+    },
+    {
+      "start": 75.69,
+      "end": 79.49,
+      "en": "Here you can see all the examples, including in one program.cs.",
+      "zh": "所有範例都放在這份 Program.cs 裡。"
+    },
+    {
+      "start": 79.65,
+      "end": 84.93,
+      "en": "But we will test for jet application to performing back and forth interactions with the LM.",
+      "zh": "不過這裡會測試聊天應用程式，與 LLM 進行來回互動。"
+    },
+    {
+      "start": 85.13,
+      "end": 92.85,
+      "en": "So you can right click Text Completion and set a startup project and run this console application and see what's happening.",
+      "zh": "在 Text Completion 上按右鍵，設為啟始專案，再執行這個主控台應用程式，看看結果。"
+    },
+    {
+      "start": 92.89,
+      "end": 95.49000000000001,
+      "en": "This will be integrate our GPT five mini.",
+      "zh": "它會整合 gpt-5-mini。"
+    },
+    {
+      "start": 95.65,
+      "end": 99.97,
+      "en": "For example, I'm going to say offer me one outdoor activity.",
+      "zh": "例如，我輸入「推薦一項戶外活動」。"
+    },
+    {
+      "start": 103.17,
+      "end": 106.21000000000001,
+      "en": "And this is going to integrate with the GPT five mini.",
+      "zh": "這個請求會送到 gpt-5-mini，"
+    },
+    {
+      "start": 106.21000000000001,
+      "end": 110.97,
+      "en": "And this will be returning a response according to our system prompt that you can see in here.",
+      "zh": "模型再依這裡的系統提示詞傳回回應。"
+    },
+    {
+      "start": 112.37,
+      "end": 119.05,
+      "en": "Here you can see that air respond as according to our request and asking to where would you like to hike and what?",
+      "zh": "可以看到，AI 根據請求回應，詢問想去哪裡健行，以及"
+    },
+    {
+      "start": 119.09,
+      "end": 120.21,
+      "en": "Hiking intensity.",
+      "zh": "希望的健行強度。"
+    },
+    {
+      "start": 120.45,
+      "end": 122.33,
+      "en": "I can come here and responding.",
+      "zh": "我可以在這裡回答，"
+    },
+    {
+      "start": 122.37,
+      "end": 123.49,
+      "en": "Istanbul and medium.",
+      "zh": "「伊斯坦堡，中等強度」。"
+    },
+    {
+      "start": 123.69,
+      "end": 131.45,
+      "en": "As you can see that I remember our conversation and responding according to our conversation and previous messages.",
+      "zh": "可以看到，AI 記住了對話，並根據先前訊息與目前對話回應。"
+    },
+    {
+      "start": 131.61,
+      "end": 137.89,
+      "en": "Here you can see that I responding as Istanbul and medium hiking locations in listing in here.",
+      "zh": "這裡列出了伊斯坦堡適合中等強度健行的地點。"
+    },
+    {
+      "start": 137.89,
+      "end": 146.37,
+      "en": "So you can also test the other use cases with opening this other use case regions in here and test our text completion example.",
+      "zh": "你也可以開啟這裡其他使用案例的區塊，測試文字補全範例。"
+    },
+    {
+      "start": 146.57,
+      "end": 153.61,
+      "en": "So I'm going to close this text completion and going to next section example for example vector search example.",
+      "zh": "先關閉 Text Completion，再看下一節的範例，例如向量搜尋。"
+    },
+    {
+      "start": 153.81,
+      "end": 155.81,
+      "en": "Here you can see that we have a programs yes.",
+      "zh": "這裡有 Program.cs，"
+    },
+    {
+      "start": 155.81,
+      "end": 156.85,
+      "en": "And also movies.",
+      "zh": "以及 Movie.cs"
+    },
+    {
+      "start": 156.85,
+      "end": 157.21,
+      "en": "Yes.",
+      "zh": "檔案。"
+    },
+    {
+      "start": 157.45,
+      "end": 159.61,
+      "en": "So basically we will store embeddings.",
+      "zh": "基本上，我們會儲存這些電影的嵌入向量。"
+    },
+    {
+      "start": 159.61,
+      "end": 164.01,
+      "en": "These movies which are the hard coded movie data listing in here.",
+      "zh": "這裡列出的是寫死在程式中的電影資料。"
+    },
+    {
+      "start": 164.21,
+      "end": 171.32999999999998,
+      "en": "These are the encoding key title and description that we are going to generate embeddings and store in the vector store operation.",
+      "zh": "內容包含 key、title 與 description，我們會為它們產生嵌入向量，並存入向量儲存庫。"
+    },
+    {
+      "start": 171.32999999999998,
+      "end": 173.57,
+      "en": "And we can query with using the programs.",
+      "zh": "接著透過 Program.cs"
+    },
+    {
+      "start": 173.57,
+      "end": 173.89,
+      "en": "Yes.",
+      "zh": "進行查詢。"
+    },
+    {
+      "start": 174.09,
+      "end": 179.22,
+      "en": "As you can see that we basically using text embedding trees small for generating embeddings.",
+      "zh": "可以看到，基本上是用 text-embedding-3-small 產生嵌入向量。"
+    },
+    {
+      "start": 179.46,
+      "end": 181.7,
+      "en": "And again we are going to send query.",
+      "zh": "接著再送出查詢，"
+    },
+    {
+      "start": 181.7,
+      "end": 185.1,
+      "en": "And again the query will be generate with the same model.",
+      "zh": "查詢也會使用相同模型產生嵌入向量。"
+    },
+    {
+      "start": 185.1,
+      "end": 187.46,
+      "en": "And we can ask for some of the queries.",
+      "zh": "我們可以提出一些查詢。"
+    },
+    {
+      "start": 187.66,
+      "end": 199.18,
+      "en": "As you can see that according to our programs, yes, we query a science fiction movie about space travel and we generate the embeddings from query and performing the vector search operation with using this",
+      "zh": "依照 Program.cs，這裡查詢一部太空旅行的科幻電影，先為查詢產生嵌入向量，再利用它進行向量搜尋，"
+    },
+    {
+      "start": 199.18,
+      "end": 202.26,
+      "en": "query and returning the result in the Console.WriteLine.",
+      "zh": "最後以 Console.WriteLine 輸出結果。"
+    },
+    {
+      "start": 202.46,
+      "end": 213.46,
+      "en": "So let's right click and set a startup project these vector search application and run this application and see how it is returning for our science fiction movie.",
+      "zh": "在向量搜尋應用程式上按右鍵，設為啟始專案，再執行，看看科幻電影的搜尋結果。"
+    },
+    {
+      "start": 213.74,
+      "end": 217.22,
+      "en": "So as you can see, that query is a natural language query.",
+      "zh": "可以看到，這是自然語言查詢。"
+    },
+    {
+      "start": 217.42000000000002,
+      "end": 224.22,
+      "en": "And these are returning interstellar and the matrix even there is no any science fiction reference in here.",
+      "zh": "回傳了《星際效應》和《駭客任務》，即使這裡沒有直接提到科幻。"
+    },
+    {
+      "start": 224.22,
+      "end": 234.78,
+      "en": "So basically we perform a vector search operation using the embedding models from the GPT and text embedding model and performing the basic vector search operations.",
+      "zh": "所以，我們利用 GPT 與文字嵌入模型產生嵌入向量，進行了基本的向量搜尋。"
+    },
+    {
+      "start": 235.06,
+      "end": 240.99,
+      "en": "So in the next section I am going to come here and go to next section, which is the retrieval augmented generation.",
+      "zh": "接著來看下一節，也就是檢索增強生成。"
+    },
+    {
+      "start": 241.19,
+      "end": 243.63,
+      "en": "So we basically perform a flow.",
+      "zh": "基本上，我們會執行一個流程。"
+    },
+    {
+      "start": 243.71,
+      "end": 246.31,
+      "en": "So in here you can see different options.",
+      "zh": "這裡有不同選項，"
+    },
+    {
+      "start": 246.31,
+      "end": 253.19,
+      "en": "I'm going to select the simple one chat application, drag and set a startup project and run this application.",
+      "zh": "我先選簡單的 Chat App RAG，設為啟始專案，再執行。"
+    },
+    {
+      "start": 253.55,
+      "end": 260.03,
+      "en": "This is typical chat window on implementation Blazor web application that we can ask some questions",
+      "zh": "這是典型的聊天視窗，以 Blazor Web 應用程式實作，可以根據自訂 PDF 檔提問，"
+    },
+    {
+      "start": 260.03,
+      "end": 266.39,
+      "en": "according to our custom PDF file, including this survival kit and example GPS watch.",
+      "zh": "例如這裡的求生工具組與 GPS 手錶。"
+    },
+    {
+      "start": 266.43,
+      "end": 271.63,
+      "en": "These are the product menus that we can query according to this company driven documents.",
+      "zh": "這些是產品手冊，可以根據公司的文件內容提出查詢。"
+    },
+    {
+      "start": 271.75,
+      "end": 275.71,
+      "en": "So in here I am going to type what is included in the survival kit.",
+      "zh": "這裡我輸入：「求生工具組包含哪些東西？」"
+    },
+    {
+      "start": 275.90999999999997,
+      "end": 277.71,
+      "en": "And this is going to answer.",
+      "zh": "系統就會回答。"
+    },
+    {
+      "start": 277.95,
+      "end": 285.90999999999997,
+      "en": "We checking the documents and getting the response from the documents to creating most accurate response following the workflow.",
+      "zh": "它會檢查文件，取得相關內容，再依照流程建立更準確的回應。"
+    },
+    {
+      "start": 286.07,
+      "end": 290.63,
+      "en": "As you can see that the LM returning these leads from the R documents.",
+      "zh": "可以看到，LLM 根據我們的文件，傳回這份清單。"
+    },
+    {
+      "start": 290.63,
+      "end": 297.63,
+      "en": "And here you can see also generating a citation that we can go to the specific part of our PDF documents.",
+      "zh": "這裡也會產生引註，讓我們跳到 PDF 文件中的特定位置。"
+    },
+    {
+      "start": 297.87,
+      "end": 305.91,
+      "en": "So here you can see that we can also follow up questions that we can ask to LLM to retrieving document related information.",
+      "zh": "也可以繼續追問，要求 LLM 擷取文件相關資訊。"
+    },
+    {
+      "start": 306.15,
+      "end": 311.47,
+      "en": "So at this point I can go to the next section which is the section eight and vision.",
+      "zh": "接著來看第 8 節，也就是視覺功能。"
+    },
+    {
+      "start": 311.63,
+      "end": 314.19,
+      "en": "I am going to use traffic cam analysis.",
+      "zh": "我會使用交通攝影機分析範例。"
+    },
+    {
+      "start": 314.27,
+      "end": 317.55,
+      "en": "So here you can see that we have images from the traffic cams.",
+      "zh": "這裡有交通攝影機的影像。"
+    },
+    {
+      "start": 317.75,
+      "end": 320.71,
+      "en": "We can come here and review these traffic cams.",
+      "zh": "可以開啟並檢視這些畫面。"
+    },
+    {
+      "start": 320.75,
+      "end": 325.67,
+      "en": "We are going to analyze this traffic and responding to traffic intensity here.",
+      "zh": "我們會分析車流，傳回交通壅塞程度。"
+    },
+    {
+      "start": 325.67,
+      "end": 328.19,
+      "en": "You can see that again we use GPT five.",
+      "zh": "可以看到，這裡同樣使用 GPT-5，"
+    },
+    {
+      "start": 328.59,
+      "end": 332.43,
+      "en": "And we are going to use structured output in a JSON format.",
+      "zh": "並要求以 JSON 格式提供結構化輸出，"
+    },
+    {
+      "start": 332.59000000000003,
+      "end": 334.79,
+      "en": "Exporting from our console application.",
+      "zh": "由主控台應用程式輸出。"
+    },
+    {
+      "start": 334.99,
+      "end": 340.95,
+      "en": "And we will get a JSON response traffic cam result and returning the result into our console window.",
+      "zh": "我們會取得 JSON 格式的交通攝影機結果，並顯示在主控台視窗。"
+    },
+    {
+      "start": 341.15,
+      "end": 344.67,
+      "en": "For that purpose, I am going to right click and set a startup project.",
+      "zh": "為此，先按右鍵，設為啟始專案，"
+    },
+    {
+      "start": 344.79,
+      "end": 347.19,
+      "en": "Run this traffic cam analyze application.",
+      "zh": "再執行交通攝影機分析應用程式。"
+    },
+    {
+      "start": 347.51,
+      "end": 356.92,
+      "en": "So basically this application will be iterate this image folder and analyze this image and returning us our traffic result.",
+      "zh": "這個應用程式會逐一處理影像資料夾中的圖片，進行分析並傳回交通結果。"
+    },
+    {
+      "start": 356.92,
+      "end": 363.12,
+      "en": "As you can see that the first image is flowing and there is eight cars and two trucks, and this is",
+      "zh": "可以看到，第一張圖的車流順暢，有 8 輛汽車和 2 輛卡車。它會"
+    },
+    {
+      "start": 363.12,
+      "end": 371.44,
+      "en": "going to iterate and interact with the GPT five minutes to analyzing these image and returning R us in a JSON format in the console window.",
+      "zh": "逐一與 gpt-5-mini 互動，分析影像，再將 JSON 格式的結果顯示於主控台。"
+    },
+    {
+      "start": 371.68,
+      "end": 378.96,
+      "en": "So as you can see that the application analyze are traffic cams and returning a traffic result in a structured way.",
+      "zh": "可以看到，應用程式分析了交通攝影機畫面，並以結構化方式傳回結果。"
+    },
+    {
+      "start": 379.4,
+      "end": 382.96,
+      "en": "So we have finished our Janaya net examples.",
+      "zh": "genai-dotnet 的範例就介紹到這裡。"
+    },
+    {
+      "start": 382.96,
+      "end": 386.08,
+      "en": "So the next thing we are going to do our final project.",
+      "zh": "接下來看最終專案。"
+    },
+    {
+      "start": 386.08,
+      "end": 394.15999999999997,
+      "en": "If you go back to our main repository and go to final project, you can go to the end of this microservices and open this solution.",
+      "zh": "回到主要儲存庫，進入 final-project，再到微服務專案的最後階段資料夾，開啟方案。"
+    },
+    {
+      "start": 394.15999999999997,
+      "end": 399.28,
+      "en": "We are going to show this final project into our application after opening our solution.",
+      "zh": "開啟方案後，就能在應用程式中展示這個最終專案。"
+    },
+    {
+      "start": 399.28,
+      "end": 401.96,
+      "en": "You can see our microservices in here.",
+      "zh": "這裡可以看到各個微服務。"
+    },
+    {
+      "start": 402.2,
+      "end": 402.68,
+      "en": "This is the.",
+      "zh": "這是一個"
+    },
+    {
+      "start": 402.68,
+      "end": 405.32,
+      "en": "Net aspire solution and require Docker Desktop.",
+      "zh": ".NET Aspire 方案，需要 Docker Desktop。"
+    },
+    {
+      "start": 405.48,
+      "end": 412.44,
+      "en": "So we can set a start up a post and run this application that is going to open our dotnet aspire dashboard.",
+      "zh": "將 AppHost 設為啟始專案並執行，就會開啟 .NET Aspire 儀表板。"
+    },
+    {
+      "start": 412.61,
+      "end": 414.49,
+      "en": "and this is our capstone project.",
+      "zh": "這就是我們的整合實作專案。"
+    },
+    {
+      "start": 414.49,
+      "end": 418.13,
+      "en": "You will take a complete e-commerce microservice application built with the.",
+      "zh": "你會取得一個完整的電子商務微服務應用程式，使用"
+    },
+    {
+      "start": 418.21,
+      "end": 427.05,
+      "en": "Net sphere and integrate with a powerful semantic search features using the quadrant database, which is our vector database and other banking services.",
+      "zh": ".NET Aspire 建立，再結合 Qdrant 向量資料庫與其他支援服務，加入強大的語意搜尋功能。"
+    },
+    {
+      "start": 427.33,
+      "end": 433.01,
+      "en": "After running this application, you can see all banking services and microservices and our client application.",
+      "zh": "啟動後，可以看到所有支援服務、微服務與用戶端應用程式。"
+    },
+    {
+      "start": 433.33,
+      "end": 438.33,
+      "en": "So first of all I am going to focus on the client application and open the client application in here.",
+      "zh": "首先聚焦在用戶端應用程式，從這裡開啟它。"
+    },
+    {
+      "start": 438.61,
+      "end": 442.25,
+      "en": "So basically as you can see that this is a typical e-commerce application.",
+      "zh": "基本上，這是典型的電子商務應用程式。"
+    },
+    {
+      "start": 442.25,
+      "end": 445.25,
+      "en": "And open our products and listing our products.",
+      "zh": "開啟產品頁，就能列出產品。"
+    },
+    {
+      "start": 445.41,
+      "end": 449.89,
+      "en": "So at this point we can interact with the LLM with using the sales agent.",
+      "zh": "這時可以透過銷售代理程式與 LLM 互動。"
+    },
+    {
+      "start": 449.89,
+      "end": 454.17,
+      "en": "If you open this chat window you can ask for anything about the products.",
+      "zh": "打開聊天視窗，就能詢問任何產品相關的問題。"
+    },
+    {
+      "start": 454.17,
+      "end": 459.05,
+      "en": "For example, I'm going to ask offer me one outdoor activity and hit the enter.",
+      "zh": "例如，我輸入「推薦一項戶外活動」，再按 Enter。"
+    },
+    {
+      "start": 459.57,
+      "end": 462.40999999999997,
+      "en": "So this final project put everything together.",
+      "zh": "這個最終專案把所有內容整合起來，"
+    },
+    {
+      "start": 462.40999999999997,
+      "end": 471.25,
+      "en": "We will use text embedding, vector database function calling and chat like interface to assist customers in navigating our application.",
+      "zh": "運用文字嵌入、向量資料庫、函式呼叫與聊天介面，協助客戶操作應用程式。"
+    },
+    {
+      "start": 471.49,
+      "end": 476.25,
+      "en": "Here you can see that GPT five is responding a great response for outdoor activity.",
+      "zh": "這裡可以看到，GPT-5 對戶外活動給出了很好的回應。"
+    },
+    {
+      "start": 476.53,
+      "end": 483.93,
+      "en": "And at the end of this conversation, I recommend one of the R products, which is the outdoor backpack that you can see this product in here.",
+      "zh": "在這段對話最後，AI 推薦了其中一項產品，也就是這裡的戶外背包。"
+    },
+    {
+      "start": 484.13,
+      "end": 488.93,
+      "en": "So after that I'm going to show you our semantic search after closing this chat window.",
+      "zh": "關閉聊天視窗後，接著展示語意搜尋。"
+    },
+    {
+      "start": 488.97,
+      "end": 496.85,
+      "en": "You can see in here if you search for the natural language, for example something for rainy days and search, there is no result.",
+      "zh": "這裡若用自然語言輸入，例如「雨天適用的東西」，再搜尋，會找不到結果。"
+    },
+    {
+      "start": 496.85,
+      "end": 502.61,
+      "en": "But if you use semantic search and click the search button this time we see auto rain jacket.",
+      "zh": "但改用語意搜尋，再按搜尋按鈕，這次就會出現雨衣外套。"
+    },
+    {
+      "start": 502.65,
+      "end": 505.45,
+      "en": "That means this is not a simple keyword search.",
+      "zh": "這代表它並不是單純的關鍵字搜尋。"
+    },
+    {
+      "start": 505.49,
+      "end": 513.01,
+      "en": "We basically embedding the products and performing a vector search operation for relevant products and using the query embeddings.",
+      "zh": "我們會把產品轉成嵌入向量，再利用查詢的嵌入向量進行向量搜尋，找出相關產品。"
+    },
+    {
+      "start": 513.29,
+      "end": 519.01,
+      "en": "And again I am going to, for example, write something for urgent citation and search.",
+      "zh": "再試一個例子，輸入「緊急情況需要的東西」並搜尋。"
+    },
+    {
+      "start": 519.05,
+      "end": 522.01,
+      "en": "This time it is offered and returning a survival kit.",
+      "zh": "這次會推薦並傳回求生工具組。"
+    },
+    {
+      "start": 522.01,
+      "end": 531.13,
+      "en": "So this final project combines microservices, the.net, sphere vector databases and generative AI models into one real world application.",
+      "zh": "這個最終專案把微服務、.NET Aspire、向量資料庫與生成式 AI 模型，結合成一個實際應用程式。"
+    }
+  ]
+}

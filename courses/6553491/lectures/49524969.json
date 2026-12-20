@@ -1,0 +1,205 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49524969",
+  "title": "AI frameworks and SDKs for .NET",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5122ea28d05b90f150393677fb72949ef2bef25d259603e2aa521b02142f8513",
+  "cues": [
+    {
+      "start": 0.28,
+      "end": 5.72,
+      "en": "In this video, we are going to learn AI frameworks and SDKs for dotnet.",
+      "zh": "這部影片會介紹 .NET 的 AI 框架與 SDK。"
+    },
+    {
+      "start": 6.16,
+      "end": 13.84,
+      "en": "DotNet ecosystem offers a rich set of libraries and SDKs for integrating AI models into your applications.",
+      "zh": ".NET 生態系有豐富的程式庫與 SDK，可以把 AI 模型整合到應用程式。"
+    },
+    {
+      "start": 14.28,
+      "end": 19.44,
+      "en": "From text processing and advanced semantic search to running the large language models locally.",
+      "zh": "從文字處理、進階語意搜尋，到在本機執行大型語言模型，"
+    },
+    {
+      "start": 19.64,
+      "end": 22.8,
+      "en": "There is a solution for every AI use case in dotnet.",
+      "zh": ".NET 都有對應的解決方案。"
+    },
+    {
+      "start": 23.12,
+      "end": 27.4,
+      "en": "Let's look at some of the most important frameworks that you should know in dotnet.",
+      "zh": "來看看幾個重要的 .NET 框架。"
+    },
+    {
+      "start": 27.64,
+      "end": 33.92,
+      "en": "The first one is dotnet AI and Microsoft Extensions AI packages, which is the abstraction library for",
+      "zh": "第一個是 .NET AI 與 Microsoft.Extensions.AI 套件，也就是 .NET 的抽象層程式庫。"
+    },
+    {
+      "start": 33.96,
+      "end": 40.48,
+      "en": "dotnet, and after that we will see semantic kernel and autogen for AI orchestration framework.",
+      "zh": "接著會看用於 AI 流程協調的 Semantic Kernel 與 AutoGen。"
+    },
+    {
+      "start": 40.52,
+      "end": 46.88,
+      "en": "And after that we will see cloud AI options including the Azure AI, OpenAI platform and AWS backup.",
+      "zh": "然後是雲端 AI 選項，包括 Azure AI、OpenAI 平台與 AWS Bedrock。"
+    },
+    {
+      "start": 47.24,
+      "end": 59.2,
+      "en": "And lastly, we will see how we can run AI models locally with using the lemma, we will start with the dotnet AI packages, which is Microsoft's extensions AI packages for abstracting LLM operations",
+      "zh": "最後會介紹如何使用 Ollama 在本機執行 AI 模型。先從 .NET AI，也就是 Microsoft.Extensions.AI 套件開始，利用它抽象化"
+    },
+    {
+      "start": 59.3,
+      "end": 60.1,
+      "en": "in dotnet.",
+      "zh": ".NET 中的 LLM 操作。"
+    },
+    {
+      "start": 60.34,
+      "end": 66.06,
+      "en": "After that we will see AI orchestration framework, for example semantic kernel and Autogen.",
+      "zh": "接著會介紹 Semantic Kernel 與 AutoGen 等 AI 流程協調框架，"
+    },
+    {
+      "start": 66.22,
+      "end": 71.06,
+      "en": "In order to understand the orchestration in AI using the semantic kernel and Autogen.",
+      "zh": "了解如何透過它們協調 AI 工作。"
+    },
+    {
+      "start": 71.38,
+      "end": 78.06,
+      "en": "And after that we will see cloud AI options including the Azure AI, open AI platform and AWS bedrock.",
+      "zh": "再來是雲端 AI 選項，包括 Azure AI、OpenAI 平台與 AWS Bedrock。"
+    },
+    {
+      "start": 78.22,
+      "end": 83.82,
+      "en": "And lastly, we will see local options to running LLM into our local environment using the Oyama.",
+      "zh": "最後是使用 Ollama，在本機環境執行 LLM。"
+    },
+    {
+      "start": 84.18,
+      "end": 87.66,
+      "en": "So let me start with the Microsoft Extensions AI library.",
+      "zh": "先從 Microsoft.Extensions.AI 程式庫說起。"
+    },
+    {
+      "start": 87.82,
+      "end": 93.58,
+      "en": "This is the newest and powerful addition to the dotnet AI toolbox, which is the Microsoft Extensions",
+      "zh": "這是 .NET AI 工具組裡新加入且強大的選項，也就是 Microsoft.Extensions.AI"
+    },
+    {
+      "start": 93.62,
+      "end": 99.86,
+      "en": "AI packages, and include the collection of libraries which are designed to simplify AI integrations",
+      "zh": "套件。它包含一組用來簡化 AI 整合的程式庫，"
+    },
+    {
+      "start": 99.86,
+      "end": 105.74000000000001,
+      "en": "and including the unified interfaces, dependency injection support and modular component design.",
+      "zh": "提供統一介面、相依性注入支援與模組化元件設計。"
+    },
+    {
+      "start": 106.06,
+      "end": 110.78,
+      "en": "And we will deep dive into Microsoft's Extensions AI packages in the upcoming lectures.",
+      "zh": "後續講座會深入介紹 Microsoft.Extensions.AI 套件。"
+    },
+    {
+      "start": 111.22,
+      "end": 116.06,
+      "en": "And another one is Semantic Kernel For.net, which is AI orchestration framework.",
+      "zh": "另一個選項是 .NET 的 Semantic Kernel，也就是 AI 流程協調框架。"
+    },
+    {
+      "start": 116.06,
+      "end": 127.16,
+      "en": "And this is simplifying the way you structure the complex AI workflows, allowing you to combine multiple AI services and data sources with using plugins and extensions features.",
+      "zh": "它能簡化複雜 AI 工作流程的組織方式，讓你透過外掛與擴充功能，結合多個 AI 服務及資料來源。"
+    },
+    {
+      "start": 127.48,
+      "end": 130.84,
+      "en": "And also we have dedicated lecture for semantic kernel.",
+      "zh": "Semantic Kernel 也有專門的講座說明。"
+    },
+    {
+      "start": 131.28,
+      "end": 135.76,
+      "en": "And the next one is we have The.net SDK for OpenAI models.",
+      "zh": "接著是 OpenAI 模型的 .NET SDK。"
+    },
+    {
+      "start": 135.88,
+      "end": 144.6,
+      "en": "DotNet has official and community driven packages that let you make requests to OpenAI's GPT, ChatGPT and embedding endpoints.",
+      "zh": ".NET 有官方與社群開發的套件，可以呼叫 OpenAI 的 GPT、ChatGPT 與嵌入端點。"
+    },
+    {
+      "start": 145.04,
+      "end": 151.04,
+      "en": "And we have also additional SDK, which is the dotnet SDK for Azure AI services.",
+      "zh": "另外也有 Azure AI 服務的 .NET SDK，"
+    },
+    {
+      "start": 151.04,
+      "end": 154.6,
+      "en": "That includes vision, speech, language understanding.",
+      "zh": "涵蓋視覺、語音與語言理解。"
+    },
+    {
+      "start": 154.6,
+      "end": 157,
+      "en": "And you can leverage these pre-trained models.",
+      "zh": "你可以利用這些預先訓練的模型，"
+    },
+    {
+      "start": 157,
+      "end": 159.28,
+      "en": "And also you can train your own model.",
+      "zh": "也能訓練自己的模型。"
+    },
+    {
+      "start": 159.28,
+      "end": 165.28,
+      "en": "And lastly, we can develop our dotnet applications with using local AI models from the ulama.",
+      "zh": "最後，還能使用 Ollama 的本機 AI 模型，開發 .NET 應用程式。"
+    },
+    {
+      "start": 165.48,
+      "end": 168.8,
+      "en": "And this will be provided when data privacy is critical.",
+      "zh": "這適合資料隱私非常重要的情境。"
+    },
+    {
+      "start": 169.24,
+      "end": 173.56,
+      "en": "As you can see that VC, AI frameworks and SDKs for dotnet.",
+      "zh": "以上就是 .NET 的 AI 框架與 SDK。"
+    },
+    {
+      "start": 173.6,
+      "end": 177.12,
+      "en": "And now we are going to deep dive into these frameworks one by one.",
+      "zh": "接下來會逐一深入介紹。"
+    }
+  ]
+}

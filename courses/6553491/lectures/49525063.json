@@ -1,0 +1,403 @@
+{
+  "courseId": "6553491",
+  "lectureId": "49525063",
+  "title": "Generate Embeddings and Store in In-memory Vector Store",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a3dbe06f9541f0cdb5d34e22b6a8a3f881eb9f9c97572ff9a73ae942ec196a0b",
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 5.76,
+      "en": "In this video, we are going to generate embeddings and store them in the in-memory vector store.",
+      "zh": "這堂課會產生嵌入向量，並存進記憶體內向量儲存庫。"
+    },
+    {
+      "start": 6.08,
+      "end": 8.72,
+      "en": "We will learn how to convert textual data.",
+      "zh": "我們會學習如何把文字資料，"
+    },
+    {
+      "start": 8.72,
+      "end": 14.92,
+      "en": "In our case, this will be a movie description and movie data into embeddings using this specialized",
+      "zh": "這裡就是電影描述與電影資料，透過專門的"
+    },
+    {
+      "start": 14.92,
+      "end": 21.52,
+      "en": "embedding model, and then store those embeddings in an in-memory vector store for the future semantic searches.",
+      "zh": "嵌入模型轉成嵌入向量，再存進記憶體內向量儲存庫，供日後語意搜尋。"
+    },
+    {
+      "start": 21.72,
+      "end": 28.72,
+      "en": "And when we create the embeddings, we will use a different model, an embedding model instead of a normal language model.",
+      "zh": "產生嵌入向量時，要使用嵌入模型，而非一般語言模型。"
+    },
+    {
+      "start": 28.72,
+      "end": 31.32,
+      "en": "So this is important for this embedding task.",
+      "zh": "這對嵌入工作很重要。"
+    },
+    {
+      "start": 31.32,
+      "end": 34.56,
+      "en": "We can't use a chat model like GPT five mini.",
+      "zh": "不能使用 GPT-5 mini 這類聊天模型。"
+    },
+    {
+      "start": 34.8,
+      "end": 40.2,
+      "en": "We need a specialized tool designed specifically for creating high quality embeddings.",
+      "zh": "我們需要專為高品質嵌入向量設計的工具。"
+    },
+    {
+      "start": 40.44,
+      "end": 45.64,
+      "en": "So in this case we are going to use OpenAI text embedding three small model.",
+      "zh": "這裡使用 OpenAI 的 text-embedding-3-small 模型。"
+    },
+    {
+      "start": 45.64,
+      "end": 50.88,
+      "en": "And this model is the latest and most capable embedding model from OpenAI services.",
+      "zh": "講師表示，這是 OpenAI 最新且能力最強的嵌入模型。"
+    },
+    {
+      "start": 51.2,
+      "end": 55.56,
+      "en": "We will be using access this embedding model through the GitHub models end to end.",
+      "zh": "我們會透過 GitHub Models 端點存取這個模型。"
+    },
+    {
+      "start": 55.76,
+      "end": 59.04,
+      "en": "And it is highly optimized for exactly what we need to do.",
+      "zh": "它正好針對我們的工作最佳化。"
+    },
+    {
+      "start": 59.28,
+      "end": 65.32,
+      "en": "So in order to use this model we can click this button and if you scroll down you can see the details.",
+      "zh": "要使用模型，可以按這個按鈕，往下捲動查看詳細資料。"
+    },
+    {
+      "start": 65.32,
+      "end": 67.44,
+      "en": "You can change the language as a C sharp.",
+      "zh": "將語言切換成 C#。"
+    },
+    {
+      "start": 67.64,
+      "end": 71.28,
+      "en": "And if you scroll down you can see implementation of the embeddings.",
+      "zh": "往下就能看到嵌入向量的實作方式。"
+    },
+    {
+      "start": 71.28,
+      "end": 73.24,
+      "en": "So we will follow the same end point.",
+      "zh": "我們沿用相同端點。"
+    },
+    {
+      "start": 73.24,
+      "end": 78.8,
+      "en": "But this time the module name will be OpenAI slash text embedding dash three dash small.",
+      "zh": "但這次模型名稱是 openai/text-embedding-3-small。"
+    },
+    {
+      "start": 79.12,
+      "end": 83.24,
+      "en": "So we will follow these examples and implement our code for that purpose.",
+      "zh": "會依照這些範例實作程式碼。"
+    },
+    {
+      "start": 83.28,
+      "end": 88.32,
+      "en": "Please open the Visual Studio and go to our Vector Search Console application.",
+      "zh": "請開啟 Visual Studio，前往 VectorSearch 主控台應用程式。"
+    },
+    {
+      "start": 88.52,
+      "end": 92.4,
+      "en": "And we will develop our application inside of the Program.cs class.",
+      "zh": "在 Program.cs 中開發應用程式。"
+    },
+    {
+      "start": 92.52000000000001,
+      "end": 96.47999999999999,
+      "en": "As always, we will start with creating a credentials and options.",
+      "zh": "一樣先建立認證資料與選項。"
+    },
+    {
+      "start": 96.47999999999999,
+      "end": 103.47999999999999,
+      "en": "I am going to go to embeddings example and copy some of the codes, which is the get credentials from the user secrets.",
+      "zh": "我到 Embeddings 範例，複製從 User Secrets 取得認證資料的程式碼。"
+    },
+    {
+      "start": 103.64,
+      "end": 106.52000000000001,
+      "en": "And after that also I am going to get the embeddings.",
+      "zh": "接著也要取得嵌入向量。"
+    },
+    {
+      "start": 106.64,
+      "end": 111.03999999999999,
+      "en": "Let me copy first one first and after that paste in here.",
+      "zh": "先複製第一部分，再貼到這裡。"
+    },
+    {
+      "start": 112.24000000000001,
+      "end": 116.88,
+      "en": "So this is the get credentials from the our user secrets.",
+      "zh": "這就是從 User Secrets 取得認證資料的程式。"
+    },
+    {
+      "start": 116.88,
+      "end": 120.32,
+      "en": "And after that we are going to create an embedding generator.",
+      "zh": "接著建立嵌入向量產生器。"
+    },
+    {
+      "start": 120.48,
+      "end": 132.16,
+      "en": "Here you can see that we have created an embedding generator with using the new OpenAI client and passing the API key and the endpoint information in order to authenticate with GitHub models.",
+      "zh": "這裡建立新的 OpenAIClient，傳入 API 金鑰與端點資訊，向 GitHub Models 驗證身分。"
+    },
+    {
+      "start": 132.4,
+      "end": 138.96,
+      "en": "And after that we use get embedding client function and passing the OpenAI text embedding tree small model.",
+      "zh": "再呼叫 GetEmbeddingClient，傳入 OpenAI text-embedding-3-small 模型。"
+    },
+    {
+      "start": 139.24,
+      "end": 149.56,
+      "en": "And after that we use AC embedding generator function that transforms it to an embedding generator specifically for the text embedding tree OpenAI model.",
+      "zh": "之後呼叫 AsIEmbeddingGenerator，轉成適用於這個 OpenAI 模型的嵌入向量產生器。"
+    },
+    {
+      "start": 149.88,
+      "end": 153.2,
+      "en": "So we get the embedding object in the generator variable.",
+      "zh": "將物件存進 generator 變數。"
+    },
+    {
+      "start": 153.2,
+      "end": 157.36,
+      "en": "And this create an instance of the embedding generator interface.",
+      "zh": "這會建立嵌入向量產生器介面的執行個體。"
+    },
+    {
+      "start": 157.36,
+      "end": 162.72,
+      "en": "And we are telling it to use our credentials and to connect specifically to the text embedding tree.",
+      "zh": "我們指定使用這組認證資料，並連接 text-embedding-3-"
+    },
+    {
+      "start": 162.72,
+      "end": 163.48,
+      "en": "Small model.",
+      "zh": "small 模型。"
+    },
+    {
+      "start": 163.72,
+      "end": 171.8,
+      "en": "And this generator object is now ready to turn any string we give it to into the vector object after getting the embedding generator.",
+      "zh": "generator 物件已能把提供的任何字串轉成向量。"
+    },
+    {
+      "start": 171.84,
+      "end": 175.64,
+      "en": "The next step is we are going to create and populate the vector store.",
+      "zh": "下一步建立並填入向量儲存庫。"
+    },
+    {
+      "start": 175.88,
+      "end": 179.07999999999998,
+      "en": "Here you can see the codes that we are going to follow in here.",
+      "zh": "這裡是即將使用的程式碼。"
+    },
+    {
+      "start": 179.32,
+      "end": 189.41,
+      "en": "Basically first of all we are going to create a new in-memory vector store, which comes from our Microsoft Semantic Kernel Connectors in-memory library.",
+      "zh": "首先建立新的記憶體內向量儲存庫，來自 Microsoft.SemanticKernel.Connectors.InMemory 程式庫。"
+    },
+    {
+      "start": 189.81,
+      "end": 196.89,
+      "en": "And after creating this vector store, we call the Getconnection method, specifying that this collection",
+      "zh": "建立後呼叫 GetCollection，指定集合"
+    },
+    {
+      "start": 196.89,
+      "end": 206.69,
+      "en": "will use integer as it is key unique identifier, and will store our movie objects and name of this collection as a movies.",
+      "zh": "以整數作為唯一索引鍵，儲存 Movie 物件，集合名稱為 movies。"
+    },
+    {
+      "start": 207.09,
+      "end": 210.29,
+      "en": "So after get collection of the movie store.",
+      "zh": "取得電影儲存庫的集合後，"
+    },
+    {
+      "start": 210.45,
+      "end": 214.85,
+      "en": "The next step is we are going to call ensure collection exists async.",
+      "zh": "下一步呼叫 EnsureCollectionExistsAsync。"
+    },
+    {
+      "start": 215.09,
+      "end": 216.32999999999998,
+      "en": "That means we call.",
+      "zh": "這個呼叫"
+    },
+    {
+      "start": 216.32999999999998,
+      "end": 219.97,
+      "en": "Just make sure it is all initialized and ready for the data.",
+      "zh": "就是確認一切都已初始化，可以接收資料。"
+    },
+    {
+      "start": 220.45,
+      "end": 222.81,
+      "en": "And after that we have a for each loop.",
+      "zh": "接著使用 foreach 迴圈，"
+    },
+    {
+      "start": 222.81,
+      "end": 232.81,
+      "en": "And we are going to iterate our movies, data and movies collection, which is our hard coded values that we have defined in the previous videos under the movie CS class.",
+      "zh": "走訪 MovieData.Movies 集合，也就是先前在 Movie.cs 中定義的寫死資料。"
+    },
+    {
+      "start": 232.97,
+      "end": 239.05,
+      "en": "Here you can see that we have a static class and static collection that we have defined hardcoded values.",
+      "zh": "這裡可以看到存放寫死資料的靜態類別與集合。"
+    },
+    {
+      "start": 239.05,
+      "end": 245.69,
+      "en": "So if you go back to our program CS, basically in this for each statement we perform two crucial steps.",
+      "zh": "回到 Program.cs，在 foreach 內執行兩個重要步驟。"
+    },
+    {
+      "start": 245.85,
+      "end": 251.37,
+      "en": "The first one is we basically generate the embedding vectors for the movie description.",
+      "zh": "首先，替電影描述產生嵌入向量。"
+    },
+    {
+      "start": 251.37,
+      "end": 258.09,
+      "en": "So we call the generator that generate vector async method and passing in the movie description value.",
+      "zh": "呼叫 generator.GenerateVectorAsync，傳入電影的 Description。"
+    },
+    {
+      "start": 258.25,
+      "end": 263.69,
+      "en": "And this makes an API call to our embedding module which returns the numerical vectors.",
+      "zh": "這會呼叫嵌入模型 API，取得數值向量。"
+    },
+    {
+      "start": 264.05,
+      "end": 265.49,
+      "en": "This is the numerical vector.",
+      "zh": "這就是數值向量。"
+    },
+    {
+      "start": 265.49,
+      "end": 270.29,
+      "en": "And assigning these numerical vectors directly our movie vector property.",
+      "zh": "直接指派給電影的 Vector 屬性。"
+    },
+    {
+      "start": 270.85,
+      "end": 276.61,
+      "en": "And the second step is we are going to add overall movie to the in-memory vector store movie collection.",
+      "zh": "第二步，把整筆電影資料加入記憶體內向量儲存庫的電影集合。"
+    },
+    {
+      "start": 276.89,
+      "end": 283.21,
+      "en": "Once the movie object is complete with its title description and it's now a vector property, we call",
+      "zh": "電影物件有了 Title、Description，以及 Vector 屬性後，"
+    },
+    {
+      "start": 283.21,
+      "end": 289.93,
+      "en": "the movie store Upsert async method, and this saves the entire record to our in-memory vector database.",
+      "zh": "呼叫 movieStore.UpsertAsync，將整筆記錄存進記憶體內向量資料庫。"
+    },
+    {
+      "start": 290.13,
+      "end": 298.53,
+      "en": "Upsert is a handy method that will insert a new record or update an existing one if a record with the same key is already present.",
+      "zh": "Upsert 很方便：記錄不存在就新增，相同索引鍵已存在則更新。"
+    },
+    {
+      "start": 298.53,
+      "end": 305.85,
+      "en": "So now let's run this application and see how we can generate these numerical representation and assign the movie vector.",
+      "zh": "現在執行應用程式，看看如何產生數值表示，並指派給電影向量。"
+    },
+    {
+      "start": 306.09,
+      "end": 316.49,
+      "en": "I am going to put a breakpoint inside of the for each statement and run the vector search application, and we will debug how we can convert and generate vector async method.",
+      "zh": "我在 foreach 裡設中斷點，執行 VectorSearch，逐步查看 GenerateVectorAsync。"
+    },
+    {
+      "start": 316.61,
+      "end": 326.77,
+      "en": "Here you can see that we basically come to the point where we are generating the movie description text to the vector representation, which is the numerical representation.",
+      "zh": "這裡來到將電影描述文字轉成向量，也就是數值表示的位置。"
+    },
+    {
+      "start": 327.05,
+      "end": 334.73,
+      "en": "And this will be sent an API call to the our OpenAI text embedding tree and generate the vector and assigning in.",
+      "zh": "它會呼叫 OpenAI text-embedding-3 模型 API，產生向量並指派。"
+    },
+    {
+      "start": 334.73,
+      "end": 339.40999999999997,
+      "en": "Here you can see that numerical representation for this text value.",
+      "zh": "這裡可以看到這段文字的數值表示。"
+    },
+    {
+      "start": 339.69,
+      "end": 348.53,
+      "en": "And the embeddings are numerical representation of the semantic meaning for each data record, which makes them compatible with the vector search features.",
+      "zh": "嵌入向量是各筆資料語意的數值表示，讓資料可用於向量搜尋。"
+    },
+    {
+      "start": 348.53,
+      "end": 351.37,
+      "en": "And after that we perform the abstract async method.",
+      "zh": "接著執行 UpsertAsync。"
+    },
+    {
+      "start": 351.57,
+      "end": 357.77,
+      "en": "So this is for the one record, and this will be iterate for each movies under the our hardcoded value.",
+      "zh": "這是一筆記錄，之後會走訪寫死資料中的每部電影。"
+    },
+    {
+      "start": 358.17,
+      "end": 366.69,
+      "en": "As you can see that we have completed and successfully generated embeddings for each movie description and store them in an in-memory vector store.",
+      "zh": "可以看到，已成功替每部電影描述產生嵌入向量，並存進記憶體內向量儲存庫。"
+    }
+  ]
+}

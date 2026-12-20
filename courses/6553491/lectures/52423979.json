@@ -1,0 +1,499 @@
+{
+  "courseId": "6553491",
+  "lectureId": "52423979",
+  "title": "Analysis Traffic Cams with Structured Output",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a7c1571ee25eebbcc4907498331306cb3d437f42008b3474d1f3e7196e8647ef",
+  "cues": [
+    {
+      "start": 0.24,
+      "end": 6.72,
+      "en": "In this video we are going to develop traffic cam analysis application with using the structured outputs,",
+      "zh": "這堂課利用結構化輸出開發交通攝影機分析應用程式，"
+    },
+    {
+      "start": 6.96,
+      "end": 18.92,
+      "en": "we will show you how to leverage LM based image analysis to generate structured output JSON data about traffic conditions, number of cars and trucks from the traffic cam images.",
+      "zh": "透過 LLM 影像分析，從交通影像產生路況、汽車與卡車數量的結構化 JSON。"
+    },
+    {
+      "start": 19.28,
+      "end": 24.96,
+      "en": "Our application will loop through a folder of live traffic camera images, and for each one, it will",
+      "zh": "應用程式會迭代一個即時交通攝影機影像資料夾，對每張影像"
+    },
+    {
+      "start": 24.96,
+      "end": 34.56,
+      "en": "ask the AI to analyze the scene and return a clean, structured JSON object with the traffic status, the number of the cars, and the number of the trucks.",
+      "zh": "要求 AI 分析場景，傳回乾淨的 JSON 物件，包含路況、汽車數與卡車數。"
+    },
+    {
+      "start": 34.84,
+      "end": 38.16,
+      "en": "This is perfect real world use case for multi-modal AI.",
+      "zh": "這是多模態 AI 很適合的實際案例。"
+    },
+    {
+      "start": 38.6,
+      "end": 40.68,
+      "en": "So please open the Visual Studio.",
+      "zh": "開啟 Visual Studio。"
+    },
+    {
+      "start": 41,
+      "end": 47.36,
+      "en": "I have created a separate console application under the section eight vision, which name is Traffic Cam Analysis.",
+      "zh": "我已在 Section8-Vision 下建立獨立主控台專案 TrafficCamAnalysis。"
+    },
+    {
+      "start": 47.56,
+      "end": 59,
+      "en": "And if you double click this console application, you can see that I have already installed a required packages including the extensions, AI extensions, AI, OpenAI configuration and Configuration dot",
+      "zh": "按兩下專案，可看到已安裝必要套件，包括 Microsoft.Extensions.AI、Microsoft.Extensions.AI.OpenAI、Configuration 與 Configuration"
+    },
+    {
+      "start": 59,
+      "end": 60.04,
+      "en": "user Secrets.",
+      "zh": "的 UserSecrets 套件。"
+    },
+    {
+      "start": 60.2,
+      "end": 63.88,
+      "en": "And after that I have managed and configured the user secrets.",
+      "zh": "接著已設定 User Secrets。"
+    },
+    {
+      "start": 63.92,
+      "end": 69.58,
+      "en": "Right click and manage user secrets and put our user secrets as a GitHub token.",
+      "zh": "按右鍵選 Manage User Secrets，填入 GitHub 權杖。"
+    },
+    {
+      "start": 69.74,
+      "end": 77.53999999999999,
+      "en": "And after that, I have added a series of naive JPEG file image into our image folder that you can see in here.",
+      "zh": "之後把一系列 JPEG 影像放到 images 資料夾，"
+    },
+    {
+      "start": 77.82,
+      "end": 79.94,
+      "en": "Each from a different traffic camera.",
+      "zh": "分別來自不同交通攝影機。"
+    },
+    {
+      "start": 80.14,
+      "end": 88.18,
+      "en": "You can see the first one, second one, third one, a little bit more traffic jam, and fourth one",
+      "zh": "第一張、第二張、第三張，塞車逐漸增加；第四張"
+    },
+    {
+      "start": 88.18,
+      "end": 94.18,
+      "en": "you can see the traffic increased and the fifth one is a blocker issue and the last one is in here.",
+      "zh": "交通更多，第五張出現阻塞，最後一張在這裡。"
+    },
+    {
+      "start": 94.3,
+      "end": 99.22,
+      "en": "So these are the traffic cam images that we are going to analyze into our application.",
+      "zh": "這些就是應用程式要分析的交通影像。"
+    },
+    {
+      "start": 99.22,
+      "end": 107.38,
+      "en": "But before that as we learned in the last video, the most critical step is to select all these images in our image folder.",
+      "zh": "但在此之前，和上一堂一樣，最重要的是選取資料夾的所有影像。"
+    },
+    {
+      "start": 107.58,
+      "end": 110.14,
+      "en": "Right click and click the properties.",
+      "zh": "按右鍵，點 Properties。"
+    },
+    {
+      "start": 110.38,
+      "end": 117.78,
+      "en": "And we have to change the copy to output directory configuration from the Do Not copy to copy if newer.",
+      "zh": "把 Copy to Output Directory 從 Do Not Copy 改成 Copy If Newer。"
+    },
+    {
+      "start": 118.66,
+      "end": 124.22,
+      "en": "So this ensures that our application can find them at runtime when running our application.",
+      "zh": "確保應用程式執行時找得到影像。"
+    },
+    {
+      "start": 124.46,
+      "end": 130.67,
+      "en": "After setting properties, you can check from the R project file and verify these settings and save this file.",
+      "zh": "設定後，在專案檔確認並儲存。"
+    },
+    {
+      "start": 130.87,
+      "end": 134.71,
+      "en": "Now we are going to develop our actual operation in the program.cs.",
+      "zh": "現在到 Program.cs 開發實際操作。"
+    },
+    {
+      "start": 135.15,
+      "end": 140.07,
+      "en": "We said that we will develop this application using the structured output feature.",
+      "zh": "我們說過，要使用結構化輸出。"
+    },
+    {
+      "start": 140.35,
+      "end": 144.59,
+      "en": "So before we start we can get a structured report from our AI.",
+      "zh": "在取得 AI 的結構化報告之前，"
+    },
+    {
+      "start": 144.82999999999998,
+      "end": 149.15,
+      "en": "That means we need to define what that report look like in C sharp.",
+      "zh": "先用 C# 定義報告的樣貌。"
+    },
+    {
+      "start": 149.47,
+      "end": 156.15,
+      "en": "So for that purpose I am going to come here in the Program.cs and create a class to hold our analyze result.",
+      "zh": "因此在 Program.cs 建立類別，保存分析結果。"
+    },
+    {
+      "start": 156.31,
+      "end": 158.91,
+      "en": "Here you can see traffic cam result class.",
+      "zh": "這裡是 TrafficCamResult 類別。"
+    },
+    {
+      "start": 158.95,
+      "end": 160.95,
+      "en": "This is the simple traffic cam result.",
+      "zh": "這個簡單的 TrafficCamResult"
+    },
+    {
+      "start": 160.95,
+      "end": 163.39,
+      "en": "Class will be our target structure.",
+      "zh": "就是目標結構。"
+    },
+    {
+      "start": 163.63,
+      "end": 170.71,
+      "en": "It has properties for the status, number of cars, number of trucks and traffic status which is enum type.",
+      "zh": "屬性包括狀態、汽車數與卡車數，TrafficStatus 則是列舉型別。"
+    },
+    {
+      "start": 170.95,
+      "end": 174.19,
+      "en": "And notice that the status is strongly type enum.",
+      "zh": "注意狀態使用強型別列舉。"
+    },
+    {
+      "start": 174.27,
+      "end": 177.63,
+      "en": "In here you can see the status as a strong type enum.",
+      "zh": "這裡能看到強型別 Status。"
+    },
+    {
+      "start": 177.91,
+      "end": 188.55,
+      "en": "And this is a great trick to constrain the AI output, forcing to it to choose one of our predefined categories, including the clear, flowing, congested and blocked.",
+      "zh": "這能限制 AI 輸出，要求選擇預先定義的 Clear、Flowing、Congested、Blocked 類別。"
+    },
+    {
+      "start": 188.91,
+      "end": 193.27,
+      "en": "After that, let me develop our actual code in the beginning of the Program.cs.",
+      "zh": "接著在 Program.cs 開頭開發實際程式。"
+    },
+    {
+      "start": 193.43,
+      "end": 200.85,
+      "en": "First of all, as always, we will start with the get credentials from the user secrets and after creating",
+      "zh": "同樣先從 User Secrets 取得認證資訊，再建立"
+    },
+    {
+      "start": 200.85,
+      "end": 210.49,
+      "en": "the R I chat client, we basically use this chat client iterating our directory, which image directory and analyzing all these traffic cams.",
+      "zh": "IChatClient，迭代 images 目錄，分析所有交通攝影機影像。"
+    },
+    {
+      "start": 210.69,
+      "end": 216.53,
+      "en": "For that purpose I am going to use for each to iterating all images under the image path.",
+      "zh": "使用 foreach 迭代指定路徑下的所有影像。"
+    },
+    {
+      "start": 216.73,
+      "end": 220.81,
+      "en": "As you can see that we need to define chat message from the extensions AI.",
+      "zh": "注意 ChatMessage 要來自 Microsoft.Extensions.AI。"
+    },
+    {
+      "start": 221.49,
+      "end": 225.32999999999998,
+      "en": "So let me check first and after that I will explain one by one.",
+      "zh": "我先確認，再逐一說明。"
+    },
+    {
+      "start": 225.77,
+      "end": 228.97,
+      "en": "Again the client object will be client in here.",
+      "zh": "用戶端物件同樣使用 client。"
+    },
+    {
+      "start": 229.01,
+      "end": 231.53,
+      "en": "Yes R code is almost done.",
+      "zh": "程式差不多完成了。"
+    },
+    {
+      "start": 231.57,
+      "end": 233.45,
+      "en": "We have defined the traffic cam result.",
+      "zh": "已定義 TrafficCamResult，"
+    },
+    {
+      "start": 233.45,
+      "end": 238.01,
+      "en": "And also we have developed our example under this for each statement.",
+      "zh": "也在 foreach 中實作範例。"
+    },
+    {
+      "start": 238.25,
+      "end": 240.01,
+      "en": "So this is the R core logic.",
+      "zh": "這就是核心邏輯。"
+    },
+    {
+      "start": 240.01,
+      "end": 248.81,
+      "en": "Basically we will write a loop that finds and process every JPEG image under our image folder from our traffic cam analyze application.",
+      "zh": "用迴圈找出並處理 images 資料夾內的每張 JPEG。"
+    },
+    {
+      "start": 249.17,
+      "end": 253.89,
+      "en": "And we will start with a for each loop to iterate through all the files and images.",
+      "zh": "透過 foreach 迭代所有影像檔。"
+    },
+    {
+      "start": 254.09,
+      "end": 258.09,
+      "en": "And inside the loop we basically craft very specific prompt.",
+      "zh": "迴圈內設計非常明確的提示詞，"
+    },
+    {
+      "start": 258.09,
+      "end": 258.82,
+      "en": "In here.",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 259.02,
+      "end": 261.02,
+      "en": "You can see our prompt in here.",
+      "zh": "可以看到提示詞。"
+    },
+    {
+      "start": 261.02,
+      "end": 266.1,
+      "en": "So this prompt will contain both our text instructions and the image itself.",
+      "zh": "它同時包含文字指示與影像本身。"
+    },
+    {
+      "start": 266.34,
+      "end": 268.82,
+      "en": "This is a beautiful and multi-part prompt.",
+      "zh": "這是結合多部分內容的提示詞。"
+    },
+    {
+      "start": 268.86,
+      "end": 274.86,
+      "en": "We are telling the AI to extract information and giving it the exact JSON format to follow.",
+      "zh": "告訴 AI 要擷取資訊，並提供確切的 JSON 格式。"
+    },
+    {
+      "start": 275.02,
+      "end": 281.74,
+      "en": "Here you can see exact information from this image from the camera name, and we are waiting this as a JSON response.",
+      "zh": "要求從指定攝影機影像擷取資訊，預期回傳 JSON。"
+    },
+    {
+      "start": 281.74,
+      "end": 284.82,
+      "en": "Respond with a JSON object and JSON object form.",
+      "zh": "以 JSON 物件回應，格式"
+    },
+    {
+      "start": 284.82,
+      "end": 290.02,
+      "en": "Include status num cards and num tracks and status will be one of the values.",
+      "zh": "包括 status、numCars、numTrucks，而 status 是下列值之一："
+    },
+    {
+      "start": 290.02,
+      "end": 290.46,
+      "en": "Clear.",
+      "zh": "Clear，"
+    },
+    {
+      "start": 290.46,
+      "end": 291.02,
+      "en": "Flowing.",
+      "zh": "Flowing，"
+    },
+    {
+      "start": 291.02,
+      "end": 291.65999999999997,
+      "en": "Congested.",
+      "zh": "Congested，"
+    },
+    {
+      "start": 291.65999999999997,
+      "end": 292.42,
+      "en": "Unblocked.",
+      "zh": "以及原字幕此處說的 Unblocked（與前面列舉 Blocked 不一致）。"
+    },
+    {
+      "start": 292.62,
+      "end": 303.7,
+      "en": "So after defining the first part of the prompt as a chat message, and after that on the next line, we basically attach the actual image bytes using the Datacontext object.",
+      "zh": "先把第一部分提示詞設為聊天訊息，再於下一行透過 DataContent 附加影像位元組。"
+    },
+    {
+      "start": 303.86,
+      "end": 313.58,
+      "en": "Here you can see we are reading the bytes from the image pad as a JPEG image, and we add a Datacontext object into the message context add method.",
+      "zh": "這裡從 JPEG 路徑讀取位元組，再用訊息 Contents.Add 加入 DataContent。"
+    },
+    {
+      "start": 313.78,
+      "end": 325.56,
+      "en": "So after defining our prompt as a textual in here, we basically add the message contents as a data content, which include a specific image for each image into our image folder.",
+      "zh": "所以除了文字提示詞，也會以 DataContent 將資料夾內的每張影像加入訊息。"
+    },
+    {
+      "start": 325.84,
+      "end": 336.72,
+      "en": "So after preparing our message now for the API call where we bring it all together, you can see that we will use generic Getresponse async method.",
+      "zh": "訊息準備好後，透過泛型 GetResponseAsync 將內容整合成 API 呼叫。"
+    },
+    {
+      "start": 336.88,
+      "end": 341.84000000000003,
+      "en": "And we are telling the API with pacing the traffic cam result as a generic of this method.",
+      "zh": "指定 TrafficCamResult 為泛型型別，告訴 API："
+    },
+    {
+      "start": 342.04,
+      "end": 350.84000000000003,
+      "en": "Analyze this image and follow my JSON instructions and give me back a result that I can directly deserialize into my traffic cam result class.",
+      "zh": "分析影像，遵循 JSON 指示，傳回能直接還原序列化為 TrafficCamResult 的結果。"
+    },
+    {
+      "start": 351.04,
+      "end": 360.52,
+      "en": "So for that purpose as a response, we get the response and try get value from response as a result and result object should be traffic cam result.",
+      "zh": "取得回應後，嘗試取出結果物件，其型別應為 TrafficCamResult。"
+    },
+    {
+      "start": 360.52,
+      "end": 366.8,
+      "en": "And finally, we basically and safely parse the result and print a clean summary to the console application.",
+      "zh": "最後安全地剖析結果，在主控台印出整潔摘要。"
+    },
+    {
+      "start": 367.04,
+      "end": 376.12,
+      "en": "So now after understanding our application I am going to run this traffic cam analyze and see how we can analyze these traffic cams one by one.",
+      "zh": "了解應用程式後，現在執行 TrafficCamAnalysis，逐張分析。"
+    },
+    {
+      "start": 376.32,
+      "end": 380.32,
+      "en": "So right click and set a startup project and run this application.",
+      "zh": "按右鍵設為啟始專案，再執行。"
+    },
+    {
+      "start": 382.04,
+      "end": 392.45,
+      "en": "This application load each traffic cam under the image file and send to the do GPT five mini LLM and print the structured result into our console window.",
+      "zh": "應用程式載入影像檔，送給 GPT-5 mini，將結構化結果印到主控台。"
+    },
+    {
+      "start": 395.61,
+      "end": 397.85,
+      "en": "And here you can see county reports.",
+      "zh": "這裡能看到計數報告，"
+    },
+    {
+      "start": 397.85,
+      "end": 400.40999999999997,
+      "en": "One of each camera is one by one.",
+      "zh": "每台攝影機的結果逐一"
+    },
+    {
+      "start": 400.40999999999997,
+      "end": 402.33,
+      "en": "Come to the R console application.",
+      "zh": "出現在主控台。"
+    },
+    {
+      "start": 402.73,
+      "end": 406.40999999999997,
+      "en": "Let's look at the how it is correctly identified, the status.",
+      "zh": "看看它如何辨識狀態。"
+    },
+    {
+      "start": 406.45,
+      "end": 413.81,
+      "en": "Some of are flowing in here and we will also see some of our congested and one is also blocked.",
+      "zh": "有些是 Flowing，也會看到 Congested，其中一張是 Blocked。"
+    },
+    {
+      "start": 414.01,
+      "end": 415.77,
+      "en": "After waiting a certain of time.",
+      "zh": "等待一會兒，"
+    },
+    {
+      "start": 415.77,
+      "end": 417.65,
+      "en": "You can see the full list in here.",
+      "zh": "就能看到完整清單。"
+    },
+    {
+      "start": 417.81,
+      "end": 425.33,
+      "en": "Basically some of them are flowing and some of them are congested and even one is blocked, which is the fifth one.",
+      "zh": "基本上有順暢、有壅塞，還有一張阻塞，也就是第五張。"
+    },
+    {
+      "start": 425.53,
+      "end": 434.85,
+      "en": "And if you look at the second part of this analyzing, it's also doing surprisingly good job of counting the cars and trucks for each image.",
+      "zh": "第二部分也做得相當不錯，會計算每張影像的汽車與卡車數。"
+    },
+    {
+      "start": 435.13,
+      "end": 440.97,
+      "en": "It has successfully analyze each image and returned the structured data that we have requested in here.",
+      "zh": "成功分析每張影像，回傳所要求的結構化資料。"
+    },
+    {
+      "start": 441.01,
+      "end": 452.49,
+      "en": "By instructing the module to produce a strict JSON format, we transform raw image recognition into an actionable format, for example traffic status or vehicle counts.",
+      "zh": "要求模型產生嚴格 JSON 格式，就能將原始影像辨識轉成可採取行動的資訊，例如路況與車輛數量。"
+    }
+  ]
+}
